@@ -7307,5 +7307,412 @@
     "subindustry": "aerospace-defense"
    }
   ]
+ },
+ "2026-11-29": {
+  "date": "2026-11-29",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Contracts for the next three months trade around €200 per MWh, about twice last winter's level. Some quarter-hour German prices passed €600, but those are short spikes, and prices are still below the 2022 crisis peaks.",
+    "id": "2026-11-22:q02",
+    "kind": "today",
+    "options": [
+     "About €200 per MWh, roughly double last winter",
+     "About €50 per MWh, near pre-war levels",
+     "About €600 per MWh, a new all-time record",
+     "About €100 per MWh, unchanged from last winter"
+    ],
+    "prompt": "Roughly where are European power contracts for each of the next three months trading?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-22-02",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "OpenAI pays only once the hardware is deployed and running, so Oracle spends first, which is why it had free cash flow of minus $23.7 billion in fiscal 2026 and raised $20 billion in stock and debt. Nothing is paid upfront.",
+    "id": "2026-11-22:q04",
+    "kind": "today",
+    "options": [
+     "OpenAI pays the full contract value upfront in cash",
+     "Oracle must build and pay for the data centers before OpenAI pays",
+     "Oracle is guaranteed by the US government against losses",
+     "OpenAI owns the data centers and leases them to Oracle"
+    ],
+    "prompt": "Why does Oracle, rather than OpenAI, carry most of the financial risk in their roughly $300 billion computing contract?",
+    "sector": "tmt",
+    "storyId": "2026-11-22-04",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Zscaler holders will own about 15.9% and CrowdStrike holders 84.1%. The 34% figure is the premium to Friday's close, and also roughly the stake controlled by Zscaler's founder, which makes it a tempting wrong answer.",
+    "id": "2026-11-23:q02",
+    "kind": "today",
+    "options": [
+     "About 16%",
+     "About 34%",
+     "About 50%",
+     "About 84%"
+    ],
+    "prompt": "CrowdStrike is buying Zscaler for about $43.9 billion in stock at 1.135 shares each. Roughly what share of the combined company will Zscaler holders own?",
+    "sector": "tmt",
+    "storyId": "2026-11-23-02",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 1,
+    "explanation": "Plain coil is a commodity whose price swings with the cycle, while branded tubes and coated sheet earn a premium and steadier margins. Raw-material costs still matter downstream, so the first option overstates it.",
+    "id": "2026-11-23:q05",
+    "kind": "today",
+    "options": [
+     "Finished products avoid all exposure to iron ore prices",
+     "Finished products like tubes earn steadier, higher margins than plain coil",
+     "Downstream units need no capital spending",
+     "Governments ban exports of plain steel coil"
+    ],
+    "prompt": "Tata Steel wants the share of its steel sold as finished products to rise from about 35% to 53%. Why do steelmakers push downstream?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-23-05",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 1,
+    "explanation": "Big drugmakers buy proven growth to fill patent cliffs, and Dupixent faces loss of exclusivity early next decade. Brinsupri already sold $1.09 billion in nine months, so Sanofi is paying for scarce, de-risked growth, not cost savings or cash.",
+    "id": "2026-11-24:q01",
+    "kind": "today",
+    "options": [
+     "Insmed's factories would let Sanofi cut its manufacturing costs sharply",
+     "Sanofi needs launched, fast-growing drugs to replace sales its top seller Dupixent will lose to patent expiry",
+     "Insmed's cash pile covers most of the purchase price",
+     "Bronchiectasis drugs face no regulatory review, so revenue is guaranteed"
+    ],
+    "prompt": "Sanofi is paying about $41 billion, roughly 38 times Brinsupri's year-to-date sales, for Insmed. What best explains paying such a high multiple?",
+    "sector": "healthcare",
+    "storyId": "2026-11-24-01",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 0,
+    "explanation": "Brent fell 2.8% to $89.95 as Libya's Sharara restart and higher Gulf flows added barrels, and JPMorgan sees a surplus pushing prices into the high $70s. OPEC+ has not yet decided anything; it meets on November 29.",
+    "id": "2026-11-24:q03",
+    "kind": "today",
+    "options": [
+     "Rising supply, including Libya's Sharara pipeline restart and more Middle East flows, outweighed disruption fears",
+     "OPEC+ announced a large production cut for 2027",
+     "US refiners shut down for maintenance and stopped buying crude",
+     "A sharp rise in Chinese oil imports"
+    ],
+    "prompt": "Brent fell below $90 to its lowest since late August even though tankers were hit by mines near Hormuz. What drove the fall?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-24-03",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 2,
+    "explanation": "Rising inflation alongside 4.3% growth signals an overheating economy, the classic case for a hike; markets put the odds at about 98%. Tariffs add to price pressure but do not legally force any Fed action.",
+    "id": "2026-11-25:q01",
+    "kind": "today",
+    "options": [
+     "Fast growth lowers prices, so the Fed raises rates to keep inflation from falling",
+     "New tariffs require the Fed to raise rates by law",
+     "A strong economy with rising inflation means demand is outrunning supply, so the Fed raises rates to cool it",
+     "Higher rates are needed to pay for the government's tariff refunds"
+    ],
+    "prompt": "US inflation rose to 3.8% while third-quarter growth was revised up to 4.3%. Why does that combination make a December Fed rate hike so likely?",
+    "sector": "macro",
+    "storyId": "2026-11-25-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "The deal covers up to 15.3 TWh a year from 2027 to 2044, priced at Trading Hub Europe market rates. It locks in supply, not price, which is why buyers still carry price swings.",
+    "id": "2026-11-25:q05",
+    "kind": "today",
+    "options": [
+     "Reliable volumes for nearly two decades, while price risk remains",
+     "A fixed low price until 2044",
+     "Ownership of Equinor's Norwegian gas fields",
+     "Freedom to resell the gas to Russia"
+    ],
+    "prompt": "Equinor's 18-year deal supplies VNG with gas at market-linked prices. What does a contract like this mainly secure for the German buyer?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-25-05",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 2,
+    "explanation": "Ofgem set the cap at £2,166 a year, up £443 or 26% from £1,723. It limits unit prices and standing charges, not the total bill, so heavier users pay more.",
+    "id": "2026-11-26:q04",
+    "kind": "today",
+    "options": [
+     "About 6%, to about £1,830 a year",
+     "About 15%, to about £1,980 a year",
+     "About 26%, to about £2,170 a year",
+     "About 40%, to about £2,410 a year"
+    ],
+    "prompt": "Roughly how much will Britain's energy price cap rise for a typical household from January 2027?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-26-06",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 2,
+    "explanation": "Flights earn thin margins but attract customers who add hotels and car rentals, where agencies earn more. Kiwi also feeds Expedia's B2B business, which grew 23% to $1.71 billion last quarter; the deal still faces EU review.",
+    "id": "2026-11-26:q05",
+    "kind": "today",
+    "options": [
+     "Flights earn the highest commission of any travel product",
+     "Airlines pay agencies to take over their customer service",
+     "Flights bring in travelers who then book higher-margin hotels and cars",
+     "Selling flights lets agencies avoid European competition review"
+    ],
+    "prompt": "Expedia is buying Kiwi.com, whose main asset is technology that combines flights from airlines with no agreement with each other. Why would an online travel agency want more flight sales?",
+    "sector": "consumer-retail",
+    "storyId": "2026-11-26-07",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 2,
+    "explanation": "Refining sits in the middle of the chain, turning crude into the fuels people actually buy, so lost runs cut fuel supply and lift refining margins. OPEC+ sets output targets, not crude prices, and quotas do not rise automatically after attacks.",
+    "id": "2026-11-27:q01",
+    "kind": "today",
+    "options": [
+     "Refineries set the official price of crude for OPEC+",
+     "Crude cannot be stored, so it must be refined the same day",
+     "Refineries turn crude into diesel, jet fuel and petrol, so lost runs cut fuel supply",
+     "Refinery attacks automatically trigger higher OPEC+ quotas"
+    ],
+    "prompt": "A projectile halted some units at Aramco's Jazan refinery, which can process up to 400,000 barrels a day. Why can refinery attacks tighten fuel markets even if crude output is untouched?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-27-01",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 1,
+    "explanation": "The Bank estimates about £175 billion ($229 billion) of lending capacity, because each pound of capital supports many pounds of loans. Requirements would fall to around 13% of risk-weighted assets, with 60bp cuts for the largest UK-focused banks.",
+    "id": "2026-11-27:q04",
+    "kind": "today",
+    "options": [
+     "About £17.5 billion",
+     "About £175 billion",
+     "About £1.75 trillion",
+     "About £750 billion"
+    ],
+    "prompt": "The Bank of England plans to cut UK bank capital requirements by about half a percentage point. Roughly how much lending capacity would that release?",
+    "sector": "financial-services",
+    "storyId": "2026-11-27-04",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 0,
+    "explanation": "Rockwool cut its 2026 EBIT margin outlook to about 12% because energy and freight costs ran well above expectations, and its Q3 EBITDA margin fell 1.7 points to 19.6%. It plans about 3% price rises in 2027 to pass the costs on with a lag.",
+    "id": "2026-11-27:q06",
+    "kind": "today",
+    "options": [
+     "Energy prices, since furnaces burn large amounts of gas and power",
+     "The color options available in its product range",
+     "How many offices its head-office staff work in",
+     "Whether its shares are listed in Copenhagen or London"
+    ],
+    "prompt": "A European insulation maker melts rock in furnaces to make its products, and its profit margin is falling this autumn. Which factor matters most?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-11-27-13",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 3,
+    "explanation": "Discount-led growth lifts sales but cuts margins, and AI price tools make it easier to find the lowest price. Large low-cost sellers can absorb that, while smaller stores lose share. Payment and delivery firms earn more on higher volumes.",
+    "id": "2026-11-28:q03",
+    "kind": "today",
+    "options": [
+     "Large online sellers with low costs",
+     "Payment networks that earn a fee on each purchase",
+     "Delivery companies handling more parcels",
+     "Smaller retailers that cannot match the discounts"
+    ],
+    "prompt": "US Black Friday online sales rose 11.1% to $13.1 billion, helped by deep discounts. Who is most likely to be squeezed by this kind of growth?",
+    "sector": "consumer-retail",
+    "storyId": "2026-11-28-04",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 2,
+    "explanation": "A lower rating usually raises the rate a government pays, and lenders price French banks and companies off government bonds. S&P sees a 5.3% deficit in 2027 without new measures, and GDP fell 0.2% in the third quarter.",
+    "id": "2026-11-28:q06",
+    "kind": "today",
+    "options": [
+     "French companies would pay lower taxes",
+     "The euro would be replaced as France's currency",
+     "Borrowing costs rise for the state, and often for French banks and companies too",
+     "The European Central Bank would have to buy all French debt"
+    ],
+    "prompt": "S&P cut France's outlook to negative while keeping an A+ rating. What is the main business effect if a downgrade follows?",
+    "sector": "macro",
+    "storyId": "2026-11-28-06",
+    "subindustry": "macro"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "The capacity figure a member is assigned becomes the basis for its quota, so it fixes its share of the market for years. Iraq wants a baseline near 6 million b/d against an assessed 4.9 million, which would squeeze others. OPEC does not set prices directly or control who uses Hormuz.",
+    "id": "2026-11-29:q01",
+    "kind": "today",
+    "options": [
+     "Baselines decide the price each member must charge buyers in 2027",
+     "Baselines set each member's market share for years, so more for Iraq leaves less for others",
+     "Baselines decide which members may ship through the Strait of Hormuz",
+     "Baselines set the fees members pay into OPEC's central budget"
+    ],
+    "prompt": "OPEC+ agreed in principle to hold quotas through March 2027, while most members already pump near their maximum. Why does the fight over capacity baselines matter more than the rollover?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-29-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 2,
+    "explanation": "Kpler-based figures put November output near 3.3 million tonnes, against more than 6.5 million tonnes a month before the war. Loadings have recovered from 21 in September to 41 in November, but damaged trains at Ras Laffan keep exports well below normal.",
+    "id": "2026-11-29:q02",
+    "kind": "today",
+    "options": [
+     "Close to 90% of prewar output",
+     "Slightly above prewar output",
+     "About half: ~3.3 Mt against more than 6.5 Mt",
+     "About a tenth of prewar output"
+    ],
+    "prompt": "Roughly how does Qatar's projected November LNG output compare with its monthly level before the Iran war?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-29-03",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "Airlines often lease their aircraft, so the lessor can demand the planes back when payments are at risk. Norse had leases on all 12 aircraft terminated, leaving it nothing to fly while fuel costs were already crushing its thin margins.",
+    "id": "2026-11-29:q03",
+    "kind": "today",
+    "options": [
+     "Its tickets were sold only through the lessors' own booking sites",
+     "Lessors also supplied all of its fuel under the same contracts",
+     "Norwegian law bans airlines from flying during any lease dispute",
+     "It leased rather than owned its 12 jets, so losing the leases removes its planes"
+    ],
+    "prompt": "Why could Norse Atlantic's flying stop almost overnight once lessors terminated its leases?",
+    "sector": "consumer-retail",
+    "storyId": "2026-11-29-06",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 0,
+    "explanation": "A dovish ECB is expected to raise rates more slowly, which keeps borrowing costs lower for indebted governments and companies. Banks and savers tend to benefit from higher rates, and a slower path usually weighs on the euro rather than strengthening it.",
+    "id": "2026-11-29:q04",
+    "kind": "today",
+    "options": [
+     "Heavily indebted governments such as France and Italy, whose borrowing costs rise less",
+     "Euro-zone banks, which earn more when loan rates climb quickly",
+     "Savers holding cash deposits in euro-zone banks",
+     "Foreign investors who want a stronger euro"
+    ],
+    "prompt": "EU leaders picked a central banker seen as a dove to lead the ECB while euro-zone inflation is 4%. Who gains most from a slower path of rate rises?",
+    "sector": "macro",
+    "storyId": "2026-11-29-04",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "Exchanges earn mostly from trading fees, and those fall when crypto prices drop, as bitcoin has this month. Stocks bring more stable trading volume and widen the customer base; Binance's stock and commodity futures volume grew from about $30 billion to $445 billion a month between January and July.",
+    "id": "2026-11-29:q05",
+    "kind": "today",
+    "options": [
+     "Stock trades carry no regulatory requirements for offshore exchanges",
+     "Their fee income shrinks when coin prices slump, so stocks add steadier volume",
+     "Stock exchanges pay crypto platforms a fee for every new listing",
+     "Hong Kong requires crypto exchanges to offer stocks to keep a license"
+    ],
+    "prompt": "Binance is adding more than 1,000 Hong Kong stocks and ETFs. What is the main business reason crypto exchanges add stock trading?",
+    "sector": "financial-services",
+    "storyId": "2026-11-29-05",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Canadian heavy crude sells at a discount partly because it has few outlets beyond US refiners. More space on a line to the coast, where about 60% of Trans Mountain's volume reaches a marine terminal, lets producers reach Asian buyers and bargain for better prices.",
+    "id": "2026-11-29:q06",
+    "kind": "today",
+    "options": [
+     "Lower tolls on every barrel it already ships to the US",
+     "A guaranteed fixed price for its crude through 2028",
+     "More capacity to the Pacific coast lets it sell to Asia, narrowing its discount",
+     "Lower Canadian taxes because the pipeline is state-owned"
+    ],
+    "prompt": "An Alberta heavy-oil producer sells mostly to US refiners at a discount. Which effect of Trans Mountain's capacity rise to 980,000 b/d matters most for it?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-29-08",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "Star bonuses go to Medicare Advantage plans, so insurers with the most Medicare members, UnitedHealth and Humana, fell most (6.5% and 5.1% premarket). Elevance, with less Medicare exposure, fell only 1.1%.",
+    "id": "2026-11-23:q04",
+    "kind": "review",
+    "options": [
+     "Insurers that mostly sell employer health plans",
+     "Hospital chains that treat Medicare patients",
+     "Drug distributors that supply pharmacies",
+     "Medicare-heavy insurers such as UnitedHealth and Humana"
+    ],
+    "prompt": "Medicare's Star Ratings proposal could cut bonus payments by about $107 billion over ten years. Which insurers are hurt most?",
+    "sector": "healthcare",
+    "storyId": "2026-11-23-04",
+    "subindustry": "payers-providers"
+   },
+   {
+    "answer": 3,
+    "explanation": "At 18.6 times EBITDA the price only works if earnings rise, which is why ABB plans to raise Ziehl-Abegg's margin to the level of its Motion division within three years. Data center cooling demand supports sales growth, but margin improvement is the main lever.",
+    "id": "2026-11-24:q06",
+    "kind": "review",
+    "options": [
+     "The fan maker must stop selling to data centers",
+     "The buyer must sell the business again within a year",
+     "Interest rates must fall below zero",
+     "The buyer must lift the target's margin toward its own level through scale, purchasing and its drives business"
+    ],
+    "prompt": "A large motors group buys a fan maker with mid-single-digit margins for 18.6 times EBITDA, as ABB is doing with Ziehl-Abegg. What must happen for the price to pay off?",
+    "sector": "advanced-industries",
+    "storyId": "2026-11-24-07",
+    "subindustry": "industrial-machinery"
+   },
+   {
+    "answer": 0,
+    "explanation": "Current and savings accounts pay little or nothing, so a bank funded by them can lend at a wider margin. That low-cost deposit base is a key reason DIB is buying Emirates Islamic in its $159 billion all-share deal.",
+    "id": "2026-11-26:q03",
+    "kind": "review",
+    "options": [
+     "Cheap deposits lower the combined bank's cost of funding",
+     "Savings accounts let the bank avoid capital rules",
+     "Current accounts earn the bank the highest fees",
+     "Deposits replace the need for regulatory approval"
+    ],
+    "prompt": "About 63% of Emirates Islamic's deposits are current and savings accounts, against about a third at Dubai Islamic Bank. Why does that matter to the buyer?",
+    "sector": "financial-services",
+    "storyId": "2026-11-26-05",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 3,
+    "explanation": "Airlines pay for fuel, crews and planes whether or not seats sell, so small changes in demand or fuel prices swing profits. Hotel brands mostly franchise or manage buildings that owners pay for, collecting fees with little capital, which is why they are called asset-light.",
+    "id": "2026-11-29:q10",
+    "kind": "profile",
+    "options": [
+     "Hotels face no competition from online booking sites",
+     "Airlines are banned from charging fees for bags and seats",
+     "Hotel brands own most of their buildings outright",
+     "Airlines carry fuel, crews and aircraft costs, while hotel brands mostly collect fees from owners"
+    ],
+    "prompt": "IATA expects airlines to earn only about a 2% net margin in 2026, while hotel brands earn steadier profits. What best explains the gap?",
+    "sector": "consumer-retail",
+    "storyId": null,
+    "subindustry": "travel-hospitality"
+   }
+  ]
  }
 }

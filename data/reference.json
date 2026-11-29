@@ -1111,6 +1111,22 @@
    "ticker": "NASDAQ: BRZE (Salesforce deal pending)",
    "updated": "2026-10-25"
   },
+  "bridgebio": {
+   "businessModel": "Develops and sells medicines for genetic diseases, earning revenue from drug sales, partnership payments and royalties.",
+   "competitors": [
+    "Alnylam",
+    "Pfizer",
+    "Sarepta Therapeutics",
+    "Ionis Pharmaceuticals"
+   ],
+   "hq": "Palo Alto, California",
+   "name": "BridgeBio Pharma",
+   "sector": "healthcare",
+   "size": "Market cap approx. $10B (approx., 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: BBIO",
+   "updated": "2026-11-29"
+  },
   "bristol-myers-squibb": {
    "businessModel": "Develops and sells prescription medicines for cancer, heart disease, immune disorders and neuroscience, earning revenue from patent-protected drugs such as Eliquis and Opdivo.",
    "competitors": [
@@ -3525,6 +3541,23 @@
    "ticker": "Euronext Paris: LBIRD",
    "updated": "2026-11-28"
   },
+  "lvmh": {
+   "businessModel": "Owns luxury brands across fashion and leather goods, wines and spirits, perfume and cosmetics, watches and jewelry, and selective retail, earning high margins by selling mostly through its own stores at controlled prices.",
+   "competitors": [
+    "Hermès",
+    "Kering",
+    "Richemont",
+    "Chanel",
+    "Prada"
+   ],
+   "hq": "Paris, France",
+   "name": "LVMH Moët Hennessy Louis Vuitton",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. €85B (approx., 2024)",
+   "subindustry": "cpg",
+   "ticker": "EPA: MC",
+   "updated": "2026-11-29"
+  },
   "m1": {
    "businessModel": "Singapore's third-largest mobile operator, earning monthly mobile and fiber broadband subscriptions and enterprise connectivity fees.",
    "competitors": [
@@ -4047,6 +4080,23 @@
    "subindustry": "transport-logistics",
    "ticker": "NYSE: NSC",
    "updated": "2026-11-24"
+  },
+  "norse-atlantic": {
+   "businessModel": "Long-haul low-cost airline that sells cheap transatlantic seats plus fees for bags, meals and seat choice, and leases out aircraft with crews to other airlines.",
+   "competitors": [
+    "Norwegian Air Shuttle",
+    "PLAY",
+    "French bee",
+    "Virgin Atlantic",
+    "British Airways"
+   ],
+   "hq": "Arendal, Norway",
+   "name": "Norse Atlantic",
+   "sector": "consumer-retail",
+   "size": "Small; fleet of 12 leased Boeing 787s (2026)",
+   "subindustry": "travel-hospitality",
+   "ticker": "Oslo: NORSE",
+   "updated": "2026-11-29"
   },
   "northrop-grumman": {
    "businessModel": "Develops and builds aircraft, space systems, missiles and electronics under long government contracts, earning a margin on each program plus follow-on support work.",
@@ -4879,6 +4929,23 @@
    "subindustry": "power-utilities",
    "ticker": "XETRA: RWE",
    "updated": "2026-11-12"
+  },
+  "s-oil": {
+   "businessModel": "Refines crude oil, mostly supplied by Aramco, into fuels, lubricants and petrochemicals sold in Korea and across Asia, earning the margin between product prices and crude.",
+   "competitors": [
+    "SK Innovation",
+    "GS Caltex",
+    "HD Hyundai Oilbank",
+    "LG Chem",
+    "Lotte Chemical"
+   ],
+   "hq": "Seoul, South Korea",
+   "name": "S-Oil",
+   "sector": "energy-materials",
+   "size": "Revenue approx. $25-30B (approx., 2024); over 63% owned by Saudi Aramco",
+   "subindustry": "refining-chemicals",
+   "ticker": "KRX: 010950",
+   "updated": "2026-11-29"
   },
   "salesforce": {
    "businessModel": "Sells cloud software for sales, service, marketing and data on subscription, and adds AI agents and acquired products to the same customer base.",
@@ -5843,6 +5910,22 @@
    "ticker": "NASDAQ: TW",
    "updated": "2026-10-25"
   },
+  "trans-mountain": {
+   "businessModel": "Operates the pipeline that carries crude oil and fuels from Alberta to British Columbia and Washington state, earning tolls on contracted shipping capacity.",
+   "competitors": [
+    "Enbridge",
+    "TC Energy",
+    "South Bow",
+    "Pembina Pipeline"
+   ],
+   "hq": "Calgary, Canada",
+   "name": "Trans Mountain Corporation",
+   "sector": "energy-materials",
+   "size": "Capacity 980,000 b/d; Q3 2026 revenue C$825M",
+   "subindustry": "midstream-lng",
+   "ticker": "Private (Government of Canada)",
+   "updated": "2026-11-29"
+  },
   "transdigm": {
    "businessModel": "Owns makers of specialized, often sole-source aircraft components and earns most of its profit selling spare parts to airlines and defense customers over the decades a plane flies.",
    "competitors": [
@@ -6591,43 +6674,43 @@
  "sectors": {
   "advanced-industries": {
    "overview": "Advanced industries covers engineering-heavy manufacturers: carmakers and their suppliers, aircraft and defense companies, and makers of industrial machinery and equipment. Products take years to design and depend on long, global supply chains, so these companies are shaped by how full their factories are, trade policy and the cost of materials like steel. A large share of their profit often comes from servicing and spare parts after the original sale.",
-   "recap": "Space and aviation had setbacks. ULA's Vulcan rocket failed for the first time and destroyed 40 Amazon Leo satellites, L3Harris fell after being blamed for a nationwide FAA outage, and Boeing said 737 output has stalled at 42 jets a month. California banned robotaxis from freeways after Waymo cars entered a construction zone. In machinery, Alstom swung to a €954 million half-year loss, and ABB is considering listing its robotics unit after China blocked its sale to SoftBank. Volkswagen enters wage talks on November 24 seeking a two-year pay freeze.",
-   "recapUpdated": "2026-11-22"
+   "recap": "European industry felt pressure from Chinese competition and shifting defense plans: Rheinmetall cut its 2030 sales target to €33-37 billion after losing a frigate program, Stellantis halted three French plants, and Volkswagen's wage talks ended without a deal as workers threatened strikes from January. BYD entered talks to buy Ineos's French car plant, and the EU proposed delaying a tougher emissions rating for plug-in hybrids until 2030. ABB bought fan maker Ziehl-Abegg for $2.65 billion to grow in data center cooling, Deere forecast a 2027 farm recovery after a 15% drop in large-equipment sales, and Xiamen Airlines ordered 50 Boeing 737s. Thales also entered exclusive talks to buy control of laser maker Lumibird.",
+   "recapUpdated": "2026-11-29"
   },
   "consumer-retail": {
    "overview": "Consumer and retail covers the companies that make and sell what people buy day to day. That includes stores and online retailers, makers of food, drinks and household products, farm and food businesses, and travel and hospitality companies like airlines and hotels. Consumer spending is about two-thirds of the US economy, so these businesses rise and fall with how confident people feel and how much money they have left after essentials.",
-   "recap": "Big retailers reported solid results going into the holidays. Walmart raised its outlook for the third time on revenue of $188.8 billion, Target had its best sales growth in five years, and Ross and BJ's beat as well, while Home Depot warned of a cautious housing market. Forecasters expect holiday sales to rise 4.2%, but AAA sees slightly fewer Thanksgiving travelers as domestic airfares rise 17%. Elsewhere, P&G plans to cut 20% to 30% of its supply workforce through automation, Tyson's beef unit lost $514 million, and a judge approved Bayer's $7.25 billion Roundup settlement.",
-   "recapUpdated": "2026-11-22"
+   "recap": "US shoppers spent a record $7.1 billion online on Thanksgiving and $13.1 billion on Black Friday, up 11.1%, after Dick's, Abercrombie, Kohl's and Best Buy raised their outlooks. Not everyone gained: Urban Outfitters fell 13% as Anthropologie slowed, UK discounter Poundland entered administration, and Louis Vuitton moved to replace its China chief as Asian sales fell. Altria said it is weighing an all-cash bid for Imperial Brands, and Expedia agreed to buy Kiwi.com. Travel felt the fuel shock, as Norse Atlantic grounded its fleet and AAA expected the first fall in Thanksgiving travelers in four years, while wholesale turkey prices hit a record $1.76 a pound.",
+   "recapUpdated": "2026-11-29"
   },
   "energy-materials": {
    "overview": "Energy and materials covers the companies that pull resources out of the ground and turn them into fuel, power and raw materials. That includes oil and gas producers, the pipelines, ships and terminals that move their output, refineries and chemical plants, electric utilities and renewable developers, and miners and steelmakers. These are capital-heavy businesses that live with commodity prices they don't control, so returns depend on keeping costs low and investing at the right point in the cycle.",
-   "recap": "Oil fell for a third straight week, with Brent near $92 as Gulf exports through Hormuz returned to pre-war levels, and US gasoline dropped to $3.72 a gallon from nearly $4.30 a month earlier. Gas and power went the other way in Europe: storage was only about 71% full, gas prices are roughly triple a year ago, power for the next three months trades near €200 per MWh, and two German suppliers stopped delivering. US LNG feedgas hit a record 21.8 Bcf as Qatar extended its force majeure. Producers kept consolidating, with Diamondback, Canadian Natural and TotalEnergies-backed NEO NEXT+ all buying assets, while the US Senate passed a bill to speed permits for power plants and grid lines. In metals, Codelco cut its China copper premium and SQM warned lithium prices will fall further.",
-   "recapUpdated": "2026-11-22"
+   "recap": "Oil swung between below $90 and about $96.6 as Houthi strikes hit Saudi Aramco's Ras Tanura and Jazan sites, and on Sunday OPEC+ agreed in principle to hold quotas through March 2027 because a dispute over Iraq's capacity delayed new targets. A US-led group agreed to buy Lukoil's foreign business, Vår Energi bought ConocoPhillips' Norway unit for $4.4 billion, and Russia extended its jet fuel export ban as Ukrainian drones kept hitting refineries. Europe's gas and power stayed tight, with EU storage about 68% full and Britain's price cap rising 26% from January, though Qatar's LNG exports reached their highest since the war began. Copper had its most volatile week in months, falling 5.3% in a day before jumping about 5% on China's market pledge, while Tata Steel moved to take control of APL Apollo.",
+   "recapUpdated": "2026-11-29"
   },
   "financial-services": {
    "overview": "Financial services is the business of managing, lending, investing and moving money. Banks take deposits and make loans, insurers collect premiums to cover risks, asset managers invest on behalf of savers and pension funds, and payments companies handle the flow of money between people and businesses. It is one of the most heavily regulated industries, so how much capital firms must hold and how well they control risk shapes how profitable they can be.",
-   "recap": "Deals and stress shared the week. UniCredit reached a broad agreement with Germany that clears its path to Commerzbank, TPG and Corpay agreed to take BILL private for about $6 billion, and Zurich raised the savings it expects from buying Beazley. Signs of credit strain grew: private credit defaults nearly doubled to 1.5% and prosecutors began probing insurers tied to Mark Walter over related-party lending. Crypto sold off hard, with bitcoin falling to about $55,300, its lowest since September 2024, and Strategy and Coinbase shares losing 20% to 30% in a week. Deutsche Bank and Rakuten Bank fell on a data leak and a breach.",
-   "recapUpdated": "2026-11-22"
+   "recap": "Bank consolidation continued: Intesa Sanpaolo's €34.6 billion offer for Monte dei Paschi opened, Dubai Islamic Bank agreed to buy Emirates Islamic to form a $159 billion lender, and the EU cleared Deutsche Börse's €5.35 billion purchase of Allfunds. Regulators pulled in opposite directions, as the Bank of England planned capital cuts that free about £175 billion of lending capacity while global regulators moved BNP Paribas into a higher capital bracket. Crypto stayed under pressure, with bitcoin falling to about $55,300 and US bitcoin ETFs posting record November outflows of $5.39 billion, even as Binance moved into Hong Kong stock trading. Hannover Re targeted at least €2.9 billion of 2027 profit, and Canada's big six banks report this week.",
+   "recapUpdated": "2026-11-29"
   },
   "healthcare": {
    "overview": "Healthcare covers the companies that discover, make, pay for and deliver medical care. Drugmakers and biotech firms develop medicines, device makers build everything from surgical tools to heart implants, insurers pay for care, and hospitals and doctors provide it. In the US the system is large and complex, and prices are set through negotiation between manufacturers, insurers and the middlemen between them, so policy and regulation matter as much as science.",
-   "recap": "Health insurers had a rough week: shares fell as much as 13% after Medicare proposed clawing back Advantage overpayments back to 2018, and UnitedHealth kept sliding on audits and talk of Medicare for All. Drug dealmaking stayed busy, with J&J buying Ollin for $2.2 billion upfront, Lilly making its 15th purchase of the year with Calytrix, and Sanofi weighing a takeover of Insmed, worth about $26 billion. Regulators approved new drugs ahead of schedule, including GSK's Nelkarmi for lung cancer and Sanofi's Infilbray, the first treatment for the brain symptoms of type 3 Gaucher disease.",
-   "recapUpdated": "2026-11-22"
+   "recap": "Sanofi agreed to buy Insmed for $41 billion in cash, the biggest pharma deal in three years, and the FDA approved new drugs from Sanofi, Cogent and BridgeBio, taking 2026's novel approvals to 56. Vertex lost about $7.5 billion of market value when the FDA delayed its kidney drug decision, while Kymera jumped about 29% on eczema pill data. Health insurers fell again as Medicare proposed a Star Ratings overhaul that could cut about $107 billion of bonus payments, and Medicare's hospital deductible rises to $1,776 in 2027. In medtech, Fisher & Paykel raised its outlook and activist Trian pressed Solventum to split off its health data unit.",
+   "recapUpdated": "2026-11-29"
   },
   "infrastructure-logistics": {
    "overview": "Infrastructure and logistics covers the physical networks the rest of the economy runs on. That includes the trucking, rail, shipping and air freight companies that move goods, the developers and builders behind homes, offices and data centers, and the public sector that funds and regulates much of it. These businesses are sensitive to fuel costs and interest rates, because moving goods burns diesel and most buildings are paid for with borrowed money.",
-   "recap": "Data centers dominated the week. Blackstone's data-center trust bought 75% of 13 new AWS-leased campuses valued at $5 billion, MasTec agreed to buy mechanical contractor Murphy for about $1.25 billion, and President Trump threatened to tax US companies that build AI data centers abroad. In logistics, UPS agreed to buy Australian healthcare courier Smartways, and port employers in Los Angeles and Long Beach avoided a guards' strike. The Commerce Department reportedly asked battery startup Pure Lithium for a 51% government stake.",
-   "recapUpdated": "2026-11-22"
+   "recap": "Rail and shipping were in focus: opposition to the $85 billion Union Pacific and Norfolk Southern merger grew as 57 more parties objected, Maersk ordered 12 of the largest container ships in its fleet, and Alibaba sold about $482 million of ZTO Express shares. Dubai awarded $15.4 billion of new contracts for Al Maktoum airport, taking the total past $21.8 billion. Governments shaped the AI build-out, with the US threatening a tax on data centers built abroad and Alabama setting rules for data center power contracts. Rockwool cut its margin outlook on energy and freight costs, Amentum reported a $48 billion backlog, and a cyberattack hit the UK's biggest-spending department.",
+   "recapUpdated": "2026-11-29"
   },
   "macro": {
    "overview": "The macro picture covers the forces that move every industry at once: how fast economies are growing, how quickly prices are rising, where central banks set interest rates, and how goods and money flow between countries. When energy costs climb or borrowing gets more expensive, the effects show up in nearly every company's results, so this is the backdrop for reading the rest of the news.",
-   "recap": "Markets turned sharply this week. The S&P 500 and Dow fell into a correction on Friday as a 5.3% Nasdaq drop erased its 2026 gains, Taiwan had its worst week since 1991, and the S&P closed 11.6% below its October record. Fed minutes showed almost all officials expect more hikes, and markets now price a December increase at about 95%, lifting the dollar and pushing gold to a 14-month low. Data were soft: US retail sales rose only 0.2% in October, Japan's economy shrank, and China's retail sales grew just 0.4%. Inflation stayed high abroad, at 3.6% in the UK and 4.0% in the eurozone, and Bank Indonesia raised rates to 6% to defend the rupiah.",
-   "recapUpdated": "2026-11-22"
+   "recap": "US inflation rose to 3.8% and third-quarter growth was revised up to 4.3%, cementing expectations of a Fed rate hike on December 8-9, and Bank of America now forecasts three hikes by March. Stocks swung hard: the S&P 500 rose 4.7% on Monday when Nvidia reinstated Jensen Huang and ended its best week since April 2025, but it is still about 7% below its October record. The US proposed new tariffs on 14 economies to replace levies struck down by the Supreme Court, and India said a deal capping its rate at 17% is close. Abroad, Chinese stocks jumped on state support and industrial profits rose 20.1% in October, S&P cut France's outlook to negative, and EU leaders picked Pablo Hernández de Cos to lead the ECB.",
+   "recapUpdated": "2026-11-29"
   },
   "tmt": {
    "overview": "Tech, media and telecom covers the companies behind computing and communication: chipmakers, software and cloud providers, internet platforms like search and social media, entertainment and streaming companies, and the telecom networks that connect everything. Many of these businesses become more profitable as they grow, because serving one more customer costs very little, which is why a handful of very large companies dominate. Much of the sector's investment today is going into the data centers and chips that power AI.",
-   "recap": "The AI trade cracked. Anthropic raised $81.3 billion in the largest IPO on record, but its shares ended near the $83 offer price by day two. Nvidia doubled revenue to $115.8 billion yet fell 14% on a report of an SEC accounting review, and Broadcom dropped more than 11% on reports that Google is cutting TPU orders. Deals continued: Quebecor bid C$31 billion for Telus, Intuit sold Mailchimp for $3.68 billion, and CrowdStrike was reported to be in talks to buy Zscaler. Oracle said its OpenAI build-out is fully funded after a $20 billion raise, and the US now requires licenses for AI-chip exports to five more countries.",
-   "recapUpdated": "2026-11-22"
+   "recap": "Nvidia dominated the week: its shares jumped about 30% when the board reinstated Jensen Huang, S&P then put its AA rating on watch for a cut, and Huang testifies to the Senate on December 3. CrowdStrike agreed to buy Zscaler for $43.9 billion in stock, and StarHub and M1 agreed to merge in Singapore. AI hardware demand stayed strong, with Dell's revenue doubling to $54.9 billion and HPE's AI sales jumping, but margin worries hit both stocks and Analog Devices fell 17% on its outlook. Memory stocks rebounded late in the week, Anthropic briefly fell below its IPO price, and OpenAI countersued Apple over trade secrets as it moves into devices.",
+   "recapUpdated": "2026-11-29"
   }
  },
  "subindustries": {

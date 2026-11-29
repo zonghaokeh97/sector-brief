@@ -10431,5 +10431,452 @@
   "subindustry": "media-entertainment",
   "summary": "Entain, which owns Ladbrokes and Neds in Australia, agreed a preliminary A$185 million penalty with financial crimes regulator AUSTRAC, subject to its board and court approval. AUSTRAC sued the company in December 2024, alleging serious and systemic failures to follow anti-money laundering rules. Entain's shares rose about 5% in London, as the settlement removes much of the uncertainty over the case. For comparison, casino group Crown was ordered to pay A$450 million in 2023 and SkyCity A$67 million in 2024.",
   "tags": []
+ },
+ "2026-11-29-01": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "OPEC+ agrees in principle to hold output quotas through March 2027 as a fight over Iraq's capacity delays new targets",
+  "numbers": [
+   "Quotas held: through Q1 2027",
+   "Iraq quota: 4.431M b/d",
+   "Iraq assessed capacity: ~4.9M b/d (wants 6M)",
+   "Members leaving recently: UAE in 2026"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Quotas only bite when members can pump more than they are allowed, and most OPEC+ members are already near their maximum, so the rollover changes little supply in the short term. The real fight is over baselines, because the capacity figure a country is assigned sets its share of the market for years. A bigger baseline for Iraq would leave less room for Saudi Arabia and others who hold back barrels, and the UAE's exit shows what can happen when a member feels its quota is too small. The open question is whether the group can agree 2027 targets before an expected surplus pushes prices lower.",
+  "sources": [
+   {
+    "title": "Investing.com (Bloomberg): OPEC+ agrees in principle to keep oil quotas unchanged in Q1 2027",
+    "url": "https://za.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-4600031"
+   },
+   {
+    "title": "FinScans (Oilprice.com): OPEC+ poised to maintain Q1 2027 quotas amid Iraq's higher capacity push",
+    "url": "https://finscans.com/news/2026/11/27/opec-poised-to-maintain-q1-2027-quotas-amid-iraqs-higher"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "OPEC+ members agreed in principle on Sunday to keep production quotas unchanged through the first quarter of 2027, Bloomberg reported citing delegates, with formal approval expected at virtual meetings later in the day. The group had planned to set 2027 targets using its first independent review of each member's maximum capacity, but the review has exposed divisions. Iraq, whose current quota is 4.431 million barrels a day, rejects an assessed capacity of about 4.9 million b/d and wants its quota based on 6 million. It is the first full ministerial meeting since the UAE left the alliance earlier this year, partly over production limits, and the market is expected to return to a surplus in 2027.",
+  "tags": []
+ },
+ "2026-11-29-02": {
+  "companies": [
+   "bank-of-america"
+  ],
+  "date": "2026-11-29",
+  "headline": "US stocks head into jobs week still in a correction, with a December Fed hike nearly priced in and BofA forecasting three increases",
+  "numbers": [
+   "S&P 500: ~7% below Oct. 6 record",
+   "Expected Nov. payrolls: ~90,000",
+   "Fed meeting: Dec. 8-9",
+   "BofA 2027 US growth: 2.2%"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "Rate hikes raise borrowing costs just as companies are funding huge data center build-outs, which is why AI-linked stocks have swung the most. If AI spending drives a fifth of growth, the economy now depends heavily on a few large buyers of chips, power and buildings, so a pullback would hit chipmakers, utilities and builders together. Weak hiring would ease pressure on the Fed, while strong hiring would push bond yields and mortgage rates higher. The open question is whether inflation cools enough for the Fed to stop after one or two moves.",
+  "sources": [
+   {
+    "title": "Investing.com (Reuters): Volatile stock market confronts jobs data, rate view as next tests",
+    "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+   },
+   {
+    "title": "Investing.com: Here is BofA's 2027 outlook for the U.S. economy",
+    "url": "https://www.investing.com/news/economy-news/here-is-bofas-2027-outlook-for-the-us-economy-5054327"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The S&P 500 was about 7% below its October 6 record and the Nasdaq about 13% below its peak heading into the week, even after last week's rebound, Reuters reported. The Fed is widely expected to raise rates by a quarter point at its December 8-9 meeting, and economists expect Friday's November jobs report to show about 90,000 new jobs and 4.1% unemployment, after 165,000 jobs in October. Bank of America forecasts hikes in December, January and March and US growth of 2.2% in 2027 after about 2.5% this year. It estimates that AI-related investment supplied about a fifth of US growth this year and calls a sharp slowdown in that spending the biggest risk for 2027-28.",
+  "tags": []
+ },
+ "2026-11-29-03": {
+  "companies": [
+   "qatarenergy"
+  ],
+  "date": "2026-11-29",
+  "headline": "Qatar's LNG exports climb to their highest since the Iran war began, but are still only about half of prewar levels",
+  "numbers": [
+   "November loadings: 41 (September: 21)",
+   "Projected Nov. output: ~3.3 Mt vs >6.5 Mt prewar",
+   "Capacity damaged: 12.8 Mt a year (~17%)",
+   "Lost revenue: ~$20B a year (QatarEnergy est.)"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Ras Laffan supplies about a fifth of the world's LNG, so even a partial recovery eases pressure on buyers in Asia and Europe who have been paying crisis prices. Most Qatari gas is sold on long-term contracts, and force majeure lets Qatar skip deliveries without penalty, which pushed buyers in China, South Korea, Italy and Belgium into the more expensive spot market. US exporters have gained the most from the gap. The open question is how much of the damaged capacity returns before the wave of new US and Qatari supply due later in the decade.",
+  "sources": [
+   {
+    "title": "The National: Qatar LNG exports hit highest level since war began despite Hormuz disruption",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz/"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Qatar has loaded 41 LNG cargoes so far in November, up from 35 in October and 21 in September, according to Kpler data reported by The National. November output is projected at about 3.3 million tonnes, against more than 6.5 million tonnes a month before the conflict began in late February. Iranian strikes in March damaged two trains at Ras Laffan, removing 12.8 million tonnes a year or about 17% of Qatar's exports, and QatarEnergy has estimated $20 billion of lost revenue a year and three to five years of repairs. At least 34 LNG tankers are now moving fuel through the Strait of Hormuz, Bloomberg analysis shows, and most Qatari cargoes sail with tracking signals switched off.",
+  "tags": []
+ },
+ "2026-11-29-04": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "EU leaders pick Spain's Pablo Hernández de Cos to succeed Lagarde at the ECB, with euro-zone inflation at 4%",
+  "numbers": [
+   "Euro-zone inflation: 4% vs 2% target",
+   "Lagarde leaves: Feb. 7",
+   "Next ECB meeting: Dec. 17",
+   "Countries covered: 21"
+  ],
+  "order": 4,
+  "sector": "macro",
+  "soWhat": "The ECB sets interest rates for 21 countries and 359 million people, so its president's leanings move borrowing costs for governments, banks and companies across Europe. A dovish president suggests a slower path of rate rises than a hawk would choose, which helps heavily indebted governments such as France and Italy and tends to weigh on the euro. Banks earn more on loans when rates rise, so they gain less from a cautious ECB. The open question is whether de Cos can keep the bank's inflation fight credible while prices rise at twice the target.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (AP): Leaders choose Spain's former central bank head as next ECB president",
+    "url": "https://www.bnnbloomberg.ca/business/international/2026/11/26/leaders-choose-spains-former-central-bank-head-as-next-european-central-bank-president/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "EU leaders chose Pablo Hernández de Cos, the 55-year-old former governor of Spain's central bank and current head of the Bank for International Settlements, to lead the European Central Bank after Christine Lagarde steps down on February 7. He beat Klaas Knot of the Netherlands, who was seen as favoring higher rates, and Commerzbank analysts place de Cos among the policy doves. Euro-zone inflation is 4%, double the ECB's 2% target, and the next policy meeting is December 17. Leaders also named Princeton professor Markus Brunnermeier and Santander banker Laurence Boone to the ECB's executive board.",
+  "tags": []
+ },
+ "2026-11-29-05": {
+  "companies": [
+   "binance",
+   "coinbase"
+  ],
+  "date": "2026-11-29",
+  "headline": "Binance will offer trading in more than 1,000 Hong Kong stocks and ETFs from December 1, paid for in a stablecoin",
+  "numbers": [
+   "Hong Kong securities offered: >1,000",
+   "Launch: Dec. 1",
+   "Stock and commodity futures volume: ~$30B (Jan) to ~$445B (July)",
+   "October hack: ~$6.3B"
+  ],
+  "order": 5,
+  "sector": "financial-services",
+  "soWhat": "Crypto exchanges earn most of their money from trading fees, which shrink when coin prices fall, as bitcoin has this month. Adding stocks gives them steadier volume and turns them into global brokers that compete with online brokers for retail traders. Settling trades in stablecoins also pulls more money into tokens like USDC, whose issuers earn interest on the reserves behind them. The open question is how regulators in Hong Kong and elsewhere respond to an offshore exchange selling local shares.",
+  "sources": [
+   {
+    "title": "Investing.com: Binance adds Hong Kong stock trading in push beyond cryptocurrencies",
+    "url": "https://www.investing.com/news/company-news/binance-adds-hong-kong-stock-trading-in-push-beyond-cryptocurrencies-5054487"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Binance co-founder and co-CEO Yi He said on Sunday that the exchange will let users trade more than 1,000 Hong Kong-listed stocks and ETFs from December 1, buying them directly with the USDC stablecoin. Binance added US-listed shares and tokenized stocks in June and began offering perpetual futures tied to stocks and commodities in January. Monthly volume in those futures rose from about $30 billion in January to about $445 billion in July, by Binance's figures. Rivals Coinbase and Kraken have also added traditional financial products, and Binance suffered a record $6.3 billion hack in October that the FBI attributed to North Korea.",
+  "tags": []
+ },
+ "2026-11-29-06": {
+  "companies": [
+   "norse-atlantic"
+  ],
+  "date": "2026-11-29",
+  "headline": "Norse Atlantic grounds all flights and its Norwegian airline unit files for bankruptcy as fuel costs soar",
+  "numbers": [
+   "Aircraft leases terminated: 12",
+   "Share fall on Nov. 25: 85%",
+   "2026 scheduled flights: ~2,565 (2024: 4,822)",
+   "Began flying: 2022"
+  ],
+  "order": 6,
+  "sector": "consumer-retail",
+  "soWhat": "Long-haul low-cost airlines live on thin margins and need cheap fuel and full planes, so a fuel shock hits them first and hardest. Airlines usually lease rather than own their jets, so when lessors pull the aircraft the business can stop overnight. Rivals on transatlantic routes pick up passengers and pricing power, while lessors must find new homes for the planes. With IATA expecting only about a 2% net margin for the whole industry this year, other weak carriers are at risk.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (Reuters): Norwegian airline becomes latest casualty in industry turmoil from Iran war",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy/"
+   },
+   {
+    "title": "CNBC: Norse Atlantic suspends flights",
+    "url": "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Low-cost transatlantic carrier Norse Atlantic suspended all flights on November 26 after calling its finances critical, and its Norwegian operating company, Norse Atlantic Airways AS, then filed for bankruptcy; the Oslo-listed parent is not part of the filing. Lessors terminated the leases on all 12 of its aircraft and demanded their return, which the company disputes. Its shares fell 85% on November 25. The airline blamed jet fuel costs that have soared since the Iran war began in late February, and its scheduled flights fell to about 2,565 in 2026 from 4,822 at the 2024 peak, according to Cirium.",
+  "tags": []
+ },
+ "2026-11-29-07": {
+  "companies": [
+   "saudi-aramco",
+   "s-oil"
+  ],
+  "date": "2026-11-29",
+  "headline": "Aramco and S-Oil open the $7 billion Shaheen petrochemical complex in South Korea, built around the world's largest single steam cracker",
+  "numbers": [
+   "Cost: $7B",
+   "Capacity: ~3.2M tonnes a year",
+   "Commercial start: 2027",
+   "S-Oil petrochemicals share: 12% to 25%"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "Oil producers are building chemical plants because fuel demand is expected to plateau while demand for plastics and materials keeps growing, especially in Asia. Turning crude more directly into chemicals skips refining steps and lets the producer capture more value from each barrel, while guaranteeing a buyer for Saudi crude. Capacity this large adds to an Asian market already crowded with new Chinese plants, which squeezes margins for older European and Asian crackers. The open question is whether demand grows fast enough to absorb the new supply when it starts in 2027.",
+  "sources": [
+   {
+    "title": "The National: Aramco opens $7bn Shaheen chemicals project in Seoul",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/25/aramco-opens-7bn-shaheen-chemicals-project-in-seoul/"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Saudi Aramco and its Korean unit S-Oil opened the $7 billion Shaheen project in Ulsan, Aramco's largest investment in South Korea. It adds about 3.2 million tonnes a year of petrochemical capacity and is the first major commercial use of Aramco's thermal crude-to-chemicals technology. Commercial operations are due to start in 2027 after commissioning. The project lifts petrochemicals from 12% to 25% of S-Oil's business, and Aramco owns more than 63% of S-Oil.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-11-29-08": {
+  "companies": [
+   "trans-mountain"
+  ],
+  "date": "2026-11-29",
+  "headline": "Trans Mountain lifts pipeline capacity about 10% to 980,000 barrels a day, two months ahead of schedule",
+  "numbers": [
+   "New capacity: 980,000 b/d",
+   "Q3 throughput: 840,000 b/d",
+   "2028 target: 1.19M b/d",
+   "Expansion cost: >C$34B"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "Pipelines earn tolls on every barrel shipped, so adding capacity with chemicals rather than new pipe raises revenue at little cost. More capacity to the Pacific coast lets Canadian producers sell to Asia instead of relying almost entirely on US buyers, which narrows the discount on Canadian heavy crude. Alberta producers gain the most, while US refiners that buy discounted Canadian oil lose some bargaining power. The open question is whether a proposed million-barrel line to the coast survives legal challenges from First Nations.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (Canadian Press): Project to increase Trans Mountain pipeline flows starts up ahead of schedule",
+    "url": "https://www.bnnbloomberg.ca/business/2026/11/27/project-to-increase-trans-mountain-pipeline-flows-starts-up-ahead-of-schedule/"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Canada's federally owned Trans Mountain pipeline finished a project using drag-reducing chemicals that raises capacity by up to about 10% to 980,000 barrels a day, two months early, The Canadian Press reported. A further 210,000 b/d expansion with new pipe segments and pump stations is expected by the end of 2028, taking capacity to 1.19 million b/d. Third-quarter shipments averaged 840,000 b/d, up from 777,000 a year earlier, and about 60% went to the Westridge Marine Terminal for export by sea. Quarterly revenue rose to C$825 million, and Trans Mountain has paid C$1.45 billion to the federal government so far this year.",
+  "tags": []
+ },
+ "2026-11-29-09": {
+  "companies": [
+   "lvmh"
+  ],
+  "date": "2026-11-29",
+  "headline": "Louis Vuitton plans to replace its China chief as Asian sales fall and LVMH shares trade near decade-low valuations",
+  "numbers": [
+   "Asia-Pacific ex-Japan revenue: -5% in Q3",
+   "China chief's tenure: under 2 years"
+  ],
+  "order": 9,
+  "sector": "consumer-retail",
+  "soWhat": "China was the main engine of luxury growth for a decade, so a slump there hits the most profitable brands hardest. Luxury houses earn high margins by running their own stores and controlling prices, which means weak demand shows up quickly in their results. Replacing the local chief suggests the problem is seen as partly specific to the brand, not just a weak economy. The open question is whether Chinese shoppers come back or keep shifting spending to local brands and to purchases abroad, such as in Japan.",
+  "sources": [
+   {
+    "title": "Investing.com (Bloomberg): Louis Vuitton to replace China chief DiCicco amid steep sales slump",
+    "url": "https://www.investing.com/news/company-news/louis-vuitton-to-replace-china-chief-dicicco-amid-steep-sales-slump--bloomberg-5054508"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Louis Vuitton is preparing to replace Daniel DiCicco, its president for mainland China, less than two years after he joined from Apple in April 2025, Bloomberg reported on Sunday. LVMH is said to be unhappy with the brand's performance in the region and is seeking a new role for him in Japan. LVMH's Asia-Pacific revenue outside Japan fell 5% in the third quarter, its only region to decline. A nationalist backlash followed Louis Vuitton's trademark win against Chinese tea chain Molly Tea, and an October sell-off left LVMH shares at their cheapest valuation in more than a decade.",
+  "tags": []
+ },
+ "2026-11-29-10": {
+  "companies": [
+   "openai",
+   "apple"
+  ],
+  "date": "2026-11-29",
+  "headline": "OpenAI countersues Apple, accusing it of stealing trade secrets and blocking access to hardware suppliers",
+  "numbers": [
+   "Filed: Nov. 27, California federal court",
+   "Former Apple staff named in Apple's suit: 2"
+  ],
+  "order": 10,
+  "sector": "tmt",
+  "soWhat": "The fight shows that AI companies see devices as the next gateway to users, a gateway Apple controls through the iPhone. Building hardware depends on a small group of component makers and assemblers, so access to suppliers can decide who gets to market and how fast. If an AI-first device pulls attention away from smartphones, Apple's most profitable product would face its first serious challenger in years. The open question is whether the courts limit how freely engineers and suppliers can move between the two companies.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (Reuters): OpenAI countersues Apple for stealing trade secrets",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets/"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "OpenAI filed counterclaims against Apple in California federal court on November 27, accusing it of stealing trade secrets and of blocking OpenAI's access to hardware suppliers. The filing answers Apple's earlier suit, which accused OpenAI and two former Apple employees of misappropriating trade secrets for OpenAI's consumer hardware work, a claim OpenAI denies. OpenAI also says Apple's employment practices are designed to trap employees. Analysts believe OpenAI is developing its own phone or another device.",
+  "tags": []
+ },
+ "2026-11-29-11": {
+  "companies": [
+   "tsmc"
+  ],
+  "date": "2026-11-29",
+  "headline": "TSMC breaks ground on the fifth phase of its Arizona chip complex on December 4, part of a $265 billion US pledge",
+  "numbers": [
+   "Total US investment pledge: $265B",
+   "Direct jobs: 10,000 (White House)",
+   "Construction workers on site: >12,000",
+   "Groundbreaking: Dec. 4"
+  ],
+  "order": 11,
+  "sector": "tmt",
+  "soWhat": "Most of the world's most advanced chips are made in Taiwan, so US capacity reduces the risk that a conflict or blockade cuts off supply to American designers. Chips made in Arizona cost more to produce because labor and construction are more expensive, so TSMC needs customers willing to pay more, or government support, to protect its margins. US chip designers gain a domestic source, while rival foundries such as Intel and Samsung face a stronger competitor in the US. The open question is how much of TSMC's leading-edge production moves, rather than older processes.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (AP): Trump heads to Arizona for an expansion of TSMC's chip factories",
+    "url": "https://www.bnnbloomberg.ca/business/international/2026/11/26/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "President Trump will speak on December 4 at the groundbreaking for the fifth phase of TSMC's chip-making complex near Phoenix, the White House and TSMC said. TSMC makes chips in Arizona for Nvidia, Apple, AMD, Broadcom and Qualcomm, and in July raised its planned US investment by $100 billion to a total of $265 billion. The White House says the expansion will create 10,000 direct and 11,000 indirect jobs, and more than 12,000 construction workers are on site. The event comes a day after Nvidia's Jensen Huang testifies before the Senate Banking Committee.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-11-29-12": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "India says a US trade deal is close, which would cap tariffs on Indian goods at 17% instead of a proposed 25%",
+  "numbers": [
+   "Tariff cap with a deal: 17%",
+   "Proposed rate without a deal: 25%",
+   "Economies in US capacity probe: 14",
+   "Proposed Vietnam rate: up to 35%"
+  ],
+  "order": 12,
+  "sector": "macro",
+  "soWhat": "An eight-point lower tariff matters most for exporters with thin margins, such as textiles, auto parts and electronics assembly, which compete on price with Vietnam and China. A deal would make India a more attractive base for companies moving supply chains out of China, especially if Vietnam faces a higher rate. US importers would pay less, while competing exporters elsewhere would lose ground. The open question is what India gives in return, for example on farm goods or digital rules.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (Reuters): India-U.S. trade deal is nearing completion, minister says",
+    "url": "https://www.bnnbloomberg.ca/tariffs/2026/11/27/india-us-trade-deal-is-nearing-completion-minister-says/"
+   },
+   {
+    "title": "FinancialMarkets.com: Saturday Review (Nov 28, 2026)",
+    "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-fbef"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "India's trade minister Piyush Goyal said on November 27 that a trade deal with the US is close to completion. US Trade Representative Jamieson Greer said earlier in the week that Washington would cap tariffs on Indian imports at 17% if a deal is reached, avoiding the 25% rate proposed after its excess-capacity investigation. India's trade ministry is reviewing the US notice and has told Washington that India has no structural excess capacity in any industry. The US has proposed new tariffs on 14 economies, including up to 35% on Vietnam, with hearings starting January 25.",
+  "tags": []
+ },
+ "2026-11-29-13": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "The EU proposes delaying a tougher emissions rating for plug-in hybrids until 2030, easing pressure on carmakers",
+  "numbers": [
+   "Original start: Nov. 29, 2026",
+   "Proposed delay: to Jan. 1, 2030",
+   "Real-world vs test emissions: ~6x (T&E)",
+   "Electric range covered: 80 km or more"
+  ],
+  "order": 13,
+  "sector": "advanced-industries",
+  "soWhat": "EU fleet rules fine carmakers whose average emissions per car exceed a target, and a generous rating for plug-in hybrids lowers that average on paper. Keeping the old method helps makers that sell many plug-ins, such as German premium brands, avoid fines or costly price cuts on electric cars. Makers of pure electric cars, including Chinese brands, lose some of their advantage, and so does the climate goal if the cars mostly run on fuel. The open question is whether Parliament accepts the delay.",
+  "sources": [
+   {
+    "title": "Investing.com: EU set to delay plug-in hybrid emissions rating update until 2030",
+    "url": "https://www.investing.com/news/economy-news/eu-set-to-delay-plugin-hybrid-emissions-rating-update-until-2030-5054349"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "The European Commission proposed postponing a tightening of how plug-in hybrid emissions are calculated, which was due to take effect on November 29, 2026, until January 1, 2030. The change concerns the utility factor, an estimate of how much of a plug-in hybrid's driving is done on electric power, which would be frozen at its 2025 level for models with at least 80 km of electric range. The campaign group Transport & Environment said in September that real-world plug-in hybrid emissions average six times the official test figures. EU member states and the European Parliament can still object.",
+  "tags": []
+ },
+ "2026-11-29-14": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "Dubai awards $15.4 billion of new contracts for Al Maktoum airport, taking the total past $21.8 billion",
+  "numbers": [
+   "New contracts: ~$15.4B",
+   "Total awarded: >$21.8B",
+   "Phase one: 2032, 150M passengers",
+   "Full capacity: >260M passengers"
+  ],
+  "order": 14,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Mega-projects are awarded in phases, so they give contractors, engineers and equipment suppliers a pipeline of work that runs for years. A hub this size would let Emirates and other airlines grow transfer traffic between Asia, Europe and Africa, competing with Doha, Istanbul and Riyadh. Contractors gain steady revenue, but fixed-price packages carry the risk of cost overruns. The open question is whether air traffic recovers from the war fast enough to justify the scale.",
+  "sources": [
+   {
+    "title": "The National: Dubai awards Dh56.5bn in new contracts for Al Maktoum Airport",
+    "url": "https://www.thenationalnews.com/business/aviation/2026/11/26/dubai-awards-dh565bn-in-new-contracts-for-al-maktoum-airport/"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Dubai awarded Dh56.5 billion ($15.4 billion) of new contracts for Al Maktoum International Airport, bringing total awards for the project to more than Dh80 billion (about $21.8 billion), Sheikh Hamdan bin Mohammed said. The new work covers foundations for the west terminal and two concourses, the structure and systems of two other concourses, and power substations. The first phase is due to open in 2032 with capacity for 150 million passengers a year, rising to more than 260 million passengers and 12 million tonnes of cargo when complete. About 14,000 people work on the $35 billion project, which continues despite the Iran war.",
+  "tags": []
+ },
+ "2026-11-29-15": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "Canada's six biggest banks report this week, with analysts expecting a 16% drop in capital markets revenue",
+  "numbers": [
+   "Capital markets revenue: -16% q/q expected",
+   "Bank of Canada rate: 2.5%",
+   "Bank stocks this year: +16% to +28%",
+   "Banks reporting: 6"
+  ],
+  "order": 15,
+  "sector": "financial-services",
+  "soWhat": "Canadian banks earn most of their profit from the gap between loan and deposit rates, plus fees from trading, advisory and wealth management. Rate rises can widen that gap, but they also squeeze heavily indebted households and raise the risk of loan losses, especially on mortgages. Trading income swings with markets, so a weaker quarter there shows how much recent profit growth leaned on it. The open question is how much the banks set aside for bad loans in 2027.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (Canadian Press): Analysts expect capital markets softness in bank earnings",
+    "url": "https://www.bnnbloomberg.ca/business/2026/11/29/analysts-expect-capital-markets-softness-in-bank-earnings-outlooks-in-focus/"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Canada's largest lenders start reporting fourth-quarter results this week: Scotiabank and BMO on Wednesday, RBC, TD and CIBC on Thursday, and National Bank on Friday. National Bank analyst Gabriel Dechaine expects capital markets revenue to fall 16% from the previous quarter and net interest margins to stay close to third-quarter levels. Canadian bank stocks have gained roughly 16% to 28% this year, and the Bank of Canada raised its policy rate by a quarter point to 2.5% last month. Jefferies analyst John Aiken says the banks' 2027 outlooks matter more than the quarter itself.",
+  "tags": []
+ },
+ "2026-11-29-16": {
+  "companies": [
+   "bridgebio"
+  ],
+  "date": "2026-11-29",
+  "headline": "BridgeBio wins full FDA approval for Welgemda, the first treatment for a rare form of muscular dystrophy",
+  "numbers": [
+   "Novel FDA approvals in 2026: 56 (as of Nov. 23)",
+   "Eligible weight: 30 kg or more"
+  ],
+  "order": 16,
+  "sector": "healthcare",
+  "soWhat": "Drugs for rare diseases can command high prices because patients are few and there are no alternatives, so a first approval often brings years without competition. Priority review vouchers are a valuable extra: they can be sold to larger drugmakers that want a faster FDA review, giving small biotechs cash. A full approval, rather than an accelerated one, also removes the risk of having to prove the benefit later. The open question is how many patients get diagnosed and treated, since rare diseases are often missed.",
+  "sources": [
+   {
+    "title": "TradingView (PR Newswire): A $41 billion deal and three new approvals fill biotech's holiday week",
+    "url": "https://www.tradingview.com/news/prnewswire:e8c0bb070f42e:0-a-41-billion-deal-and-three-new-approvals-fill-biotech-s-holiday-week/"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The FDA granted full approval on November 23 to BridgeBio Pharma's Welgemda (ribitol) for adults and children weighing at least 30 kg with limb-girdle muscular dystrophy type 2I/R9, based on the Phase 3 FORTIFY trial. It is the first approved treatment for the disease, and BridgeBio expects an immediate US launch. The FDA also granted the company a rare pediatric disease priority review voucher. The agency's list showed 56 novel drug approvals in 2026 as of November 23.",
+  "tags": []
+ },
+ "2026-11-29-17": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "India's market regulator considers a separate exchange for trading shares of companies preparing to list",
+  "numbers": [
+   "Consultation paper: due soon",
+   "Grey-market warning: Nov. 23"
+  ],
+  "order": 17,
+  "sector": "financial-services",
+  "soWhat": "Pre-IPO shares now change hands in informal deals with little price disclosure, so early investors and employees struggle to sell and buyers take on high risk. A regulated venue would give private companies a visible price before listing and could draw more retail money into late-stage startups. Exchanges and brokers would gain a new product, while informal dealers would lose business. The open question is how SEBI protects retail buyers from overpaying for shares in companies that may never list.",
+  "sources": [
+   {
+    "title": "Investing.com: India's SEBI weighs exchange platform for pre-IPO shares",
+    "url": "https://www.investing.com/news/stock-market-news/indias-sebi-weighs-exchange-platform-for-preipo-shares-5054322"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "SEBI chairman Tuhin Kanta Pandey said on November 28 that the regulator will soon issue a consultation paper on a separate exchange for trading pre-IPO shares. The platform would be limited to companies preparing to go public, not India's wider pool of hundreds of thousands of unlisted firms, and no timeline has been set. India's IPO market has grown strongly over the past three to four years. The idea follows a SEBI warning on November 23 that grey-market premiums, the informal prices quoted before a listing, are unofficial and unregulated.",
+  "tags": []
+ },
+ "2026-11-29-18": {
+  "companies": [],
+  "date": "2026-11-29",
+  "headline": "Britain's biggest-spending government department confirms a deliberate cyberattack and takes services offline",
+  "numbers": [
+   "Detected: Nov. 26",
+   "Confirmed as deliberate: Nov. 28"
+  ],
+  "order": 18,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Governments run payments for millions of people on old, complex systems, which makes them attractive targets and slow to repair. Each attack adds pressure to spend on security and modernization, which benefits cybersecurity and IT services firms that sell to the public sector. Hacks this month of software used by European supermarkets show that suppliers can be the weak link as well. The open question is whether the attackers reached any data before the breach was found.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (AP): UK's biggest-spending government department confirms it was hit by a cyberattack",
+    "url": "https://www.bnnbloomberg.ca/business/2026/11/28/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
+   }
+  ],
+  "subindustry": "public-sector",
+  "summary": "The Department for Work and Pensions, the UK's biggest-spending government department, confirmed on November 28 that an incident first detected two days earlier was an attempt to gain unauthorized access to its systems. Several services were taken offline as a precaution and some were still down on Saturday, though the department says no personal details were compromised and pension and benefit payments continue. It is working with the National Cyber Security Centre. The attack follows a warning this month from the UK's cyber chief that AI-driven attacks on critical infrastructure are likely by 2028.",
+  "tags": []
  }
 }
