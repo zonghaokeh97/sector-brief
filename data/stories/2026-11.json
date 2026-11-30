@@ -10878,5 +10878,493 @@
   "subindustry": "public-sector",
   "summary": "The Department for Work and Pensions, the UK's biggest-spending government department, confirmed on November 28 that an incident first detected two days earlier was an attempt to gain unauthorized access to its systems. Several services were taken offline as a precaution and some were still down on Saturday, though the department says no personal details were compromised and pension and benefit payments continue. It is working with the National Cyber Security Centre. The attack follows a warning this month from the UK's cyber chief that AI-driven attacks on critical infrastructure are likely by 2028.",
   "tags": []
+ },
+ "2026-11-30-01": {
+  "companies": [
+   "targa-resources",
+   "kinetik"
+  ],
+  "date": "2026-11-30",
+  "headline": "Targa Resources agrees to buy Permian pipeline operator Kinetik for $13.3 billion, including debt",
+  "numbers": [
+   "Deal value: ~$13.3B incl. $4.1B net debt",
+   "Per share: $26.25 cash + 0.1042 Targa shares (~$56)",
+   "Permian processing after deal: ~14 Bcf/d (+25%)",
+   "Kinetik processing: ~2.8 Bcf/d; ~4,000 miles of pipe",
+   "Expected close: Q1 2027"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Gathering and processing is the first link after the wellhead: producers pay fees to move raw gas, strip out liquids and send it on to pipelines and export terminals. Scale in one basin lowers the cost per unit and lets a single operator offer the full 'wellhead-to-water' route, which is what Targa is buying. Fee-based, long-term contracts make the earnings steadier than producers' profits, though volumes still depend on Permian drilling. The open question is whether antitrust review accepts a larger share of Delaware Basin processing in one company's hands.",
+  "sources": [
+   {
+    "title": "Targa Resources to acquire Kinetik (8-K summary)",
+    "url": "https://stocksavvy.ai/filings/targa-resources-corp-nyse/targa-resources-acquires-kinetik-holdings-in-13-3b-deal"
+   },
+   {
+    "title": "Targa Resources 8-K press release exhibit",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526481017/d77030dex991.htm"
+   },
+   {
+    "title": "CNBC: Stocks moving the most today",
+    "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Targa Resources will acquire Kinetik Holdings in a cash-and-stock deal valued at about $13.3 billion, including roughly $4.1 billion of Kinetik's net debt. Kinetik holders get $26.25 in cash plus 0.1042 Targa shares for each share, worth about $56 based on Targa's November 25 price. Kinetik owns about 4,000 miles of gas gathering pipe and about 2.8 billion cubic feet a day of processing capacity in the Permian's Delaware Basin, which lifts Targa's Permian processing capacity by about 25% to roughly 14 Bcf/d. The price was about 6.3% below Kinetik's Friday close after shares jumped 9% on reports of the talks, and Kinetik fell about 7% before the open. The deal is expected to close in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-11-30-02": {
+  "companies": [
+   "tesla",
+   "spacex"
+  ],
+  "date": "2026-11-30",
+  "headline": "Tesla and SpaceX are discussing an all-stock merger, and CLSA upgrades Tesla on the prospect",
+  "numbers": [
+   "CLSA target: $520 (from $400)",
+   "Implied upside: ~30%",
+   "Musk's Tesla stake: 17.7%",
+   "Tesla shares YTD: ~-11%"
+  ],
+  "order": 2,
+  "sector": "advanced-industries",
+  "soWhat": "A merger would combine a carmaker facing slowing EV sales with a launch and satellite business that has grown faster since its June listing. For Tesla holders the appeal is exposure to SpaceX's growth; the risk is that a merger ratio set by one controlling founder may favor one set of shareholders over the other. Combining two listed companies controlled by the same person also brings governance scrutiny. The open question is whether independent Tesla shareholders would approve terms set largely by Musk.",
+  "sources": [
+   {
+    "title": "CNBC: A potential SpaceX merger makes Tesla a buy, says CLSA",
+    "url": "https://cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
+   },
+   {
+    "title": "CNBC: Stocks moving the most today",
+    "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "The Wall Street Journal reported on Sunday that Tesla and SpaceX are in talks about an all-stock merger that could be agreed around the end of 2026 or early 2027. CLSA upgraded Tesla to outperform and raised its price target to $520 from $400, about 30% above Friday's close, assuming Tesla holders receive a 35% premium. Elon Musk owns only 17.7% of Tesla, so a majority of other shareholders would need to back any deal. Tesla shares rose about 2% before the open and are still down about 11% this year.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-11-30-03": {
+  "companies": [
+   "summit-therapeutics",
+   "akeso",
+   "merck-co"
+  ],
+  "date": "2026-11-30",
+  "headline": "Summit's lung cancer drug beats Merck's Keytruda in a global late-stage trial, and its shares jump more than 70%",
+  "numbers": [
+   "Risk of progression or death: -30% vs Keytruda",
+   "Extra time before progression: ~4 months",
+   "Summit shares: +70% premarket",
+   "Main goals met: 1 of 2 (survival pending)"
+  ],
+  "order": 3,
+  "sector": "healthcare",
+  "soWhat": "Keytruda is the best-selling cancer drug, and first-line lung cancer is its largest market, so a drug that beats it head to head in a global trial threatens a major revenue stream for Merck. Winning on progression-free survival is a strong signal, but regulators and doctors usually want proof that patients also live longer before switching standard care. The result also shows how drugs first developed in China are now competing for Western markets through licensing deals. The open question is whether the final survival data confirm the benefit.",
+  "sources": [
+   {
+    "title": "Reuters via WIFC: Summit's lung cancer drug cuts risk of disease progression",
+    "url": "https://wifc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression-in-late-stage-trial/"
+   },
+   {
+    "title": "CNBC: Stocks moving the most today",
+    "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Summit Therapeutics said ivonescimab plus chemotherapy cut the risk of disease progression or death by 30% compared with Merck's Keytruda plus chemotherapy in first-line metastatic non-small cell lung cancer. Patients went about four months longer on average before their disease worsened, meeting one of the trial's two main goals. Overall survival showed a favorable trend at an interim look and will be judged in later analyses. Summit, which licensed the drug from China's Akeso, will discuss the results with the FDA, which earlier rejected a filing over unclear survival benefit and mostly Chinese enrollment. The shares rose more than 70% before the open.",
+  "tags": []
+ },
+ "2026-11-30-04": {
+  "companies": [
+   "clariant",
+   "ashland",
+   "minerals-technologies"
+  ],
+  "date": "2026-11-30",
+  "headline": "Clariant agrees to buy US specialty-ingredients maker Ashland for $4.7 billion and sells its adsorbents unit",
+  "numbers": [
+   "Price: $74/share cash (~$4.7B)",
+   "Adsorbents sale: $957M to Minerals Technologies",
+   "CD&R stake: ~30% for CHF 1.4-1.5B",
+   "Synergies: ~$170M a year",
+   "Combined sales: ~CHF 4.9B"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "Specialty chemicals sold into medicines, skin care and food earn steadier margins than commodity chemicals, because customers pay for performance and rarely switch suppliers once a recipe is approved. Clariant is selling a more industrial business and buying Ashland's consumer and pharma ingredients to move further toward that model. Bringing in a private equity investor as a 30% holder shows how stretched the balance sheet would be without outside equity. The open question is whether the synergies arrive while chemical demand stays weak.",
+  "sources": [
+   {
+    "title": "The European: Clariant agrees $4.7bn takeover of US rival Ashland",
+    "url": "https://the-european.eu/story-70059/swiss-chemicals-giant-clariant-agrees-4-7bn-takeover-of-us-rival-ashland.html"
+   },
+   {
+    "title": "Ashland 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex21.htm"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Swiss chemicals group Clariant will buy Ashland for $74 a share in cash, valuing the US company at about $4.7 billion. To pay for it, Clariant will borrow, sell its adsorbents business to Minerals Technologies for $957 million, and issue new shares worth about CHF 1.4-1.5 billion to private equity firm Clayton, Dubilier & Rice, which would own about 30%. SABIC, Clariant's largest shareholder with 31.5%, backs the deal and would be diluted to about 22%. The combined group would have sales of about CHF 4.9 billion and expects about $170 million of yearly synergies, with closing expected toward the end of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-11-30-05": {
+  "companies": [],
+  "date": "2026-11-30",
+  "headline": "China's factory PMI edges up to 49.4 in November, a second month of contraction as output recovers but demand stays weak",
+  "numbers": [
+   "Manufacturing PMI: 49.4 (Oct: 49.3)",
+   "Production sub-index: 50.5 (+0.7)",
+   "High-tech PMI: expanding 22 months",
+   "Months below 50: 2 in a row"
+  ],
+  "order": 5,
+  "sector": "macro",
+  "soWhat": "A reading below 50 with output recovering but orders flat suggests factories are producing ahead of demand, which tends to push prices down and squeeze margins. That pattern matters beyond China: cheaper Chinese goods support exports but add to global overcapacity in steel, chemicals and solar. Growth is concentrated in high-tech manufacturing, which reflects policy support, while traditional industries lag. The open question is whether new stimulus lifts domestic demand rather than adding more supply.",
+  "sources": [
+   {
+    "title": "CGTN: China's manufacturing PMI edges up to 49.4 in November",
+    "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
+   },
+   {
+    "title": "SCIO: China's manufacturing PMI edges up as production returns to expansion",
+    "url": "http://english.scio.gov.cn/pressroom/2026-11/30/content_118794606.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's official manufacturing purchasing managers' index rose to 49.4 in November from 49.3 in October, still below the 50 line that separates growth from contraction. The production sub-index climbed 0.7 points to 50.5, back in growth, while new orders stayed weak. High-tech manufacturing has now expanded for 22 months in a row. The non-manufacturing index was unchanged from October.",
+  "tags": []
+ },
+ "2026-11-30-06": {
+  "companies": [
+   "dangote-refinery"
+  ],
+  "date": "2026-11-30",
+  "headline": "Dangote's refinery raises about $2 billion in Africa's largest IPO, valuing it near $48 billion",
+  "numbers": [
+   "IPO size: ~$2B (Africa's largest)",
+   "Valuation: ~$48B",
+   "Subscription: 272%",
+   "Capacity: ~700k b/d, targeting 1.4M by 2029",
+   "Expansion cost: ~$14B"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Nigeria has long exported crude and imported most of its fuel; a giant domestic refinery captures the refining margin at home and cuts import costs. At 1.4 million barrels a day it would rank among the world's largest single sites, adding supply to West African and European fuel markets where it competes with European refiners. A public listing gives local and foreign investors a way into that margin and spreads ownership of a project that has depended on one founder. The open question is whether the refinery can secure steady crude supply at competitive prices as it expands.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Dangote Refinery IPO raises $2 billion",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Dangote Petroleum Refinery and Petrochemicals raised about $2 billion in its initial public offering, the largest ever in Africa, and starts trading in Nigeria on Tuesday. The offer was 272% subscribed and the company used a 30% over-allotment option, lifting the shares sold to 5.33 billion. The IPO values the company at about $48 billion. The Lagos plant processes nearly 700,000 barrels a day, and a $14 billion plan aims to double that to 1.4 million by 2029, partly funded by the proceeds.",
+  "tags": []
+ },
+ "2026-11-30-07": {
+  "companies": [],
+  "date": "2026-11-30",
+  "headline": "Spanish bank shares rise after a right-wing majority wins the election, on hopes the bank windfall tax is rolled back",
+  "numbers": [
+   "Seats won by PP + Vox: 186 of 350",
+   "Sabadell: +2.6%",
+   "Santander: +1.6%",
+   "IBEX 35 YTD: +12%"
+  ],
+  "order": 7,
+  "sector": "financial-services",
+  "soWhat": "Spain's levy takes a share of banks' net interest income and fees, so removing it would flow almost directly into profit and capital that can be returned to shareholders. Domestic lenders gain the most, because Santander and BBVA earn much of their income abroad and are less exposed to the tax. Windfall taxes on banks spread across Europe when interest rates rose, and a reversal in a large market would be watched elsewhere. The open question is whether a coalition with Vox, which has been critical of big banks, would actually cut the tax.",
+  "sources": [
+   {
+    "title": "Investing.com: Spanish bank stocks climb after conservative election victory",
+    "url": "https://www.investing.com/news/stock-market-news/spanish-bank-stocks-climb-after-conservative-election-victory-93CH-5055144"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Spain's People's Party and the far-right Vox won 186 of 350 seats in Sunday's election, above the 176 needed for a majority, though they have not yet agreed to govern together. Bank shares led the market on Monday as investors bet a new government could scrap or cut the windfall tax on lenders: Sabadell rose 2.6%, Unicaja 1.8%, Santander 1.6%, CaixaBank 1.4% and BBVA 1.4%. The IBEX 35 index rose 1.5% and is up 12% this year. Government talks are expected to run into January.",
+  "tags": []
+ },
+ "2026-11-30-08": {
+  "companies": [
+   "sandisk",
+   "micron",
+   "amd"
+  ],
+  "date": "2026-11-30",
+  "headline": "Memory chip stocks extend their rebound after a November selloff, with Sandisk up 16% on Friday and higher again Monday",
+  "numbers": [
+   "Sandisk Friday: +16% to $85.36",
+   "Sandisk November drop: >50%",
+   "Drop from June peak: ~75%",
+   "Micron take-or-pay deals: 26"
+  ],
+  "order": 8,
+  "sector": "tmt",
+  "soWhat": "Memory is the most cyclical part of the chip industry: prices swing with supply, and makers' profits swing even more. Investors sold on fears that AI-driven demand will slow just as new capacity comes online, which is the classic setup for a price fall. Long-term take-or-pay contracts, where customers commit to buy volumes in advance, are an attempt to make the business steadier. The open question is whether those contracts hold up if prices fall in 2027.",
+  "sources": [
+   {
+    "title": "Crypto Briefing: Sandisk surges 16% as memory stocks rebound",
+    "url": "https://cryptobriefing.com/sandisk-surges-memory-stocks-rebound/"
+   },
+   {
+    "title": "TipRanks: Why Sandisk, Micron and AMD stocks surge premarket Monday",
+    "url": "https://tipranks.com/news/why-sandisk-micron-and-amd-stocks-surge-premarket-monday-and-what-wall-street-sees-next"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Sandisk closed up about 16% at $85.36 on Friday, with Micron, Western Digital and Seagate each up more than 7%, and the rally continued before Monday's open with Sandisk up about 7.5% and Micron nearly 5%. The bounce follows a rout in which Sandisk fell more than 50% in November and nearly 75% from its June peak, on doubts about AI spending and a TrendForce forecast that NAND flash contract prices will fall in 2027. Buyers pointed to a Kioxia and Nvidia test using flash storage alongside AI chips, and Seoul expanded its market stabilization fund to about $15 billion. Micron has signed 26 multiyear take-or-pay agreements with customers.",
+  "tags": []
+ },
+ "2026-11-30-09": {
+  "companies": [
+   "lindblad-expeditions",
+   "advance"
+  ],
+  "date": "2026-11-30",
+  "headline": "Condé Nast owner Advance agrees to take expedition cruise operator Lindblad private for $3.2 billion",
+  "numbers": [
+   "Price: $41/share cash",
+   "Enterprise value: ~$3.2B",
+   "Premium: 26%",
+   "Guests per year: ~60,000",
+   "Insider stake backing deal: ~19%"
+  ],
+  "order": 9,
+  "sector": "consumer-retail",
+  "soWhat": "Expedition cruising sells small-ship trips to remote places at high prices, so it earns more per guest than mass-market cruising but has far fewer berths. A patient family owner can fund new ships, which cost a lot up front and pay back over decades, without quarterly pressure from public markets. The National Geographic brand link fits a media owner that knows how to sell premium content and experiences. The open question is whether demand for high-priced travel holds up if the economy slows.",
+  "sources": [
+   {
+    "title": "Lindblad Expeditions press release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001512499/000110465926132610/tm2630824d1_ex99-1.htm"
+   },
+   {
+    "title": "Skift: Lindblad goes private in $3.2 billion deal",
+    "url": "https://skift.com/2026/11/30/breaking-lindblad-goes-private-in-3-2-billion-deal-with-conde-nast-owner"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Advance, the family-owned company best known for Condé Nast, will buy Lindblad Expeditions for $41 a share in cash, an enterprise value of about $3.2 billion. The price is a 26% premium to Lindblad's November 27 close. Lindblad runs eight brands including National Geographic-Lindblad Expeditions and carries about 60,000 guests a year to more than 100 destinations on all seven continents. Founder Sven-Olof Lindblad and co-chair Mark Ein, who own about 19%, back the deal, which is expected to close in spring 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-11-30-10": {
+  "companies": [
+   "vistry"
+  ],
+  "date": "2026-11-30",
+  "headline": "UK housebuilder Vistry loses about two-thirds of its value after planning a £500 million share sale",
+  "numbers": [
+   "Share fall: ~67%",
+   "Planned raise: £500M (Q1 2027)",
+   "Market value after fall: ~£213M",
+   "Unsold homes: ~£600M",
+   "Regions: 25 cut to 12"
+  ],
+  "order": 10,
+  "sector": "infrastructure-logistics",
+  "soWhat": "A share sale larger than the company's whole market value means existing holders will be heavily diluted, which is why the price collapsed. Housebuilders buy land and build ahead of sales, so when buyers pull back, cash gets tied up in unsold homes and debt rises quickly. Partnership housing for public bodies and investors offers steadier demand but lower margins than private sales. The open question is whether UK housing demand recovers before the raise, as the government's first-time buyer scheme only starts in April.",
+  "sources": [
+   {
+    "title": "Finwire: Vistry shares plunge as housebuilder seeks £500m cash injection",
+    "url": "https://finwire.io/news/business-news/vistry-shares-plunge-as-housebuilder-seeks-500m-cash-injection"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Vistry shares fell 67% on Monday morning, valuing the company at about £213 million, after it said it plans to raise £500 million of new equity in early 2027 to cut debt. It now expects an annual pre-tax loss above its earlier £345 million estimate and average daily net debt above £800 million in the second half. Vistry holds about £600 million of unsold homes and is cutting its regional divisions from 25 to 12. It is shifting toward building for housing associations, councils and rental investors, backed by a £350 million Homes England grant for 3,000 affordable homes.",
+  "tags": []
+ },
+ "2026-11-30-11": {
+  "companies": [],
+  "date": "2026-11-30",
+  "headline": "China's LNG imports stay about 15% below last year as Asian spot prices near $28 roughly double",
+  "numbers": [
+   "China November LNG imports: ~5.9 Mt",
+   "Year on year: ~-15%",
+   "Asian spot LNG: ~$28/MMBtu (~2x last year)",
+   "China domestic LNG price: ~$22/MMBtu"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "China is the world's swing LNG buyer: when it holds back, more cargoes are free for Europe and other Asian importers, which helps cap prices during a tight market. Chinese importers can resell or skip spot cargoes when domestic gas and pipeline supply are cheaper, which makes its demand very price-sensitive. Exporters with long-term contracts are paid regardless, but traders who bet on Chinese spot buying lose out. The open question is whether a cold snap reverses the pattern and pulls China back into the spot market.",
+  "sources": [
+   {
+    "title": "Oilprice.com: China cuts LNG imports as high global gas prices bite",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "China imported about 5.9 million tons of LNG in November, up from 5.5 million in October but about 15% lower than a year earlier, according to Kpler ship-tracking data. Asian spot LNG costs about $28 per million British thermal units, roughly twice last year's level. China's own average LNG price was about $22 at the start of November, nearly $10 below the spot benchmark, because domestic gas output is higher and storage is comfortably full. Forecasts of a milder winter add to the case for buying less.",
+  "tags": []
+ },
+ "2026-11-30-12": {
+  "companies": [
+   "novatek"
+  ],
+  "date": "2026-11-30",
+  "headline": "Russia's Novatek has nearly finished shifting LNG sales to Asia ahead of the EU's ban starting January 1",
+  "numbers": [
+   "EU ban start: January 1, 2027",
+   "Yamal LNG supplying EU since: 2017",
+   "Main new market: China"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "The ban removes a supply source Europe kept using even after cutting Russian pipeline gas, so Europe must replace those cargoes with US, Qatari and other LNG in an already tight market. Shipping Yamal cargoes to Asia means longer voyages, often through Arctic routes that need ice-class ships, which raises costs and ties up tankers. Asian buyers may get discounted Russian gas, while Europe pays more for replacements. The open question is how much higher European gas prices go this winter as the ban starts during a supply crunch.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Russia's LNG giant pivots to Asia ahead of EU import ban",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Novatek, Russia's largest LNG exporter, says it is close to redirecting its sales away from Europe before the EU's ban on Russian LNG imports takes effect on January 1, 2027. Its Yamal LNG plant has been a major supplier to Europe since 2017. China is the main destination for Russian LNG, and sales to Turkey and India are growing. By the end of October, EU buyers had already spent more on Russian LNG this year than in all of 2025.",
+  "tags": []
+ },
+ "2026-11-30-13": {
+  "companies": [
+   "amazon"
+  ],
+  "date": "2026-11-30",
+  "headline": "Adobe raises its Cyber Monday forecast to as much as $15.7 billion after Black Friday online sales beat expectations",
+  "numbers": [
+   "Cyber Monday forecast: $15.2-15.7B (+7-10%)",
+   "Black Friday online: $13.1B (+11%)",
+   "BNPL on Cyber Monday: ~$1.09B",
+   "AI-driven retail traffic: +88%"
+  ],
+  "order": 13,
+  "sector": "consumer-retail",
+  "soWhat": "Online sales growing faster than total retail shows spending moving to the channel where big platforms such as Amazon have the edge on price and delivery. Much of the growth comes from higher-income shoppers buying big-ticket items, which hides strain lower down the income scale, shown by the rise in buy-now-pay-later. Deep discounts drive volume but cut margins, so strong sales do not guarantee strong profits. The open question is whether retailers kept enough margin to make the season profitable.",
+  "sources": [
+   {
+    "title": "Reuters via KFGO: Cyber Monday online spend set to hit over $15 billion",
+    "url": "https://kfgo.com/2026/11/30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts/"
+   },
+   {
+    "title": "CNBC: Stocks moving the most today",
+    "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Adobe Analytics now expects US online spending of $15.2-15.7 billion on Cyber Monday, up 7-10% and above its earlier $15.1 billion forecast, which would make it the biggest online shopping day of 2026. Black Friday online sales hit a record $13.1 billion, up 11%, and Mastercard SpendingPulse said total Black Friday retail sales rose 5.8%. Buy-now-pay-later spending on Cyber Monday is expected to pass $1 billion for the first time, and AI-driven traffic to retail sites is forecast to jump 88%. Video games, helped by Grand Theft Auto VI, electronics and toys are the strongest categories, while consumer inflation was 3.8% in October.",
+  "tags": []
+ },
+ "2026-11-30-14": {
+  "companies": [
+   "ormat"
+  ],
+  "date": "2026-11-30",
+  "headline": "Ormat buys California's Coso geothermal complex and batteries for $340 million",
+  "numbers": [
+   "Base price: $340M ($265M at close)",
+   "Coso output: ~105 MW (2025)",
+   "Coso revenue: $60.7M (2025)",
+   "Lease potential: up to 470 MW",
+   "Batteries: 45 MW / 180 MWh"
+  ],
+  "order": 14,
+  "sector": "energy-materials",
+  "soWhat": "Geothermal runs around the clock, unlike solar and wind, so it is valued by utilities and data centers that need steady clean power. Buying an operating field with spare land is cheaper and faster than exploring new sites, where drilling risk is high. Coso's old contracts are priced below market, so the upside comes from rebuilding plants and selling new output at today's higher prices. The open question is whether enhanced geothermal technology can scale on these leases at a competitive cost.",
+  "sources": [
+   {
+    "title": "Ormat Technologies announces agreement to acquire Coso geothermal (StockTitan)",
+    "url": "https://www.stocktitan.net/news/ORA/ormat-technologies-announces-agreement-to-acquire-coso-geothermal-07rszjslocaj.html"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "Ormat Technologies agreed to buy the Coso geothermal complex, two batteries and about 13,000 acres of geothermal leases from affiliates of Atlantica for a base price of $340 million. Coso's four plants averaged 105 MW of output in 2025 and earned $60.7 million of revenue, with all output sold under contracts running to 2036 and 2041 at prices well below today's market. The leases could support up to 470 MW of enhanced geothermal systems, and Ormat plans a new 137 MW plant there subject to permits. Closing is expected near the end of the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-11-30-15": {
+  "companies": [
+   "petrochina"
+  ],
+  "date": "2026-11-30",
+  "headline": "PetroChina plans $6.3 billion of new ethylene plants despite a global glut",
+  "numbers": [
+   "Investment: ~$6.3B",
+   "New capacity: 2 x 1 Mt/yr ethylene",
+   "Completion target: 2030",
+   "China ethylene capacity: 62.7 Mt/yr (2025)"
+  ],
+  "order": 15,
+  "sector": "energy-materials",
+  "soWhat": "Ethylene is the main building block for plastics, and its margins depend on the gap between feedstock costs and product prices. Chinese state firms keep building because cheap gas liquids give them lower costs and they value self-sufficiency, which pushes prices down for everyone. Higher-cost producers, especially in Europe that run on naphtha, lose the most and keep closing plants. The open question is whether Beijing's push against 'involution', or self-defeating competition, slows such projects.",
+  "sources": [
+   {
+    "title": "Oilprice.com: PetroChina bets $6.3 billion on ethylene despite global supply glut",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "PetroChina will invest about $6.3 billion in two ethylene plants targeted for completion in 2030, each able to make 1 million tons a year. The plants will run on ethane and propane, and will lift its gas-liquids-based ethylene capacity by about 75%. PetroChina's ethylene output rose 26.4% in the first nine months of the year. China already has the world's largest ethylene capacity at 62.7 million tons a year in 2025, and global overcapacity has forced plant closures in Europe.",
+  "tags": []
+ },
+ "2026-11-30-16": {
+  "companies": [
+   "world-liberty-financial",
+   "binance"
+  ],
+  "date": "2026-11-30",
+  "headline": "World Liberty's WLFI token crashes and its USD1 stablecoin briefly breaks its dollar peg",
+  "numbers": [
+   "WLFI low: ~$0.0158",
+   "Drop from peak: ~95%",
+   "USD1 low: $0.94",
+   "Remaining Dolomite debt: ~$21.5M"
+  ],
+  "order": 16,
+  "sector": "financial-services",
+  "soWhat": "A stablecoin is only as good as buyers' confidence that each coin can be redeemed for a dollar, so even a brief slip tests its reserves and its standing with exchanges. Borrowing against a project's own token creates a loop: a falling price threatens forced selling, which pushes the price down further. Binance's automatic closing of positions shows how exchange rules can amplify crashes in thinly traded tokens. The open question is whether exchanges keep listing USD1 as scrutiny of the project grows.",
+  "sources": [
+   {
+    "title": "The Block: WLFI plunges to record low",
+    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, November 30",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "WLFI, the governance token of World Liberty Financial, fell to a record low of about $0.0158 on Saturday after a burst of selling on Binance, and was trading near $0.01 on Monday after losing about 67% in 72 hours. It is down about 95% from its $0.33 peak. The project's USD1 stablecoin dropped as low as $0.94 against Tether on Binance before recovering to about $0.997. World Liberty had borrowed against WLFI on lending platform Dolomite, where it still owed about $21.5 million, and it sold about $20 million of ether at a loss to cut that debt.",
+  "tags": []
+ },
+ "2026-11-30-17": {
+  "companies": [
+   "rio-tinto"
+  ],
+  "date": "2026-11-30",
+  "headline": "UBS upgrades Rio Tinto to buy after a 30% slide, betting on copper as iron ore heads into oversupply",
+  "numbers": [
+   "Share fall since early Sept: ~30%",
+   "UBS target: £70 (from £73)",
+   "2027 EPS cut: 17%",
+   "Copper-equivalent growth: 3-4%/yr (2026-28)"
+  ],
+  "order": 17,
+  "sector": "energy-materials",
+  "soWhat": "Rio still earns most of its profit from iron ore, which depends on Chinese steel output, so new supply such as Guinea's Simandou mine is a threat to prices. Copper is the growth story because power grids, electric vehicles and data centers need more of it while new mines take a decade to build. The upgrade is a bet that the share price already reflects weaker iron ore. The open question is how fast copper grows as a share of Rio's earnings.",
+  "sources": [
+   {
+    "title": "Proactive Investors: Rio Tinto gets UBS upgrade despite 17% cut to 2027 EPS forecast",
+    "url": "https://www.proactiveinvestors.com/companies/news/1102639/rio-tinto-gets-ubs-upgrade-despite-17-cut-to-2027-eps-forecast-1102639.html"
+   },
+   {
+    "title": "CNBC: Stocks moving the most today",
+    "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "UBS raised Rio Tinto to buy from neutral after its shares fell about 30% since early September, though it trimmed its price target to £70 from £73. It cut its earnings forecasts by 4% for 2026, 17% for 2027 and 10% for 2028 on lower commodity price assumptions. UBS expects iron ore to be oversupplied in 2027 and 2028 but sees copper prices staying high from 2027 to 2029, with Rio's copper-equivalent volumes growing 3-4% a year. Rio's US-listed shares rose nearly 2% and it gives 2027 guidance on December 14.",
+  "tags": []
  }
 }

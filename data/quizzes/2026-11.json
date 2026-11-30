@@ -7714,5 +7714,252 @@
     "subindustry": "travel-hospitality"
    }
   ]
+ },
+ "2026-11-30": {
+  "date": "2026-11-30",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "New ships cost a lot up front and earn back over many years, which suits patient private capital. The other options are not features of private ownership.",
+    "id": "2026-11-30:x01",
+    "kind": "today",
+    "options": [
+     "It can fund costly ships that pay back over decades without quarterly pressure",
+     "It can sell tickets below cost forever",
+     "It removes the need for any safety regulation",
+     "It guarantees National Geographic will merge with Lindblad"
+    ],
+    "prompt": "Advance is paying $41 a share, a 26% premium and about $3.2 billion in enterprise value, for Lindblad. Why can a family owner suit an expedition cruise business?",
+    "sector": "consumer-retail",
+    "storyId": "2026-11-30-09",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 1,
+    "explanation": "When China, the swing buyer, holds back, more cargoes are available to Europe and other Asian buyers, which helps cap prices. Traders who bet on Chinese buying and spot-only sellers lose.",
+    "id": "2026-11-30:x02",
+    "kind": "today",
+    "options": [
+     "LNG traders who bet on Chinese spot demand",
+     "European and other Asian importers competing for cargoes",
+     "Exporters selling only on the spot market",
+     "Owners of idle Chinese import terminals"
+    ],
+    "prompt": "China's LNG imports were about 15% below last year in November, with Asian spot LNG near $28. Who benefits most from China buying less?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-30-11",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 2,
+    "explanation": "The levy falls on Spanish net interest income and fees, so lenders focused on Spain gain most from removing it. Santander and BBVA earn much of their income outside Spain.",
+    "id": "2026-11-30:x03",
+    "kind": "today",
+    "options": [
+     "They have more branches abroad",
+     "The tax only applies to foreign banks",
+     "Santander and BBVA earn much of their income abroad, so the levy hits domestic banks harder",
+     "Domestic banks were exempt from the tax already"
+    ],
+    "prompt": "Sabadell rose 2.6% and Santander 1.6% after Spain's election, on hopes the bank windfall tax is cut. Why did domestic lenders rise more?",
+    "sector": "financial-services",
+    "storyId": "2026-11-30-07",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 3,
+    "explanation": "Existing contracts run to 2036 and 2041 at low prices, so the gain comes from new capacity, such as a planned 137 MW plant and up to 470 MW of enhanced geothermal on the leases.",
+    "id": "2026-11-30:x04",
+    "kind": "today",
+    "options": [
+     "Raising prices on the existing contracts right away",
+     "Selling the leases to a solar developer",
+     "Cutting staff at the plants",
+     "Rebuilding plants and selling new output at today's higher prices"
+    ],
+    "prompt": "Ormat paid $340 million for Coso, whose output is sold under contracts at prices well below today's market. Where does most of the upside come from?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-30-14",
+    "subindustry": "renewables-transition"
+   },
+   {
+    "answer": 1,
+    "explanation": "Nigeria has exported crude and imported most of its fuel. A large domestic refinery keeps the refining margin at home and cuts import costs.",
+    "id": "2026-11-30:x05",
+    "kind": "today",
+    "options": [
+     "Nigeria starts importing more crude for export",
+     "Nigeria captures refining margins at home instead of importing most of its fuel",
+     "Nigeria stops producing crude entirely",
+     "Fuel prices are fixed by the refinery's shareholders"
+    ],
+    "prompt": "Dangote's refinery, now about 700,000 barrels a day, plans to double to 1.4 million by 2029. What changes for Nigeria's fuel trade?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-30-06",
+    "subindustry": "refining-chemicals"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "Gathering and processing firms charge producers fees for moving and treating gas, mostly under long-term contracts, so income depends on volumes rather than prices. Kinetik's contracts are described as long-term and fee-based. They do not own the reserves, and unlike regulated utilities they get no guaranteed return.",
+    "id": "2026-11-30:q01",
+    "kind": "today",
+    "options": [
+     "They own the gas reserves, so they gain whenever prices rise",
+     "Governments guarantee them a fixed return on every new pipeline",
+     "They are paid fees on volumes moved and processed, under long-term contracts",
+     "They sell gas forward for many years at fixed prices"
+    ],
+    "prompt": "Targa is paying about $13.3 billion for Kinetik's Permian gathering pipes and processing plants. Why do businesses like these usually earn steadier profits than the gas producers they serve?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-30-01",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 0,
+    "explanation": "Beating the market leader directly in a global trial gives doctors a reason to switch in Keytruda's biggest use. Nothing in the result changes patents, prices or royalties. Survival data, still pending, will decide how fast any switch happens.",
+    "id": "2026-11-30:q02",
+    "kind": "today",
+    "options": [
+     "It challenges Keytruda in its largest market with a head-to-head win",
+     "It forces Merck to cut Keytruda's price immediately by law",
+     "It ends Merck's patent on Keytruda earlier than planned",
+     "It means Merck must pay royalties to Summit on Keytruda sales"
+    ],
+    "prompt": "Summit's ivonescimab cut the risk of progression or death by 30% against Keytruda in first-line lung cancer. Why does this matter so much for Merck?",
+    "sector": "healthcare",
+    "storyId": "2026-11-30-03",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "Once an ingredient is approved in a drug or cosmetic recipe, customers rarely change suppliers, which supports steadier margins. The deal does need debt and new equity, including a 30% stake for CD&R. Ashland's products are sold on performance, not mainly on price.",
+    "id": "2026-11-30:q03",
+    "kind": "today",
+    "options": [
+     "Commodity chemicals are growing faster than specialty ones",
+     "Ashland's products are sold mainly on price, so scale cuts costs",
+     "The deal avoids the need for any new debt or equity",
+     "Specialty ingredients earn steadier margins because customers pay for performance and rarely switch"
+    ],
+    "prompt": "Clariant is selling its adsorbents unit and buying Ashland's ingredients for medicines, skin care and food. What is the business logic?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-30-04",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 1,
+    "explanation": "Output above 50 with a headline below 50 and weak orders means factories are making more than buyers are ordering. That tends to push prices and margins down. A reading of 49.4 is below the 50 line, so overall activity is still contracting.",
+    "id": "2026-11-30:q04",
+    "kind": "today",
+    "options": [
+     "Strong demand that factories cannot keep up with",
+     "Factories producing ahead of demand, which tends to push prices down",
+     "A sharp fall in output with rising orders",
+     "Rising export orders replacing weak domestic demand"
+    ],
+    "prompt": "China's manufacturing PMI was 49.4 in November while the production sub-index rose to 50.5 and new orders stayed weak. What does that combination signal?",
+    "sector": "macro",
+    "storyId": "2026-11-30-05",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "£500 million is about 2.3 times £213 million, so existing holders face heavy dilution unless they buy new shares. That is why one analyst called it a recapitalisation rather than a turnaround.",
+    "id": "2026-11-30:q05",
+    "kind": "today",
+    "options": [
+     "About a quarter of its value",
+     "About half of its value",
+     "More than twice its value",
+     "About ten times its value"
+    ],
+    "prompt": "Vistry plans to raise £500 million of new equity after its shares fell 67%, leaving it worth about £213 million. Roughly how big is the raise compared with its market value?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-11-30-10",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 0,
+    "explanation": "Ethylene is a commodity, so profit depends on the gap between feedstock cost and product price. Rivals using cheap gas liquids can sell profitably at prices that squeeze higher-cost naphtha plants, which is why Europe has seen closures. Brand and retail customers matter little for a basic chemical.",
+    "id": "2026-11-30:q06",
+    "kind": "today",
+    "options": [
+     "Its feedstock cost compared with rivals using cheap gas liquids, which sets its margin",
+     "The brand name it sells ethylene under",
+     "How many retail customers it has",
+     "Whether its plant is close to a container port"
+    ],
+    "prompt": "A European chemicals maker runs a naphtha-based ethylene plant, and PetroChina is adding two 1-million-ton plants running on cheap ethane and propane. Which factor matters most for the European plant's future?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-30-15",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 0,
+    "explanation": "AI servers carry margins reported in the mid-single digits because the GPUs from Nvidia take most of the value. So a $132.3 billion backlog lifts sales far more than profit.",
+    "id": "2026-11-25:q02",
+    "kind": "review",
+    "options": [
+     "Most of the value in an AI server goes to the chips inside, leaving Dell a thin assembly margin",
+     "Dell gives AI servers away to win PC customers",
+     "AI servers are taxed at a higher rate than PCs",
+     "Dell must refund customers when AI projects are delayed"
+    ],
+    "prompt": "Dell's AI server revenue rose 291% to $22 billion. Why does its profit grow much more slowly than its AI revenue?",
+    "sector": "tmt",
+    "storyId": "2026-11-25-02",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "Ofgem set the cap at £2,166 a year, up £443 or 26% from £1,723. It limits unit prices and standing charges, not the total bill, so heavier users pay more.",
+    "id": "2026-11-26:q04",
+    "kind": "review",
+    "options": [
+     "About 6%, to about £1,830 a year",
+     "About 15%, to about £1,980 a year",
+     "About 26%, to about £2,170 a year",
+     "About 40%, to about £2,410 a year"
+    ],
+    "prompt": "Roughly how much will Britain's energy price cap rise for a typical household from January 2027?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-26-06",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "A state fund ready to buy during turmoil limits how far prices can fall, so investors who were waiting come back in. It does not change earnings, which is why analysts say a lasting recovery still needs better fundamentals such as consumer demand.",
+    "id": "2026-11-27:q02",
+    "kind": "review",
+    "options": [
+     "It signals a big buyer will step in during sell-offs, which puts a floor under prices",
+     "It immediately raises company earnings for the year",
+     "It cuts the number of shares companies have issued",
+     "It forces foreign investors to buy Chinese shares"
+    ],
+    "prompt": "Chinese stocks had their biggest gain in over two years after the cabinet said state fund Central Huijin will act as a stabilization fund. Why does such a pledge lift prices quickly?",
+    "sector": "macro",
+    "storyId": "2026-11-27-02",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "Crude is a refiner's largest cost and is bought at market prices, so what matters is the crack spread: product price minus crude price. That spread swings with outages, demand and seasons, which is why refining is labeled volatile.",
+    "id": "2026-11-30:q10",
+    "kind": "profile",
+    "options": [
+     "Refiners own most of the world's oil reserves",
+     "Refiners buy crude at market prices, so profit is the crack spread between product prices and crude",
+     "Refiners sell fuel at prices fixed by governments",
+     "Refiners are paid fixed processing fees regardless of prices"
+    ],
+    "prompt": "In refining, why does a refiner's profit follow margins rather than the oil price itself?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "refining-chemicals"
+   }
+  ]
  }
 }

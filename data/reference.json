@@ -119,6 +119,22 @@
    "ticker": "NYSE: ADT (being taken private by Thrive Holdings)",
    "updated": "2026-11-01"
   },
+  "advance": {
+   "businessModel": "Family-owned holding company that owns media businesses such as Condé Nast and holds stakes in other companies, earning from publishing, advertising and investments.",
+   "competitors": [
+    "Hearst",
+    "Dotdash Meredith",
+    "Axel Springer",
+    "News Corp"
+   ],
+   "hq": "New York, US",
+   "name": "Advance",
+   "sector": "tmt",
+   "size": "Private; owns Condé Nast and other media and investments",
+   "subindustry": "media-entertainment",
+   "ticker": "Private (Newhouse family)",
+   "updated": "2026-11-30"
+  },
   "advantage-energy": {
    "businessModel": "Produces mostly natural gas and liquids from the Montney in Alberta and sells it into Canadian and export-linked gas markets, processing it through its own plants.",
    "competitors": [
@@ -1714,6 +1730,23 @@
    "ticker": "TSE: 8750",
    "updated": "2026-10-21"
   },
+  "dangote-refinery": {
+   "businessModel": "Refines crude oil into gasoline, diesel, jet fuel and petrochemicals at a single large plant in Lagos, selling mainly in Nigeria and West Africa.",
+   "competitors": [
+    "NNPC",
+    "Shell",
+    "TotalEnergies",
+    "Vitol",
+    "Reliance Industries"
+   ],
+   "hq": "Lagos, Nigeria",
+   "name": "Dangote Petroleum Refinery and Petrochemicals",
+   "sector": "energy-materials",
+   "size": "IPO valuation ~$48B (2026)",
+   "subindustry": "refining-chemicals",
+   "ticker": "NGX (listing December 2026)",
+   "updated": "2026-11-30"
+  },
   "databricks": {
    "businessModel": "Sells a cloud platform for storing, processing and analyzing company data and building AI applications, charged mainly by usage.",
    "competitors": [
@@ -3292,6 +3325,23 @@
    "ticker": "SGX: BN4",
    "updated": "2026-11-25"
   },
+  "kinetik": {
+   "businessModel": "Gathers, processes and transports natural gas and liquids in the Delaware Basin under long-term fee-based contracts with producers.",
+   "competitors": [
+    "Targa Resources",
+    "Enterprise Products Partners",
+    "Energy Transfer",
+    "Western Midstream",
+    "EnLink Midstream"
+   ],
+   "hq": "Houston, Texas, US",
+   "name": "Kinetik Holdings",
+   "sector": "energy-materials",
+   "size": "Enterprise value ~$13.3B in Targa deal (2026)",
+   "subindustry": "midstream-lng",
+   "ticker": "NYSE: KNTK",
+   "updated": "2026-11-30"
+  },
   "kioxia": {
    "businessModel": "Makes NAND flash memory chips and solid-state drives, with fabs run jointly with Sandisk, and sells to phone, PC and data-center customers at cyclical market prices.",
    "competitors": [
@@ -3423,6 +3473,23 @@
    "subindustry": "transport-logistics",
    "ticker": "NASDAQ: LSTR",
    "updated": "2026-10-29"
+  },
+  "lindblad-expeditions": {
+   "businessModel": "Sells high-priced small-ship and land expeditions to remote places, including trips co-branded with National Geographic, to about 60,000 guests a year.",
+   "competitors": [
+    "Hurtigruten",
+    "Ponant",
+    "Silversea",
+    "Quark Expeditions",
+    "Viking"
+   ],
+   "hq": "New York, US",
+   "name": "Lindblad Expeditions",
+   "sector": "consumer-retail",
+   "size": "Enterprise value ~$3.2B in Advance deal (2026)",
+   "subindustry": "travel-hospitality",
+   "ticker": "NASDAQ: LIND (being acquired by Advance)",
+   "updated": "2026-11-30"
   },
   "logan-energy": {
    "businessModel": "Canadian producer that develops oil-rich Montney acreage in Alberta and sells oil, condensate and gas.",
@@ -3880,6 +3947,23 @@
    "ticker": "Nasdaq: MFIC",
    "updated": "2026-10-27"
   },
+  "minerals-technologies": {
+   "businessModel": "Mines and processes minerals such as bentonite and calcium carbonate into specialty products for consumer goods, paper, steel and environmental uses.",
+   "competitors": [
+    "Imerys",
+    "Omya",
+    "Clariant",
+    "Sibelco",
+    "Huber"
+   ],
+   "hq": "New York, US",
+   "name": "Minerals Technologies",
+   "sector": "energy-materials",
+   "size": "Revenue ~$2.1B (approx., 2024)",
+   "subindustry": "metals-mining",
+   "ticker": "NYSE: MTX",
+   "updated": "2026-11-30"
+  },
   "moderna": {
    "businessModel": "Develops mRNA medicines, selling respiratory vaccines and partnering with Merck on a personalized cancer vaccine.",
    "competitors": [
@@ -4114,6 +4198,23 @@
    "subindustry": "aerospace-defense",
    "ticker": "NYSE: NOC",
    "updated": "2026-10-21"
+  },
+  "novatek": {
+   "businessModel": "Produces natural gas in Russia's Arctic and sells it as pipeline gas at home and as LNG abroad, mainly through Yamal LNG.",
+   "competitors": [
+    "Gazprom",
+    "QatarEnergy",
+    "Cheniere Energy",
+    "Shell",
+    "TotalEnergies"
+   ],
+   "hq": "Moscow, Russia",
+   "name": "Novatek",
+   "sector": "energy-materials",
+   "size": "Revenue ~RUB 1.4T (approx., 2024)",
+   "subindustry": "midstream-lng",
+   "ticker": "MOEX: NVTK",
+   "updated": "2026-11-30"
   },
   "novo-nordisk": {
    "businessModel": "Develops and sells diabetes and obesity drugs, mainly the semaglutide family (Ozempic, Wegovy and the Wegovy pill), earning high margins from patented brands sold in large volumes.",
@@ -4354,6 +4455,22 @@
    "ticker": "WSE: PKN",
    "updated": "2026-11-12"
   },
+  "ormat": {
+   "businessModel": "Owns geothermal and battery storage plants that sell power under long-term contracts, and makes geothermal equipment for others.",
+   "competitors": [
+    "Calpine",
+    "Fervo Energy",
+    "Enel Green Power",
+    "Fluence Energy"
+   ],
+   "hq": "Reno, Nevada, US",
+   "name": "Ormat Technologies",
+   "sector": "energy-materials",
+   "size": "Market cap ~$5.2B (approx., 2026)",
+   "subindustry": "renewables-transition",
+   "ticker": "NYSE: ORA",
+   "updated": "2026-11-30"
+  },
   "ovintiv": {
    "businessModel": "Drills for oil, natural gas liquids and gas in North American basins and sells the output at market prices, returning most free cash flow to shareholders.",
    "competitors": [
@@ -4489,6 +4606,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE: PBR; B3: PETR4",
    "updated": "2026-11-24"
+  },
+  "petrochina": {
+   "businessModel": "State-controlled group that produces oil and gas, refines fuels and makes chemicals, and sells gas and fuel across China.",
+   "competitors": [
+    "Sinopec",
+    "CNOOC",
+    "ExxonMobil",
+    "Saudi Aramco",
+    "Shell"
+   ],
+   "hq": "Beijing, China",
+   "name": "PetroChina",
+   "sector": "energy-materials",
+   "size": "Revenue ~CNY 2.9T (approx., 2024)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "SSE: 601857 / HKEX: 0857",
+   "updated": "2026-11-30"
   },
   "pfizer": {
    "businessModel": "Develops and sells prescription medicines and vaccines, earning most of its profit from patent-protected products in oncology, cardiology and vaccines.",
@@ -4794,6 +4928,23 @@
    "subindustry": "cpg",
    "ticker": "SIX: CFR",
    "updated": "2026-11-13"
+  },
+  "rio-tinto": {
+   "businessModel": "Mines iron ore, copper, aluminium and other minerals and sells them on world markets, with most profit from Australian iron ore.",
+   "competitors": [
+    "BHP",
+    "Vale",
+    "Glencore",
+    "Anglo American",
+    "Freeport-McMoRan"
+   ],
+   "hq": "London, UK",
+   "name": "Rio Tinto",
+   "sector": "energy-materials",
+   "size": "Revenue ~$54B (approx., 2024)",
+   "subindustry": "metals-mining",
+   "ticker": "LSE/ASX: RIO",
+   "updated": "2026-11-30"
   },
   "rivian": {
    "businessModel": "Builds electric trucks, SUVs and delivery vans and sells them directly, with software and service revenue adding to vehicle sales.",
@@ -5605,6 +5756,23 @@
    "ticker": "Nasdaq: TTWO",
    "updated": "2026-11-16"
   },
+  "targa-resources": {
+   "businessModel": "Gathers and processes natural gas, mainly in the Permian Basin, and transports, fractionates and exports natural gas liquids, earning mostly fee-based income.",
+   "competitors": [
+    "Enterprise Products Partners",
+    "Energy Transfer",
+    "ONEOK",
+    "Williams",
+    "Western Midstream"
+   ],
+   "hq": "Houston, Texas, US",
+   "name": "Targa Resources",
+   "sector": "energy-materials",
+   "size": "Revenue ~$16B (approx., 2024)",
+   "subindustry": "midstream-lng",
+   "ticker": "NYSE: TRGP",
+   "updated": "2026-11-30"
+  },
   "target": {
    "businessModel": "Runs about 2,000 US discount stores and a website selling groceries, household goods, apparel and home items, earning a retail margin plus growing advertising income.",
    "competitors": [
@@ -6295,6 +6463,23 @@
    "ticker": "NYSE: V",
    "updated": "2026-10-20"
   },
+  "vistry": {
+   "businessModel": "Builds homes in the UK, increasingly under partnership deals with housing associations, councils and rental investors rather than open-market sales.",
+   "competitors": [
+    "Barratt Redrow",
+    "Persimmon",
+    "Taylor Wimpey",
+    "Bellway",
+    "Berkeley Group"
+   ],
+   "hq": "Kings Hill, England, UK",
+   "name": "Vistry Group",
+   "sector": "infrastructure-logistics",
+   "size": "Market value ~£213M after 30 Nov 2026 fall",
+   "subindustry": "real-estate-construction",
+   "ticker": "LSE: VTY",
+   "updated": "2026-11-30"
+  },
   "vng": {
    "businessModel": "Buys natural gas under long-term contracts and resells it to German municipal utilities and industry, and owns gas storage and pipeline assets.",
    "competitors": [
@@ -6534,6 +6719,22 @@
    "subindustry": "software-cloud",
    "ticker": "NASDAQ: WDAY",
    "updated": "2026-11-25"
+  },
+  "world-liberty-financial": {
+   "businessModel": "Crypto venture that issues the WLFI governance token and the USD1 dollar stablecoin, earning from token sales and from interest on stablecoin reserves.",
+   "competitors": [
+    "Tether",
+    "Circle",
+    "Ethena",
+    "PayPal (PYUSD)"
+   ],
+   "hq": "US",
+   "name": "World Liberty Financial",
+   "sector": "financial-services",
+   "size": "WLFI token market cap ~$0.5B (Nov 2026)",
+   "subindustry": "payments-fintech",
+   "ticker": "Private (WLFI token)",
+   "updated": "2026-11-30"
   },
   "wynn-resorts": {
    "businessModel": "Owns luxury casino resorts in Las Vegas, Macau and the Gulf and earns money from gaming, rooms, dining and retail.",
