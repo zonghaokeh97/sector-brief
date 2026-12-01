@@ -1,0 +1,438 @@
+{
+ "2026-12-01-01": {
+  "companies": [],
+  "date": "2026-12-01",
+  "headline": "Oil jumps about 3% as three tankers hit mines leaving the Strait of Hormuz, after OPEC+ ends its meeting without 2027 targets",
+  "numbers": [
+   "Brent: ~$93/bbl (+2.8%)",
+   "Gulf crude exports: ~12.5M bbl/day",
+   "Empty tankers heading to Hormuz: ~-40% since late Aug",
+   "November oil move: ~-20%",
+   "2026 range: $72-$114/bbl"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "The binding limit on Gulf oil is now shipping, not production: empty tanker capacity heading into the strait has reportedly fallen about 40% since late August, because owners will not risk their ships. That means barrels can exist but not reach buyers, which supports prices for producers outside the Gulf, such as US shale, and raises costs for Asian refiners that depend on Gulf crude. Saudi Arabia is still expected to cut its January price to Asia, a sign that buyers have enough supply for now. The open question is whether mine strikes keep spreading, which would tighten tanker supply faster than extra Gulf output can offset.",
+  "sources": [
+   {
+    "title": "RTE / Reuters: Oil gains as disruptions counter supply glut concern",
+    "url": "https://www.rte.ie/news/business/2026/1201/1601248-oil-prices/"
+   },
+   {
+    "title": "Yahoo Finance / Reuters: Oil rises as Mideast disruptions counter supply glut concern",
+    "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
+   },
+   {
+    "title": "Transport Topics: Oil prices rise, but are on track for November decline",
+    "url": "https://www.ttnews.com/articles/oil-prices-november-decline"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude rose about $2.50, or 2.8%, to roughly $93 a barrel on Tuesday, and later traded near $94, after Iran's Revolutionary Guards said three tankers struck mines while leaving the Strait of Hormuz. Yemen's Houthis have also stepped up attacks on Saudi energy sites. The rise came even though Gulf crude exports recovered to about 12.5 million barrels a day last week, mostly from the UAE. Oil fell about 20% in November, and an OPEC+ meeting on November 29 ended without announcing 2027 production targets. Prices have swung between $72 and $114 since the US and Israel attacked Iran in February.",
+  "tags": []
+ },
+ "2026-12-01-02": {
+  "companies": [
+   "nvidia",
+   "intel"
+  ],
+  "date": "2026-12-01",
+  "headline": "Nvidia shares rise about 4% after a report that the White House is seriously weighing a government stake",
+  "numbers": [
+   "Nvidia share move: ~+4%",
+   "Nvidia 2026 to date: ~-20%",
+   "Intel precedent: 9.9% stake for $8.9B (Aug 2025)",
+   "Hypothetical 10% Nvidia stake: ~$375B"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "A state shareholder in the world's leading AI chip designer would blur the line between regulator and owner, since Washington also grants the export licenses Nvidia needs to sell abroad. The Intel model does not transfer easily: Intel needed money and had grants to convert, while Nvidia is highly profitable and needs licenses, not capital. Other shareholders could gain if a stake came with smoother export approvals, or lose if it came with dilution or political conditions on where Nvidia can sell. The open question is whether the idea becomes a concrete offer or stays a bargaining chip in export talks.",
+  "sources": [
+   {
+    "title": "Semafor: Trump serious about Nvidia stake as White House monitors Huang",
+    "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+   },
+   {
+    "title": "The Inference: Nvidia rose 4% on a Trump stake plan with no size, price or terms",
+    "url": "https://theinference.org/article/nvidia-rose-4-on-a-trump-stake-plan-with-no-size-price-or-terms"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Semafor reported that senior White House officials say President Trump's idea of a US government equity stake in Nvidia should be taken seriously, though he has not raised it with the company. No size, price or structure has been published. Nvidia shares rose about 4% on Tuesday, but are still down nearly 20% this year. The government took a 9.9% stake in Intel in August 2025 for $8.9 billion, mostly by converting CHIPS Act grants Intel was already owed. The report came as Nvidia's chief executive met House committees on chip exports.",
+  "tags": []
+ },
+ "2026-12-01-03": {
+  "companies": [],
+  "date": "2026-12-01",
+  "headline": "US shoppers spend a record $15.6 billion online on Cyber Monday, up 9.5%",
+  "numbers": [
+   "Cyber Monday online spend: $15.6B",
+   "Growth: +9.5% y/y",
+   "Black Friday online spend: $13.1B (+11.1%)"
+  ],
+  "order": 3,
+  "sector": "consumer-retail",
+  "soWhat": "Strong online spending in a year of 3%-plus inflation shows households are still buying, but they are concentrating purchases on the biggest discount days. That favors large platforms and retailers with the scale to fund deep promotions and fast delivery, while smaller stores lose share and give up margin to keep up. Part of the growth is price, not volume, since inflation lifts dollar totals. The open question is whether retailers kept enough margin after the discounts, which will show in fourth-quarter results.",
+  "sources": [
+   {
+    "title": "SquawkNews: US consumers spent $15.6 billion online on Cyber Monday, up 9.5%",
+    "url": "https://squawknews.com/news/999876-us-consumers-spent-15-6-billion-online-on-cyber-monday-up-9-5"
+   },
+   {
+    "title": "GSM Global News: Cyber Monday spending hit $8.7 billion by late afternoon",
+    "url": "https://gsmglobalnews.com/article/d20261130-gap2227-adobecm1.html"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "US consumers spent $15.6 billion online on Cyber Monday, up 9.5% from a year earlier, according to Adobe Analytics. It is the first day on record above $15 billion of US online spending. By late afternoon shoppers had already spent $8.7 billion, and Adobe raised its full-day forecast to as much as $15.6 billion. Black Friday also set a record at $13.1 billion, up 11.1%.",
+  "tags": []
+ },
+ "2026-12-01-04": {
+  "companies": [
+   "spacex",
+   "bloom-energy"
+  ],
+  "date": "2026-12-01",
+  "headline": "SpaceX plans about 4.3 gigawatts of Bloom Energy fuel cells to power a $24 billion AI data center in Texas",
+  "numbers": [
+   "Planned fuel cell capacity: ~4.3 GW",
+   "Data center cost (initial phases): ~$24B",
+   "Bloom installed base: ~1.5 GW (Jan 2026)",
+   "Bloom share move: +18%"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "AI data centers are now so large that the grid, not chips, often sets the timeline, so builders are generating their own power from gas. That shifts spending from utilities and grid upgrades toward on-site equipment makers like Bloom and gas turbine suppliers, and toward gas producers and pipelines. At 4.3 gigawatts the order would be almost three times everything Bloom has installed, which tests whether it can scale its factories. The open question is whether the permit is approved and the order is firm, since the plan still rests on a filing under review.",
+  "sources": [
+   {
+    "title": "Energy Connects / Bloomberg: SpaceX taps Bloom Energy fuel cells for $24b Texas AI data centre",
+    "url": "https://www.energyconnects.com/news/technology/2026/december/spacex-taps-bloom-energy-fuel-cells-for-24b-texas-ai-data-centre/"
+   },
+   {
+    "title": "Yahoo Finance / Zacks: Company News for Dec 1, 2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-1-2026-080400529.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "SpaceX plans to power its $24 billion data center complex at Starbase, Texas, with about 4.3 gigawatts of Bloom Energy fuel cells, according to a Texas air-quality permit filing first reported by Bloomberg. SpaceX would build, own and run the plant, generating power on site from natural gas rather than waiting years for a grid connection. A SpaceX affiliate has also filed for an eight-mile gas pipeline due in service by January 2027. Bloom had about 1.5 gigawatts of fuel cells deployed worldwide as of January, and its shares rose 18% on Monday.",
+  "tags": []
+ },
+ "2026-12-01-05": {
+  "companies": [
+   "thames-water"
+  ],
+  "date": "2026-12-01",
+  "headline": "Thames Water's creditors offer a bigger rescue: a 40% debt writedown and £3.5 billion of new equity",
+  "numbers": [
+   "Class A debt writedown: £6.4B (40%)",
+   "New equity: £3.5B",
+   "Spending plan 2025-30: £21.1B",
+   "Gearing: ~86% to ~52%"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "Thames Water shows what happens when a regulated utility borrows too much: its allowed returns could not cover interest and the large investment it needs, so lenders are now becoming owners. The plan avoids temporary nationalisation, but creditors take a large loss and shareholders are wiped out, which may raise borrowing costs for other highly indebted UK water companies. Customers' bills stay within Ofwat's existing price settlement. The open question is whether Ofwat accepts that the plan fixes operations, not just finances, before a court-approved restructuring can go ahead.",
+  "sources": [
+   {
+    "title": "New Civil Engineer: London & Valley Water submits improved £21.1bn Thames Water turnaround plan",
+    "url": "https://www.newcivilengineer.com/latest/london-valley-water-submits-improved-21-1bn-thames-water-turnaround-plan-01-12-2026/"
+   },
+   {
+    "title": "CPA: UK business news today, 1 December 2026",
+    "url": "https://cpa.co.uk/uk-business-news-today-1-december-2026-economy-markets-insolvencies"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "London & Valley Water, the group of Thames Water's senior creditors, submitted an improved plan to the regulator Ofwat. Creditors would write off £6.4 billion, or 40%, of secured Class A debt, up from 30% in March, plus £1 billion of Class B debt and £3.5 billion of shareholder loans. They would put in £3.5 billion of new equity and over £6.5 billion of new debt, and raise five-year spending to £21.1 billion. Existing shareholders would lose everything, ministers would get a golden share, and dividends would be suspended. Gearing would fall from about 86% to 52%.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-01-06": {
+  "companies": [],
+  "date": "2026-12-01",
+  "headline": "Eurozone factories grow at the fastest pace in 54 months, with a November PMI of 53.0",
+  "numbers": [
+   "Eurozone manufacturing PMI: 53.0 (54-month high)",
+   "October: 52.7",
+   "Countries growing: 7 of 8",
+   "Expected November inflation: ~3.9%"
+  ],
+  "order": 6,
+  "sector": "macro",
+  "soWhat": "European industry is expanding even as energy prices stay high, which supports suppliers of machinery, chemicals and components. But longer delivery times and rising costs show the growth is also feeding inflation, which is why the ECB is expected to keep raising rates rather than cut. Higher rates raise financing costs for manufacturers and property, so the boost may not last. The open question is how much of the demand is real orders and how much is firms stockpiling against supply disruption.",
+  "sources": [
+   {
+    "title": "IndexBox / Reuters: Euro zone manufacturing PMI hits 54-month high of 53.0 in November",
+    "url": "https://www.indexbox.io/blog/euro-zone-manufacturing-growth-hits-4-12-year-high-in-november/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The eurozone manufacturing purchasing managers' index rose to 53.0 in November from 52.7 in October, its highest in 54 months and slightly above the 52.9 flash estimate. Seven of the eight countries surveyed grew, led by the Netherlands, Germany and Ireland, while France had its steepest contraction since February 2025. Hiring rose at the fastest pace since May 2023, but delivery times lengthened the most since May and input prices kept rising. A Reuters poll expects the European Central Bank to raise its deposit rate once more this month, with November inflation expected near 3.9%.",
+  "tags": []
+ },
+ "2026-12-01-07": {
+  "companies": [],
+  "date": "2026-12-01",
+  "headline": "India's economy grows 7.9% in July-September, beating forecasts on strong manufacturing",
+  "numbers": [
+   "GDP growth Q2 FY27: 7.9%",
+   "Prior quarter: 7.8%",
+   "Manufacturing: ~12%",
+   "Agriculture: 2.1%"
+  ],
+  "order": 7,
+  "sector": "macro",
+  "soWhat": "India remains the fastest-growing large economy, which keeps it at the top of the list for companies moving factories and sales effort away from China. Strong manufacturing and construction help steel, cement, capital goods and banks lending to those sectors, while weaker farm growth limits rural spending. Fast growth also gives the central bank less reason to cut rates. The open question is whether exports hold up as global trade barriers rise.",
+  "sources": [
+   {
+    "title": "Scroll: India's GDP grew at 7.9% in July-September quarter",
+    "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "India's GDP grew 7.9% from a year earlier in the July-September quarter, up from 7.8% in April-June and above market expectations of about 7.4-7.6%. Manufacturing grew about 12% and construction 9.8%, while agriculture slowed to 2.1% from 3.6%. The Reserve Bank of India had projected 7.1% growth for the full fiscal year in October.",
+  "tags": []
+ },
+ "2026-12-01-08": {
+  "companies": [
+   "shionogi",
+   "f2g"
+  ],
+  "date": "2026-12-01",
+  "headline": "Shionogi agrees to buy antifungal developer F2G for $800 million upfront, up to about $1.55 billion",
+  "numbers": [
+   "Upfront: $800M",
+   "Contingent payments: up to $750M",
+   "Potential peak sales: $500M+ (Jefferies)",
+   "People with invasive aspergillosis: ~2.1M a year"
+  ],
+  "order": 8,
+  "sector": "healthcare",
+  "soWhat": "New antifungals are rare, and Shionogi says olorofim would be the first new drug for this infection in about 20 years, so a successful launch faces little direct competition. Paying part of the price only on approval and sales shifts the remaining risk to the seller, a common structure when the main trial is done but approval is not yet certain. Specialty infection drugs serve small, very sick patient groups, which supports high prices. The open question is whether US regulators approve it given that the trial covered only patients who could not take standard azole drugs.",
+  "sources": [
+   {
+    "title": "BioSpace: Shionogi buys antifungal partner for up to $1.6B",
+    "url": "https://www.biospace.com/business/shionogi-buys-antifungal-partner-for-up-to-1-6b-expanding-infectious-disease-portfolio"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Japan's Shionogi will acquire UK biotech F2G for $800 million upfront, plus up to $750 million in contingent payments: $150 million on US approval and up to $600 million tied to sales. F2G's oral drug olorofim matched the standard treatment, Gilead's AmBisome, in a late-stage trial for invasive aspergillosis, a mold infection, with fewer drug-related side effects. The partners have worked together since 2022, when Shionogi took European and Asian rights; the deal adds global rights, including the US. Jefferies sees possible sales of $500 million or more.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-01-09": {
+  "companies": [
+   "anthropic"
+  ],
+  "date": "2026-12-01",
+  "headline": "Anthropic delays training its next AI model by at least six weeks and publishes research on weaknesses in post-quantum encryption",
+  "numbers": [
+   "Training delay: at least 6 weeks (to January)",
+   "Research papers published: 4",
+   "Anthropic share move Monday: ~+10%",
+   "Bitcoin: ~$61,000 after rebound"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "In a race where leading AI labs are often only months apart, a voluntary six-week pause is a real competitive cost, and it raises pressure on rivals and governments to adopt similar safety steps. The cryptography work matters well beyond AI: banks, governments and crypto networks are moving to these new encryption standards, so any doubt about them could change migration plans and spending on security. Security vendors may gain as customers re-check their roadmaps. The open question is whether outside experts confirm the findings and whether standards bodies change their guidance.",
+  "sources": [
+   {
+    "title": "Gulf News: Anthropic makes cryptography breakthrough, delays new AI model over safety",
+    "url": "https://gulfnews.com/technology/anthropic-makes-cryptography-breakthrough-delays-new-ai-model-over-safety-1.500766999"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, Tuesday December 1",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Anthropic said it will delay pretraining of its next model from November to January, at least six weeks, to strengthen protection of model weights and improve alignment, and said the delay could be extended. Separately, it published four papers, produced with its unreleased models and outside cryptographers, that find weaknesses in some lattice-based post-quantum encryption methods. The company said the findings pose no immediate threat to real systems but lower its long-term confidence in structured lattices. Anthropic shares rose about 10% on Monday, and Bitcoin recovered to about $61,000 after falling on encryption worries.",
+  "tags": []
+ },
+ "2026-12-01-10": {
+  "companies": [
+   "apple",
+   "openai"
+  ],
+  "date": "2026-12-01",
+  "headline": "Apple expands its lawsuit against OpenAI, alleging the theft of at least 481 trade secrets",
+  "numbers": [
+   "Trade secrets alleged: at least 481",
+   "Earlier claim: 104",
+   "Trial date: July 19, 2027"
+  ],
+  "order": 10,
+  "sector": "tmt",
+  "soWhat": "OpenAI is building its own devices, which puts it in direct competition with Apple, and hiring experienced hardware engineers from Apple is the fastest way to do that. The suit could slow OpenAI's device plans and raise legal risk for any company recruiting from rivals' hardware teams. For Apple, it protects years of design know-how as AI devices become a new product category. The open question is how much of OpenAI's hardware work a court would require it to rebuild.",
+  "sources": [
+   {
+    "title": "TipRanks: Apple expands OpenAI lawsuit, alleges 481 trade secrets were stolen",
+    "url": "https://www.tipranks.com/news/apple-aapl-expands-openai-lawsuit-alleges-481-trade-secrets-were-stolen"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "Apple updated its lawsuit against OpenAI to allege that at least 481 trade secrets were stolen, up from 104 in its earlier complaint, mostly related to hardware and design. Apple names OpenAI's hardware chief, a former Apple executive, and claims he moved thousands of files to personal accounts before leaving. OpenAI has countersued, accusing Apple of illegal tactics to stop staff from leaving, and has agreed not to use the listed secrets after the judge said he was highly likely to bar their use. Trial is set for July 19, 2027.",
+  "tags": []
+ },
+ "2026-12-01-11": {
+  "companies": [
+   "nio"
+  ],
+  "date": "2026-12-01",
+  "headline": "Nio beats third-quarter forecasts but guides for a 12-15% revenue drop in the fourth quarter",
+  "numbers": [
+   "Q3 revenue: RMB 33.95B (+55.8%)",
+   "Q3 deliveries: 109,178",
+   "Q4 delivery guidance: 101,000-104,000 (-17% to -19%)",
+   "November deliveries: 34,323 (-5.4%)"
+  ],
+  "order": 11,
+  "sector": "advanced-industries",
+  "soWhat": "China's EV market is crowded and price-driven, so carmakers like Nio grow by adding cheaper brands, but that lowers average selling prices and margins. A profitable quarter shows the cost cuts are working, while the weak outlook suggests demand is fading as tax incentives and subsidies change. Larger rivals such as BYD, with their own batteries and bigger scale, are better placed in a price war. The open question is whether Nio can stay profitable with falling volumes in early 2027.",
+  "sources": [
+   {
+    "title": "TipRanks: NIO stock falls despite Q3 beat on weak Q4 revenue and delivery outlook",
+    "url": "https://www.tipranks.com/news/nio-stock-falls-despite-q3-beat-on-weak-q4-revenue-and-delivery-outlook"
+   },
+   {
+    "title": "CnEVPost: Nio delivers 34,323 vehicles in November",
+    "url": "https://cnevpost.com/2026/12/01/nio-deliveries-nov-2026/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Chinese electric carmaker Nio reported third-quarter revenue of RMB 33.95 billion ($5.06 billion), up 55.8%, on deliveries of 109,178 vehicles, and an adjusted profit of RMB 0.33 a share against expectations of a small loss. It guided for 101,000-104,000 deliveries in the fourth quarter, down 17-19% from a year earlier, and revenue down 12-15%. November deliveries fell 5.4% to 34,323, though its cheaper Firefly brand set a record at 10,430. The shares fell before the US market opened.",
+  "tags": []
+ },
+ "2026-12-01-12": {
+  "companies": [
+   "nutrien"
+  ],
+  "date": "2026-12-01",
+  "headline": "Fertilizer giant Nutrien targets $1 billion more free cash flow by 2029 and at least $1.5 billion a year for shareholders",
+  "numbers": [
+   "Extra free cash flow by 2029: $1B",
+   "Extra potash and nitrogen sales: 2M tonnes",
+   "Retail EBITDA target: $2.0-2.2B",
+   "Minimum shareholder returns: $1.5B a year"
+  ],
+  "order": 12,
+  "sector": "consumer-retail",
+  "soWhat": "Fertilizer profits swing with crop prices and natural gas costs, so Nutrien is leaning on volume growth, cost cuts and its farm retail network, which earns steadier margins than mining. Selling fertilizer, seed and crop protection directly to farmers lets it capture more of the value chain than producers that only mine. Shareholders gain from fixed return targets, while farmers face continued high input costs. The open question is whether crop prices stay high enough for farmers to keep buying more fertilizer.",
+  "sources": [
+   {
+    "title": "Nutrien investor day release (SEC Form 6-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001725964/000119312526481290/d84719dex991.htm"
+   }
+  ],
+  "subindustry": "agriculture-food",
+  "summary": "Nutrien, the world's largest potash producer, set out a three-year plan at its investor day to add $1 billion of free cash flow by 2029 compared with 2025. It aims to sell 2 million more tonnes of potash and nitrogen, lift adjusted EBITDA at its farm retail business to $2.0-2.2 billion, and find $300 million of cost cuts and margin gains. Capital spending would stay at $2.0-2.2 billion a year, and it plans to return at least $1.5 billion a year through dividends and buybacks.",
+  "tags": []
+ },
+ "2026-12-01-13": {
+  "companies": [
+   "swiss-re",
+   "asr-nederland"
+  ],
+  "date": "2026-12-01",
+  "headline": "Swiss Re takes on €6 billion of Dutch pension liabilities in its largest longevity deal",
+  "numbers": [
+   "Liabilities covered: €6B",
+   "Swiss Re longevity deals: 30+",
+   "Cumulative benefits covered: $55B+"
+  ],
+  "order": 13,
+  "sector": "financial-services",
+  "soWhat": "As pension funds hand obligations to insurers, insurers are passing on the longevity risk to reinsurers to free up capital and steady their balance sheets. Reinsurers like Swiss Re can absorb it because longevity risk tends to offset the mortality risk in their life insurance books. The Dutch pension reform is moving large sums to insurers, so more deals of this kind are likely. The open question is how fast medical advances lengthen life spans, which would make these contracts costlier for the reinsurer.",
+  "sources": [
+   {
+    "title": "Artemis: Swiss Re enters its largest longevity transaction to date with €6bn a.s.r. deal",
+    "url": "https://www.artemis.bm/news/swiss-re-enters-its-largest-longevity-transaction-to-date-with-e6bn-a-s-r-deal/"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Swiss Re agreed a longevity reinsurance deal with Dutch insurer a.s.r. covering €6 billion of pension liabilities, its largest such transaction. a.s.r. passes to Swiss Re the risk that pensioners live longer than expected, which would raise payments. Swiss Re has done more than 30 longevity deals over two decades, covering over $55 billion of pension benefits and more than one million retirees.",
+  "tags": []
+ },
+ "2026-12-01-14": {
+  "companies": [],
+  "date": "2026-12-01",
+  "headline": "UK house prices are flat on a year ago in November, the weakest since January 2024, as mortgage rates rise",
+  "numbers": [
+   "Annual house price growth: 0.0%",
+   "Monthly change: -0.2%",
+   "Average price: £273,104",
+   "New mortgage rate: 4.70%"
+  ],
+  "order": 14,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Higher borrowing costs are holding back buyers, which squeezes housebuilders' sales and pricing just as some are already under strain, after Vistry's shares collapsed on Monday. Mortgage lenders earn wider margins but face slower lending growth, and borrowers refinancing old cheap fixed rates will pay much more. With incomes rising faster than prices, affordability is improving slowly. The open question is whether the Bank of England raises rates further, which would push the market from flat to falling.",
+  "sources": [
+   {
+    "title": "Mortgage Solutions: Annual house price growth has 'frozen solid', Nationwide",
+    "url": "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/01/annual-house-price-growth-has-frozen-solid-nationwide/"
+   },
+   {
+    "title": "CPA: UK business news today, 1 December 2026",
+    "url": "https://cpa.co.uk/uk-business-news-today-1-december-2026-economy-markets-insolvencies"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "UK house prices were unchanged from a year earlier in November, down from 0.5% annual growth in October and the weakest reading since January 2024, according to Nationwide. Prices fell 0.2% on the month and the average home cost £273,104. Bank of England data showed the average rate on new mortgages rose to 4.70% from 4.63%, while house purchase approvals edged up to about 54,400 in October. Nationwide said higher energy prices and geopolitical tension had hurt momentum.",
+  "tags": []
+ },
+ "2026-12-01-15": {
+  "companies": [
+   "telecom-argentina",
+   "telefonica"
+  ],
+  "date": "2026-12-01",
+  "headline": "Telecom Argentina completes its takeover of Telefónica's Argentine mobile business and starts merging operations",
+  "numbers": [
+   "Approvals: competition tribunal and ENACOM",
+   "Integration start: Dec 1, 2026"
+  ],
+  "order": 15,
+  "sector": "tmt",
+  "soWhat": "Telecom markets reward scale, because the cost of networks and spectrum is mostly fixed, so merging two of Argentina's main mobile operators should lower costs per customer. The deal also completes Telefónica's retreat from Latin America to focus on Europe. Customers may face fewer choices and less price competition, which is why regulators reviewed it. The open question is what conditions regulators set and whether the merged company invests its savings in 5G and fiber.",
+  "sources": [
+   {
+    "title": "StockWatch: Telecom Argentina completes acquisition of Telefónica Móviles Argentina",
+    "url": "https://www.stockwatch.live/us/news/telecom-argentina-completes-acquisition-of-telefnica-mviles-argentina-30cccf32-61ec-4511-896f-94ef3666cdc3"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "Telecom Argentina completed its acquisition of sole control of Telefónica Móviles Argentina, the former Movistar Argentina business, after approvals from the competition tribunal and the telecoms regulator ENACOM. Its board approved a merger agreement, and the two companies began integrating operations on December 1. Telecom Argentina takes on all of the unit's assets and liabilities, and employees keep their jobs.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-01-16": {
+  "companies": [
+   "cinven",
+   "sicame"
+  ],
+  "date": "2026-12-01",
+  "headline": "Private equity firm Cinven enters exclusive talks to buy French power-network equipment maker Sicame",
+  "numbers": [
+   "Employees: ~3,800",
+   "Production sites: ~30",
+   "Acquisitions in past decade: 14"
+  ],
+  "order": 16,
+  "sector": "advanced-industries",
+  "soWhat": "Grid spending is rising fast as utilities connect renewables and data centers, which lifts demand for connectors, fittings and other network components. Investors like these suppliers because sales follow utility capital budgets, which are regulated and multi-year, and because a fragmented market allows growth through small acquisitions. Larger rivals and other buyout firms compete for the same assets, pushing up prices. The open question is the price, which has not been disclosed, and whether grid budgets keep growing as interest rates rise.",
+  "sources": [
+   {
+    "title": "News for Agent / Capital.com: Cinven enters exclusive talks to acquire Sicame",
+    "url": "https://newsforagent.com/news/2026-12-01/cinven-exclusive-talks-sicame-acquisition"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "Cinven has entered exclusive negotiations to acquire Sicame, a French maker of accessories and equipment for electricity networks. Sicame employs about 3,800 people at around 30 plants and sells in more than 150 countries; its management and founding family would reinvest alongside Cinven. Sicame has made 14 acquisitions in the past decade, and the deal is meant to fund more international growth.",
+  "tags": [
+   "deal"
+  ]
+ }
+}

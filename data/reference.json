@@ -657,6 +657,22 @@
    "ticker": "TSE: 7936",
    "updated": "2026-11-14"
   },
+  "asr-nederland": {
+   "businessModel": "Sells life, pension, non-life and health insurance in the Netherlands, earning underwriting margins and investment income.",
+   "competitors": [
+    "NN Group",
+    "Achmea",
+    "Athora",
+    "Allianz"
+   ],
+   "hq": "Utrecht, Netherlands",
+   "name": "a.s.r. Nederland",
+   "sector": "financial-services",
+   "size": "Gross written premiums ~€15B (approx., 2024)",
+   "subindustry": "insurance",
+   "ticker": "Euronext Amsterdam: ASRNL",
+   "updated": "2026-12-01"
+  },
   "ast-spacemobile": {
    "businessModel": "Plans to sell satellite-to-phone broadband coverage through wholesale agreements with mobile network operators, sharing revenue with them.",
    "competitors": [
@@ -1358,6 +1374,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE: CVX",
    "updated": "2026-10-30"
+  },
+  "cinven": {
+   "businessModel": "Raises buyout funds from institutions and earns management fees plus a share of profits when it sells companies it has bought.",
+   "competitors": [
+    "CVC Capital Partners",
+    "EQT",
+    "Permira",
+    "PAI Partners",
+    "KKR"
+   ],
+   "hq": "London, UK",
+   "name": "Cinven",
+   "sector": "financial-services",
+   "size": "Over €50B raised across funds (approx.)",
+   "subindustry": "asset-wealth",
+   "ticker": "Private (partnership)",
+   "updated": "2026-12-01"
   },
   "cisco": {
    "businessModel": "Sells networking hardware such as switches and routers, plus security, collaboration and observability software, much of it on subscription. AI data-center networking for cloud providers is now its fastest-growing business.",
@@ -2300,6 +2333,22 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE: XOM",
    "updated": "2026-10-30"
+  },
+  "f2g": {
+   "businessModel": "Develops antifungal drugs, led by olorofim, and has funded itself through venture capital and a regional licensing deal with Shionogi.",
+   "competitors": [
+    "Gilead Sciences",
+    "Pfizer",
+    "Basilea Pharmaceutica",
+    "Mundipharma"
+   ],
+   "hq": "Manchester, UK",
+   "name": "F2G",
+   "sector": "healthcare",
+   "size": "Pre-revenue biotech",
+   "subindustry": "pharma-biotech",
+   "ticker": "Private (venture-backed; Sofinnova among investors)",
+   "updated": "2026-12-01"
   },
   "ferguson": {
    "businessModel": "Distributes plumbing, heating and building products to contractors and builders, earning a margin on goods and services and growing through acquisitions.",
@@ -4114,6 +4163,23 @@
    "ticker": "Nasdaq: NBIX",
    "updated": "2026-11-04"
   },
+  "nio": {
+   "businessModel": "Designs and sells premium electric cars under the Nio, Onvo and Firefly brands, plus battery-swap services and battery subscriptions.",
+   "competitors": [
+    "BYD",
+    "Tesla",
+    "Li Auto",
+    "Xpeng",
+    "Xiaomi"
+   ],
+   "hq": "Shanghai, China",
+   "name": "Nio",
+   "sector": "advanced-industries",
+   "size": "Revenue ~RMB 66B (approx., 2024)",
+   "subindustry": "automotive-mobility",
+   "ticker": "NYSE: NIO",
+   "updated": "2026-12-01"
+  },
   "nisource": {
    "businessModel": "Regulated gas and electric utility that earns an allowed return on the infrastructure it builds (its rate base). Its Indiana electric arm, NIPSCO, sells power and now builds generation for large data center customers.",
    "competitors": [
@@ -4283,6 +4349,23 @@
    "subindustry": "software-cloud",
    "ticker": "NASDAQ: NTNX",
    "updated": "2026-11-25"
+  },
+  "nutrien": {
+   "businessModel": "Mines potash and makes nitrogen and phosphate fertilizers, and sells fertilizer, seed and crop protection to farmers through its own retail network.",
+   "competitors": [
+    "Mosaic",
+    "Yara",
+    "CF Industries",
+    "ICL",
+    "K+S"
+   ],
+   "hq": "Saskatoon, Canada",
+   "name": "Nutrien",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$26B (approx., 2024)",
+   "subindustry": "agriculture-food",
+   "ticker": "NYSE/TSX: NTR",
+   "updated": "2026-12-01"
   },
   "nvidia": {
    "businessModel": "Designs GPUs and networking for AI data centers and sells them, with software, to cloud providers and enterprises.",
@@ -5270,6 +5353,23 @@
    "ticker": "NYSE: SHEL",
    "updated": "2026-10-31"
   },
+  "shionogi": {
+   "businessModel": "Discovers and sells prescription drugs, focused on infectious diseases, and earns large royalties on HIV drugs sold by ViiV Healthcare.",
+   "competitors": [
+    "Gilead Sciences",
+    "Pfizer",
+    "GSK",
+    "Takeda",
+    "Daiichi Sankyo"
+   ],
+   "hq": "Osaka, Japan",
+   "name": "Shionogi",
+   "sector": "healthcare",
+   "size": "Revenue ~¥440B (approx., FY2024)",
+   "subindustry": "pharma-biotech",
+   "ticker": "TSE: 4507",
+   "updated": "2026-12-01"
+  },
   "shoals-technologies": {
    "businessModel": "Sells electrical balance-of-system products, such as wiring harnesses and combiners, that connect solar panels and battery systems on large projects.",
    "competitors": [
@@ -5319,6 +5419,22 @@
    "subindustry": "refining-chemicals",
    "ticker": "Private (Leonid Mikhelson and partners)",
    "updated": "2026-11-15"
+  },
+  "sicame": {
+   "businessModel": "Makes connectors, fittings and other accessories for electricity transmission and distribution networks, sold to utilities and grid contractors.",
+   "competitors": [
+    "Hubbell",
+    "TE Connectivity",
+    "Preformed Line Products",
+    "Nexans"
+   ],
+   "hq": "France",
+   "name": "Sicame",
+   "sector": "advanced-industries",
+   "size": "~3,800 employees, ~30 plants",
+   "subindustry": "industrial-machinery",
+   "ticker": "Private (family-owned; Cinven in exclusive talks)",
+   "updated": "2026-12-01"
   },
   "siemens": {
    "businessModel": "Sells factory automation hardware and industrial software, building and power-distribution systems, and trains and rail signaling, with a growing share of recurring software revenue.",
@@ -5739,6 +5855,22 @@
    "ticker": "Nasdaq: SGRY (to be taken private)",
    "updated": "2026-10-28"
   },
+  "swiss-re": {
+   "businessModel": "Reinsures other insurers' property, casualty, life and health risks for premiums, and invests the premiums until claims are paid.",
+   "competitors": [
+    "Munich Re",
+    "Hannover Re",
+    "SCOR",
+    "Berkshire Hathaway Reinsurance"
+   ],
+   "hq": "Zurich, Switzerland",
+   "name": "Swiss Re",
+   "sector": "financial-services",
+   "size": "Revenue ~$47B (approx., 2024)",
+   "subindustry": "insurance",
+   "ticker": "SIX: SREN",
+   "updated": "2026-12-01"
+  },
   "take-two": {
    "businessModel": "Develops and publishes video games such as Grand Theft Auto and NBA 2K, earning from game sales and recurring in-game spending.",
    "competitors": [
@@ -5823,6 +5955,21 @@
    "subindustry": "metals-mining",
    "ticker": "NSE: TATASTEEL",
    "updated": "2026-11-23"
+  },
+  "telecom-argentina": {
+   "businessModel": "Sells mobile (Personal), fixed broadband, pay-TV and fintech services in Argentina, earning monthly subscription revenue.",
+   "competitors": [
+    "Claro (América Móvil)",
+    "Telecentro",
+    "DirecTV Latin America"
+   ],
+   "hq": "Buenos Aires, Argentina",
+   "name": "Telecom Argentina",
+   "sector": "tmt",
+   "size": "Revenue ~$4B (approx., 2024)",
+   "subindustry": "telecom",
+   "ticker": "NYSE: TEO",
+   "updated": "2026-12-01"
   },
   "telefonica": {
    "businessModel": "Sells mobile and fixed telecom services in Spain, Germany, the UK (via Virgin Media O2) and Brazil, earning recurring subscription revenue.",
@@ -5958,6 +6105,22 @@
    "subindustry": "aerospace-defense",
    "ticker": "Euronext Paris: HO",
    "updated": "2026-11-28"
+  },
+  "thames-water": {
+   "businessModel": "Supplies water and treats wastewater for London and the Thames Valley as a regulated monopoly, earning a return set by Ofwat on its asset base through customer bills.",
+   "competitors": [
+    "Severn Trent",
+    "United Utilities",
+    "Anglian Water",
+    "Southern Water"
+   ],
+   "hq": "Reading, UK",
+   "name": "Thames Water",
+   "sector": "energy-materials",
+   "size": "Revenue ~£2.7B (approx., FY2025); ~16M customers",
+   "subindustry": "power-utilities",
+   "ticker": "Private (Kemble Water consortium)",
+   "updated": "2026-12-01"
   },
   "thermo-fisher": {
    "businessModel": "Sells lab instruments, reagents and consumables, diagnostics, and contract development and manufacturing services to drugmakers, biotech firms, hospitals and universities. Repeat consumables and services give it steady revenue.",

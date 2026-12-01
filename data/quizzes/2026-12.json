@@ -1,0 +1,249 @@
+{
+ "2026-12-01": {
+  "date": "2026-12-01",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Above 50 means expansion; 53.0 was a 54-month high. Input prices kept rising and delivery times lengthened, and November inflation was expected near 3.9%, roughly double target.",
+    "id": "2026-12-01:x01",
+    "kind": "today",
+    "options": [
+     "Factories are growing, and longer delivery times and rising costs add to inflation",
+     "Factories are shrinking, and the ECB wants to weaken the euro",
+     "Factories are growing, so the ECB must cut rates to keep pace",
+     "Output is flat, and inflation has fallen below target"
+    ],
+    "prompt": "The eurozone manufacturing PMI rose to 53.0 in November. What does a reading above 50 mean, and why is the ECB still expected to raise rates?",
+    "sector": "macro",
+    "storyId": "2026-12-01-06",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "Manufacturing grew about 12% and construction 9.8%, while agriculture slowed to 2.1%. That mix helps steel, cement and capital goods more than rural consumer spending.",
+    "id": "2026-12-01:x02",
+    "kind": "today",
+    "options": [
+     "Agriculture and mining",
+     "Manufacturing (~12%) and construction (9.8%)",
+     "Financial services and real estate",
+     "Government spending and defense"
+    ],
+    "prompt": "India's GDP grew 7.9% in July-September. Which sectors drove the beat?",
+    "sector": "macro",
+    "storyId": "2026-12-01-07",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "Longevity risk means paying pensions for longer than planned. Reinsurers can hold it because it partly offsets the mortality risk in their life insurance books.",
+    "id": "2026-12-01:x03",
+    "kind": "today",
+    "options": [
+     "The risk that interest rates fall",
+     "The risk of a property market crash",
+     "The risk that pensioners live longer than expected",
+     "The risk of a large natural catastrophe"
+    ],
+    "prompt": "Swiss Re took on €6 billion of a.s.r.'s pension liabilities. What risk did a.s.r. pass on?",
+    "sector": "financial-services",
+    "storyId": "2026-12-01-13",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 0,
+    "explanation": "Nio earned an adjusted profit of RMB 0.33 a share against an expected loss, but guided for 101,000-104,000 deliveries in the fourth quarter, well below a year earlier.",
+    "id": "2026-12-01:x04",
+    "kind": "today",
+    "options": [
+     "A fourth-quarter outlook for deliveries down 17-19% and revenue down 12-15%",
+     "A recall of all Firefly cars",
+     "A loss far larger than expected in the third quarter",
+     "The closure of its battery-swap network"
+    ],
+    "prompt": "Nio beat third-quarter forecasts. What worried investors most?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-01-11",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 1,
+    "explanation": "Fertilizer profits swing with crop and gas prices, while the retail network sells fertilizer, seed and crop protection with steadier margins, smoothing earnings across the cycle.",
+    "id": "2026-12-01:x05",
+    "kind": "today",
+    "options": [
+     "Retail is where it mines most of its potash",
+     "Selling directly to farmers earns steadier margins than commodity fertilizer prices",
+     "Retail lets it avoid all natural gas costs",
+     "Retail sales are guaranteed by government contracts"
+    ],
+    "prompt": "Nutrien wants to lift adjusted EBITDA at its farm retail business to $2.0-2.2 billion. Why does retail matter to a fertilizer miner?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-01-12",
+    "subindustry": "agriculture-food"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "Empty tanker capacity heading into Hormuz has reportedly fallen about 40% since late August, so shipping is the bottleneck. OPEC+ actually ended its meeting without announcing 2027 targets, and US output is near record levels.",
+    "id": "2026-12-01:q01",
+    "kind": "today",
+    "options": [
+     "OPEC+ announced deep production cuts for 2027",
+     "US shale output fell to a multi-year low",
+     "Shipowners are avoiding the strait, so oil can be produced but not moved",
+     "Asian refiners raised their purchases from the Gulf sharply"
+    ],
+    "prompt": "Gulf crude exports recovered to about 12.5 million barrels a day, yet Brent still rose about 3% after three tankers hit mines near Hormuz. What best explains this?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-01-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "Intel needed money and was already owed grants, so the stake was largely a conversion. Nvidia is highly profitable, so any leverage comes from the export licenses Washington controls, which is why investors watch whether a stake would be tied to them.",
+    "id": "2026-12-01:q02",
+    "kind": "today",
+    "options": [
+     "Nvidia is not listed on a US stock exchange",
+     "US law bans government stakes in chip designers",
+     "Nvidia is losing money and cannot issue new shares",
+     "Nvidia has no grants to convert and needs export licenses, not capital"
+    ],
+    "prompt": "Washington took a 9.9% stake in Intel in 2025 by converting CHIPS Act grants. Why is the same approach hard to repeat at Nvidia?",
+    "sector": "tmt",
+    "storyId": "2026-12-01-02",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Big discount days reward retailers that can absorb lower margins and ship quickly, so scale players gain share. Part of the 9.5% growth also reflects higher prices, so dollar records overstate volume gains.",
+    "id": "2026-12-01:q03",
+    "kind": "today",
+    "options": [
+     "Large platforms and retailers with scale to fund discounts and fast delivery",
+     "Small independent stores with limited online presence",
+     "Mall landlords that depend on in-store foot traffic",
+     "Retailers that refuse to run holiday promotions"
+    ],
+    "prompt": "US Cyber Monday online spending hit a record $15.6 billion, up 9.5%. Which group is best placed to benefit from sales concentrated on a few deep-discount days?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-01-03",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "For giant AI campuses, the grid connection often sets the timeline, so builders generate their own power. The plant still needs gas, which is why a SpaceX affiliate filed for an eight-mile pipeline.",
+    "id": "2026-12-01:q04",
+    "kind": "today",
+    "options": [
+     "Fuel cells produce electricity more cheaply than any grid power",
+     "It avoids waiting years for a large grid connection",
+     "Texas bans data centers from buying grid electricity",
+     "Fuel cells need no fuel supply once installed"
+    ],
+    "prompt": "SpaceX plans about 4.3 GW of on-site Bloom fuel cells running on natural gas for a Texas AI data center. What is the main business reason to generate power on site?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-01-04",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "Regulated utilities earn a set return on their assets, so heavy debt leaves little room when costs rise. The plan cuts gearing to about 52% and keeps bills within Ofwat's existing settlement; customers cannot switch suppliers, so competition was not the problem.",
+    "id": "2026-12-01:q05",
+    "kind": "today",
+    "options": [
+     "It borrowed so heavily, about 86% gearing, that allowed returns could not cover interest and investment",
+     "Ofwat let it raise bills without limit, which drove customers away",
+     "It lost its monopoly and faced new rival water suppliers",
+     "Its water sales fell because Londoners used much less water"
+    ],
+    "prompt": "Under the Thames Water creditor plan, lenders write off £6.4 billion (40%) of Class A debt and existing shareholders lose everything. What made a regulated utility end up here?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-01-05",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 3,
+    "explanation": "Shionogi pays $150 million only on US approval and up to $600 million only if sales thresholds are met. If the drug fails or sells poorly, those payments are never made, so the sellers share the risk.",
+    "id": "2026-12-01:q06",
+    "kind": "today",
+    "options": [
+     "Japanese law requires that half of any deal be deferred",
+     "The buyer has no cash to pay the full price now",
+     "Contingent payments make the deal cheaper whether or not the drug succeeds",
+     "Paying part only on approval and sales shifts remaining risk to the seller"
+    ],
+    "prompt": "A Japanese drugmaker buys the developer of an antifungal that has passed its late-stage trial but is not yet approved, paying $800 million upfront and up to $750 million later. Why structure it this way?",
+    "sector": "healthcare",
+    "storyId": "2026-12-01-08",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 1,
+    "explanation": "$11,826 is about 21% below $15,000, close to the 20% decline that defines a bear market. Copper also fell about 16% in November alone.",
+    "id": "2026-11-25:q04",
+    "kind": "review",
+    "options": [
+     "About 5%",
+     "Close to 20%, the usual line for a bear market",
+     "About 50%",
+     "It is above its record"
+    ],
+    "prompt": "After a 5.3% one-day drop to about $11,826 a tonne, roughly how far is copper below its September record near $15,000?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-25-04",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 2,
+    "explanation": "Ofgem set the cap at £2,166 a year, up £443 or 26% from £1,723. It limits unit prices and standing charges, not the total bill, so heavier users pay more.",
+    "id": "2026-11-26:q04",
+    "kind": "review",
+    "options": [
+     "About 6%, to about £1,830 a year",
+     "About 15%, to about £1,980 a year",
+     "About 26%, to about £2,170 a year",
+     "About 40%, to about £2,410 a year"
+    ],
+    "prompt": "Roughly how much will Britain's energy price cap rise for a typical household from January 2027?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-26-06",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "The Bank estimates about £175 billion ($229 billion) of lending capacity, because each pound of capital supports many pounds of loans. Requirements would fall to around 13% of risk-weighted assets, with 60bp cuts for the largest UK-focused banks.",
+    "id": "2026-11-27:q04",
+    "kind": "review",
+    "options": [
+     "About £17.5 billion",
+     "About £175 billion",
+     "About £1.75 trillion",
+     "About £750 billion"
+    ],
+    "prompt": "The Bank of England plans to cut UK bank capital requirements by about half a percentage point. Roughly how much lending capacity would that release?",
+    "sector": "financial-services",
+    "storyId": "2026-11-27-04",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 3,
+    "explanation": "Designers keep pricing power on their intellectual property while foundries such as TSMC carry the cost of factories that can exceed $20 billion. Memory makers, by contrast, earn on price swings that turn from glut to shortage.",
+    "id": "2026-12-01:q10",
+    "kind": "profile",
+    "options": [
+     "They own the most expensive factories, which keeps rivals out",
+     "They are paid royalties on every device sold, whatever the chip",
+     "Their memory prices rise in every downturn",
+     "They sell high-margin chips without funding factories, renting capacity from foundries"
+    ],
+    "prompt": "In the semiconductor value chain, chip designers such as Nvidia earn the largest profit pool. What is the main reason?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "semiconductors"
+   }
+  ]
+ }
+}
