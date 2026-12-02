@@ -434,5 +434,418 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-02-01": {
+  "companies": [],
+  "date": "2026-12-02",
+  "headline": "Congress passes a sweeping permitting overhaul that speeds reviews for power plants, pipelines and power lines and makes data centers pay for their power",
+  "numbers": [
+   "House vote: 249-176",
+   "Senate vote: 62-33",
+   "Review target: 2 years (often 5+ today)",
+   "Deadline to sue: 150 days"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Big US energy projects often wait five years or more for approvals, which is a main reason new transmission lines, gas plants and renewables lag behind demand from AI data centers. Faster and more predictable reviews cut the financing risk for every kind of developer, and should help grid builders and equipment makers win more work. The data-center provision moves more of the cost of grid upgrades onto large tech companies instead of ordinary ratepayers. The open question is how courts treat the new limits on legal challenges, since litigation has been the main tool for delaying projects.",
+  "sources": [
+   {
+    "title": "PBS NewsHour: House passes sweeping overhaul of permitting",
+    "url": "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects"
+   },
+   {
+    "title": "The Hill: House passes BAAJA permitting reform bill",
+    "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/"
+   },
+   {
+    "title": "Benzinga: Congress passes permitting reform bill",
+    "url": "https://www.benzinga.com/news/politics/26/12/63779831/trump-hails-most-significant-bipartisan-victory-in-decades-as-congress-passes-permitting-reform-bill-with-eye-on-data-center-energy-costs-millions-of-high-level-jobs"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "The House passed the Bipartisan American Affordability and Jobs Act 249-176 on Tuesday, after the Senate approved it 62-33 in November, and the bill now goes to President Trump, who has praised it. It sets a two-year target for major environmental reviews, tightens agency deadlines, exempts projects with limited federal involvement from NEPA review and generally requires lawsuits against approvals to be filed within 150 days. It also requires data centers to pay for the energy they use, so grid costs do not fall on households and small businesses. Eleven Republicans voted against it and 46 Democrats voted for it; environmental groups and most Democrats oppose the limits on judicial review.",
+  "tags": []
+ },
+ "2026-12-02-02": {
+  "companies": [
+   "exxonmobil"
+  ],
+  "date": "2026-12-02",
+  "headline": "ExxonMobil targets about 5 million barrels a day and $20 billion of buybacks in 2027, but only if Hormuz stays open, as Brent climbs back toward $96",
+  "numbers": [
+   "2027 output: ~5M boe/d (Permian 2M)",
+   "2027 capex: $28-30B",
+   "2027 buybacks: $20B",
+   "Brent Tuesday: $94.79 (+4.8%)"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "Exxon's plan shows how the largest Western producers now grow: short-cycle shale in the Permian plus giant, low-cost offshore fields in Guyana, with spending held near the low end of its range so more cash goes back to shareholders. The explicit Hormuz condition is a reminder that even a company growing mostly in the Americas depends on the strait through its LNG projects and global prices. Gulf disruption lifts prices for producers outside the region but raises costs for refiners, airlines and chemical makers. The open question is whether the rally lasts, since forecasters such as ING expect a supply surplus in 2027.",
+  "sources": [
+   {
+    "title": "ExxonMobil: 2027 guidance and 2030 plans",
+    "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans"
+   },
+   {
+    "title": "EnergyNow: Oil extends rally on Hormuz shipping attacks",
+    "url": "https://energynow.ca/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"
+   },
+   {
+    "title": "Arab News: Oil prices extend gains on Hormuz attacks",
+    "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "ExxonMobil said after Tuesday's close that it expects upstream output of about 5 million oil-equivalent barrels a day in 2027, including 2 million from the Permian, with cash capex of $28-30 billion and $20 billion of share buybacks. Guyana should exceed 1 million gross barrels a day with six production ships, and two more Golden Pass LNG trains start up. The output guidance assumes the Strait of Hormuz is fully open for all of 2027. The same day Brent settled up 4.8% at $94.79 after Iran's Revolutionary Guards said three tankers hit mines leaving the strait, and it reached about $96.30 early Wednesday.",
+  "tags": []
+ },
+ "2026-12-02-03": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-02",
+  "headline": "Nvidia's Jensen Huang tells House lawmakers under oath that some of its AI chips were diverted to China",
+  "numbers": [
+   "House interview: ~12 hours",
+   "GPUs under location tracking: 100,000+",
+   "Senate hearing: Dec 3"
+  ],
+  "order": 3,
+  "sector": "tmt",
+  "soWhat": "Export controls only work if chips can be tracked after they ship, and the admission strengthens the case for rules that make chipmakers prove where their hardware ends up. That adds compliance cost and could slow sales through resellers and cloud providers in Southeast Asia and the Middle East, which have been fast-growing channels. Every US chip and server maker would face the same tracking demands. The open question is whether Congress or the Commerce Department responds with tighter licensing that limits Nvidia's overseas growth.",
+  "sources": [
+   {
+    "title": "Tech Times: Huang admits AI chips were diverted to China",
+    "url": "https://www.techtimes.com/articles/332017/20261202/nvidias-jensen-huang-admits-ai-chips-were-diverted-china-us-lawmakers-continue-investigation.htm"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "In a nearly 12-hour closed-door interview with the House Foreign Affairs Committee and the China select committee, Nvidia's chief acknowledged that some of its AI chips reached China through diversion, according to Rep. Gregory Meeks, reversing earlier denials. He did not say Nvidia knowingly sent them and maintained the company follows US export rules, which bar sales of its most advanced chips to China. On November 30 Nvidia announced a location-verification tool that already covers more than 100,000 data center GPUs, plus a new chief compliance officer. A public Senate Banking Committee hearing on export controls follows on December 3.",
+  "tags": []
+ },
+ "2026-12-02-04": {
+  "companies": [
+   "marvell-technology",
+   "lumentum"
+  ],
+  "date": "2026-12-02",
+  "headline": "Marvell's data center sales jump 75% to a record $2.65 billion, and it now aims to close its Lumentum deal by the end of 2027",
+  "numbers": [
+   "Q3 revenue: $3.16B (+52%)",
+   "Data center: $2.65B (+75%)",
+   "Q4 guide: $3.9B ±5%",
+   "Lumentum savings: $1B+ a year"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "Marvell designs custom AI chips for cloud giants and the networking chips that move data between processors, so its growth tracks how much hyperscalers spend on building their own accelerators instead of buying only from Nvidia. Adding Lumentum's lasers and optics is a bet that light-based links take a bigger share of AI data center spending. The after-hours drop despite a beat shows how high expectations are for AI suppliers. The open question is whether custom chip programs ramp on schedule; Marvell expects custom revenue above $12 billion in fiscal 2029.",
+  "sources": [
+   {
+    "title": "Marvell: Q3 fiscal 2027 results and Lumentum update",
+    "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+   },
+   {
+    "title": "Investing.com: Marvell earnings call transcript",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-marvell-beats-q3-2026-estimates-but-shares-fall-after-hours-93CH-5059943"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Marvell's fiscal third-quarter revenue rose 52% from a year earlier to $3.16 billion, with data center revenue up 75% to a record $2.65 billion while communications and other revenue fell 9%. Adjusted earnings were $1.11 a share, and it guided fourth-quarter revenue to $3.9 billion, plus or minus 5%. It now aims to close its all-stock combination with optical-parts maker Lumentum by the end of 2027 instead of the first half of 2028, and expects more than $1 billion of yearly cost savings. Shares rose 6% in regular trading Tuesday, then fell about 6% after hours.",
+  "tags": []
+ },
+ "2026-12-02-05": {
+  "companies": [],
+  "date": "2026-12-02",
+  "headline": "Eurozone inflation eases to 3.7% in November as energy price growth cools, while core inflation falls to 2.4%",
+  "numbers": [
+   "Headline: 3.7% (Oct 4.0%)",
+   "Core: 2.4%",
+   "Energy: 18.1%",
+   "Italy 5.6% vs Germany 2.7%"
+  ],
+  "order": 5,
+  "sector": "macro",
+  "soWhat": "Most of Europe's inflation is now imported energy from the Middle East supply shock, while core prices are rising only slightly faster than the ECB's 2% target. That makes a rate hike harder to justify, because higher rates cannot add oil or gas supply but would hurt borrowers and slow bank lending. Energy-intensive industries such as chemicals and steel remain the most exposed to energy prices that are still 18% higher than a year ago. The open question is whether the ECB looks through energy or tightens anyway to keep inflation expectations in check.",
+  "sources": [
+   {
+    "title": "Eurostat: Euro area annual inflation down to 3.7%",
+    "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Eurostat's flash estimate put euro area annual inflation at 3.7% in November, down from 4.0% in October. Energy inflation slowed to 18.1% from 21.0%, services to 3.1% from 3.3%, and core inflation, which excludes energy and food, fell to 2.4% from 2.6%. Italy remains the highest of the big economies at 5.6%, against 2.7% in Germany, 3.2% in France and 4.1% in Spain. The ECB's next rate decision is on December 17.",
+  "tags": []
+ },
+ "2026-12-02-06": {
+  "companies": [
+   "cheniere-energy",
+   "enel"
+  ],
+  "date": "2026-12-02",
+  "headline": "Cheniere approves a $6 billion-plus Sabine Pass expansion as Italy's Enel signs up for 10 more years of US LNG",
+  "numbers": [
+   "Phase 1 FID: $6B+",
+   "Sabine Pass: ~30 → ~36-38 Mtpa",
+   "Enel volume: 2.25 → 3.75 Mtpa",
+   "Cheniere capacity: ~56-58 Mtpa"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "LNG plants are only built once long-term buyers commit, so a big European utility locking in US supply for another decade shows Europe still sees US gas as its main replacement for Russian pipeline supply. With Gulf exports disrupted, US capacity is gaining strategic value, which helps new projects find buyers and lenders. A lump-sum contract shifts the risk of cost overruns to the builder, protecting the owner's returns. The open question is whether the wave of new US and Qatari capacity due later this decade creates a glut that lowers prices for uncontracted cargoes.",
+  "sources": [
+   {
+    "title": "ENR: Bechtel to execute Cheniere Sabine Pass expansion",
+    "url": "https://www.enr.com/articles/64415-bechtel-okd-to-execute-cheniere-louisiana-lng-site-expansion"
+   },
+   {
+    "title": "Investing.com: Cheniere extends LNG deal with Enel",
+    "url": "https://www.investing.com/news/company-news/cheniere-extends-lng-deal-with-enel-boosts-volumes-to-375-mtpa-93CH-5056026"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Cheniere took a final investment decision worth more than $6 billion on the first phase of its Sabine Pass LNG expansion in Louisiana, which is set to lift the plant from about 30 to roughly 36-38 million tonnes a year. A $3.25 billion term loan covers about half the cost, and Bechtel holds a lump-sum construction contract worth about $4.69 billion. Separately, Enel extended its 2014 supply contracts from Cheniere's Corpus Christi plant by 10 years and raised the volume to about 3.75 million tonnes a year from 2.25 million. Cheniere already operates about 56-58 million tonnes a year of capacity.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-02-07": {
+  "companies": [
+   "intesa-sanpaolo",
+   "monte-dei-paschi",
+   "unipol"
+  ],
+  "date": "2026-12-02",
+  "headline": "Italy's antitrust authority clears Intesa Sanpaolo's takeover of Monte dei Paschi, with 635 branches going to Unipol",
+  "numbers": [
+   "Branches to sell: 635 (to Unipol)",
+   "Generali board nominees: max 3",
+   "Monitoring period: 5 years"
+  ],
+  "order": 7,
+  "sector": "financial-services",
+  "soWhat": "The deal extends the consolidation of Italian banking, where scale lowers the cost of serving each customer and spreads technology and compliance spending. Branch sales are the standard fix in bank mergers because competition happens town by town, and here they turn Unipol, an insurer, into a bigger bank distributor. The Generali limits matter because influence over Italy's largest insurer has long been a prize in Italian finance. Smaller regional banks face a stronger rival in towns where both brands competed.",
+  "sources": [
+   {
+    "title": "Euronews: Italian antitrust clears Intesa's takeover of MPS",
+    "url": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Italy's competition authority conditionally approved Intesa Sanpaolo's takeover offer for Monte dei Paschi on December 2, after finding the deal could significantly reduce competition in local markets for deposits and for household and small-business loans. Intesa must sell 635 MPS branches to insurer Unipol, with up to 10 going to other buyers. Because the deal brings an indirect stake in insurer Generali, Intesa may nominate no more than three Generali board candidates while that stake is above 5%, and an independent trustee will monitor compliance for five years. The deal still needs government clearance under Italy's golden power rules.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-02-08": {
+  "companies": [],
+  "date": "2026-12-02",
+  "headline": "US factory activity grows for an 11th straight month, with the ISM index at 55.4 and new orders rising",
+  "numbers": [
+   "ISM PMI: 55.4",
+   "New orders: 56.9 (+1.4)",
+   "Prices: 70.2",
+   "Expansion streak: 11 months"
+  ],
+  "order": 8,
+  "sector": "macro",
+  "soWhat": "Readings above 50 mean expansion, and a level in the mid-50s is strong for US factories; rising new orders point to more output ahead. But a prices index above 70 means manufacturers are still paying sharply more for metals and oil-based inputs, which squeezes margins at companies that cannot pass costs on. Persistent input inflation also keeps pressure on the Fed, with markets pricing rate hikes over the next year. The open question is whether demand stays firm once higher rates bite.",
+  "sources": [
+   {
+    "title": "ISM: November 2026 Manufacturing PMI Report",
+    "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+   },
+   {
+    "title": "StockAnalysis: US manufacturing index edges down to 55.4",
+    "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The ISM manufacturing index slipped to 55.4 in November from 55.5, above the 55.0 economists expected, marking 11 straight months of expansion. New orders rose 1.4 points to 56.9 and employment rose 1.8 points to 54.2, while production fell 4.2 points to 54.8. The prices index eased 5 points to 70.2 but has signalled rising input costs for 26 straight months, which ISM links to steel and aluminum prices, tariffs and oil-based products hit by the Middle East conflict.",
+  "tags": []
+ },
+ "2026-12-02-09": {
+  "companies": [
+   "hut-8"
+  ],
+  "date": "2026-12-02",
+  "headline": "Hut 8 signs an 18-year, $7.2 billion data center lease with an unnamed AI model developer",
+  "numbers": [
+   "Lease: $7.2B over 18 years",
+   "Capacity: ~200 MW",
+   "Annual NOI: ~$400M",
+   "Contracted AI leases: $35.4B"
+  ],
+  "order": 9,
+  "sector": "infrastructure-logistics",
+  "soWhat": "The scarcest input for AI data centers is power already connected to the grid, which can take years to secure, not land or buildings. Owners of energized sites, such as crypto miners, can lease them to AI labs on long, inflation-linked terms that look like infrastructure real estate. A triple-net lease passes taxes, insurance and maintenance to the tenant, giving the landlord bond-like income. The risk is concentration: 18 years of income depends on one AI developer's ability to keep paying.",
+  "sources": [
+   {
+    "title": "Hut 8 8-K: $7.2 billion AI data center lease",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm"
+   },
+   {
+    "title": "KuCoin News: Hut 8 shares rise 12% on lease",
+    "url": "https://www.kucoin.com/news/flash/hut-8-signs-7-2-billion-ai-data-center-lease-shares-rise-12"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Hut 8, a bitcoin miner turned data center developer, signed a $7.2 billion triple-net lease covering about 200 MW of already energized, grid-connected capacity, with a 3% annual rent escalator and two 10-year renewal options that would lift total value to about $21.3 billion. It expects about $400 million a year of net operating income and will build the facility itself, targeting completion in the second quarter of 2027, funded at project level without issuing equity. Its contracted AI lease portfolio rises about 26% to $35.4 billion across roughly 1,530 MW. Shares rose about 12%.",
+  "tags": []
+ },
+ "2026-12-02-10": {
+  "companies": [
+   "fedex",
+   "boeing"
+  ],
+  "date": "2026-12-02",
+  "headline": "FedEx orders 16 Boeing 777 freighters to replace its MD-11s, becoming the first US buyer of the new 777-8F",
+  "numbers": [
+   "Order: 16 jets (8 777F + 8 777-8F)",
+   "MD-11s to retire: 29 by 2032",
+   "777-8F earlier orders: 89",
+   "FedEx fleet: 697 aircraft"
+  ],
+  "order": 10,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Fuel is one of the largest costs for air cargo carriers, so twin-engine freighters that burn less fuel per tonne than three-engine MD-11s directly lift margins. Long-haul widebody freighters are where parcel carriers make money on international express, so fleet renewal protects that network. For Boeing, the 777-8F had 89 earlier orders, all from non-US operators, and a big US anchor customer strengthens the program against Airbus's A350F. The open question is how long FedEx can keep its remaining MD-11s flying safely until replacements arrive.",
+  "sources": [
+   {
+    "title": "Aviation A2Z: FedEx orders 16 new Boeing freighters",
+    "url": "https://aviationa2z.com/index.php/2026/12/02/fedex-orders-16-new-boeing-freighters-first-u-s-777-8f-customer"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "FedEx ordered eight Boeing 777Fs, arriving through 2029, and eight next-generation 777-8Fs, due between 2032 and 2034. They will replace its 29 MD-11 freighters, which it plans to retire by 2032; MD-11s were grounded after a fatal UPS crash in November 2025 and FedEx resumed flying them in May 2026. The 777-8F carries about 17% more volume than the 777F, and Boeing targets 30% lower fuel use and emissions than the jets it replaces. FedEx's cargo fleet totaled 697 aircraft at the end of September.",
+  "tags": []
+ },
+ "2026-12-02-11": {
+  "companies": [
+   "byd"
+  ],
+  "date": "2026-12-02",
+  "headline": "BYD sells 500,170 vehicles in November as exports jump 31% and sales in China fall 6%",
+  "numbers": [
+   "November sales: 500,170 (+4.2%)",
+   "Overseas: 172,834 (+31%)",
+   "Domestic: -6%",
+   "Battery-electric share: ~65%"
+  ],
+  "order": 11,
+  "sector": "advanced-industries",
+  "soWhat": "China's car market is crowded and locked in a price war, so growth for its biggest carmaker now comes from exports. That adds pressure on rival automakers in Europe, Southeast Asia and Latin America, and explains why the EU and others have put tariffs on Chinese EVs. The swing from plug-in hybrids to pure EVs also shifts BYD's mix toward cars that use more of its own batteries. The open question is how far trade barriers and local-factory rules slow the export push.",
+  "sources": [
+   {
+    "title": "electrive: BYD sells half a million NEVs in a month",
+    "url": "https://electrive.com/2026/12/02/byd-sells-half-a-million-nevs-in-a-single-month-for-the-first-time-this-year"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "BYD's November sales of electric and plug-in hybrid vehicles rose 4.2% from a year earlier to 500,170, just short of its November 2024 record of about 507,000. Battery-electric sales rose 35.8% to 322,520 while plug-in hybrids fell 28.2% to 170,567. Overseas sales rose 31% to 172,834, about 35% of the total, while domestic sales fell 6% to 327,336. Year-on-year growth has slowed for four straight months.",
+  "tags": []
+ },
+ "2026-12-02-12": {
+  "companies": [
+   "abbott"
+  ],
+  "date": "2026-12-02",
+  "headline": "Abbott wins FDA approval for its next-generation Amulet 360 device to cut stroke risk in atrial fibrillation",
+  "numbers": [
+   "Complete closure at 1 year: 96.3%",
+   "Trial size: 450+ patients",
+   "Free of stroke/clots: 98%+"
+  ],
+  "order": 12,
+  "sector": "healthcare",
+  "soWhat": "Sealing the appendage is a growing alternative for AFib patients who cannot take blood thinners for life, a market long led by Boston Scientific's Watchman. A device that seals more completely could win share, because leaks are linked to later strokes. Abbott is assembling a full heart-rhythm portfolio, from pulsed field ablation to closure devices, so it can sell more products into the same hospital cath labs. The open question is how quickly doctors switch from a familiar market leader.",
+  "sources": [
+   {
+    "title": "Medical Device Network: Amulet 360 secures FDA approval",
+    "url": "https://www.medicaldevice-network.com/news/abbotts-amulet-360-occluder-fda-approval-afib/"
+   },
+   {
+    "title": "Investing.com: Abbott wins FDA approval for Amulet 360",
+    "url": "https://www.investing.com/news/company-news/abbott-wins-fda-approval-for-amulet-360-strokeprevention-device-93CH-5058817"
+   }
+  ],
+  "subindustry": "medtech",
+  "summary": "The FDA approved Abbott's Amulet 360 left atrial appendage occluder for patients with atrial fibrillation not caused by valve disease. The device is threaded in through a leg vein to seal the small heart pouch where most stroke-causing clots in these patients form. In the VERITAS trial of more than 450 patients at over 30 sites, 96.3% had complete closure with no leak after a year and over 98% were free of ischemic stroke and blood clots. First US procedures are expected in the coming weeks; it is Abbott's third US electrophysiology approval in under a year.",
+  "tags": []
+ },
+ "2026-12-02-13": {
+  "companies": [
+   "okta"
+  ],
+  "date": "2026-12-02",
+  "headline": "Okta beats forecasts with $834 million of quarterly revenue but guides fourth-quarter profit below estimates",
+  "numbers": [
+   "Revenue: $834M (+12%)",
+   "RPO: $5.02B (+17%)",
+   "Q4 EPS guide: $0.97-0.99",
+   "Full-year FCF margin: ~30%"
+  ],
+  "order": 13,
+  "sector": "tmt",
+  "soWhat": "Okta sells software that decides who can log in to which apps, a market where it competes with Microsoft, which bundles identity into its own suites. Growth has slowed to low double digits as bundling and security-platform consolidation pressure stand-alone vendors. Contracted revenue growing faster than sales suggests demand is holding, and managing logins for AI agents is a new opportunity. The open question is whether that can reaccelerate growth before bundling erodes pricing.",
+  "sources": [
+   {
+    "title": "Okta Q3 fiscal 2027 results (SEC exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001660134/000166013426000086/okta-10312026_ex991.htm"
+   },
+   {
+    "title": "Benzinga: Analysts raise forecasts on Okta",
+    "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787052/these-analysts-raise-their-forecasts-on-okta-after-better-than-expected-q3-results"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Identity-software maker Okta's fiscal third-quarter revenue rose 12% to $834 million, with subscription revenue up 13% to $819 million and adjusted earnings of $1.04 a share, ahead of forecasts. Remaining performance obligations, contracted revenue not yet booked, grew 17% to $5.02 billion. But it guided fourth-quarter adjusted earnings to $0.97-0.99 a share, below analyst expectations, with revenue growth of 10-11%. Full-year revenue is now seen at about $3.24 billion, up 11%, and shares fell after the report.",
+  "tags": []
+ },
+ "2026-12-02-14": {
+  "companies": [],
+  "date": "2026-12-02",
+  "headline": "Australia's economy grows just 0.3% in the September quarter, even as data centre investment jumps",
+  "numbers": [
+   "GDP: +0.3% q/q, +1.9% y/y",
+   "Business investment: +6.6% q/q",
+   "Net trade drag: -0.9 pt",
+   "Household saving ratio: 5.1%"
+  ],
+  "order": 14,
+  "sector": "macro",
+  "soWhat": "The AI build-out now shows up in national accounts far from Silicon Valley: Australia is spending heavily on data centres, but much of the equipment is imported, so the boom lifts demand abroad more than local output. Builders, electrical contractors and power companies gain, while chipmakers and server makers overseas capture much of the value. Weak discretionary spending shows households still squeezed. The open question is whether the central bank sees slower growth or strong investment as the bigger signal.",
+  "sources": [
+   {
+    "title": "ABS: Australian economy grew 0.3% in the September quarter",
+    "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Australian GDP rose 0.3% in the September quarter and 1.9% over the year, slowing from a revised 0.5% in June. Private business investment jumped 6.6% in the quarter and 14.2% over the year, driven by data centres and energy infrastructure, but imports rose 3.6% on data processing equipment, so net trade cut 0.9 points from growth. Household spending rose 0.5%, led by essentials, while discretionary spending fell 0.1% and the saving ratio dropped to 5.1%.",
+  "tags": []
+ },
+ "2026-12-02-15": {
+  "companies": [
+   "macys"
+  ],
+  "date": "2026-12-02",
+  "headline": "Macy's beats third-quarter forecasts and raises its sales outlook, but its profit guidance trails estimates",
+  "numbers": [
+   "Comparable sales: +1%",
+   "Net sales: $4.7B (-0.3%)",
+   "Full-year comp guide midpoint: +1.4%",
+   "Adj. EBITDA: $238M (from $269M)"
+  ],
+  "order": 15,
+  "sector": "consumer-retail",
+  "soWhat": "Department stores have lost shoppers to off-price chains and online sellers for two decades, so small comparable-sales gains show Macy's strategy of closing weak stores and investing in the best ones is working. Falling EBITDA shows it is paying for that growth through promotions and costs. The holiday quarter, which brings most of the year's profit, will decide whether it meets its targets. The open question is whether higher prices from tariffs dent holiday demand for apparel and home goods.",
+  "sources": [
+   {
+    "title": "GuruFocus: Macy's beats Q3 estimates and lifts outlook",
+    "url": "https://www.gurufocus.com/news/9234960/macys-m-beats-q3-estimates-and-lifts-fiscal-2026-comparable-sales-outlook"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Macy's comparable sales rose 1%, its sixth straight quarter of growth, while net sales slipped 0.3% to $4.7 billion. Its adjusted loss of 6 cents a share was narrower than the expected 16-cent loss, and gross margin rose 0.2 points to 39.6%. It raised the midpoint of its full-year comparable sales growth forecast to 1.4%, but its adjusted earnings midpoint of $2.27 a share is below the $2.33 consensus. Adjusted EBITDA fell to $238 million from $269 million, and shares slipped about 3% before the open.",
+  "tags": []
  }
 }

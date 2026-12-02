@@ -245,5 +245,252 @@
     "subindustry": "semiconductors"
    }
   ]
+ },
+ "2026-12-02": {
+  "date": "2026-12-02",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Boeing targets 30% lower fuel use for the 777-8F than the jets it replaces, and it carries about 17% more volume than the 777F. Fuel efficiency feeds straight into cargo margins.",
+    "id": "2026-12-02:x01",
+    "kind": "today",
+    "options": [
+     "Lower fuel burn per tonne, since fuel is one of a cargo airline's largest costs",
+     "Higher ticket prices for passengers on the same routes",
+     "Avoiding the need for pilots on long-haul flights",
+     "Qualifying for government subsidies on aircraft purchases"
+    ],
+    "prompt": "FedEx is replacing three-engine MD-11 freighters with twin-engine Boeing 777Fs and 777-8Fs. What is the main economic benefit?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-02-10",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 1,
+    "explanation": "The regulator found the deal could reduce competition in local deposit and loan markets. Selling branches where both banks overlap keeps another competitor in those towns.",
+    "id": "2026-12-02:x02",
+    "kind": "today",
+    "options": [
+     "Branches are the most profitable part of any bank",
+     "Banking competition is local, so selling branches keeps rivals in overlapping towns",
+     "Regulators want banks to close all physical branches",
+     "Selling branches lets the buyer avoid capital rules"
+    ],
+    "prompt": "Italy's antitrust authority made Intesa sell 635 Monte dei Paschi branches to Unipol. Why are branch sales the usual fix in bank mergers?",
+    "sector": "financial-services",
+    "storyId": "2026-12-02-07",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 2,
+    "explanation": "Overseas sales rose 31% to 172,834, about 35% of the total, while domestic sales fell 6%. The 31% figure is export growth, not domestic growth.",
+    "id": "2026-12-02:x03",
+    "kind": "today",
+    "options": [
+     "About 10%, while sales in China rose 20%",
+     "About 60%, while sales in China were flat",
+     "About 35%, while sales in China fell 6%",
+     "About 35%, while sales in China rose 31%"
+    ],
+    "prompt": "BYD sold 500,170 vehicles in November. Roughly what share went overseas, and how did sales in China move?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-02-11",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "RPO is revenue customers have signed for but that is not yet booked. At $5.02 billion and up 17%, it is growing faster than sales, even though Okta guided fourth-quarter profit below estimates.",
+    "id": "2026-12-02:x04",
+    "kind": "today",
+    "options": [
+     "The company is cutting prices to win deals",
+     "Customers are cancelling contracts early",
+     "Revenue will shrink next year",
+     "Contracted future revenue is building faster than current sales, a sign demand is holding"
+    ],
+    "prompt": "Okta's revenue grew 12% while its remaining performance obligations grew 17%. What does faster RPO growth suggest?",
+    "sector": "tmt",
+    "storyId": "2026-12-02-13",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Plants like Cheniere's $6 billion-plus Sabine Pass expansion are funded largely with debt, such as its $3.25 billion term loan, and lenders want long-term offtake contracts that pay steady fees.",
+    "id": "2026-12-02:x05",
+    "kind": "today",
+    "options": [
+     "Long-term buyer commitments let them finance multibillion-dollar plants with debt",
+     "Contracts let them avoid paying for natural gas feedstock",
+     "Regulators ban LNG sales without a European buyer",
+     "Contracts guarantee the highest spot price for every cargo"
+    ],
+    "prompt": "Enel extended its Cheniere LNG contracts by 10 years and raised volume to about 3.75 million tonnes a year. Why do LNG developers need such contracts?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-02-06",
+    "subindustry": "midstream-lng"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Big projects often wait five years or more for approvals, and every year of delay adds risk and cost for lenders. Faster, more predictable reviews help all developers; the bill does not guarantee approvals or cap prices.",
+    "id": "2026-12-02:q01",
+    "kind": "today",
+    "options": [
+     "It guarantees every proposed power plant will be approved",
+     "Long, uncertain permitting raises financing risk and delays projects",
+     "It removes the need to sign long-term power contracts",
+     "It caps electricity prices for households and small firms"
+    ],
+    "prompt": "Congress passed a bill that targets two-year environmental reviews and gives opponents 150 days to sue. Why does this matter most for power developers?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-02-01",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "Exxon guides to about 5 million oil-equivalent barrels a day, 2 million of them from the Permian, and says this assumes the Strait of Hormuz is fully open for all of 2027. It also plans $20 billion of buybacks.",
+    "id": "2026-12-02:q02",
+    "kind": "today",
+    "options": [
+     "About 5 million barrels a day, assuming Hormuz is fully open all year",
+     "About 2 million barrels a day, assuming Brent stays above $100",
+     "About 10 million barrels a day, assuming OPEC+ cuts output",
+     "About 5 million barrels a day, assuming no buybacks"
+    ],
+    "prompt": "ExxonMobil's 2027 plan targets roughly how much upstream output, and what condition does it attach?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-02-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "Export controls depend on tracking chips after they ship, so the admission strengthens the case for verification rules; Nvidia already tracks over 100,000 GPUs by location. Sales of its top chips to China remain banned.",
+    "id": "2026-12-02:q03",
+    "kind": "today",
+    "options": [
+     "Nvidia can now legally sell its most advanced chips in China",
+     "Chinese cloud firms will stop buying all US technology",
+     "Nvidia's data center chip prices will fall sharply",
+     "Tighter rules to prove where chips end up, adding cost and slowing some overseas sales"
+    ],
+    "prompt": "Nvidia's chief acknowledged under oath that some of its AI chips reached China through diversion. What is the most likely business consequence?",
+    "sector": "tmt",
+    "storyId": "2026-12-02-03",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "Marvell builds custom AI accelerators for hyperscalers and the chips that move data between processors. Its planned Lumentum deal adds optics for the same data center links; it is not a GPU reseller.",
+    "id": "2026-12-02:q04",
+    "kind": "today",
+    "options": [
+     "Smartphone makers upgrading their modem chips",
+     "Reselling Nvidia GPUs to smaller cloud providers",
+     "Cloud giants designing custom AI chips and buying networking chips to link processors",
+     "Licensing chip designs to carmakers for driver assistance"
+    ],
+    "prompt": "Marvell's data center revenue rose 75% to a record $2.65 billion. What mainly drives this business?",
+    "sector": "tmt",
+    "storyId": "2026-12-02-04",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "Core inflation fell to 2.4% while energy inflation was 18.1%. Higher rates cannot add oil or gas supply but would hurt borrowers, so the case for a hike rests mostly on keeping expectations in check.",
+    "id": "2026-12-02:q05",
+    "kind": "today",
+    "options": [
+     "About 5%: wages are rising fast across the bloc",
+     "About 2.4%: most inflation comes from energy, which rate hikes cannot fix",
+     "About 1%: the euro area faces deflation",
+     "About 3.7%: all categories rise at the same pace"
+    ],
+    "prompt": "Eurozone inflation fell to 3.7% in November. Roughly where is core inflation, and why does that make an ECB hike harder to justify?",
+    "sector": "macro",
+    "storyId": "2026-12-02-05",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Hut 8's lease is built on about 200 MW of energized, interconnected capacity, which AI labs cannot quickly get elsewhere. Mining rigs are not useful for AI training, and the tenant signed for 18 years, not a short term.",
+    "id": "2026-12-02:q06",
+    "kind": "today",
+    "options": [
+     "Its mining machines can be reused to train AI models",
+     "AI developers prefer short leases they can exit quickly",
+     "Land near big cities is the main limit on AI data centers",
+     "Energized grid connections are the scarcest input for AI data centers and take years to get"
+    ],
+    "prompt": "A bitcoin miner owns a site with 200 MW of power already connected to the grid. Why can it lease the site to an AI developer for 18 years at $7.2 billion?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-02-09",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 1,
+    "explanation": "After the F126 frigate cancellation and delayed Boxer payments, a lower but credible target reassured investors. The margin goal actually eased to 20% from over 20%, and defense budgets are rising, not falling.",
+    "id": "2026-11-28:q04",
+    "kind": "review",
+    "options": [
+     "The company announced a large share buyback at the same time",
+     "Investors found the lower target more believable after contract delays",
+     "European defense budgets were cut, which removed uncertainty",
+     "The company raised its margin goal well above 20%"
+    ],
+    "prompt": "Rheinmetall cut its 2030 sales target to €33-37 billion from about €45 billion, yet its shares rose about 3%. What best explains the reaction?",
+    "sector": "advanced-industries",
+    "storyId": "2026-11-28-05",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 3,
+    "explanation": "Cigarette demand barely responds to price, so companies raise prices faster than volumes fall, and mergers add savings from overlapping costs. Imperial's own plan to cut nearly a fifth of its workforce shows how central cost-cutting is in a shrinking market.",
+    "id": "2026-11-27:q03",
+    "kind": "review",
+    "options": [
+     "By cutting prices to win back smokers from rivals",
+     "By moving production to the countries with the most smokers",
+     "By selling more cigarettes to younger customers in rich markets",
+     "By raising prices and buying rivals to cut overlapping costs"
+    ],
+    "prompt": "Altria is weighing a bid for Imperial Brands, which had just announced up to 4,600 job cuts. How do tobacco companies usually grow profit when cigarette volumes fall each year?",
+    "sector": "consumer-retail",
+    "storyId": "2026-11-27-03",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 0,
+    "explanation": "Beating the market leader directly in a global trial gives doctors a reason to switch in Keytruda's biggest use. Nothing in the result changes patents, prices or royalties. Survival data, still pending, will decide how fast any switch happens.",
+    "id": "2026-11-30:q02",
+    "kind": "review",
+    "options": [
+     "It challenges Keytruda in its largest market with a head-to-head win",
+     "It forces Merck to cut Keytruda's price immediately by law",
+     "It ends Merck's patent on Keytruda earlier than planned",
+     "It means Merck must pay royalties to Summit on Keytruda sales"
+    ],
+    "prompt": "Summit's ivonescimab cut the risk of progression or death by 30% against Keytruda in first-line lung cancer. Why does this matter so much for Merck?",
+    "sector": "healthcare",
+    "storyId": "2026-11-30-03",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Liquefaction plants cost $10 billion or more but are backed by 20-year contracts with fixed processing fees, so payments stay steady. Earning spreads between regions is the trading business, which is far lumpier.",
+    "id": "2026-12-02:q10",
+    "kind": "profile",
+    "options": [
+     "Liquefaction plants are cheap to build and need little debt",
+     "Liquefaction owners earn the gap between Asian and European spot prices",
+     "Plants are backed by long-term contracts with fixed fees paid even when gas prices move",
+     "Liquefaction owners set global gas prices for all buyers"
+    ],
+    "prompt": "In the LNG value chain, why is liquefaction usually the most stable profit pool?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "midstream-lng"
+   }
+  ]
  }
 }
