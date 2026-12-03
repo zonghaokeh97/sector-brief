@@ -847,5 +847,468 @@
   "subindustry": "retail-ecommerce",
   "summary": "Macy's comparable sales rose 1%, its sixth straight quarter of growth, while net sales slipped 0.3% to $4.7 billion. Its adjusted loss of 6 cents a share was narrower than the expected 16-cent loss, and gross margin rose 0.2 points to 39.6%. It raised the midpoint of its full-year comparable sales growth forecast to 1.4%, but its adjusted earnings midpoint of $2.27 a share is below the $2.33 consensus. Adjusted EBITDA fell to $238 million from $269 million, and shares slipped about 3% before the open.",
   "tags": []
+ },
+ "2026-12-03-01": {
+  "companies": [
+   "aes",
+   "eqt"
+  ],
+  "date": "2026-12-03",
+  "headline": "AES is taken private by a GIP- and EQT-led group in a $35.1 billion deal, one of the largest power-sector buyouts ever",
+  "numbers": [
+   "Enterprise value: ~$35.1B",
+   "Equity value: ~$10.7B ($15/share cash)",
+   "Installed capacity: 35+ GW",
+   "Funding: 100% equity"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Most of the value in this deal is debt: equity was only about a third of the price, which shows how heavily a power developer that builds wind, solar and batteries relies on borrowing. Public investors had marked AES down because rising interest rates made that debt costly, while infrastructure funds and pension plans with long horizons value steady contracted cash flows from selling clean power to tech companies. Taking the company private lets it fund growth without quarterly pressure from shareholders. The open question is whether private owners can keep building at scale while rates stay high.",
+  "sources": [
+   {
+    "title": "AES announces completion of acquisition by GIP and EQT consortium (PR Newswire)",
+    "url": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "AES completed its sale to a consortium led by Global Infrastructure Partners (part of BlackRock) and EQT's infrastructure fund on December 2, with CalPERS and the Qatar Investment Authority also in the group. Shareholders received $15 a share in cash, valuing AES's equity at about $10.7 billion and the whole company, including debt, at about $35.1 billion. The buyers paid entirely with equity rather than new borrowing. AES owns more than 35 GW of generating capacity and two regulated utilities in Indiana and Ohio, and its shares no longer trade on the NYSE.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-03-02": {
+  "companies": [
+   "ypf",
+   "eni",
+   "xrg"
+  ],
+  "date": "2026-12-03",
+  "headline": "YPF, Eni and ADNOC's XRG approve Argentina LNG, a floating export project costing about $51 billion over its life",
+  "numbers": [
+   "Phase 1 capacity: 12 Mt/yr (2 FLNG vessels)",
+   "Life-of-project investment: ~$51B",
+   "First gas target: 2030",
+   "Ownership: YPF 36%, Eni 32%, XRG 32%"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "This would turn Argentina from a country that imports LNG in winter into a meaningful exporter, monetizing one of the world's largest shale gas resources. Floating liquefaction vessels are built in a shipyard and towed to site, which cuts the cost and schedule risk of building a large onshore plant in a remote place. The project adds to a wave of new supply due around 2030 from the US and Qatar, which could pressure LNG prices for buyers' benefit. The open question is financing: up to $10 billion of debt is still being arranged, and Argentina's tax incentives under its RIGI investment regime need to hold for decades.",
+  "sources": [
+   {
+    "title": "Eni, YPF, XRG reach FID on 12mtpa Argentina LNG development (Offshore Technology)",
+    "url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/"
+   },
+   {
+    "title": "Eni press release: FID for Argentina LNG",
+    "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Argentina's YPF, Italy's Eni and XRG, the international arm of Abu Dhabi's ADNOC, took the final investment decision on Argentina LNG at a signing in Buenos Aires. The first phase uses two floating liquefaction vessels of 6 million tonnes a year each in the Gulf of San Matías, with first gas targeted for 2030 and an expansion to 18 million tonnes under study. Gas will come from the Vaca Muerta shale through more than 520 km of new pipelines. YPF holds 36% and Eni and XRG 32% each; total spending is put at about $51 billion over the project's life, with roughly $29 billion before both vessels are running.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-03-03": {
+  "companies": [
+   "safran",
+   "theon"
+  ],
+  "date": "2026-12-03",
+  "headline": "Safran agrees to buy 70% of Greek-German night-vision maker Theon at a 62% premium, valuing it at €3.9 billion",
+  "numbers": [
+   "Price: €47/share (62% premium)",
+   "Stake: 70.1% for ~€2.59B",
+   "Enterprise value: ~€3.92B",
+   "Target synergies: ~€100M/yr operating profit"
+  ],
+  "order": 3,
+  "sector": "advanced-industries",
+  "soWhat": "Night-vision and thermal sights are among the fastest-growing parts of European defense budgets, because armies are re-equipping soldiers and vehicles after the war in Ukraine. Buying Theon gives Safran a direct line into infantry optronics alongside its existing sights and targeting systems, making it a stronger rival to Thales and US suppliers like L3Harris. Paying a 62% premium shows how scarce listed defense electronics assets have become as budgets rise. The deal still needs merger-control and foreign-investment approvals in several countries.",
+  "sources": [
+   {
+    "title": "Safran to buy 70% stake in Theon, valuing the night-vision firm at €3.92 billion (Reuters via Euronext)",
+    "url": "https://live.euronext.com/en/financial-news/safran-buy-70-stake-theon-valuing-night-vision-firm-eu392-billion"
+   },
+   {
+    "title": "Safran press release",
+    "url": "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "France's Safran signed a memorandum to buy a 70.1% stake in Theon International from holding companies controlled by its founder, at €47 a share, or about €2.59 billion in cash. The price is a 62% premium to Theon's three-month average share price and values the company at €3.65 billion of equity and about €3.92 billion including debt. After closing, expected in the second half of 2027, Safran must offer the same price to remaining shareholders and aims to delist Theon. Safran expects about €100 million a year of added operating profit five years after completion and will pay from its own cash.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-03-04": {
+  "companies": [
+   "salesforce"
+  ],
+  "date": "2026-12-03",
+  "headline": "Salesforce grows 13% to $11.6 billion and lifts its annual outlook, but its fourth-quarter forecast trails estimates",
+  "numbers": [
+   "Q3 revenue: $11.6B (+13%)",
+   "Informatica contribution: $470M",
+   "cRPO: $33.6B (+14%)",
+   "Q4 revenue guide: $12.14-12.29B (+8-10%)"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "Strip out the acquisition and Salesforce is growing at roughly 9%, which shows how mature its core customer-relationship software has become. The company is trying to restart growth by selling AI agents that do work inside its software, but buyers are testing them slowly and investors want proof in the revenue line, not just usage statistics. The huge buyback props up earnings per share even as cash flow fell about a third. The open question is whether AI agents add to Salesforce's sales or let customers need fewer paid user seats.",
+  "sources": [
+   {
+    "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+    "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Salesforce's revenue rose 13% to $11.6 billion in the quarter to October 31, including $470 million from Informatica, the data company it bought. Current remaining performance obligations, contracted revenue due over the next year, rose 14% to $33.6 billion. It raised its full-year revenue range to $46.25-46.40 billion, but guided fourth-quarter revenue to $12.14-12.29 billion, up 8-10%, below what analysts expected, and shares fell after hours. It also finished a $25 billion accelerated buyback that cut its share count by 14%.",
+  "tags": []
+ },
+ "2026-12-03-05": {
+  "companies": [
+   "vistra",
+   "diamondback-energy"
+  ],
+  "date": "2026-12-03",
+  "headline": "Vistra, Diamondback and KKR's Helix will build 486 MW of gas power in the Permian to run an AI lab's data center for 15 years",
+  "numbers": [
+   "Phase 1: 486 MW gas + batteries",
+   "Investment: ~$2.3B",
+   "Contract: 15 years",
+   "Possible grid link: up to 800 MW from 2029"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "AI developers cannot wait years for grid connections, so they are paying for power plants built right next to their data centers, an approach called bridge-to-grid. This deal stacks the whole chain in one place: an oil producer turns its own gas into electricity rather than selling it at weak local Permian prices, a power company earns a long contract, and the AI lab gets power fast. It also keeps the new load off the strained Texas grid until upgrades are paid for. The risk is that a 15-year gas plant locks in fuel costs and emissions if the customer's needs change.",
+  "sources": [
+   {
+    "title": "Vistra, Diamondback Energy, and Helix announce partnership (Vistra investor relations)",
+    "url": "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Vistra, oil producer Diamondback Energy and Helix Digital Infrastructure, a KKR-formed company, set up a joint venture to power a data center campus on Diamondback's Bryant Ranch near Midland, Texas. Phase one is 486 MW of modular gas generation plus batteries, running off the grid and serving an unnamed frontier AI lab under a 15-year power contract. The partners expect about $2.3 billion of phase-one investment, operations from late 2027, and a possible grid connection of up to 800 MW from 2029. Diamondback supplies about 2,000 acres of land, the gas and recycled oilfield water.",
+  "tags": []
+ },
+ "2026-12-03-06": {
+  "companies": [
+   "gold-fields",
+   "northern-star"
+  ],
+  "date": "2026-12-03",
+  "headline": "Gold Fields sweetens its bid for Northern Star with A$2.50 more cash per share, but Australia's top gold miner is expected to say no",
+  "numbers": [
+   "Cash: A$9.75/share (up A$2.50)",
+   "Share ratio: 0.3125 Gold Fields per Northern Star share",
+   "Extra cash: ~A$3.6B",
+   "Claimed synergies: $4-5B"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Gold miners are flush with cash after a long rally in the gold price, and buying rivals is often cheaper than finding and building new mines, which takes a decade or more. A merger would create the world's second-largest gold producer, concentrated in low-risk countries like Australia, which investors value more highly than mines in riskier places. Because most of the bid is paid in Gold Fields shares, its value falls when gold prices drop, which is why Gold Fields added cash. The open question is whether Gold Fields will raise again or move to a hostile approach.",
+  "sources": [
+   {
+    "title": "Gold Fields renews bid to become world's second-largest gold miner (BusinessDay)",
+    "url": "https://www.businessday.co.za/companies/2026-12-03-gold-fields-renews-bid-to-become-worlds-second-largest-gold-miner/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "South Africa's Gold Fields raised the cash part of its non-binding proposal for Northern Star Resources to A$9.75 a share from A$7.25, keeping the share component at 0.3125 Gold Fields shares for each Northern Star share. The extra cash adds about A$3.6 billion to an offer whose first version, worth about A$38.7 billion, was rejected in September. Gold Fields says the combination would run eight of Australia's 20 largest gold mines and could save $4-5 billion. Bloomberg reported Northern Star's board sees the new offer as too low; the company said it will consider it.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-03-07": {
+  "companies": [
+   "adp"
+  ],
+  "date": "2026-12-03",
+  "headline": "US private employers add 76,000 jobs in November, almost all in health care, education and leisure",
+  "numbers": [
+   "November private jobs: +76,000",
+   "October revised: +67,000 (from 86,000)",
+   "Health & education: +40,000",
+   "Job-changer gross pay: +7.7% y/y"
+  ],
+  "order": 7,
+  "sector": "macro",
+  "soWhat": "Hiring is steady but narrow: a few service industries are doing most of the work while factories and office-based businesses hold back. That pattern matters for the Federal Reserve ahead of its December 8-9 meeting: modest hiring with firm pay growth points to a labor market that is cooling only slowly. For companies, a slow but tight labor market means wage costs keep rising faster than inflation in some sectors. The official government jobs report on Friday is the bigger test.",
+  "sources": [
+   {
+    "title": "ADP National Employment Report, November 2026",
+    "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "ADP's payroll data showed private employers added 76,000 jobs in November, roughly in line with forecasts, while October was revised down to 67,000 from 86,000. Education and health services added 40,000 and leisure and hospitality 18,000, while manufacturing lost 5,000 and professional and business services 5,000. Large firms with 500 or more workers added just 13,000. Pay for people staying in their jobs rose 4.4% (gross) from a year earlier, while job changers got 7.7%.",
+  "tags": []
+ },
+ "2026-12-03-08": {
+  "companies": [
+   "novo-nordisk",
+   "eli-lilly"
+  ],
+  "date": "2026-12-03",
+  "headline": "FDA approves a stronger 25 mg Ozempic pill, giving Novo Nordisk a new tool against Lilly in diabetes",
+  "numbers": [
+   "Dose: 25 mg once daily",
+   "HbA1c reduction: 1.9 pts vs 1.5 for 14 mg",
+   "Launch: January 2027",
+   "Medicare Part D: covered on all plans"
+  ],
+  "order": 8,
+  "sector": "healthcare",
+  "soWhat": "The obesity and diabetes drug market is shifting from weekly injections to daily pills, which are easier to take and cheaper to make in large volumes. Novo has lost ground to Eli Lilly in injections, so a stronger pill helps it defend its biggest franchise as Lilly pushes its own pill. Broad Medicare coverage matters because price cuts for these drugs in the US program take effect next year, so volume has to make up for lower prices. The open question is whether doctors switch patients to pills fast enough to offset lower prices per patient.",
+  "sources": [
+   {
+    "title": "Novo Nordisk wins FDA approval for higher 25 mg Ozempic pill dose (Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/novo-nordisk-wins-fda-approval-for-higher-25-mg-ozempic-pill-dose-93CH-5063368"
+   },
+   {
+    "title": "FDA approves oral semaglutide 25 mg (HCPLive)",
+    "url": "https://www.hcplive.com/view/fda-approves-oral-semaglutide-25-mg-ozempic-pill-for-type-2-diabetes"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The US Food and Drug Administration approved a 25 mg dose of Novo Nordisk's oral semaglutide, sold as the Ozempic pill, for adults with type 2 diabetes. It is the highest strength of the once-daily tablet, which until now came in lower doses. In Novo's PIONEER PLUS trial, the 25 mg dose cut blood sugar (HbA1c) by 1.9 percentage points at one year versus 1.5 for the 14 mg dose. Novo will launch it in January 2027 through pharmacies, its own home delivery and telehealth partners, and says the Ozempic pen and pill will be covered on all Medicare Part D plans from January.",
+  "tags": []
+ },
+ "2026-12-03-09": {
+  "companies": [
+   "amazon",
+   "anthropic",
+   "openai"
+  ],
+  "date": "2026-12-03",
+  "headline": "AWS launches its own open-weight coding model and a faster inference chip, and will run Claude inside customers' data centers",
+  "numbers": [
+   "Ergo speed: 400+ output tokens/sec on Trainium3",
+   "Trainium4 launch: 2027",
+   "OpenAI security offer: up to $25M AWS credits"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "Cloud providers are fighting on three fronts at once: their own chips to cut dependence on Nvidia, their own models to avoid paying model makers for every request, and partnerships so customers can use any popular model. Running Claude on-premises targets banks, governments and others that cannot send sensitive data to the public cloud, a large pool of spending AWS previously missed. Faster, cheaper inference matters because running AI models, not training them, is becoming the largest share of AI computing demand. The open question is whether in-house chips and models can win business from customers already committed to Nvidia and Microsoft.",
+  "sources": [
+   {
+    "title": "2026 AWS re:Invent news briefing (About Amazon)",
+    "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "At its re:Invent conference, Amazon Web Services introduced Ergo, its first frontier open-weight model, built for software engineering and AI agents and running at more than 400 output tokens per second on its Trainium3 chips. It unveiled Trainium3SR, which pairs Trainium3 with a new memory-based chip to speed up AI answers, and said its next chip, Trainium4, is beating its targets ahead of a 2027 launch. Anthropic's Claude models will be available on-premises through AWS AI Factories, so inference runs in customers' own data centers. AWS also expanded its OpenAI partnership around cybersecurity.",
+  "tags": []
+ },
+ "2026-12-03-10": {
+  "companies": [
+   "snowflake"
+  ],
+  "date": "2026-12-03",
+  "headline": "Snowflake's product revenue growth speeds up to 45%, driven by AI workloads, and it raises its full-year forecast",
+  "numbers": [
+   "Product revenue: $1.68B (+45%)",
+   "Net revenue retention: 129%",
+   "$1M+ customers: 906 (+32%)",
+   "FY product revenue guide: $6.23B (~39%)"
+  ],
+  "order": 10,
+  "sector": "tmt",
+  "soWhat": "Snowflake charges by consumption, so faster growth means customers are running more work through it, much of it preparing company data for AI models. That is the opposite of fears that AI would bypass data warehouses; so far AI is creating more data work. Usage pricing cuts both ways, because revenue can slow quickly if customers optimize or budgets tighten. Snowflake still loses money on a standard accounting basis (a 12.9% operating loss) because of heavy stock-based pay, which investors are tolerating while growth accelerates.",
+  "sources": [
+   {
+    "title": "Snowflake reports results for Q3 fiscal 2027 (StockTitan)",
+    "url": "https://www.stocktitan.net/news/SNOW/snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-ddl6hqg15r56.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Snowflake's product revenue, which reflects how much customers use its data platform, rose 45% to $1.68 billion in the quarter to October 31, faster than 37% in the previous quarter. Total revenue grew 43% to $1.74 billion. Net revenue retention rose to 129%, meaning existing customers spent 29% more than a year ago, and customers spending over $1 million a year grew 32% to 906. It raised its full-year product revenue forecast to $6.23 billion, about 39% growth, from $6.07 billion.",
+  "tags": []
+ },
+ "2026-12-03-11": {
+  "companies": [
+   "inditex"
+  ],
+  "date": "2026-12-03",
+  "headline": "Zara owner Inditex grows sales 8.4% to €30.5 billion in nine months, but Middle East shipping disruption lifts its costs",
+  "numbers": [
+   "9M sales: €30.5B (+8.4%)",
+   "9M net income: €5.0B (+7.8%)",
+   "Gross margin: 59.9%",
+   "Nov 1-28 sales: +8% (constant currency)"
+  ],
+  "order": 11,
+  "sector": "consumer-retail",
+  "soWhat": "Inditex keeps growing faster than most clothing rivals because it designs and produces much of its range close to Europe and restocks quickly, so it sells more at full price and marks down less. A nearly 60% gross margin shows how much pricing power that model gives it. The weak spot is freight: when shipping routes around the Middle East are disrupted, longer voyages and air freight raise costs for any retailer that moves goods between continents. Inventory growing faster than sales is worth watching, since unsold stock leads to discounts.",
+  "sources": [
+   {
+    "title": "Inditex interim nine months 2026 results",
+    "url": "https://www.inditex.com/itxcomweb/us/en/press/news-detail/dffef46d-36a5-47d7-8058-f505302d3088/interim-nine-months-2026-results"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Inditex's sales rose 8.4% to €30.5 billion in the nine months to October 31, or 9.3% at constant exchange rates, and third-quarter sales grew 9.7% to €10.8 billion. Net income rose 7.8% to €5.0 billion and the gross margin improved slightly to 59.9%. The company said higher transport costs from Middle East disruption weighed on both its cost of goods and its operating expenses. Sales from November 1 to 28 were up 8% at constant currency, and inventory was 13% higher at €5.1 billion.",
+  "tags": []
+ },
+ "2026-12-03-12": {
+  "companies": [
+   "idbi-bank",
+   "fairfax-financial"
+  ],
+  "date": "2026-12-03",
+  "headline": "Indian bank staff strike over the planned sale of IDBI Bank to Fairfax, as the government defends the ₹52,878 crore deal",
+  "numbers": [
+   "Stake sold: 60.72%",
+   "Price: ₹52,878 crore",
+   "Sellers: government 30.48%, LIC 30.24%",
+   "Strikers: ~250,000 bank staff"
+  ],
+  "order": 12,
+  "sector": "financial-services",
+  "soWhat": "This is a rare sale of control of a state-owned Indian bank to a foreign-owned buyer, so it is a test case for privatizing more of the country's public banks. Fairfax gets a nationwide bank with deposits and branches it could not build quickly, while the government raises cash and exits a lender it rescued. The unions' worry is job cuts and a shift away from serving government priorities. The open question is whether the central bank's final approval comes without new conditions that slow the deal.",
+  "sources": [
+   {
+    "title": "IDBI Bank employees go on strike over Fairfax deal (The Logical Indian)",
+    "url": "https://thelogicalindian.com/idbi-bank-employee-strike-fairfax-136029/"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Employees of IDBI Bank went on a nationwide strike on December 3, joined by about 250,000 bank workers called out by the main unions, disrupting cash and cheque services at some public-sector branches. They oppose the sale of 60.72% of IDBI Bank to a company owned by Canada's Fairfax Financial for ₹52,878 crore, approved by the cabinet on October 14. The government is selling 30.48% and state insurer LIC 30.24%, keeping 15% and 19% respectively. The government says staff service conditions and pensions will be protected.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-03-13": {
+  "companies": [],
+  "date": "2026-12-03",
+  "headline": "China's private services survey rises to 51.4 in November, beating forecasts even as the official gauge contracts",
+  "numbers": [
+   "Services PMI: 51.4 (Oct 50.8)",
+   "Forecast: 50.6",
+   "Composite PMI: 52.3",
+   "Official services PMI: 49.7"
+  ],
+  "order": 13,
+  "sector": "macro",
+  "soWhat": "China's economy is running at two speeds: smaller private service firms are still growing while big state-linked companies and factories are flat. Falling services employment is a warning sign for consumer spending, which Beijing wants to become a larger driver of growth instead of exports and construction. For global companies selling into China, the mixed signals mean demand is stable but not accelerating. The open question is whether Beijing adds more stimulus aimed at households.",
+  "sources": [
+   {
+    "title": "China's RatingDog services PMI improves to 51.4 in November (TMGM)",
+    "url": "https://www.tmgm.com/en/analysis/market-news/article/chinas-ratingdog-services-pmi-improves-to-514-in-november-202612030146"
+   },
+   {
+    "title": "China services PMI rises to 51.4 in November, employment falls (PiQ)",
+    "url": "https://piqmarkets.com/story/china-services-pmi-rises-to-51-4-in-november-employment-falls"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The RatingDog China general services PMI rose to 51.4 in November from 50.8 in October, above the 50.6 analysts expected; readings above 50 mean activity is growing. New business grew at its slowest pace in four months and services firms cut staff for the first time since April. The composite index, which combines services and manufacturing, rose to 52.3 from 52.0. The official services PMI, which covers more large and state-owned firms, slipped into contraction at 49.7.",
+  "tags": []
+ },
+ "2026-12-03-14": {
+  "companies": [
+   "five-below"
+  ],
+  "date": "2026-12-03",
+  "headline": "Five Below's sales jump 25% with same-store sales up 16%, and it raises its full-year profit outlook",
+  "numbers": [
+   "Net sales: $1.30B (+25.4%)",
+   "Comparable sales: +15.9%",
+   "Adj. EPS: $1.55 vs $1.16 expected",
+   "Stores: 2,066"
+  ],
+  "order": 14,
+  "sector": "consumer-retail",
+  "soWhat": "Low-price chains are winning as shoppers at many income levels trade down, and Five Below's mix of cheap toys, snacks and seasonal items draws teenagers and families looking for small treats. Same-store growth of 16% is unusually strong for a store chain, and because rent and staff costs are mostly fixed, extra sales drop heavily into profit, which is why net income doubled. Tariffs are the main risk, since much of its merchandise is imported and its price points leave little room to pass on costs.",
+  "sources": [
+   {
+    "title": "Five Below stock jumps on strong Q3 beat and raised outlook (Investing.com)",
+    "url": "https://investing.com/news/earnings/five-below-stock-jumps-on-strong-q3-beat-and-raised-outlook-5062538"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Discount retailer Five Below grew net sales 25.4% to $1.30 billion in its fiscal third quarter, with comparable-store sales up 15.9%. Adjusted earnings were $1.55 a share, well above the $1.16 analysts expected, and net income more than doubled to $84.6 million. It raised full-year guidance to adjusted earnings of $10.57-10.81 a share on sales of $5.76-5.80 billion. The chain had 2,066 stores after opening 44 net new ones, and its shares rose about 9% before the market opened.",
+  "tags": []
+ },
+ "2026-12-03-15": {
+  "companies": [
+   "hormel-foods"
+  ],
+  "date": "2026-12-03",
+  "headline": "Hormel misses fourth-quarter forecasts and guides 2027 profit below estimates, sending its shares down about 5%",
+  "numbers": [
+   "Q4 sales: $3.10B (est. ~$3.13B)",
+   "Adj. EPS: $0.34 (est. $0.37)",
+   "Operating margin: 5.6%",
+   "FY guide: $1.32-1.42 adj. EPS"
+  ],
+  "order": 15,
+  "sector": "consumer-retail",
+  "soWhat": "Packaged meat companies sit between volatile livestock costs and supermarkets that resist price rises, so their margins get squeezed when input costs jump and shoppers are price-sensitive. Hormel cut its sales forecast in August citing weak consumer demand, and a 5.6% operating margin this quarter shows how little room it has. Big food brands are losing share to cheaper store brands, which pushes them to spend more on promotion. The open question is whether cost cuts can rebuild margins without further sales declines.",
+  "sources": [
+   {
+    "title": "Hormel Foods Q4 results and full-year outlook (Unusual Whales)",
+    "url": "https://unusualwhales.com/news/hormel-foods-q4-results-full-year-outlook-stock-2026-12-03"
+   },
+   {
+    "title": "Hormel Foods announces quarterly earnings results (MarketBeat)",
+    "url": "https://www.marketbeat.com/instant-alerts/earnings-hormel-foods-nyse-hrl-announces-quarterly-earnings-results-2026-12-03/"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Hormel Foods, maker of Spam, Skippy and Jennie-O turkey, reported fourth-quarter sales of $3.10 billion against about $3.13 billion expected, and adjusted earnings of $0.34 a share against $0.37. Operating income was $175 million, well below the roughly $280 million analysts forecast. It guided adjusted earnings of $1.32-1.42 a share for the coming year, below analyst estimates, and shares fell about 4.8% before the open. It still raised its quarterly dividend slightly, to $0.295 a share.",
+  "tags": []
+ },
+ "2026-12-03-16": {
+  "companies": [
+   "airbus"
+  ],
+  "date": "2026-12-03",
+  "headline": "Airbus delivers about 83 jets in November and needs a record ~160 in December to hit its 870-plane target",
+  "numbers": [
+   "November deliveries: ~83",
+   "2026 target: 870",
+   "Needed in December: ~160",
+   "Monthly record: 138 (Dec 2019)"
+  ],
+  "order": 16,
+  "sector": "advanced-industries",
+  "soWhat": "Planemakers are paid most of a jet's price on delivery, so year-end handovers drive their cash flow and profit for the whole year. Airbus has more orders than it can build because suppliers of engines, seats and parts still cannot keep up, which is why deliveries bunch up at the end of the year. Airlines feel this too: late aircraft mean they keep flying older, less fuel-efficient planes and hold back capacity, which supports fares. Missing the target would signal that supply problems are still not fixed.",
+  "sources": [
+   {
+    "title": "Airbus on track for record December after 83 November deliveries (Investing.com)",
+    "url": "https://investing.com/news/company-news/airbus-on-track-for-record-december-after-83-november-deliveries-93CH-5062386"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "Airbus handed over about 83 aircraft in November, according to provisional Cirium data reported by Reuters. To reach its 2026 goal of 870 deliveries, it would need to deliver roughly 160 jets in December. That would far exceed its previous single-month record of 138, set in December 2019. Airbus declined to comment and is expected to publish official figures next week.",
+  "tags": []
+ },
+ "2026-12-03-17": {
+  "companies": [
+   "standard-bank"
+  ],
+  "date": "2026-12-03",
+  "headline": "Standard Bank's insurer Liberty sells Johannesburg's Sandton City and other landmark properties to a pension-backed fund for $823 million",
+  "numbers": [
+   "Price: R14.3B (~$823M)",
+   "Total portfolio incl. option: ~R17.8B",
+   "Closing: by June 30, 2027"
+  ],
+  "order": 17,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Insurers have traditionally held big shopping malls to back long-term policies, but such assets are hard to sell quickly and tie up capital that regulators require them to hold. Selling to a pension-backed owner that wants long-lived, steady rent frees Liberty's capital for higher-return uses. The buyer is betting that prime malls in wealthy districts keep their tenants even as online shopping grows. The deal is a sign of large investors concentrating in top-tier property while selling weaker assets.",
+  "sources": [
+   {
+    "title": "Standard Bank's Liberty agrees to sell Sandton City, four other properties for $823 million (Nairametrics)",
+    "url": "https://nairametrics.com/2026/12/03/standard-banks-liberty-agrees-to-sell-sandton-city-four-other-properties-for-823-million/"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Liberty, the insurance arm of Standard Bank Group, agreed to sell Sandton City shopping centre, Nelson Mandela Square, the Sandton Sun Hotel and Liberty Promenade to Pareto for 14.3 billion rand, about $823 million. Pareto, owned by a South African government pension fund, already owns 25% of Sandton City and the hotel. It also gets an option to buy Eastgate Shopping Centre after 24 months, bringing the combined portfolio to about 17.8 billion rand. The deal is expected to close before June 30, 2027.",
+  "tags": [
+   "deal"
+  ]
  }
 }

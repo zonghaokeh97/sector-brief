@@ -492,5 +492,252 @@
     "subindustry": "midstream-lng"
    }
   ]
+ },
+ "2026-12-03": {
+  "date": "2026-12-03",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Net revenue retention compares what the same customers spend now versus a year ago. Because Snowflake charges by usage, 129% means existing customers ran more work through it, much of it preparing data for AI.",
+    "id": "2026-12-03:x01",
+    "kind": "today",
+    "options": [
+     "Existing customers spent about 29% more than a year earlier",
+     "Snowflake kept 129 of its largest customers",
+     "Revenue from new customers was 29% of the total",
+     "Prices rose 29% across all contracts"
+    ],
+    "prompt": "Snowflake's net revenue retention rose to 129%. What does that tell you?",
+    "sector": "tmt",
+    "storyId": "2026-12-03-10",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "Inditex said higher transportation costs from Middle East disruptions affected both cost of goods and operating expenses. Longer voyages and air freight raise costs for any retailer moving goods between continents.",
+    "id": "2026-12-03:x02",
+    "kind": "today",
+    "options": [
+     "Store rents in Spain",
+     "Wages for designers",
+     "Transport costs for moving goods between regions",
+     "Interest on new borrowing"
+    ],
+    "prompt": "Inditex kept a gross margin near 60%, yet said Middle East disruption raised its costs. Which cost was hit?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-03-11",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 3,
+    "explanation": "Education and health services added about 40,000 jobs, more than half the total, and leisure and hospitality added 18,000. Manufacturing and professional services both lost 5,000.",
+    "id": "2026-12-03:x03",
+    "kind": "today",
+    "options": [
+     "Manufacturing",
+     "Professional and business services",
+     "Leisure and hospitality",
+     "Education and health services"
+    ],
+    "prompt": "ADP said private employers added 76,000 jobs in November. Which sector group added the most?",
+    "sector": "macro",
+    "storyId": "2026-12-03-07",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "With Medicare price cuts coming, Novo needs more patients on its drugs to protect revenue. The pen and pill will be covered on all Medicare Part D plans from January 2027.",
+    "id": "2026-12-03:x04",
+    "kind": "today",
+    "options": [
+     "Medicare coverage lets Novo charge higher prices than private insurers",
+     "Price cuts for these drugs take effect next year, so volume must offset lower prices",
+     "Medicare is the only buyer allowed to purchase diabetes pills",
+     "Coverage removes the need for FDA approval of new doses"
+    ],
+    "prompt": "Why does broad Medicare coverage matter so much for Novo Nordisk's new 25 mg Ozempic pill?",
+    "sector": "healthcare",
+    "storyId": "2026-12-03-08",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 0,
+    "explanation": "Meat processors buy animals at market prices but sell to powerful retailers that push back on price increases, so cost jumps hit margins. Shoppers trading down to store brands adds pressure.",
+    "id": "2026-12-03:x05",
+    "kind": "today",
+    "options": [
+     "They sit between volatile livestock costs and grocers that resist price rises",
+     "They must pay royalties to farmers on every product sold",
+     "They are barred from raising prices more than once a year",
+     "They own the supermarkets that sell their products"
+    ],
+    "prompt": "Hormel's fourth-quarter operating margin was only about 5.6%. Why are packaged meat makers' margins so easily squeezed?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-03-15",
+    "subindustry": "cpg"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 0,
+    "explanation": "Enterprise value counts debt as well as equity, so the roughly $24 billion difference is debt the buyers take on. Power developers that build wind, solar and batteries borrow heavily, so equity was only about a third of the price.",
+    "id": "2026-12-03:q01",
+    "kind": "today",
+    "options": [
+     "Debt the company carries, which the buyers take on with the business",
+     "A special dividend paid to shareholders before closing",
+     "Fees paid to the banks and advisers on the deal",
+     "Cash the buyers set aside to build new plants"
+    ],
+    "prompt": "AES was taken private at an enterprise value of about $35.1 billion, but shareholders received only about $10.7 billion. What mostly explains the gap?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-03-01",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 3,
+    "explanation": "Building in a shipyard and towing to a remote site reduces construction risk. The project still needs more than 520 km of new pipelines from Vaca Muerta, so pipelines are not avoided.",
+    "id": "2026-12-03:q02",
+    "kind": "today",
+    "options": [
+     "Floating units avoid the need for any pipelines from the gas field",
+     "Floating units let the gas be sold without long-term contracts",
+     "Floating units qualify for a lower Argentine tax rate than onshore plants",
+     "Floating units are built in a shipyard and towed in, cutting cost and schedule risk"
+    ],
+    "prompt": "Argentina LNG will use two floating liquefaction vessels of 6 million tonnes a year each. Why choose floating units over a large onshore plant?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-03-02",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 2,
+    "explanation": "Night-vision and thermal sights are among the fastest-growing parts of rising European defense budgets, and few listed companies make them. Safran targets about €100 million a year of added operating profit to justify the price.",
+    "id": "2026-12-03:q03",
+    "kind": "today",
+    "options": [
+     "Theon's founder demanded a premium to give up voting control in the tender",
+     "Safran needs Theon's factories to build more jet engines",
+     "Listed defense electronics firms are scarce while European armies re-equip soldiers",
+     "European rules require a minimum 60% premium in defense takeovers"
+    ],
+    "prompt": "Safran is paying a 62% premium to buy control of night-vision maker Theon. What best explains a premium that large?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-03-03",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 0,
+    "explanation": "Informatica added about 4 percentage points, so the existing business grew roughly 9%. The 4% option confuses the acquisition's contribution with the core growth rate.",
+    "id": "2026-12-03:q04",
+    "kind": "today",
+    "options": [
+     "About 9%",
+     "About 13%",
+     "About 17%",
+     "About 4%"
+    ],
+    "prompt": "Salesforce's quarterly revenue rose 13% to $11.6 billion, including $470 million from Informatica. Roughly how fast did the rest of the business grow?",
+    "sector": "tmt",
+    "storyId": "2026-12-03-04",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 3,
+    "explanation": "Phase one is 486 MW of modular gas generation plus batteries, running islanded from the grid, with a 15-year power contract. A grid connection of up to 800 MW could follow from 2029 once ERCOT studies and upgrades are paid for.",
+    "id": "2026-12-03:q05",
+    "kind": "today",
+    "options": [
+     "Buying wholesale power from the Texas grid under a short-term contract",
+     "Building a nuclear plant next to the campus with federal loans",
+     "Running the campus on rooftop solar and batteries alone",
+     "Building an off-grid gas plant on site under a 15-year contract, then linking to the grid later"
+    ],
+    "prompt": "An AI lab needs about 500 MW in West Texas by late 2027, but a grid connection would take years. Which setup does the Vistra-Diamondback-Helix deal use?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-03-05",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "With comparable-store sales up 15.9%, existing stores sold much more without a matching rise in rent or staffing, a pattern called operating leverage. Tariffs remain a risk, not a tailwind, because much of its merchandise is imported.",
+    "id": "2026-12-03:q06",
+    "kind": "today",
+    "options": [
+     "Higher prices on every item after tariffs were removed",
+     "Store rent and staff costs are largely fixed, so extra sales drop heavily into profit",
+     "A one-time gain from selling stores to a landlord",
+     "Lower tax rates on retail profits this year"
+    ],
+    "prompt": "Five Below's sales rose 25% but its net income more than doubled to $84.6 million. What best explains profit growing faster than sales?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-03-14",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 2,
+    "explanation": "Ofgem set the cap at £2,166 a year, up £443 or 26% from £1,723. It limits unit prices and standing charges, not the total bill, so heavier users pay more.",
+    "id": "2026-11-26:q04",
+    "kind": "review",
+    "options": [
+     "About 6%, to about £1,830 a year",
+     "About 15%, to about £1,980 a year",
+     "About 26%, to about £2,170 a year",
+     "About 40%, to about £2,410 a year"
+    ],
+    "prompt": "Roughly how much will Britain's energy price cap rise for a typical household from January 2027?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-26-06",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "The Bank estimates about £175 billion ($229 billion) of lending capacity, because each pound of capital supports many pounds of loans. Requirements would fall to around 13% of risk-weighted assets, with 60bp cuts for the largest UK-focused banks.",
+    "id": "2026-11-27:q04",
+    "kind": "review",
+    "options": [
+     "About £17.5 billion",
+     "About £175 billion",
+     "About £1.75 trillion",
+     "About £750 billion"
+    ],
+    "prompt": "The Bank of England plans to cut UK bank capital requirements by about half a percentage point. Roughly how much lending capacity would that release?",
+    "sector": "financial-services",
+    "storyId": "2026-11-27-04",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 1,
+    "explanation": "After the F126 frigate cancellation and delayed Boxer payments, a lower but credible target reassured investors. The margin goal actually eased to 20% from over 20%, and defense budgets are rising, not falling.",
+    "id": "2026-11-28:q04",
+    "kind": "review",
+    "options": [
+     "The company announced a large share buyback at the same time",
+     "Investors found the lower target more believable after contract delays",
+     "European defense budgets were cut, which removed uncertainty",
+     "The company raised its margin goal well above 20%"
+    ],
+    "prompt": "Rheinmetall cut its 2030 sales target to €33-37 billion from about €45 billion, yet its shares rose about 3%. What best explains the reaction?",
+    "sector": "advanced-industries",
+    "storyId": "2026-11-28-05",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 3,
+    "explanation": "Liquefaction plants earn fixed processing fees and a share of cargo sales under long-term contracts, so payments stay steady even when gas prices fall. Production profits swing with prices and spot shipping rates are volatile.",
+    "id": "2026-12-03:q10",
+    "kind": "profile",
+    "options": [
+     "Gas production, because it captures the full rise in gas prices every year",
+     "Shipping, because tankers earn high spot rates on long routes",
+     "Regasification, because import terminals set the final gas price",
+     "Liquefaction, because fixed tolling fees are backed by contracts of about 20 years"
+    ],
+    "prompt": "In the LNG chain from gas field to import terminal, which step is the largest profit pool, and why?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "midstream-lng"
+   }
+  ]
  }
 }

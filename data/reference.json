@@ -119,6 +119,23 @@
    "ticker": "ASX: ABY",
    "updated": "2026-11-16"
   },
+  "adp": {
+   "businessModel": "Sells payroll, HR and benefits software and outsourced services to employers for recurring per-employee fees, and earns interest on client payroll funds it holds.",
+   "competitors": [
+    "Paychex",
+    "Workday",
+    "Paycom",
+    "Paylocity",
+    "Rippling"
+   ],
+   "hq": "Roseland, New Jersey, US",
+   "name": "ADP (Automatic Data Processing)",
+   "sector": "tmt",
+   "size": "Approx. $20B revenue (FY2025, from memory)",
+   "subindustry": "software-cloud",
+   "ticker": "NASDAQ: ADP",
+   "updated": "2026-12-03"
+  },
   "adt": {
    "businessModel": "Sells and installs security and smart-home systems and earns monthly fees for monitoring them, mostly from US homes and small businesses.",
    "competitors": [
@@ -168,6 +185,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "TSX: AAV",
    "updated": "2026-11-16"
+  },
+  "aes": {
+   "businessModel": "Builds and runs power plants, mostly wind, solar and batteries, selling electricity under long-term contracts, and owns regulated utilities in Indiana and Ohio.",
+   "competitors": [
+    "NextEra Energy",
+    "Brookfield Renewable",
+    "Engie",
+    "Enel",
+    "Iberdrola"
+   ],
+   "hq": "Arlington, Virginia, US",
+   "name": "AES Corporation",
+   "sector": "energy-materials",
+   "size": "~$35.1B enterprise value at take-private (2026); 35+ GW capacity",
+   "subindustry": "power-utilities",
+   "ticker": "Private (GIP, EQT, CalPERS, QIA consortium)",
+   "updated": "2026-12-03"
   },
   "affle": {
    "businessModel": "Runs a mobile advertising platform that uses consumer-behavior data to place app-install and engagement ads, charging advertisers per result.",
@@ -219,6 +253,23 @@
    "subindustry": "travel-hospitality",
    "ticker": "Nasdaq: ABNB",
    "updated": "2026-11-06"
+  },
+  "airbus": {
+   "businessModel": "Designs and builds commercial jets, helicopters and defense and space systems, earning most revenue when aircraft are delivered.",
+   "competitors": [
+    "Boeing",
+    "Embraer",
+    "COMAC",
+    "Leonardo",
+    "Lockheed Martin"
+   ],
+   "hq": "Leiden, Netherlands (operations Toulouse, France)",
+   "name": "Airbus",
+   "sector": "advanced-industries",
+   "size": "Approx. €69B revenue (2024, from memory)",
+   "subindustry": "aerospace-defense",
+   "ticker": "EPA: AIR",
+   "updated": "2026-12-03"
   },
   "akeso": {
    "businessModel": "Discovers and sells antibody drugs in China, including ivonescimab, and earns upfront and milestone payments by licensing rights in other markets to partners.",
@@ -2218,6 +2269,23 @@
    "ticker": "BIT: ENEL",
    "updated": "2026-12-02"
   },
+  "eni": {
+   "businessModel": "Explores for and produces oil and gas worldwide, sells LNG and gas, and runs refining, chemicals, renewables and retail fuel businesses.",
+   "competitors": [
+    "TotalEnergies",
+    "Shell",
+    "BP",
+    "Equinor",
+    "Repsol"
+   ],
+   "hq": "Rome, Italy",
+   "name": "Eni",
+   "sector": "energy-materials",
+   "size": "Approx. €89B revenue (2024, from memory)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "BIT: ENI",
+   "updated": "2026-12-03"
+  },
   "enphase-energy": {
    "businessModel": "Sells microinverters, batteries and software for home solar systems, mostly through installers and distributors.",
    "competitors": [
@@ -2402,6 +2470,23 @@
    "ticker": "Private (venture-backed; Sofinnova among investors)",
    "updated": "2026-12-01"
   },
+  "fairfax-financial": {
+   "businessModel": "Owns property and casualty insurers and reinsurers, and invests their premium float in stocks, bonds and whole companies.",
+   "competitors": [
+    "Berkshire Hathaway",
+    "Markel Group",
+    "W. R. Berkley",
+    "Chubb",
+    "Allianz"
+   ],
+   "hq": "Toronto, Canada",
+   "name": "Fairfax Financial Holdings",
+   "sector": "financial-services",
+   "size": "Approx. $90B+ total assets (2024, from memory)",
+   "subindustry": "insurance",
+   "ticker": "TSX: FFH",
+   "updated": "2026-12-03"
+  },
   "fedex": {
    "businessModel": "Earns shipping fees for express air, ground and freight delivery of parcels and cargo, using its own aircraft, trucks and hub network.",
    "competitors": [
@@ -2501,6 +2586,23 @@
    "subindustry": "medtech",
    "ticker": "NZX/ASX: FPH",
    "updated": "2026-11-26"
+  },
+  "five-below": {
+   "businessModel": "Runs about 2,000 discount stores selling toys, snacks, beauty and seasonal items mostly priced at $5 or below, aimed at teens and families.",
+   "competitors": [
+    "Dollar Tree",
+    "Dollar General",
+    "Walmart",
+    "Target",
+    "TJX"
+   ],
+   "hq": "Philadelphia, Pennsylvania, US",
+   "name": "Five Below",
+   "sector": "consumer-retail",
+   "size": "~$5.8B revenue guidance (FY2026)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NASDAQ: FIVE",
+   "updated": "2026-12-03"
   },
   "flatiron-energy": {
    "businessModel": "Develops, builds and operates grid batteries, earning from long-term capacity contracts and from storing power cheaply and selling it at peak prices.",
@@ -2703,6 +2805,23 @@
    "subindustry": "automotive-mobility",
    "ticker": "NYSE: GM",
    "updated": "2026-10-20"
+  },
+  "gold-fields": {
+   "businessModel": "Mines gold in Australia, Ghana, Peru, Chile and South Africa and sells it at market prices, so profit swings with the gold price.",
+   "competitors": [
+    "Newmont",
+    "Barrick",
+    "Agnico Eagle",
+    "Northern Star",
+    "AngloGold Ashanti"
+   ],
+   "hq": "Johannesburg, South Africa",
+   "name": "Gold Fields",
+   "sector": "energy-materials",
+   "size": "Approx. $5B+ revenue (2024, from memory)",
+   "subindustry": "metals-mining",
+   "ticker": "NYSE: GFI",
+   "updated": "2026-12-03"
   },
   "graphic-packaging": {
    "businessModel": "Makes paperboard and folding cartons and other packaging that it sells to food, beverage and consumer brands, passing through some input-cost changes by contract.",
@@ -2941,6 +3060,23 @@
    "ticker": "NYSE: HMC; TSE: 7267",
    "updated": "2026-11-11"
   },
+  "hormel-foods": {
+   "businessModel": "Makes and sells branded meat and packaged foods such as Spam, Skippy, Planters and Jennie-O turkey to grocers and foodservice customers.",
+   "competitors": [
+    "Tyson Foods",
+    "Smithfield Foods",
+    "Conagra Brands",
+    "Kraft Heinz",
+    "JBS"
+   ],
+   "hq": "Austin, Minnesota, US",
+   "name": "Hormel Foods",
+   "sector": "consumer-retail",
+   "size": "~$12.1B sales (FY2026 guidance)",
+   "subindustry": "cpg",
+   "ticker": "NYSE: HRL",
+   "updated": "2026-12-03"
+  },
   "hp-inc": {
    "businessModel": "Sells PCs and printers to businesses and consumers, earning recurring high-margin revenue from printer ink and toner supplies.",
    "competitors": [
@@ -3060,6 +3196,23 @@
    "ticker": "NYSE: IBM",
    "updated": "2026-10-22"
   },
+  "idbi-bank": {
+   "businessModel": "Takes deposits and lends to companies and households across India, earning the gap between loan and deposit rates plus fees.",
+   "competitors": [
+    "State Bank of India",
+    "Bank of Baroda",
+    "Punjab National Bank",
+    "HDFC Bank",
+    "ICICI Bank"
+   ],
+   "hq": "Mumbai, India",
+   "name": "IDBI Bank",
+   "sector": "financial-services",
+   "size": "Approx. ₹3.5 trillion assets (2025, from memory)",
+   "subindustry": "banking",
+   "ticker": "NSE: IDBI",
+   "updated": "2026-12-03"
+  },
   "idexx": {
    "businessModel": "Places diagnostic analyzers in veterinary clinics and earns recurring revenue from test consumables, reference-lab services and software.",
    "competitors": [
@@ -3091,6 +3244,23 @@
    "subindustry": "cpg",
    "ticker": "LSE: IMB",
    "updated": "2026-11-27"
+  },
+  "inditex": {
+   "businessModel": "Designs, makes and sells fast-fashion clothing through Zara and other brands in about 5,500 stores and online, restocking quickly to sell at full price.",
+   "competitors": [
+    "H&M",
+    "Uniqlo (Fast Retailing)",
+    "Shein",
+    "Primark",
+    "Gap"
+   ],
+   "hq": "Arteixo, Spain",
+   "name": "Inditex",
+   "sector": "consumer-retail",
+   "size": "Approx. €38.6B sales (FY2024, from memory)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "BME: ITX",
+   "updated": "2026-12-03"
   },
   "ineos-automotive": {
    "businessModel": "Builds and sells the Grenadier off-road SUV and Quartermaster pickup through dealers, with about 70% of sales in the US.",
@@ -4350,6 +4520,23 @@
    "ticker": "Oslo: NORSE",
    "updated": "2026-11-29"
   },
+  "northern-star": {
+   "businessModel": "Mines gold in Western Australia and Alaska and sells it at market prices.",
+   "competitors": [
+    "Newmont",
+    "Evolution Mining",
+    "Gold Fields",
+    "Barrick",
+    "Agnico Eagle"
+   ],
+   "hq": "Perth, Australia",
+   "name": "Northern Star Resources",
+   "sector": "energy-materials",
+   "size": "Approx. A$39B implied value in Gold Fields' first bid (2026)",
+   "subindustry": "metals-mining",
+   "ticker": "ASX: NST",
+   "updated": "2026-12-03"
+  },
   "northrop-grumman": {
    "businessModel": "Develops and builds aircraft, space systems, missiles and electronics under long government contracts, earning a margin on each program plus follow-on support work.",
    "competitors": [
@@ -5300,6 +5487,23 @@
    "ticker": "KRX: 010950",
    "updated": "2026-11-29"
   },
+  "safran": {
+   "businessModel": "Makes jet engines (with GE via CFM), aircraft equipment, cabin interiors and defense electronics, earning much of its profit from engine spare parts and service.",
+   "competitors": [
+    "GE Aerospace",
+    "RTX (Pratt & Whitney)",
+    "Rolls-Royce",
+    "Thales",
+    "Honeywell"
+   ],
+   "hq": "Paris, France",
+   "name": "Safran",
+   "sector": "advanced-industries",
+   "size": "Approx. €27B revenue (2024, from memory)",
+   "subindustry": "aerospace-defense",
+   "ticker": "EPA: SAF",
+   "updated": "2026-12-03"
+  },
   "salesforce": {
    "businessModel": "Sells cloud software for sales, service, marketing and data on subscription, and adds AI agents and acquired products to the same customer base.",
    "competitors": [
@@ -5673,6 +5877,23 @@
    "ticker": "Nasdaq: SWKS",
    "updated": "2026-11-04"
   },
+  "snowflake": {
+   "businessModel": "Sells a cloud data platform that companies use to store, analyze and prepare data, charging by how much computing and storage they consume.",
+   "competitors": [
+    "Databricks",
+    "Google BigQuery",
+    "Amazon Redshift",
+    "Microsoft Fabric",
+    "Oracle"
+   ],
+   "hq": "Bozeman, Montana, US",
+   "name": "Snowflake",
+   "sector": "tmt",
+   "size": "~$6.2B product revenue guidance (FY2027)",
+   "subindustry": "software-cloud",
+   "ticker": "NYSE: SNOW",
+   "updated": "2026-12-03"
+  },
   "softbank-group": {
    "businessModel": "Holds and funds technology companies, including a controlling stake in chip designer Arm and AI investments through its Vision Funds. Returns come from gains on investments, dividends and borrowing against holdings.",
    "competitors": [
@@ -5808,6 +6029,23 @@
    "subindustry": "metals-mining",
    "ticker": "NYSE: SQM",
    "updated": "2026-11-19"
+  },
+  "standard-bank": {
+   "businessModel": "Africa's largest bank by assets, earning interest and fees from retail, business and corporate banking in about 20 African countries, plus insurance and asset management through Liberty.",
+   "competitors": [
+    "FirstRand",
+    "Absa",
+    "Nedbank",
+    "Capitec",
+    "Ecobank"
+   ],
+   "hq": "Johannesburg, South Africa",
+   "name": "Standard Bank Group",
+   "sector": "financial-services",
+   "size": "Approx. R3 trillion assets (2024, from memory)",
+   "subindustry": "banking",
+   "ticker": "JSE: SBK",
+   "updated": "2026-12-03"
   },
   "starbucks": {
    "businessModel": "Sells coffee and food through company-operated and licensed stores, earning store sales plus royalties and product sales from licensees.",
@@ -6240,6 +6478,23 @@
    "subindustry": "power-utilities",
    "ticker": "Private (Kemble Water consortium)",
    "updated": "2026-12-01"
+  },
+  "theon": {
+   "businessModel": "Designs and makes night-vision and thermal imaging devices for soldiers and vehicles, sold mainly to European and NATO armed forces.",
+   "competitors": [
+    "L3Harris",
+    "Elbit Systems",
+    "Thales",
+    "Exosens",
+    "Leonardo DRS"
+   ],
+   "hq": "Athens, Greece",
+   "name": "Theon International",
+   "sector": "advanced-industries",
+   "size": "~€3.65B equity value in Safran deal (2026)",
+   "subindustry": "aerospace-defense",
+   "ticker": "AMS: THEON",
+   "updated": "2026-12-03"
   },
   "thermo-fisher": {
    "businessModel": "Sells lab instruments, reagents and consumables, diagnostics, and contract development and manufacturing services to drugmakers, biotech firms, hospitals and universities. Repeat consumables and services give it steady revenue.",
@@ -6762,6 +7017,23 @@
    "ticker": "NYSE: V",
    "updated": "2026-10-20"
   },
+  "vistra": {
+   "businessModel": "Owns gas, nuclear and coal power plants and sells electricity into wholesale markets and to retail customers, increasingly under long-term contracts with data centers.",
+   "competitors": [
+    "Constellation Energy",
+    "NRG Energy",
+    "Talen Energy",
+    "Calpine",
+    "NextEra Energy"
+   ],
+   "hq": "Irving, Texas, US",
+   "name": "Vistra",
+   "sector": "energy-materials",
+   "size": "Approx. $17B revenue (2024, from memory)",
+   "subindustry": "power-utilities",
+   "ticker": "NYSE: VST",
+   "updated": "2026-12-03"
+  },
   "vistry": {
    "businessModel": "Builds homes in the UK, increasingly under partnership deals with housing associations, councils and rental investors rather than open-market sales.",
    "competitors": [
@@ -7067,6 +7339,40 @@
    "subindustry": "travel-hospitality",
    "ticker": "Private (China Southern 55%)",
    "updated": "2026-11-25"
+  },
+  "xrg": {
+   "businessModel": "Invests ADNOC's capital in gas, LNG and chemicals assets outside the UAE, earning returns from production and sales.",
+   "competitors": [
+    "QatarEnergy",
+    "Shell",
+    "TotalEnergies",
+    "Mubadala Energy",
+    "Aramco"
+   ],
+   "hq": "Abu Dhabi, UAE",
+   "name": "XRG",
+   "sector": "energy-materials",
+   "size": "Not disclosed; ADNOC's international gas and chemicals investment arm",
+   "subindustry": "midstream-lng",
+   "ticker": "Private (ADNOC)",
+   "updated": "2026-12-03"
+  },
+  "ypf": {
+   "businessModel": "Argentina's state-controlled oil company, producing oil and gas largely from Vaca Muerta shale and selling fuel through the country's biggest network of service stations.",
+   "competitors": [
+    "Vista Energy",
+    "Pan American Energy",
+    "Pampa Energía",
+    "Tecpetrol",
+    "Chevron"
+   ],
+   "hq": "Buenos Aires, Argentina",
+   "name": "YPF",
+   "sector": "energy-materials",
+   "size": "Approx. $19B revenue (2024, from memory)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "NYSE: YPF",
+   "updated": "2026-12-03"
   },
   "ziehl-abegg": {
    "businessModel": "Makes fans, motors and drives for ventilation, air conditioning, data center cooling and industrial processes, sold to equipment makers and building projects.",
