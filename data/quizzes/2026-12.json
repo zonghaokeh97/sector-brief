@@ -739,5 +739,252 @@
     "subindustry": "midstream-lng"
    }
   ]
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Stage one, based on the Josemaria deposit, targets first output in the second half of 2030 at about 200,000 tonnes of copper a year. The long lead time is typical of large new copper mines.",
+    "id": "2026-12-04:x01",
+    "kind": "today",
+    "options": [
+     "Second half of 2030",
+     "Early 2027",
+     "2035 or later",
+     "Mid-2028"
+    ],
+    "prompt": "BHP and Lundin approved Vicuña's first stage at $8.7 billion, up from a $7.1 billion estimate in February. When is first production expected?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-04-07",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 2,
+    "explanation": "Kroger sells ads to food brands using its shopper data, a high-margin sideline that grew 27%, while online sales rose 16%. Buybacks also lift earnings per share when sales are flat.",
+    "id": "2026-12-04:x02",
+    "kind": "today",
+    "options": [
+     "Selling fuel at a loss",
+     "Opening hundreds of new stores",
+     "Retail media advertising, which grew 27%",
+     "Closing its online business"
+    ],
+    "prompt": "Kroger's identical sales grew just 0.1%, yet adjusted earnings rose 17%. Which business helped most beyond the grocery aisle?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-04-09",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 0,
+    "explanation": "Memory prices swing sharply with supply, so long contracts with price floors trade some upside for steadier cash flow. Cloud companies accept them to guarantee supply for AI.",
+    "id": "2026-12-04:x03",
+    "kind": "today",
+    "options": [
+     "To smooth a cyclical business by locking in volume with price floors",
+     "To avoid paying taxes on memory sales",
+     "To let customers resell chips to rivals",
+     "To share factory ownership with cloud firms"
+    ],
+    "prompt": "Sandisk says multi-year deals with three cloud companies cover about half of its fiscal 2027 output. What is the main purpose of such contracts?",
+    "sector": "tmt",
+    "storyId": "2026-12-04-11",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 3,
+    "explanation": "The credit's end pulled purchases forward and left EVs competing on price alone. Ford's hybrid sales also fell 24.5%, partly because it is phasing out the Escape.",
+    "id": "2026-12-04:x04",
+    "kind": "today",
+    "options": [
+     "A new EV tax credit started in 2026",
+     "Ford stopped selling trucks",
+     "Tariffs on Japanese hybrids",
+     "The federal EV tax credit ended in September 2025"
+    ],
+    "prompt": "Ford's US EV sales fell 72.5% in November. Which factor weakens the comparison with a year earlier?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-04-13",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 1,
+    "explanation": "Smaller banks rely on APRA's standard risk weights, so cutting those weights directly lowers their capital cost. Large banks benefit only where the 72.5% output floor limits their models.",
+    "id": "2026-12-04:x05",
+    "kind": "today",
+    "options": [
+     "The largest banks using internal models",
+     "Small and medium banks using standard risk weights",
+     "Foreign banks with no Australian loans",
+     "Central banks"
+    ],
+    "prompt": "Australia's regulator will lower capital requirements on lower-risk development, infrastructure and corporate loans. Which banks gain the most?",
+    "sector": "financial-services",
+    "storyId": "2026-12-04-14",
+    "subindustry": "banking"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "The labor force fell by 178,000 and participation slipped to 61.8%, so the unemployment rate fell even as payrolls dropped. Health care and manufacturing did add jobs, but not enough to offset cuts elsewhere, and government jobs fell.",
+    "id": "2026-12-04:q01",
+    "kind": "today",
+    "options": [
+     "Strong hiring in health care and manufacturing",
+     "The labor force shrank, so fewer people counted as job seekers",
+     "Government agencies hired more temporary workers",
+     "Wages rose faster than inflation, drawing people into work"
+    ],
+    "prompt": "US payrolls fell by 6,000 in November, yet the unemployment rate dipped to 4.0%. What mainly explains the lower jobless rate?",
+    "sector": "macro",
+    "storyId": "2026-12-04-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "Capital Power's ~12 GW of gas, renewables and batteries can serve fast-growing data-center demand while new grid connections take years. Pension funds like the long, steady cash flows, but the bet depends on that demand growing as fast as the prices assume.",
+    "id": "2026-12-04:q02",
+    "kind": "today",
+    "options": [
+     "Power prices are regulated to rise with inflation everywhere",
+     "Gas plants are being retired, so buyers get them cheaply",
+     "Plants that can run around the clock are scarce as data-center demand grows",
+     "Pension funds are required to own utilities by law"
+    ],
+    "prompt": "Apollo and CPP Investments are paying about C$14 billion for Capital Power's equity, two days after the $35.1 billion AES buyout. What best explains investors' appetite for power producers?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-04-02",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Bitcoin uses elliptic-curve signatures to prove who owns coins, and upgrading them needs developers, miners and holders to agree, which can take years. A bank or website can switch encryption through a central upgrade, so the same warning hurts it less.",
+    "id": "2026-12-04:q03",
+    "kind": "today",
+    "options": [
+     "Banks do not use any encryption for payments",
+     "Bitcoin's ownership rests on its signature math, and changing it needs broad agreement across the network",
+     "Bitcoin is already illegal in most countries",
+     "Banks are insured against all cyber losses by the government"
+    ],
+    "prompt": "After US agencies warned that AI could weaken some encryption, bitcoin fell about 12% while officials said there was no immediate threat. Why is bitcoin more exposed than a bank to this kind of warning?",
+    "sector": "financial-services",
+    "storyId": "2026-12-04-03",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 0,
+    "explanation": "US-headquartered users are largely excluded from the destination rule, so they can keep building while Asian projects stall for lack of financing. Malaysian builders and Chinese renters lose, and server shipments to the region were reportedly halted.",
+    "id": "2026-12-04:q04",
+    "kind": "today",
+    "options": [
+     "US and allied cloud providers, which are largely exempt",
+     "Malaysian data-center builders",
+     "Chinese tech firms renting computing power abroad",
+     "Server makers shipping to Southeast Asia"
+    ],
+    "prompt": "After US rules required licenses for overseas data centers serving Chinese clients, banks reportedly paused about $480 million of GPU lending in Malaysia. Who is most likely to gain from this?",
+    "sector": "tmt",
+    "storyId": "2026-12-04-04",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 3,
+    "explanation": "$2.8 billion divided by $500 million is about 5.6 times sales, or about 4.6 times after roughly $500 million of tax benefits. A multiple that high only pays off if BUILT keeps growing near its 17% pace.",
+    "id": "2026-12-04:q05",
+    "kind": "today",
+    "options": [
+     "About 2 times",
+     "About 4 times",
+     "About 8 times",
+     "About 5.6 times"
+    ],
+    "prompt": "Hershey is paying $2.8 billion for BUILT, which expects about $500 million of sales in 2026. Roughly what multiple of sales is that, before tax benefits?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-04-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 1,
+    "explanation": "Record US production, the sixth weekly record in a row, and a 3.3 million barrel rise in commercial stocks outweighed the war risk. The reserve actually fell to its lowest since 1982, and Gulf exports stayed above 80% of pre-war levels.",
+    "id": "2026-12-04:q06",
+    "kind": "today",
+    "options": [
+     "The Strategic Petroleum Reserve was refilled",
+     "US output hit a record 14.09 million barrels a day and stocks rose",
+     "OPEC agreed to a large new output increase",
+     "Gulf exports stopped completely in November"
+    ],
+    "prompt": "Brent fell 2.5% to about $93 even as tankers were attacked near the Strait of Hormuz. Which fact best explains the drop?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-04-06",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 2,
+    "explanation": "£500 million is about 2.3 times £213 million, so existing holders face heavy dilution unless they buy new shares. That is why one analyst called it a recapitalisation rather than a turnaround.",
+    "id": "2026-11-30:q05",
+    "kind": "review",
+    "options": [
+     "About a quarter of its value",
+     "About half of its value",
+     "More than twice its value",
+     "About ten times its value"
+    ],
+    "prompt": "Vistry plans to raise £500 million of new equity after its shares fell 67%, leaving it worth about £213 million. Roughly how big is the raise compared with its market value?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-11-30-10",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 3,
+    "explanation": "Shionogi pays $150 million only on US approval and up to $600 million only if sales thresholds are met. If the drug fails or sells poorly, those payments are never made, so the sellers share the risk.",
+    "id": "2026-12-01:q06",
+    "kind": "review",
+    "options": [
+     "Japanese law requires that half of any deal be deferred",
+     "The buyer has no cash to pay the full price now",
+     "Contingent payments make the deal cheaper whether or not the drug succeeds",
+     "Paying part only on approval and sales shifts remaining risk to the seller"
+    ],
+    "prompt": "A Japanese drugmaker buys the developer of an antifungal that has passed its late-stage trial but is not yet approved, paying $800 million upfront and up to $750 million later. Why structure it this way?",
+    "sector": "healthcare",
+    "storyId": "2026-12-01-08",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Marvell builds custom AI accelerators for hyperscalers and the chips that move data between processors. Its planned Lumentum deal adds optics for the same data center links; it is not a GPU reseller.",
+    "id": "2026-12-02:q04",
+    "kind": "review",
+    "options": [
+     "Smartphone makers upgrading their modem chips",
+     "Reselling Nvidia GPUs to smaller cloud providers",
+     "Cloud giants designing custom AI chips and buying networking chips to link processors",
+     "Licensing chip designs to carmakers for driver assistance"
+    ],
+    "prompt": "Marvell's data center revenue rose 75% to a record $2.65 billion. What mainly drives this business?",
+    "sector": "tmt",
+    "storyId": "2026-12-02-04",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 3,
+    "explanation": "Interchange, most of the merchant fee, goes to the bank that issued the card, along with card interest, but that bank also bears bad-loan losses. Networks such as Visa earn high margins precisely because they do not lend.",
+    "id": "2026-12-04:q10",
+    "kind": "profile",
+    "options": [
+     "The card network, which also takes the credit risk",
+     "The acquirer, which carries fraud losses",
+     "The merchant's bank, which carries currency risk",
+     "The issuing bank, which also takes the credit losses"
+    ],
+    "prompt": "In a card payment, which player keeps most of the 2-3% fee merchants pay, and what risk comes with it?",
+    "sector": "financial-services",
+    "storyId": null,
+    "subindustry": "payments-fintech"
+   }
+  ]
  }
 }

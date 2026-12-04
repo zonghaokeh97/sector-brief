@@ -1310,5 +1310,476 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-04-01": {
+  "companies": [],
+  "date": "2026-12-04",
+  "headline": "US employers cut 6,000 jobs in November, a surprise drop days before an expected Fed rate hike",
+  "numbers": [
+   "Payrolls: -6,000 (forecast +86,000)",
+   "Unemployment rate: 4.0%",
+   "3-month average: ~47,000 jobs",
+   "Wage growth: 3.0% a year"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "The report puts the Federal Reserve in a bind before its December 8-9 meeting: inflation has run above its 2% target for about five and a half years, which argues for a hike, while hiring has nearly stalled, which argues for caution. Markets still expect a quarter-point increase but pulled back from bets on a half-point move. Businesses that depend on household spending, such as retailers and restaurants, face slower growth in paychecks just as borrowing costs rise. The open question is whether the Fed raises rates into a weakening job market or stops after one move.",
+  "sources": [
+   {
+    "title": "CNBC: November 2026 jobs report",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   },
+   {
+    "title": "BLS: Employment Situation, November 2026",
+    "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Nonfarm payrolls fell by 6,000 in November, against economists' forecast of an 86,000 gain, the Labor Department said on December 4. The unemployment rate dipped to 4.0% from 4.1%, but partly because the labor force shrank by 178,000 and participation slipped to 61.8%. October was revised down to 144,000 and September to just 3,000, leaving the three-month average near 47,000. Health care added 17,000 jobs and manufacturing 13,000, while government, transportation and warehousing, and retail cut jobs. Average hourly earnings rose 0.2% in the month and 3.0% from a year earlier.",
+  "tags": []
+ },
+ "2026-12-04-02": {
+  "companies": [
+   "capital-power",
+   "apollo-global-management",
+   "cpp-investments"
+  ],
+  "date": "2026-12-04",
+  "headline": "Apollo and CPP Investments agree to take Canada's Capital Power private in a C$14 billion deal",
+  "numbers": [
+   "Price: C$85 a share (+23%)",
+   "Equity value: ~C$14B (~US$9.8B)",
+   "Enterprise value: ~C$21B",
+   "Fleet: ~12 GW at 34 plants",
+   "Reverse break fee: C$576M"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "This is the second large power-producer buyout in two days, after the $35.1 billion AES deal, and shows how private infrastructure money is chasing power plants that can serve data centers. Gas plants that looked like declining assets a few years ago are now prized because they can run around the clock while new grid connections take years. Pension funds want long, steady cash flows, and the buyers have pledged to keep an investment-grade profile with debt around 3.5 times EBITDA. The open question is whether data-center demand grows as fast as these prices assume.",
+  "sources": [
+   {
+    "title": "Power Technology: Apollo and CPP Investments to acquire Capital Power",
+    "url": "https://www.power-technology.com/news/apollo-cpp-investments-capital-power/"
+   },
+   {
+    "title": "Capital Power press release via BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/03/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/"
+   },
+   {
+    "title": "Investing.com: Capital Power surges on take-private deal",
+    "url": "https://www.investing.com/news/stock-market-news/capital-power-surges-on-14b-takeprivate-deal-with-apollo-and-cpp-investments-5064940"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Funds managed by Apollo and CPP Investments, which runs Canada's national pension fund, agreed on December 3 to buy Edmonton-based Capital Power for C$85 a share in cash, a 23% premium to the previous close. The deal values the equity at about C$14 billion (about US$9.8 billion) and the whole company at about C$21 billion including debt. CPP Investments will put in about C$5 billion for roughly 35%, and OMERS and Temasek are investing alongside Apollo. Capital Power owns about 12 GW at 34 gas, renewable and battery plants in Canada and the US, and its shares rose about 19%. Closing is expected in the second half of 2027 after a shareholder vote and regulatory approvals.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-04-03": {
+  "companies": [],
+  "date": "2026-12-04",
+  "headline": "Bitcoin falls 12% to a two-year low after US security agencies warn AI could weaken some encryption",
+  "numbers": [
+   "Bitcoin: -12% to ~$52,100",
+   "Low: ~$50,900, lowest since Aug 2024",
+   "Liquidations: >$2B in 24 hours",
+   "Crypto market value: <$2 trillion"
+  ],
+  "order": 3,
+  "sector": "financial-services",
+  "soWhat": "Bitcoin ownership rests on elliptic-curve signatures, so any doubt about that math goes to the heart of the asset. A bank or website can switch to new encryption through a central upgrade, but changing bitcoin's rules needs broad agreement among developers, miners and holders, which can take years. Exchanges and crypto lenders lose from falling prices and forced selling, while cybersecurity vendors gain a new reason for customers to spend. The open question is how quickly the threat becomes practical compared with how fast crypto networks can migrate.",
+  "sources": [
+   {
+    "title": "CNBC: Bitcoin drops 12% as quantum security worries grow",
+    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+   },
+   {
+    "title": "CoinDesk: Bitcoin slid on a cryptography warning",
+    "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Bitcoin dropped about 12% on December 3 to around $52,100, after touching about $50,900, its lowest level since August 2024. The trigger was a December 2 statement from the NSA, CISA and the White House cyber office saying frontier AI models had solved hard math problems with real implications for some cryptography in use, while stressing there is no immediate and widespread threat. The agencies urged a faster move to post-quantum cryptography, a call backed by Amazon, Anthropic, Apple, Google, Microsoft and other tech firms. More than $2 billion of leveraged crypto positions were liquidated in 24 hours, mostly bets on rising prices, and total crypto market value fell below $2 trillion.",
+  "tags": []
+ },
+ "2026-12-04-04": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-04",
+  "headline": "US chip curbs freeze financing for Southeast Asian AI data centers as senators press Nvidia on smuggling",
+  "numbers": [
+   "Lending paused: ~$480M (Malaysia)",
+   "Singapore: up to 22% of Nvidia billed revenue",
+   "Remote-compute license deadline: Feb 17, 2027",
+   "Nvidia shares: -0.8% on Dec 3"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "Southeast Asia has been one of the fastest-growing markets for AI servers, partly because Chinese tech firms rent computing power there, and Singapore has accounted for up to 22% of Nvidia's billed revenue. Licensing rules turn that demand into regulatory risk: lenders will not fund GPU purchases they may not be allowed to ship, which slows projects even for customers with no link to China. Data-center builders in Malaysia and Indonesia lose, while US and allied cloud providers, which are largely exempt, gain. The open question is how strictly Washington enforces remote-access rules before the February 2027 licensing deadline.",
+  "sources": [
+   {
+    "title": "Asia Times: Huang hearing sends financial shivers through Asia's AI buildout",
+    "url": "https://asiatimes.com/2026/12/huang-hearing-sends-financial-shivers-through-asias-ai-buildout/"
+   },
+   {
+    "title": "The Loadstar: Air freight's new growth engine has a Washington problem",
+    "url": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/"
+   },
+   {
+    "title": "Technology.org: Huang tells Senate Nvidia chips reached China",
+    "url": "https://www.technology.org/2026/12/04/jensen-huang-senate-hearing-nvidia-chips-smuggled-china-lutnick-subpoena/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "At a Senate Banking Committee hearing on December 3, Nvidia's chief said he believes computers built with its chips have been smuggled into China, while maintaining that Singapore-based Megaspeed, Southeast Asia's largest buyer of Nvidia chips, did not divert them. Washington added Megaspeed and related companies to its Entity List on November 23, days after a November 19 rule began requiring licenses for overseas data centers that serve Chinese clients. Banks have reportedly paused about $480 million of lending for GPU purchases at a Malaysian data center, and Nvidia reportedly told server makers to halt some shipments to Malaysia, Singapore, Thailand and Indonesia. Senators also authorized a subpoena for the Commerce Secretary if he skips a December 17 hearing.",
+  "tags": []
+ },
+ "2026-12-04-05": {
+  "companies": [
+   "hershey",
+   "built-brands"
+  ],
+  "date": "2026-12-04",
+  "headline": "Hershey agrees to buy protein-bar maker BUILT for $2.8 billion to grow beyond chocolate",
+  "numbers": [
+   "Price: $2.8B cash (+ up to $400M earn-out)",
+   "Net of tax benefits: ~$2.3B",
+   "BUILT 2026 sales: ~$500M (+17%)",
+   "Closing: Q1 2027"
+  ],
+  "order": 5,
+  "sector": "consumer-retail",
+  "soWhat": "Chocolate makers face high cocoa costs and shoppers cutting back on sugar, including users of GLP-1 weight-loss drugs, while protein snacks are growing fast. Buying an established brand is quicker than building one, and Hershey's buying power with retailers can push BUILT into more stores. The price is about 5.6 times sales, or about 4.6 times after tax benefits, so the bet depends on BUILT keeping double-digit growth. The open question is whether protein bars stay a growth category or crowd up as every big snack maker piles in.",
+  "sources": [
+   {
+    "title": "Hershey press release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm"
+   },
+   {
+    "title": "Food Business News: Hershey to acquire Built Brands",
+    "url": "https://foodbusinessnews.net/articles/31432-the-hershey-co-to-acquire-built-brands"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Hershey agreed on December 3 to buy BUILT Brands, the maker of protein bars and puffs, for $2.8 billion in cash plus up to $400 million in further payments tied to performance. Tax benefits worth about $500 million bring the net cost to about $2.3 billion. BUILT expects about $500 million of net sales in 2026, up roughly 17%, and is the No. 2 protein-bar brand in measured US channels. Combined with Hershey's ONE and FULFIL brands, the deal should make Hershey a leader in US protein bars. Hershey will pay with cash and short-term borrowing and expects to close in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-04-06": {
+  "companies": [],
+  "date": "2026-12-04",
+  "headline": "Brent falls 2.5% to $92.94 as US oil output hits a sixth straight record and emergency stocks sink to a 1982 low",
+  "numbers": [
+   "Brent: $92.94 (-2.5%)",
+   "US output: 14.09M b/d (record)",
+   "Commercial crude stocks: 422.2M bbl (+3.3M)",
+   "SPR: 270.5M bbl (lowest since 1982)"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Oil prices are caught between two forces: war risk around Hormuz, which pushes prices up, and rising supply from US shale and recovering Gulf exports, which pushes them down. Record US output shows how quickly shale producers respond when prices stay near $90, which caps rallies and helps refiners and airlines. The low reserve matters because the US has less buffer for the next supply shock, and much of the released oil is due back from 2027, which will add buying demand. The open question is whether the surplus the IEA expects into 2027 arrives before or after the Gulf conflict eases.",
+  "sources": [
+   {
+    "title": "The Nation (Reuters): Brent falls 2.5% as US oil output hits a record",
+    "url": "https://www.nationthailand.com/news/world/40074244"
+   },
+   {
+    "title": "Eurasia Business News: Market wrap, December 3, 2026",
+    "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-3-2026-bitcoin-slides-12-on-fears-ai-could-crack-crypto-security-nasdaq-gains-0-3-gold-jumps-to-3733/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude settled down 2.5% at $92.94 a barrel on December 3, and US crude (WTI) fell 3% to $84.36. US Energy Information Administration data showed domestic production at a record 14.09 million barrels a day, the sixth weekly record in a row, while commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to November 27. The Strategic Petroleum Reserve fell another 3 million barrels to 270.5 million, its lowest since August 1982, after releases to offset Middle East shipping disruption. Tanker attacks near the Strait of Hormuz continued, but Gulf exports stayed above 80% of pre-war levels in November.",
+  "tags": []
+ },
+ "2026-12-04-07": {
+  "companies": [
+   "bhp",
+   "lundin-mining"
+  ],
+  "date": "2026-12-04",
+  "headline": "BHP and Lundin approve the $8.7 billion first stage of the Vicuña copper mine in Argentina",
+  "numbers": [
+   "Stage 1 cost: $8.7B (was $7.1B)",
+   "BHP share: $4.3B (50%)",
+   "Stage 1 output: ~200,000 t copper a year",
+   "First production: H2 2030"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "New copper mines are scarce because good deposits are remote, costly and slow to permit, while demand from grids, data centers and electric vehicles keeps rising. Vicuña is one of the few large new sources that can arrive this decade, and its approval shows miners now trust Argentina's investment rules enough to commit billions. A 23% cost rise before construction even starts is a reminder that mining inflation can erode returns. The open question is whether copper prices stay high enough through 2030 to justify the rising price tag.",
+  "sources": [
+   {
+    "title": "Oilprice.com: BHP and Lundin greenlight $8.7 billion Argentine copper mine",
+    "url": "https://oilprice.com/Company-News/BHP-and-Lundin-Greenlight-87-Billion-Argentina-Copper-Mine.html"
+   },
+   {
+    "title": "BusinessDay: BHP commits $4.3bn to Argentina copper-gold project",
+    "url": "https://businessday.co.za/companies/2026-12-04-bhp-commits-43bn-to-argentina-copper-gold-project"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "BHP and Lundin Mining, equal partners in the Vicuña project on the Argentina-Chile border, approved its first stage on December 3 at an estimated cost of $8.7 billion, up from a $7.1 billion early estimate in February. BHP committed $4.3 billion for its half. Stage one, based on the Josemaria deposit, should produce about 200,000 tonnes of copper a year, or about 300,000 tonnes including gold and silver, over its first five full years, starting in the second half of 2030. The project qualified for Argentina's RIGI regime, which locks in tax and regulatory terms for large investments. If all three stages go ahead, output could exceed 500,000 tonnes of copper a year.",
+  "tags": []
+ },
+ "2026-12-04-08": {
+  "companies": [
+   "ibm"
+  ],
+  "date": "2026-12-04",
+  "headline": "IBM jumps 8.7% and quantum stocks surge as the encryption warning turns post-quantum security into a spending priority",
+  "numbers": [
+   "IBM: +8.7% (best day in 5+ months)",
+   "Quantinuum: ~+25%; IonQ: ~+19%",
+   "IBM quantum investment: $10B+ over 5 years",
+   "Fault-tolerant quantum target: 2029"
+  ],
+  "order": 8,
+  "sector": "tmt",
+  "soWhat": "Replacing encryption across a large company is a multi-year project: every bank, hospital and government must find where old algorithms are used, then swap them without breaking systems. That creates steady demand for inventory tools, consulting and new security products, which favors vendors with large services arms and existing enterprise relationships. Investors also treated the warning as proof that advanced computing is arriving faster than expected. The open question is whether budgets actually shift this year or the warning fades once officials repeat that the threat is not immediate.",
+  "sources": [
+   {
+    "title": "CNBC: IBM shares are up on the encryption fears",
+    "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html"
+   },
+   {
+    "title": "Yahoo Finance: Why is IBM stock surging today?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-ibm-stock-surging-today-114945310.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "IBM shares rose 8.7% on December 3, their best day in more than five months, after US security agencies urged organizations to speed up the move to post-quantum cryptography. Quantum-computing stocks also rallied, with Quantinuum up about 25% and IonQ about 19%, while cybersecurity names such as CrowdStrike and Palo Alto Networks gained in early trading. IBM sells software and consulting that find weak encryption inside companies' systems, and it outlined new post-quantum security products the same week. It plans to invest more than $10 billion in quantum computing over five years and targets a large fault-tolerant quantum computer in 2029.",
+  "tags": []
+ },
+ "2026-12-04-09": {
+  "companies": [
+   "kroger"
+  ],
+  "date": "2026-12-04",
+  "headline": "Kroger's same-store sales barely grow at 0.1%, but profit beats as online sales rise 16% and ad revenue jumps 27%",
+  "numbers": [
+   "Identical sales ex fuel: +0.1% (est. +0.6%)",
+   "Adjusted EPS: $1.23 (+17%)",
+   "Online sales: +16%",
+   "Retail media: +27%"
+  ],
+  "order": 9,
+  "sector": "consumer-retail",
+  "soWhat": "Grocers live on thin margins, so flat sales at existing stores mean profits must come from elsewhere. Kroger is finding them in high-margin sidelines such as selling ads to food brands on its website and app, which use the shopper data it already has. That model favors the biggest chains, which can offer advertisers the most customers. The open question is how long buybacks and ad revenue can lift earnings if shoppers keep moving to Walmart, Costco and discounters.",
+  "sources": [
+   {
+    "title": "StockAnalysis: Kroger Q3 identical sales miss estimates",
+    "url": "https://stockanalysis.com/news/kr-q3-fy2026-earnings-sales-outlook/"
+   },
+   {
+    "title": "Progressive Grocer: Kroger's Q3 identical sales hold flat",
+    "url": "https://progressivegrocer.com/krogers-q3-identical-sales-hold-flat-e-commerce-surges-16"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Kroger's sales rose 3.0% to $34.9 billion in the quarter to November 7, mostly from fuel, while identical sales excluding fuel grew only 0.1% against analysts' 0.6% forecast. Adjusted earnings rose 17% to $1.23 a share, beating the $1.16 estimate. Online sales grew 16% and its retail media advertising business grew 27%. Kroger now expects full-year identical sales and operating profit at the low end of its ranges, but raised its earnings-per-share outlook to $5.20-$5.35 and approved a new $2 billion share buyback. Shares fell about 2% before the market opened.",
+  "tags": []
+ },
+ "2026-12-04-10": {
+  "companies": [
+   "core-main",
+   "harrington-process-solutions"
+  ],
+  "date": "2026-12-04",
+  "headline": "Core & Main buys pipe and valve distributor Harrington from Bain Capital for $2.05 billion",
+  "numbers": [
+   "Price: $2.05B cash",
+   "Harrington revenue: ~$1.0B (13% EBITDA margin)",
+   "Multiple: ~10.7x EBITDA incl. synergies",
+   "Synergies: $60M a year by year three"
+  ],
+  "order": 10,
+  "sector": "advanced-industries",
+  "soWhat": "Specialty distributors make money by holding the right parts in stock near customers and getting them there fast, so scale in buying and logistics lifts margins. The deal moves Core & Main from mostly municipal water projects into factory maintenance, which is steadier because plants must replace worn pipes and valves regardless of the economy. Exposure to chip and data-center plants also links it to the AI building boom. The open question is whether it can deliver the $60 million of savings while carrying leverage of about 3.3 times EBITDA.",
+  "sources": [
+   {
+    "title": "Core & Main press release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001856525/000119312526485974/d93295dex991.htm"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "Core & Main, the US distributor of water and sewer pipes, valves and meters, agreed on December 3 to buy Harrington Process Solutions from Bain Capital for $2.05 billion in cash. Harrington distributes piping and fluid-handling products for corrosive and high-purity uses through 90 locations, and expects about $1.0 billion of revenue in 2026 at a 13% adjusted EBITDA margin. About 30% of its sales are to water and wastewater customers, the rest to chemicals, life sciences, semiconductor and data-center plants, and about 70% is repeat maintenance work. Core & Main is paying about 10.7 times EBITDA including $60 million of expected yearly savings, funded by a $1.25 billion loan and $750 million of preferred equity from CD&R. Closing is expected in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-04-11": {
+  "companies": [
+   "sandisk",
+   "micron"
+  ],
+  "date": "2026-12-04",
+  "headline": "Memory stocks rally as Goldman upgrades Micron and Sandisk says long contracts cover half its 2027 output",
+  "numbers": [
+   "Sandisk: +12.3% to $101.12",
+   "Semiconductor index (SOX): +3.9%",
+   "Sandisk FY2027 output under long contracts: ~50%",
+   "Target gross margin: ~80%"
+  ],
+  "order": 11,
+  "sector": "tmt",
+  "soWhat": "Memory is the most cyclical part of the chip industry: prices soar when supply is short and collapse when new factories come online. Long-term contracts with price floors are an attempt to smooth that cycle, trading some upside for steadier cash flow, and they show how badly cloud companies want guaranteed supply for AI. Makers with little new capacity coming benefit most from a shortage. The open question is whether demand in 2028 holds up once rivals' new plants start producing.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Sandisk soars as Goldman favors it over upgraded Micron",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-soars-9-goldman-sachs-151817558.html"
+   },
+   {
+    "title": "CEO Economy: NYSE market close, December 3, 2026",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-03"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Sandisk shares rose 12.3% to $101.12 on December 3, and the Philadelphia semiconductor index gained 3.9%. Goldman Sachs upgraded Micron to Buy, saying it expects DRAM memory to stay tight through 2027, though it called 2028 demand a meaningful risk. Goldman ranked Sandisk above Micron, citing limited new NAND flash supply, demand from AI inference and Sandisk's low spending on plants. Sandisk said multi-year deals with three large US cloud companies cover about half of its fiscal 2027 output, with price floors that support gross margins around 80%. The day before, its shares had dropped on worries that contract prices would fall through 2027.",
+  "tags": []
+ },
+ "2026-12-04-12": {
+  "companies": [
+   "sentinelone"
+  ],
+  "date": "2026-12-04",
+  "headline": "SentinelOne grows revenue 22% with record new business, lifts its outlook and adds a $300 million buyback",
+  "numbers": [
+   "Revenue: $314.7M (+22%)",
+   "Net new ARR: $58M (record)",
+   "Adjusted operating margin: 14.4% (from 6.8%)",
+   "Buyback: $300M"
+  ],
+  "order": 12,
+  "sector": "tmt",
+  "soWhat": "Security software is one of the few corners of software where customers are adding spending, and this week's encryption warning adds urgency. SentinelOne has long grown fast but lost money; showing rising margins and buying back stock signals it can compete with larger rivals such as CrowdStrike and Palo Alto Networks on profit as well as growth. Large platforms keep pushing customers to buy many tools from one vendor, which pressures smaller players. The open question is whether SentinelOne can keep winning large customers against those bundles.",
+  "sources": [
+   {
+    "title": "StockAnalysis: SentinelOne Q3 revenue grows 22%, raises outlook",
+    "url": "https://stockanalysis.com/news/sentinelone-q3-fy2027-earnings-outlook-raised/"
+   },
+   {
+    "title": "Benzinga: SentinelOne double beat, raised guidance, new buyback",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/63857027/sentinelone-q3-earnings-double-beat-raised-guidance-new-buyback"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Cybersecurity software maker SentinelOne reported revenue of $314.7 million for the quarter to October 31, up 22% and above the roughly $310 million analysts expected. Net new annual recurring revenue reached a record $58 million, and its adjusted operating margin rose to 14.4% from 6.8% a year earlier. It raised its fiscal 2027 revenue forecast to $1.209 billion and authorized a $300 million share buyback. Shares rose about 10-13% before the market opened on December 4, adding to a near-4% gain on Thursday.",
+  "tags": []
+ },
+ "2026-12-04-13": {
+  "companies": [
+   "ford"
+  ],
+  "date": "2026-12-04",
+  "headline": "Ford's US electric vehicle sales fall 72.5% in November as total sales drop 8.9%",
+  "numbers": [
+   "Total US sales: 150,255 (-8.9%)",
+   "EV sales: 1,166 (-72.5%)",
+   "Hybrid sales: 12,305 (-24.5%)",
+   "EV sales year to date: -68%"
+  ],
+  "order": 13,
+  "sector": "advanced-industries",
+  "soWhat": "Without the tax credit, US electric vehicles compete on price alone, and most still cost more than gasoline models. Detroit carmakers have written down tens of billions on EV plans and are shifting to hybrids and range-extended models, while Toyota and Honda, which bet on hybrids early, are gaining share. Ford is pinning its EV future on a cheaper platform, starting with a planned $30,000 pickup. The open question is whether Ford's own hybrid sales recover fast enough to fill the gap left by falling EV demand.",
+  "sources": [
+   {
+    "title": "Ford US November 2026 sales release",
+    "url": "https://s205.q4cdn.com/882619693/files/doc_news/2026/Dec/02/Ford-U-S-November-2026-Sales-Release.pdf"
+   },
+   {
+    "title": "CBT News: Ford US sales fall 8.9% in November",
+    "url": "https://www.cbtnews.com/ford-u-s-sales-fall-8-9-in-nov/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Ford sold 150,255 vehicles in the US in November, down 8.9% from a year earlier, partly because it is phasing out the Escape and Lincoln Corsair. Electric vehicle sales fell 72.5% to 1,166, and the F-150 Lightning pickup sold none. Hybrid sales also fell 24.5% to 12,305. Through November, Ford's EV sales are down 68% to 25,174 and hybrids down 20.2%. The comparison is weakened by the end of the federal EV tax credit in September 2025, which had pulled purchases forward.",
+  "tags": []
+ },
+ "2026-12-04-14": {
+  "companies": [],
+  "date": "2026-12-04",
+  "headline": "Australia's bank regulator cuts capital requirements on lower-risk housing development, infrastructure and corporate loans",
+  "numbers": [
+   "Effective: April 1, 2027",
+   "Riskier development loans: 150% risk weight (unchanged)",
+   "Output floor: 72.5% of standard risk weights",
+   "Assets supervised: ~A$10.6 trillion"
+  ],
+  "order": 14,
+  "sector": "financial-services",
+  "soWhat": "Capital rules set how much equity a bank must hold for each loan, so a lower requirement makes the loan cheaper to offer and more profitable. Australia faces a housing shortage, and easier capital for building finance is meant to bring more lenders into a market where many developers rely on private credit funds. Smaller banks gain the most because they cannot use internal models to cut their risk weights. This follows similar easing by the Bank of England, part of a global shift toward lighter bank capital rules. The open question is whether cheaper finance actually produces more homes or mainly lifts land prices.",
+  "sources": [
+   {
+    "title": "Australian Broker News: APRA eases bank capital rules for key lending",
+    "url": "https://www.brokernews.com.au/news/breaking-news/apra-eases-bank-capital-rules-for-key-lending-290419.aspx"
+   },
+   {
+    "title": "APRA announces updates to credit risk capital framework",
+    "url": "https://www.nationaltribune.com.au/apra-announces-updates-to-credit-risk-capital-framework"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "The Australian Prudential Regulation Authority said on December 2 it will lower the capital banks must hold against three kinds of lending from April 1, 2027: lower-risk residential land, development and construction loans; large domestic public infrastructure projects; and high-quality unrated corporate loans. The changes mainly apply to small and medium banks that use APRA's standard risk weights, though large banks can gain if they are limited by the output floor that caps the benefit of their own models. Riskier development loans stay at a 150% risk weight. APRA, which oversees about A$10.6 trillion of assets, said banks must still hold unquestionably strong capital.",
+  "tags": []
+ },
+ "2026-12-04-15": {
+  "companies": [
+   "alvotech",
+   "teva",
+   "regeneron"
+  ],
+  "date": "2026-12-04",
+  "headline": "FDA approves Alvotech and Teva's interchangeable copy of Regeneron's Eylea eye drug",
+  "numbers": [
+   "Product: JYELEI (aflibercept-cyyn)",
+   "Status: interchangeable biosimilar to Eylea 2 mg",
+   "US entry: licensed for Q4 2026",
+   "Teva-Alvotech US approvals: 3"
+  ],
+  "order": 15,
+  "sector": "healthcare",
+  "soWhat": "Biosimilars are close copies of biologic drugs and usually launch at steep discounts, taking share from the original once patents fall. Interchangeable status lets pharmacists substitute the copy without a new prescription where state law allows, which speeds uptake. Regeneron has been moving patients to a higher-dose Eylea to protect its franchise, so the 2 mg version bears the brunt. The open question is how quickly eye doctors and insurers switch, given several Eylea copies are competing for the same patients.",
+  "sources": [
+   {
+    "title": "BioSpace: Alvotech receives FDA approval for AVT06, its biosimilar to Eylea",
+    "url": "https://biospace.com/press-releases/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The FDA approved Alvotech's AVT06, to be sold as JYELEI, as an interchangeable biosimilar to Regeneron's 2 mg Eylea (aflibercept), a widely used injection for age-related macular degeneration and other eye diseases, Alvotech said on December 4. Teva holds exclusive US commercial rights, and this is the third approval in the two companies' partnership. Under a settlement with Regeneron, they already have a licensed US market entry date in the fourth quarter of 2026 and are preparing the launch. Alvotech expects FDA decisions soon on copies of Simponi and Prolia/Xgeva.",
+  "tags": []
+ },
+ "2026-12-04-16": {
+  "companies": [
+   "vodafone"
+  ],
+  "date": "2026-12-04",
+  "headline": "EU and EIB back Vodafone's African networks with €433 million, their largest telecom investment under Global Gateway",
+  "numbers": [
+   "Financing: €433M (€350M loan + €83M grant)",
+   "New mobile sites: ~5,500",
+   "Fiber homes: 463,000",
+   "Customers reached: 65M+"
+  ],
+  "order": 16,
+  "sector": "tmt",
+  "soWhat": "Building networks in poor and rural areas rarely pays on its own because each user spends little, so cheap public loans and grants change the math. The EU is using its Global Gateway program to compete with Chinese lenders and equipment makers in Africa, and requiring European suppliers favors Ericsson and Nokia over Chinese vendors such as Huawei. Vodacom gains cheaper capital to grow mobile data and mobile money in its fastest-growing markets. The open question is whether new users spend enough on data to earn back the investment.",
+  "sources": [
+   {
+    "title": "EIB press release: EU and EIB back Vodafone with €433 million",
+    "url": "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa"
+   },
+   {
+    "title": "TechMoran: Vodafone secures $472 million from EU",
+    "url": "https://techmoran.com/2026/12/03/vodafone-secures-472-million-from-eu-to-expand-african-telecom-networks/"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "The European Investment Bank and the European Commission are providing €433 million to expand Vodafone's networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania, made up of a €350 million EIB loan and an €83 million EU grant. The work, carried out by Vodafone's African arm Vodacom, includes about 5,500 new mobile sites in Egypt, Ethiopia and South Africa and fiber to 463,000 homes in Mozambique and Tanzania. More than 65 million customers should benefit, and the grant is meant to bring internet access to over four million people in rural areas. Equipment will come from Ericsson and Nokia.",
+  "tags": []
  }
 }

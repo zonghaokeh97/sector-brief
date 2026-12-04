@@ -405,6 +405,23 @@
    "ticker": "NYSE: MO",
    "updated": "2026-11-27"
   },
+  "alvotech": {
+   "businessModel": "Develops and manufactures biosimilars (copies of biologic drugs) and earns milestones and product revenue through commercial partners such as Teva.",
+   "competitors": [
+    "Sandoz",
+    "Samsung Bioepis",
+    "Celltrion",
+    "Amgen (biosimilars)",
+    "Biocon Biologics"
+   ],
+   "hq": "Reykjavik, Iceland",
+   "name": "Alvotech",
+   "sector": "healthcare",
+   "size": "~$500M+ revenue (approx., 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "Nasdaq: ALVO",
+   "updated": "2026-12-04"
+  },
   "amazon": {
    "businessModel": "Earns revenue from online retail, third-party seller fees, advertising and subscriptions (Prime), while most operating profit comes from AWS cloud computing.",
    "competitors": [
@@ -574,6 +591,23 @@
    "subindustry": "metals-mining",
    "ticker": "NSE: APLAPOLLO",
    "updated": "2026-11-23"
+  },
+  "apollo-global-management": {
+   "businessModel": "Manages private equity, credit and infrastructure funds for institutions and earns management and performance fees, and owns retirement insurer Athene.",
+   "competitors": [
+    "Blackstone",
+    "KKR",
+    "Carlyle",
+    "Brookfield",
+    "Ares Management"
+   ],
+   "hq": "New York, NY",
+   "name": "Apollo Global Management",
+   "sector": "financial-services",
+   "size": "~$900B+ assets under management (approx., 2026)",
+   "subindustry": "asset-wealth",
+   "ticker": "NYSE: APO",
+   "updated": "2026-12-04"
   },
   "apple": {
    "businessModel": "Sells iPhone, Mac, iPad and wearables and earns recurring Services revenue from the App Store, iCloud, advertising and payments on its installed base.",
@@ -1023,6 +1057,23 @@
    "ticker": "NYSE: BBY",
    "updated": "2026-11-24"
   },
+  "bhp": {
+   "businessModel": "Mines and sells iron ore, copper and metallurgical coal, and is building a potash business, earning the spread between commodity prices and its low production costs.",
+   "competitors": [
+    "Rio Tinto",
+    "Vale",
+    "Glencore",
+    "Anglo American",
+    "Freeport-McMoRan"
+   ],
+   "hq": "Melbourne, Australia",
+   "name": "BHP",
+   "sector": "energy-materials",
+   "size": "~$50B+ revenue (approx., FY2026)",
+   "subindustry": "metals-mining",
+   "ticker": "ASX: BHP; NYSE: BHP; LSE: BHP",
+   "updated": "2026-12-04"
+  },
   "bill-holdings": {
    "businessModel": "Sells cloud software for bill payment, invoicing and expense management to small and midsize businesses, earning subscription fees plus transaction fees on payments it processes.",
    "competitors": [
@@ -1261,6 +1312,23 @@
    "ticker": "Nasdaq: AVGO",
    "updated": "2026-11-21"
   },
+  "built-brands": {
+   "businessModel": "Makes premium protein bars and puffs in its own plants and sells them through retailers and online.",
+   "competitors": [
+    "Quest Nutrition (Simply Good Foods)",
+    "ONE Brands (Hershey)",
+    "RXBAR (Kellanova)",
+    "Barebells",
+    "Pure Protein"
+   ],
+   "hq": "American Fork, UT",
+   "name": "BUILT Brands",
+   "sector": "consumer-retail",
+   "size": "~$500M net sales expected in 2026",
+   "subindustry": "cpg",
+   "ticker": "Private (being acquired by Hershey)",
+   "updated": "2026-12-04"
+  },
   "bumble": {
    "businessModel": "Freemium dating apps (Bumble, Badoo): free to join, revenue from subscriptions and paid features that boost visibility or matching.",
    "competitors": [
@@ -1358,6 +1426,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE/TSX: CNQ",
    "updated": "2026-11-16"
+  },
+  "capital-power": {
+   "businessModel": "Owns and runs gas, wind, solar and battery plants in Canada and the US, selling power under contracts and into wholesale markets.",
+   "competitors": [
+    "TransAlta",
+    "Vistra",
+    "NRG Energy",
+    "Constellation Energy",
+    "Talen Energy"
+   ],
+   "hq": "Edmonton, Canada",
+   "name": "Capital Power",
+   "sector": "energy-materials",
+   "size": "~12 GW at 34 plants; equity value ~C$14B in 2026 deal",
+   "subindustry": "power-utilities",
+   "ticker": "TSX: CPX (being taken private by Apollo and CPP Investments)",
+   "updated": "2026-12-04"
   },
   "caterpillar": {
    "businessModel": "Builds construction, mining and power equipment, then earns from parts, service and financing on the machines it has sold.",
@@ -1712,6 +1797,23 @@
    "ticker": "Nasdaq: CEG",
    "updated": "2026-11-10"
   },
+  "core-main": {
+   "businessModel": "Distributes water, sewer and fire-protection pipes, valves, fittings and meters to contractors and cities from 370+ branches, earning a markup on products held in stock.",
+   "competitors": [
+    "Ferguson",
+    "Fortiline (MORSCO)",
+    "HD Supply",
+    "Consolidated Pipe & Supply",
+    "Winsupply"
+   ],
+   "hq": "St. Louis, MO",
+   "name": "Core & Main",
+   "sector": "advanced-industries",
+   "size": "~$7.5B+ revenue (approx., FY2025)",
+   "subindustry": "industrial-machinery",
+   "ticker": "NYSE: CNM",
+   "updated": "2026-12-04"
+  },
   "coreweave": {
    "businessModel": "Rents Nvidia GPU compute to AI labs and big tech under multi-year, largely take-or-pay contracts. Revenue is concentrated in a few customers such as Microsoft and OpenAI.",
    "competitors": [
@@ -1779,6 +1881,23 @@
    "subindustry": "pharma-biotech",
    "ticker": "Private (Clayton, Dubilier & Rice and TPG)",
    "updated": "2026-11-14"
+  },
+  "cpp-investments": {
+   "businessModel": "Invests the Canada Pension Plan's money across public markets, private equity, infrastructure and real estate to fund future pensions.",
+   "competitors": [
+    "Ontario Teachers' Pension Plan",
+    "CDPQ",
+    "OMERS",
+    "GIC",
+    "Norges Bank Investment Management"
+   ],
+   "hq": "Toronto, Canada",
+   "name": "CPP Investments",
+   "sector": "financial-services",
+   "size": "~C$700B+ net assets (approx., 2026)",
+   "subindustry": "asset-wealth",
+   "ticker": "Private (Crown corporation managing the Canada Pension Plan fund)",
+   "updated": "2026-12-04"
   },
   "credit-agricole": {
    "businessModel": "A cooperative-rooted French banking group that earns interest on retail and corporate loans and fees from asset management, insurance and investment banking.",
@@ -2992,6 +3111,23 @@
    "ticker": "XETRA: HLAG",
    "updated": "2026-11-13"
   },
+  "harrington-process-solutions": {
+   "businessModel": "Distributes engineered pipe, valves and fluid-handling products for corrosive and high-purity uses from 90 locations, mostly for repeat maintenance work.",
+   "competitors": [
+    "Ferguson",
+    "Motion Industries",
+    "Fastenal",
+    "Grainger",
+    "MRC Global"
+   ],
+   "hq": "Chino, CA",
+   "name": "Harrington Process Solutions",
+   "sector": "advanced-industries",
+   "size": "~$1.0B revenue expected in 2026",
+   "subindustry": "industrial-machinery",
+   "ticker": "Private (Bain Capital; being acquired by Core & Main)",
+   "updated": "2026-12-04"
+  },
   "hdfc-bank": {
    "businessModel": "India's largest private bank, earning net interest income on retail, business and mortgage loans funded by deposits, plus fees from cards and wealth products.",
    "competitors": [
@@ -3008,6 +3144,23 @@
    "subindustry": "banking",
    "ticker": "NSE: HDFCBANK; NYSE: HDB",
    "updated": "2026-11-28"
+  },
+  "hershey": {
+   "businessModel": "Makes and sells chocolate, candy and salty snacks such as Hershey's, Reese's and SkinnyPop through grocery, mass and convenience stores.",
+   "competitors": [
+    "Mars",
+    "Mondelez",
+    "Ferrero",
+    "Nestlé",
+    "Lindt"
+   ],
+   "hq": "Hershey, PA",
+   "name": "The Hershey Company",
+   "sector": "consumer-retail",
+   "size": "~$11B+ revenue (approx., 2025)",
+   "subindustry": "cpg",
+   "ticker": "NYSE: HSY",
+   "updated": "2026-12-04"
   },
   "hewlett-packard-enterprise": {
    "businessModel": "Sells servers (including AI systems), networking equipment and storage to companies, governments and cloud providers, plus related services and subscription software.",
@@ -3712,6 +3865,24 @@
    "ticker": "NYSE: KSS",
    "updated": "2026-11-24"
   },
+  "kroger": {
+   "businessModel": "Runs about 2,700 supermarkets plus pharmacies and fuel centers, earning thin grocery margins topped up by private-label goods and retail media advertising.",
+   "competitors": [
+    "Walmart",
+    "Costco",
+    "Albertsons",
+    "Ahold Delhaize",
+    "Aldi",
+    "Amazon"
+   ],
+   "hq": "Cincinnati, OH",
+   "name": "Kroger",
+   "sector": "consumer-retail",
+   "size": "~$147B revenue (approx., FY2025)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NYSE: KR",
+   "updated": "2026-12-04"
+  },
   "kymera-therapeutics": {
    "businessModel": "A clinical-stage biotech developing oral drugs that degrade disease-causing proteins; earns partnership payments today and aims to sell its own drugs.",
    "competitors": [
@@ -3911,6 +4082,23 @@
    "subindustry": "aerospace-defense",
    "ticker": "Euronext Paris: LBIRD",
    "updated": "2026-11-28"
+  },
+  "lundin-mining": {
+   "businessModel": "Mines copper, zinc, gold and nickel in the Americas and Europe and sells concentrate to smelters.",
+   "competitors": [
+    "First Quantum",
+    "Teck Resources",
+    "Antofagasta",
+    "Hudbay Minerals",
+    "Capstone Copper"
+   ],
+   "hq": "Vancouver, Canada",
+   "name": "Lundin Mining",
+   "sector": "energy-materials",
+   "size": "~$3.5B+ revenue (approx., 2025)",
+   "subindustry": "metals-mining",
+   "ticker": "TSX: LUN",
+   "updated": "2026-12-04"
   },
   "lvmh": {
    "businessModel": "Owns luxury brands across fashion and leather goods, wines and spirits, perfume and cosmetics, watches and jewelry, and selective retail, earning high margins by selling mostly through its own stores at controlled prices.",
@@ -5267,6 +5455,23 @@
    "ticker": "NYSE: RDDT",
    "updated": "2026-10-30"
   },
+  "regeneron": {
+   "businessModel": "Discovers and sells antibody drugs, led by the eye drug Eylea and a share of profits from Dupixent sold with Sanofi.",
+   "competitors": [
+    "Roche",
+    "Novartis",
+    "Amgen",
+    "AbbVie",
+    "Biogen"
+   ],
+   "hq": "Tarrytown, NY",
+   "name": "Regeneron Pharmaceuticals",
+   "sector": "healthcare",
+   "size": "~$14B+ revenue (approx., 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "Nasdaq: REGN",
+   "updated": "2026-12-04"
+  },
   "restaurant-brands-international": {
    "businessModel": "Franchises Tim Hortons, Burger King, Popeyes and Firehouse Subs and earns royalties on franchisee sales, plus rent and supply income, so it owns few restaurants itself.",
    "competitors": [
@@ -5641,6 +5846,23 @@
    "subindustry": "semiconductors",
    "ticker": "NASDAQ: STX",
    "updated": "2026-11-28"
+  },
+  "sentinelone": {
+   "businessModel": "Sells AI-based endpoint, cloud and identity security software as subscriptions, priced per device or workload.",
+   "competitors": [
+    "CrowdStrike",
+    "Microsoft",
+    "Palo Alto Networks",
+    "Trend Micro",
+    "Sophos"
+   ],
+   "hq": "Mountain View, CA",
+   "name": "SentinelOne",
+   "sector": "tmt",
+   "size": "~$1.2B revenue (FY2027 guidance)",
+   "subindustry": "software-cloud",
+   "ticker": "NYSE: S",
+   "updated": "2026-12-04"
   },
   "servicenow": {
    "businessModel": "Sells subscription workflow software that automates IT, HR and customer service tasks for large companies, with multi-year contracts.",
@@ -6410,6 +6632,23 @@
    "subindustry": "automotive-mobility",
    "ticker": "Nasdaq: TSLA",
    "updated": "2026-10-22"
+  },
+  "teva": {
+   "businessModel": "The largest generic-drug maker, which also sells branded drugs such as Austedo and Ajovy and markets biosimilars.",
+   "competitors": [
+    "Sandoz",
+    "Viatris",
+    "Sun Pharma",
+    "Amneal",
+    "Hikma"
+   ],
+   "hq": "Tel Aviv, Israel",
+   "name": "Teva Pharmaceutical",
+   "sector": "healthcare",
+   "size": "~$16B+ revenue (approx., 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NYSE: TEVA",
+   "updated": "2026-12-04"
   },
   "texas-instruments": {
    "businessModel": "Designs and manufactures analog and embedded processing chips that manage power and signals, sold to tens of thousands of customers in industrial, automotive, personal electronics and data center markets. It makes most chips in its own US factories.",
