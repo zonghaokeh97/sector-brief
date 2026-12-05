@@ -541,6 +541,23 @@
    "ticker": "NYSE: AXP",
    "updated": "2026-10-25"
   },
+  "amgen": {
+   "businessModel": "Discovers, makes and sells biologic medicines for bone health, cancer, heart disease and inflammation, earning high margins on patented drugs and also selling its own biosimilars.",
+   "competitors": [
+    "Pfizer",
+    "Novartis",
+    "AstraZeneca",
+    "Regeneron",
+    "Eli Lilly"
+   ],
+   "hq": "Thousand Oaks, California",
+   "name": "Amgen",
+   "sector": "healthcare",
+   "size": "Revenue ~$33B (approx., 2024)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: AMGN",
+   "updated": "2026-12-05"
+  },
   "analog-devices": {
    "businessModel": "Designs and makes analog, mixed-signal and power chips that convert real-world signals into data, sold mainly to industrial, automotive and communications customers. Many parts stay in production for years, which supports high margins.",
    "competitors": [
@@ -2204,6 +2221,23 @@
    "ticker": "NASDAQ: DASH",
    "updated": "2026-10-31"
   },
+  "dr-reddys": {
+   "businessModel": "Makes and sells generic drugs, biosimilars and active pharmaceutical ingredients, with North America its largest market, earning money by launching low-cost copies once brand-name patents expire.",
+   "competitors": [
+    "Sun Pharma",
+    "Cipla",
+    "Teva",
+    "Sandoz",
+    "Lupin"
+   ],
+   "hq": "Hyderabad, India",
+   "name": "Dr. Reddy's Laboratories",
+   "sector": "healthcare",
+   "size": "Revenue ~$3.8B (approx., fiscal 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NYSE: RDY",
+   "updated": "2026-12-05"
+  },
   "draftkings": {
    "businessModel": "Runs online sports betting, casino games and a prediction-markets product, earning a margin on money wagered.",
    "competitors": [
@@ -2253,6 +2287,21 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE: EROK",
    "updated": "2026-11-23"
+  },
+  "el-paso-electric": {
+   "businessModel": "Regulated utility that generates, transmits and sells electricity in west Texas and southern New Mexico, earning an approved return on the plants and lines it builds.",
+   "competitors": [
+    "Xcel Energy",
+    "Public Service Company of New Mexico",
+    "Texas-New Mexico Power"
+   ],
+   "hq": "El Paso, Texas",
+   "name": "El Paso Electric",
+   "sector": "energy-materials",
+   "size": "~2,800 MW of generation (2026)",
+   "subindustry": "power-utilities",
+   "ticker": "Private (Infrastructure Investments Fund)",
+   "updated": "2026-12-05"
   },
   "elders": {
    "businessModel": "Sells farm inputs such as seed, fertilizer and chemicals, and earns commissions as an agent for livestock, wool and rural property, plus farm finance and insurance.",
@@ -4500,12 +4549,12 @@
     "Schneider Electric"
    ],
    "hq": "Racine, Wisconsin",
-   "name": "Modine Manufacturing",
+   "name": "Modexus Solutions (formerly Modine)",
    "sector": "advanced-industries",
-   "size": "Market value ~$5.6B before Samsung talks (Nov 2026)",
+   "size": "Market value ~$7.6B before reported $15B Samsung offer (Dec 2026)",
    "subindustry": "industrial-machinery",
    "ticker": "NYSE: MOD",
-   "updated": "2026-11-14"
+   "updated": "2026-12-05"
   },
   "monte-dei-paschi": {
    "businessModel": "The world's oldest bank: an Italian retail and business lender that earns interest and fees, and now controls investment bank Mediobanca.",
@@ -6235,6 +6284,22 @@
    "ticker": "NASDAQ: SPCX",
    "updated": "2026-10-21"
   },
+  "spicejet": {
+   "businessModel": "Low-cost Indian airline that sells domestic and short-haul international tickets, plus charter and cargo flights, mostly with leased Boeing and turboprop aircraft.",
+   "competitors": [
+    "IndiGo",
+    "Air India",
+    "Air India Express",
+    "Akasa Air"
+   ],
+   "hq": "Gurugram, India",
+   "name": "SpiceJet",
+   "sector": "consumer-retail",
+   "size": "Domestic market share ~1% (Oct 2026)",
+   "subindustry": "travel-hospitality",
+   "ticker": "BSE: 500285",
+   "updated": "2026-12-05"
+  },
   "sqm": {
    "businessModel": "Pumps lithium-rich brine from Chile's Atacama desert and sells lithium carbonate and hydroxide to battery makers, plus iodine and specialty fertilizers; profit swings with lithium prices.",
    "competitors": [
@@ -7020,6 +7085,23 @@
    "subindustry": "transport-logistics",
    "ticker": "NYSE: UBER",
    "updated": "2026-11-05"
+  },
+  "ulta-beauty": {
+   "businessModel": "Runs about 1,400 US beauty stores and a website selling cosmetics, skincare, fragrance and hair care from mass to prestige brands, plus in-store salon services, and earns extra income from its large loyalty program and brand advertising.",
+   "competitors": [
+    "Sephora (LVMH)",
+    "Walmart",
+    "Target",
+    "Amazon",
+    "CVS Health"
+   ],
+   "hq": "Bolingbrook, Illinois",
+   "name": "Ulta Beauty",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$11-12B (approx., fiscal 2025)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NASDAQ: ULTA",
+   "updated": "2026-12-05"
   },
   "unicredit": {
    "businessModel": "Pan-European bank that earns net interest income on loans across Italy, Germany, Central and Eastern Europe, plus fees and insurance income.",

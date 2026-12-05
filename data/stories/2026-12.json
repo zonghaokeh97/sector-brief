@@ -1781,5 +1781,443 @@
   "subindustry": "telecom",
   "summary": "The European Investment Bank and the European Commission are providing €433 million to expand Vodafone's networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania, made up of a €350 million EIB loan and an €83 million EU grant. The work, carried out by Vodafone's African arm Vodacom, includes about 5,500 new mobile sites in Egypt, Ethiopia and South Africa and fiber to 463,000 homes in Mozambique and Tanzania. More than 65 million customers should benefit, and the grant is meant to bring internet access to over four million people in rural areas. Equipment will come from Ericsson and Nokia.",
   "tags": []
+ },
+ "2026-12-05-01": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-05",
+  "headline": "Nvidia misses its quarterly filing deadline and reports material weaknesses in its financial controls",
+  "numbers": [
+   "Share move Friday: -7.8%, then about -2.7% after hours",
+   "New filing deadline: December 9",
+   "Board probe opened: November 8",
+   "Last late quarterly report: September 2006"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "A material weakness is a formal admission that a company's checks on its own reporting failed, and for the world's most valuable chipmaker it raises the cost of trust with investors, auditors and regulators. The export-control angle matters most for the business, because any finding that chips reached China improperly could bring fines or tighter licensing that slow sales. Rivals such as AMD and custom-chip makers gain if buyers start to spread their orders. The open question is whether the probe stays a governance matter or turns into penalties that limit where Nvidia can sell.",
+  "sources": [
+   {
+    "title": "StockAnalysis: Nvidia delays its 10-Q and reports material weaknesses",
+    "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+   },
+   {
+    "title": "NBC News: Nvidia says senior management failed to report relationships",
+    "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878"
+   },
+   {
+    "title": "Investing.com: Nvidia shares slide on Semafor report of 10-Q delay",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Nvidia filed a late-filing notice on December 4 saying it cannot submit its third-quarter 10-Q on time. It tied the delay to a board investigation opened on November 8 into undisclosed relationships of senior management, including chief executive Jensen Huang and former executive Ajay Puri, and to possible export-control violations. The company said the probe found material weaknesses in its controls over financial reporting, though it said its published results contain no misstatement. It is also re-checking some shipments of controlled products in Taiwan. The shares fell 7.8% on Friday and about 2.7% more after hours; the new deadline is December 9.",
+  "tags": []
+ },
+ "2026-12-05-02": {
+  "companies": [
+   "openai",
+   "nvidia",
+   "coreweave",
+   "oracle"
+  ],
+  "date": "2026-12-05",
+  "headline": "OpenAI's revenue stalls at about $50 billion a year, nearly 20% below plan, and drags AI stocks down",
+  "numbers": [
+   "Annualized revenue: ~$50B, flat over two months",
+   "Gap to internal Q4 target: ~20%",
+   "Compute commitments through 2030: ~$750B",
+   "Nasdaq on Dec 4: -2.4% to 24,187"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "OpenAI is one of the largest buyers of AI computing, so its revenue decides whether the chip makers, cloud providers and data center builders that serve it get paid on the scale they planned. Flat revenue against fixed compute commitments in the hundreds of billions squeezes OpenAI's cash and raises the risk that suppliers such as Oracle and the neoclouds see orders delayed or renegotiated. Rivals with steadier enterprise revenue, and investors who doubted the AI spending boom, gain from the shift in sentiment. The open question is whether this is a one-model stumble or a sign that paying demand for AI is growing more slowly than capacity.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: OpenAI revenue worries rattle AI trade",
+    "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+   },
+   {
+    "title": "Eurasia Business News: Stock market today, December 4, 2026",
+    "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today live, December 4",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "The Wall Street Journal reported on December 4 that OpenAI ended November with about $50 billion in annualized revenue, roughly flat from two months earlier and nearly 20% below its internal target for the quarter. People familiar with the matter blamed a weak reception for its latest model, GPT-6.2. OpenAI has about $750 billion of computing commitments through 2030 and says it held more than $130 billion on its balance sheet at the end of the third quarter. The Nasdaq fell 2.4% and the S&P 500 1.5%, with chip and AI cloud stocks such as Nvidia and CoreWeave among the biggest losers.",
+  "tags": []
+ },
+ "2026-12-05-03": {
+  "companies": [
+   "samsung-electronics",
+   "modine",
+   "vertiv"
+  ],
+  "date": "2026-12-05",
+  "headline": "Samsung nears a $15 billion cash deal for data center cooling maker Modexus, formerly Modine",
+  "numbers": [
+   "Reported price: ~$15B in cash",
+   "Modexus market value before report: ~$7.6B",
+   "After-hours share move: +60%+",
+   "Samsung's previous largest deal: Harman, $8B (2017)"
+  ],
+  "order": 3,
+  "sector": "advanced-industries",
+  "soWhat": "AI chips run so hot that cooling has become a bottleneck for data centers, turning a once-sleepy equipment niche into a growth business. Buying Modexus would let Samsung sell hyperscalers more of the data center beyond memory chips, and put it head to head with Vertiv, Daikin and LG Electronics. Paying about twice market value only works if data center building keeps its pace, which is the same bet that OpenAI's revenue news called into question on the same day. The open question is whether cooling demand holds up if AI spending slows.",
+  "sources": [
+   {
+    "title": "Edaily: Samsung in final stages of Modexus acquisition",
+    "url": "https://en.edaily.co.kr/news/eda202612055044/"
+   },
+   {
+    "title": "Bloomberg Law: Samsung said to near $15 billion deal for Modexus Solutions",
+    "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+   },
+   {
+    "title": "Yahoo Finance: MOD stock soars after hours on Samsung buyout report",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mod-stock-soars-hours-15b-225233448.html"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "Samsung Electronics is in final-stage talks to buy Modexus Solutions, the Wisconsin cooling company renamed from Modine last month, for about $15 billion in cash, Bloomberg reported on December 4. That is roughly double Modexus's market value of about $7.6 billion at Friday's close, and its shares jumped more than 60% after hours. A deal could be announced as early as next week, though talks could still fail. It would be Samsung's largest acquisition, ahead of the $8 billion Harman purchase in 2017, and builds on its €1.5 billion takeover of Germany's FlaktGroup, completed in November 2025.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-05-04": {
+  "companies": [],
+  "date": "2026-12-05",
+  "headline": "India's central bank raises rates by a larger-than-expected half point to 6% as inflation breaks its ceiling",
+  "numbers": [
+   "Repo rate: 6.00% (+0.50 pt)",
+   "October retail inflation: 6.09%",
+   "FY2027 growth forecast: 7.5% (from 7.1%)",
+   "Core inflation: 4.5%"
+  ],
+  "order": 4,
+  "sector": "macro",
+  "soWhat": "A bigger hike signals that the RBI wants to stop high fuel and food prices from feeding into wages and expectations. Borrowers such as homebuyers, small firms and auto buyers face higher loan costs, while banks may earn wider margins on loans that reprice quickly. Higher rates also make Indian bonds more attractive to foreign investors, which supports the rupee and cuts the cost of imported oil. The open question is whether growth near 7.5% can absorb more tightening if inflation stays near 6% into 2027.",
+  "sources": [
+   {
+    "title": "Finnovate: RBI hikes repo rate to 6% in December 2026",
+    "url": "https://www.finnovate.in/learn/blog/rbi-repo-rate-hike-december-2026"
+   },
+   {
+    "title": "Shoonya: RBI repo rate hike 2026, 50 bps rise in December",
+    "url": "https://shoonya.com/blog/rbi-repo-rate-hike-2026/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Reserve Bank of India raised its repo rate by 50 basis points to 6.00% on December 4, its second straight increase after a quarter-point rise in October. Most economists had expected a 25-point move. Retail inflation reached 6.09% in October, above the bank's 6% upper limit, and core inflation rose to 4.5%. The bank raised its growth forecast for the fiscal year to March 2027 to 7.5% from 7.1%, saying strong growth gives it room to tighten.",
+  "tags": []
+ },
+ "2026-12-05-05": {
+  "companies": [],
+  "date": "2026-12-05",
+  "headline": "Brent ends the week near $92 as diesel margins halve from their peak and traders brace for a 2027 surplus",
+  "numbers": [
+   "Brent: $91.63 (-1.4% day, ~-4% week)",
+   "WTI: $83.15, flat on the week",
+   "Diesel crack: ~$63/bbl, from ~$120 in September",
+   "2027 surplus forecast: ~3M bbl/day (Macquarie)"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "Crude prices are still more than 40% higher than a year ago because of the Iran war, but the market is now pricing a glut rather than a shortage. The fall in diesel margins shows the squeeze easing downstream: US refiners running near record rates rebuilt stocks, which helps truckers, airlines and farmers but cuts refiners' bumper profits. Producers are hedging future output to lock in today's prices, which adds selling pressure. The open question is whether renewed tanker attacks in the Strait of Hormuz can cut flows again before the expected surplus arrives.",
+  "sources": [
+   {
+    "title": "Rigzone (Bloomberg): Oil ends week lower amid market slump",
+    "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+   },
+   {
+    "title": "EnergyNow: Oil prices fall Friday, WTI closes at $83.15, Brent at $91.63",
+    "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude for February settled at $91.63 a barrel on December 4, down 1.4% on the day, while US WTI fell 1.4% to $83.15. Brent ended the week about 4% lower, though part of that reflects the switch to a new front-month contract; WTI was flat for the week. Diesel futures hit their lowest since early July, and the diesel crack spread, a refiner's margin for turning crude into diesel, fell to about $63 a barrel from almost $120 in September. Macquarie expects supply to exceed demand by about 3 million barrels a day in 2027, in line with forecasts from the IEA, Goldman Sachs and JPMorgan.",
+  "tags": []
+ },
+ "2026-12-05-06": {
+  "companies": [
+   "tsmc",
+   "apple",
+   "amd"
+  ],
+  "date": "2026-12-05",
+  "headline": "TSMC breaks ground on its fifth Arizona chip plant and lifts its US commitment to $265 billion",
+  "numbers": [
+   "Total Arizona commitment: $265B",
+   "Initial plan (2020): $12B",
+   "Jobs: 18,000 direct, ~20,000 indirect",
+   "TSMC share of leading-edge chips: 90%+"
+  ],
+  "order": 6,
+  "sector": "tmt",
+  "soWhat": "TSMC makes more than 90% of the world's leading-edge chips, almost all in Taiwan, so moving capacity to the US reduces the risk that a crisis in the Taiwan Strait halts supply for Apple, Nvidia and AMD. Adding packaging matters because chips made in Arizona still had to fly to Asia to be finished. US-made chips cost more to produce, so TSMC will need customers or subsidies to cover the gap. The open question is whether demand stays strong enough to fill five or more Arizona plants if AI spending cools.",
+  "sources": [
+   {
+    "title": "CNBC: TSMC adds $100 billion to Arizona chipmaking buildout",
+    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "TSMC broke ground on its fifth chip factory in Phoenix on December 4 and announced an additional $100 billion for its Arizona campus, bringing its total commitment there to $265 billion, up from an initial $12 billion. The company says the build will create 18,000 direct jobs and about 20,000 more in the region. At least two advanced packaging plants are planned; TSMC now does all such packaging in Asia. Apple is the site's first customer, and AMD says it has shipped millions of data center processors made there.",
+  "tags": []
+ },
+ "2026-12-05-07": {
+  "companies": [
+   "sk-hynix"
+  ],
+  "date": "2026-12-05",
+  "headline": "SK Hynix drops a planned $45 billion memory chip plant in New York after US export licenses stall",
+  "numbers": [
+   "Cancelled plant: ~$45B",
+   "Site: Marcy, New York",
+   "Blocking issue: export licenses for Dalian, China plant"
+  ],
+  "order": 7,
+  "sector": "tmt",
+  "soWhat": "The cancellation shows how US export controls on China can work against US goals to bring chip factories home: a company that earns much of its memory income in China needs to keep those plants current to afford new ones elsewhere. NAND flash, used in phones and data center storage, swings between shortage and glut, so builders pull back fast when prices soften. Rivals with plants outside China, such as Samsung, Micron and Kioxia, face less of this squeeze. The open question is whether Washington will ease licenses for allies' China plants to win US investment.",
+  "sources": [
+   {
+    "title": "Crypto Briefing: SK Hynix cancels $45B chip factory plans in New York",
+    "url": "https://cryptobriefing.com/sk-hynix-cancels-45b-chip-factory-plans-in-new-york-amid-export-delays/"
+   },
+   {
+    "title": "Korea Daily: SK Hynix cancels $45B New York plant project",
+    "url": "https://en.koreadaily.com/sk-hynix-new-york-nand-plant-cancellation/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Solidigm, the US unit of SK Hynix, has dropped its plan for a roughly $45 billion NAND flash memory plant at the Marcy Nanocenter near Utica, New York, Reuters reported on December 4. The company had made US approval of equipment exports for its existing NAND plant in Dalian, China a condition of the US build, because Dalian's revenue was meant to help fund it. Those licenses were never granted. A cooling NAND market also weighed on the decision, and Solidigm is said to be looking at other locations without committing to one.",
+  "tags": []
+ },
+ "2026-12-05-08": {
+  "companies": [
+   "swiss-re"
+  ],
+  "date": "2026-12-05",
+  "headline": "Swiss Re shares fall 6% as softer property pricing trims its 2027 profit target",
+  "numbers": [
+   "2027 EPS target: $15 (net income >$4.2B)",
+   "P&C Re combined ratio target: <87% (from <85%)",
+   "Extra buyback: up to $1B",
+   "Share move: about -6%"
+  ],
+  "order": 8,
+  "sector": "financial-services",
+  "soWhat": "Reinsurers enjoyed several years of high prices after heavy catastrophe losses, but plenty of new capital and few big disasters are now pushing prices down. A higher combined ratio target means Swiss Re expects to keep less of each premium as profit, which hurts reinsurers and helps primary insurers that buy their cover. Buybacks show the industry has more capital than it can put to work at good prices. The open question is how far property prices fall before a large catastrophe year turns the cycle again.",
+  "sources": [
+   {
+    "title": "Investing.com: Swiss Re sets $15 EPS target for 2027, launches $1 bln buyback",
+    "url": "https://investing.com/news/stock-market-news/swiss-re-sets-15-eps-target-for-2027-launches-1-bln-buyback-93CH-5066222"
+   },
+   {
+    "title": "Insurance Day: Swiss Re shares fall as reinsurer trims 2027 targets",
+    "url": "https://www.insuranceday.com/ID1158650/Swiss-Re-shares-fall-5-as-reinsurer-trims-earnings-targets-for-2027"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Swiss Re set a 2027 target of $15 earnings per share, equal to more than $4.2 billion of net income and about 2% below the per-share equivalent of its 2026 goal, on December 4. It loosened its target for property and casualty reinsurance to a combined ratio below 87%, from below 85%, citing more competition in property lines. The reinsurer launched an extra buyback of up to $1 billion and aims to cut operating costs by $500 million by 2028. The shares fell about 6% to 143.15 Swiss francs.",
+  "tags": []
+ },
+ "2026-12-05-09": {
+  "companies": [
+   "freedom-holding"
+  ],
+  "date": "2026-12-05",
+  "headline": "SEC charges brokerage Freedom Holding and its CEO with fraud, alleging nearly $4 billion of unbought US shares",
+  "numbers": [
+   "Shares owed to customers: ~$400M (2020) to ~$4B (2026), per SEC",
+   "Share move: about -25%",
+   "SEC warning (Wells) notices: March 2026"
+  ],
+  "order": 9,
+  "sector": "financial-services",
+  "soWhat": "A broker earns trust by actually holding the assets on its statements, so an allegation that billions of dollars of shares were never bought goes to the core of the business. If the SEC is right, the gap is a liability the company never recorded, and customers could rush to withdraw. Clearing firms, auditors and research firms that relied on Freedom's reports also face questions. The open question is whether Freedom can show the shares exist, or whether the gap is real and must be covered.",
+  "sources": [
+   {
+    "title": "Investing.com: Freedom Holding shares plunge as SEC charges company and CEO",
+    "url": "https://www.investing.com/news/stock-market-news/freedom-holding-shares-plunge-as-sec-charges-company-and-ceo-with-fraud-5067450"
+   },
+   {
+    "title": "Seeking Alpha: Freedom Holding tumbles 25% amid SEC fraud charges",
+    "url": "https://seekingalpha.com/news/4679572-freedom-holding-tumbles-25-percent-amid-sec-fraud-charges-against-company-and-ceo"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "The US Securities and Exchange Commission sued Freedom Holding and chief executive Timur Turlov in federal court in New York on December 4. It alleges the company's overseas brokerage told customers it could buy US IPO shares and other US stocks for them, but did not execute many of those trades, listed securities customers did not own and booked hundreds of millions of dollars of commissions improperly. The value of US shares owed to customers grew from about $400 million in 2020 to nearly $4 billion in 2026, the SEC says. The shares fell about 25%; Freedom had contested the case since receiving warnings in March, and the claims are unproven.",
+  "tags": []
+ },
+ "2026-12-05-10": {
+  "companies": [
+   "el-paso-electric",
+   "meta"
+  ],
+  "date": "2026-12-05",
+  "headline": "Texas approves El Paso Electric's $500 million gas plant for a Meta data center, with Meta bearing the cost",
+  "numbers": [
+   "Plant cost: ~$500M",
+   "Capacity: 366 MW (225 MW to Meta)",
+   "Generators: 813 small gas units",
+   "First power: by June 2027"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "Data centers want power faster than grids can be built, and households fear paying for plants built for tech companies. This order shows one answer: a dedicated plant whose cost stays with the data center owner, so the utility earns a return without raising other bills. Many small engines can be installed faster than a large turbine, but they wear out in about 20 years. The open question is who pays for the plant's later years if Meta's needs shrink once the grid catches up.",
+  "sources": [
+   {
+    "title": "El Paso Matters: Texas PUC approves El Paso Electric's McCloud plant for Meta data center",
+    "url": "https://elpasomatters.org/2026/12/03/texas-puc-approves-el-paso-electrics-mccloud-plant-for-meta-data-center/"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Texas utility regulators approved El Paso Electric's roughly $500 million McCloud plant, a 366-megawatt site made of 813 small natural gas generators built by Houston's ERock. It will supply 225 MW to a Meta data center in northeast El Paso while the grid is expanded, with power due by June 2027. Meta pays for the power during an exclusive supply period of up to five years, and the order bars the utility from charging other customers for the plant's costs unless regulators later lift that limit. Meta's campus investment is more than $10 billion, and its power needs could reach 1,000 MW.",
+  "tags": []
+ },
+ "2026-12-05-11": {
+  "companies": [
+   "barrick"
+  ],
+  "date": "2026-12-05",
+  "headline": "Militants attack Barrick's Reko Diq copper-gold project in Pakistan, killing at least five",
+  "numbers": [
+   "Deaths: at least 5 (4 civilians, 1 security officer)",
+   "People rescued: 950+",
+   "Barrick stake: 50%",
+   "Project review extended to: mid-2027"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Big new copper mines are scarce, and Reko Diq was meant to be one of the few that could add supply as demand from power grids and electric vehicles grows. Repeated attacks raise the cost of security and insurance, make lenders more cautious and could push Barrick to delay the project further. That supports copper prices and the value of mines in safer countries such as Chile, Peru and Argentina. The open question is whether Barrick keeps the project on hold beyond its mid-2027 review.",
+  "sources": [
+   {
+    "title": "Al Jazeera: Armed fighters take hostages at Pakistan's Barrick copper-gold mine",
+    "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Armed fighters attacked the camp at Barrick Mining's Reko Diq project in Balochistan's Chagai district on December 5, killing at least four civilians and one security officer, a Pakistani official said. Security forces rescued more than 950 people, including foreigners, while about two dozen hostages remained in one part of the camp. The Balochistan Liberation Front claimed the attack. Reko Diq is one of the world's largest undeveloped copper-gold deposits; Barrick owns 50%, three Pakistani state firms 25% and the Balochistan government the rest, and Barrick had already slowed development and extended its review to mid-2027 over security.",
+  "tags": []
+ },
+ "2026-12-05-12": {
+  "companies": [
+   "ulta-beauty"
+  ],
+  "date": "2026-12-05",
+  "headline": "Ulta Beauty grows same-store sales 5.8% and raises its full-year outlook on steady beauty demand",
+  "numbers": [
+   "Net sales: ~$3.1B (+7.8%)",
+   "Comparable sales: +5.8% (transactions +4.0%)",
+   "EPS: $5.90 vs $5.63 expected",
+   "FY EPS outlook: $29.05-$29.25"
+  ],
+  "order": 12,
+  "sector": "consumer-retail",
+  "soWhat": "Beauty has held up better than most discretionary spending because products such as skincare and cosmetics are small, frequent purchases that shoppers treat as affordable treats. Growth led by more transactions, not higher prices, suggests Ulta is winning visits from department stores and drugstores. Brands that sell through Ulta gain shelf space and data from its large loyalty program. The open question is whether that demand lasts as US hiring weakens and rates rise.",
+  "sources": [
+   {
+    "title": "Ulta Beauty: Third quarter fiscal 2026 results",
+    "url": "https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and"
+   },
+   {
+    "title": "Investing.com: Ulta Beauty tops Q3 2026 estimates and lifts outlook",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-ulta-beauty-tops-q3-2026-estimates-and-lifts-outlook-93CH-5065723"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Ulta Beauty's net sales rose 7.8% to about $3.1 billion in its fiscal third quarter, it said on December 3. Comparable sales grew 5.8%, driven mostly by a 4.0% rise in transactions, and operating income climbed 11.7%. Earnings per share rose 14.8% to $5.90, above analysts' estimate of $5.63. The company now expects full-year comparable sales growth of 4.4% to 4.5%, up from 3.2% to 3.7%, and earnings of $29.05 to $29.25 a share.",
+  "tags": []
+ },
+ "2026-12-05-13": {
+  "companies": [
+   "spicejet"
+  ],
+  "date": "2026-12-05",
+  "headline": "India's SpiceJet suspends all scheduled flights until December 10 as fuel costs and unpaid bills mount",
+  "numbers": [
+   "Suspension: Dec 5-10",
+   "Permitted daily flights: ~66 cut to ~20",
+   "Aircraft flying: 6 (about 40 grounded)",
+   "Planned fundraising: up to ₹5,500 crore"
+  ],
+  "order": 13,
+  "sector": "consumer-retail",
+  "soWhat": "Airlines earn thin margins and pay for fuel, leases and airport fees up front, so a doubling of fuel costs can push a weak carrier into a cash crisis within months. Once airports demand cash in advance and lessors take back planes, flying fewer routes cuts revenue further. Larger rivals IndiGo and Air India pick up SpiceJet's passengers and slots at busy airports. The open question is whether new money arrives before lessors and suppliers force a longer shutdown.",
+  "sources": [
+   {
+    "title": "Aviation A2Z: SpiceJet suspends scheduled flights amid cash crunch",
+    "url": "https://aviationa2z.com/index.php/2026/12/05/spicejet-suspends-scheduled-flights-amid-cash-crunch/"
+   },
+   {
+    "title": "Malay Mail: SpiceJet grounds scheduled flights from Dec 5-10",
+    "url": "https://www.malaymail.com/news/money/2026/12/05/indias-spicejet-grounds-scheduled-flights-from-dec-5-10-amid-financial-operational-woes/246036"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "SpiceJet said late on December 4 that it will halt scheduled flights from December 5 to December 10 and resume on December 11 with a smaller timetable, while still running charters. The airline says the West Asia conflict has more than doubled its jet fuel costs. India's aviation regulator had already cut its permitted schedule from about 66 daily flights to about 20, and only six aircraft were flying in early December, with about 40 grounded. Its board has approved raising up to ₹5,500 crore, but that money is not yet secured.",
+  "tags": []
+ },
+ "2026-12-05-14": {
+  "companies": [],
+  "date": "2026-12-05",
+  "headline": "Canada adds 24,000 jobs in November and unemployment falls to 6.4%, mainly as fewer people look for work",
+  "numbers": [
+   "Jobs added: 24,000",
+   "Unemployment rate: 6.4% (from 6.7%)",
+   "Full-time: +47,000; part-time: -23,000",
+   "Wage growth: 2.4% a year"
+  ],
+  "order": 14,
+  "sector": "macro",
+  "soWhat": "A steadier job market gives the Bank of Canada more room to raise rates to fight inflation, and some economists now expect a hike next week. The fall in unemployment is less strong than it looks because it came from fewer job seekers rather than a hiring boom. Wage growth of 2.4% is below inflation, so household spending power is still being squeezed. The open question is whether the central bank tightens into an economy that has only just stopped shedding jobs.",
+  "sources": [
+   {
+    "title": "Statistics Canada: Labour Force Survey, November 2026",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+   },
+   {
+    "title": "Global News: Unemployment fell to 6.4% in November",
+    "url": "https://globalnews.ca/news/12178868/jobs-unemployment-report-november-2026/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Canadian employment rose by 24,000 in November, Statistics Canada said on December 4, ending a slide in which the country lost more than 100,000 jobs over the previous three months. The unemployment rate fell to 6.4% from 6.7%, mostly because fewer people searched for work. Full-time jobs rose by 47,000 while part-time jobs fell by 23,000. Average hourly wages grew 2.4% from a year earlier to $37.88.",
+  "tags": []
+ },
+ "2026-12-05-15": {
+  "companies": [
+   "alvotech",
+   "dr-reddys",
+   "amgen"
+  ],
+  "date": "2026-12-05",
+  "headline": "FDA approves Alvotech and Dr. Reddy's copies of Amgen's bone drugs Prolia and Xgeva",
+  "numbers": [
+   "Alvotech FDA approvals on Dec 4: 3",
+   "Partnership with Dr. Reddy's signed: May 2024",
+   "FDA accepted the application: March 2025"
+  ],
+  "order": 15,
+  "sector": "healthcare",
+  "soWhat": "Biosimilars are cheaper copies of biologic drugs, and each new rival on the market usually pushes prices down, which helps insurers and patients and erodes the originator's sales. Amgen faces several denosumab rivals, so its franchise will shrink as the copies win formulary places. For Alvotech, pairing with a partner such as Dr. Reddy's or Teva lets it focus on making the drugs while the partner handles pricing and distribution. The open question is how fast prices fall when many copies of the same drug compete.",
+  "sources": [
+   {
+    "title": "Alvotech 6-K: FDA approves denosumab biosimilars",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001898416/000117184326007910/exh_991.htm"
+   },
+   {
+    "title": "Yahoo Finance: Alvotech stock jumps after FDA approves JYELEI",
+    "url": "https://finance.yahoo.com/healthcare/articles/alvotech-stock-jumps-fda-approves-140507890.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The FDA approved SYBDENSI and FIDONCY, biosimilar versions of Amgen's denosumab drugs Prolia and Xgeva, Alvotech said on December 4. Alvotech developed and makes the drugs, while India's Dr. Reddy's holds the US approvals and exclusive US sales rights under a 2024 partnership. Prolia treats osteoporosis and Xgeva prevents bone problems in cancer patients. It was Alvotech's third FDA approval in a single day, alongside its interchangeable copy of Regeneron's eye drug Eylea.",
+  "tags": []
  }
 }

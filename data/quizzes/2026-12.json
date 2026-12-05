@@ -986,5 +986,252 @@
     "subindustry": "payments-fintech"
    }
   ]
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "TSMC currently does all advanced packaging in Asia, so Arizona-made chips had to travel there to be completed. Packaging in the US closes that gap and makes the American supply chain more self-contained.",
+    "id": "2026-12-05:x01",
+    "kind": "today",
+    "options": [
+     "Packaging plants are cheaper to run in the US than in Asia",
+     "Chips made in Arizona still had to be shipped to Asia to be finished",
+     "US law bans importing packaged chips from Taiwan",
+     "Packaging lets TSMC stop making chips in Taiwan entirely"
+    ],
+    "prompt": "TSMC lifted its Arizona commitment to $265 billion and plans at least two advanced packaging plants there. Why does adding packaging matter?",
+    "sector": "tmt",
+    "storyId": "2026-12-05-06",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 3,
+    "explanation": "SK Hynix tied the New York build to US approval of equipment exports for its Dalian NAND plant, whose revenue was meant to help fund the project. Those licenses were never granted, and a cooling NAND market added to the decision.",
+    "id": "2026-12-05:x02",
+    "kind": "today",
+    "options": [
+     "New York refused to provide land for the site",
+     "Customers would not sign long-term purchase contracts",
+     "The CHIPS Act grant was withdrawn by Congress",
+     "US export licenses for equipment at its plant in Dalian, China"
+    ],
+    "prompt": "SK Hynix's US unit dropped a $45 billion New York memory plant. What was the main condition that went unmet?",
+    "sector": "tmt",
+    "storyId": "2026-12-05-07",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Customers trust a broker because the assets on their statements exist. If billions of dollars of shares were never bought, that is an unrecorded liability that could trigger withdrawals, though the SEC's claims are not yet proven.",
+    "id": "2026-12-05:x03",
+    "kind": "today",
+    "options": [
+     "A broker's business rests on actually holding the assets shown on customer statements",
+     "Brokers are banned from earning commissions on IPO shares",
+     "It means the broker paid too much tax on its trading profits",
+     "Brokers must hold all customer assets in cash rather than shares"
+    ],
+    "prompt": "The SEC alleges Freedom Holding owed customers nearly $4 billion of US shares it never bought. Why is that so damaging for a broker?",
+    "sector": "financial-services",
+    "storyId": "2026-12-05-09",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 2,
+    "explanation": "Airlines earn thin margins, around 2% globally in 2026, and pay suppliers in advance. Once airports demand cash up front and lessors take back planes, SpiceJet had to cut flying, which reduced revenue further.",
+    "id": "2026-12-05:x04",
+    "kind": "today",
+    "options": [
+     "Airlines collect ticket revenue only after flights land",
+     "Governments set airline ticket prices in India",
+     "Thin margins and up-front payments for fuel, leases and airport fees leave little cushion",
+     "Airline aircraft cannot be leased, so all planes must be bought outright"
+    ],
+    "prompt": "SpiceJet suspended scheduled flights after fuel costs more than doubled. Why can a weak airline run out of cash so quickly?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-05-13",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 1,
+    "explanation": "Comparable sales exclude new stores, and a 4.0% rise in transactions means more purchases rather than higher prices. That points to Ulta winning visits from other beauty sellers.",
+    "id": "2026-12-05:x05",
+    "kind": "today",
+    "options": [
+     "Ulta raised prices sharply to offset tariffs",
+     "More shoppers are visiting and buying, not just paying more per item",
+     "Ulta opened many new stores during the quarter",
+     "Online sales replaced in-store visits"
+    ],
+    "prompt": "Ulta Beauty's comparable sales rose 5.8%, driven mostly by a 4.0% rise in transactions. What does growth led by transactions suggest?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-05-12",
+    "subindustry": "retail-ecommerce"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "Nvidia says its published results contain no misstatement, so a restatement is not the main risk. The bigger business threat is that export-control violations could bring penalties or tighter licensing that restrict where its chips can be sold.",
+    "id": "2026-12-05:q01",
+    "kind": "today",
+    "options": [
+     "It would force Nvidia to restate several years of published revenue",
+     "It would let rivals copy Nvidia's chip designs without paying licenses",
+     "Findings that chips reached China improperly could bring fines and tighter licenses that limit sales",
+     "It would oblige Nvidia to move its chip production out of Taiwan"
+    ],
+    "prompt": "Nvidia reported material weaknesses in its financial controls tied to an investigation of senior management. Why could the export-control part of the probe matter most for its business?",
+    "sector": "tmt",
+    "storyId": "2026-12-05-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Flat revenue against huge fixed compute commitments squeezes OpenAI's cash, raising the risk that orders to its suppliers are delayed or renegotiated. That is why chip and AI cloud stocks such as Nvidia and CoreWeave fell hardest on December 4.",
+    "id": "2026-12-05:q02",
+    "kind": "today",
+    "options": [
+     "Suppliers such as Oracle and AI cloud firms that built capacity for OpenAI's orders",
+     "Consumer electronics retailers that sell laptops and phones",
+     "Banks that lend to small businesses using AI tools",
+     "Utilities in regions with no data centers"
+    ],
+    "prompt": "OpenAI's annualized revenue stalled near $50 billion while it has about $750 billion of computing commitments through 2030. Who is most exposed if this gap persists?",
+    "sector": "tmt",
+    "storyId": "2026-12-05-02",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 3,
+    "explanation": "Samsung's reported ~$15 billion price for Modexus is about double its ~$7.6 billion market value, so the deal relies on cooling demand staying strong. AI chips run so hot that cooling is a bottleneck, but that demand depends on data center building continuing at pace.",
+    "id": "2026-12-05:q03",
+    "kind": "today",
+    "options": [
+     "The target's history as a maker of car radiators",
+     "How quickly the buyer can change the target's name",
+     "Whether the buyer's own shares rose earlier in the year",
+     "Whether data center construction keeps growing as AI chips run hotter"
+    ],
+    "prompt": "A large electronics maker considers paying about twice market value for a data center cooling specialist. Which factor matters most for whether the price pays off?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-05-03",
+    "subindustry": "industrial-machinery"
+   },
+   {
+    "answer": 1,
+    "explanation": "The RBI lifted the repo rate to 6.00% after October retail inflation hit 6.09%, above its 6% upper limit, with core inflation rising too. Growth was strong, not weak, and the bank raised its forecast to 7.5%.",
+    "id": "2026-12-05:q04",
+    "kind": "today",
+    "options": [
+     "About 5.5%, because growth slowed below 6%",
+     "About 6%, because retail inflation rose above the bank's 6% ceiling",
+     "About 7%, because the rupee fell to a record low",
+     "About 6%, because oil prices pushed the trade balance into surplus"
+    ],
+    "prompt": "The Reserve Bank of India raised its repo rate by half a point. Roughly where is the rate now, and what triggered the larger move?",
+    "sector": "macro",
+    "storyId": "2026-12-05-04",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "The crack spread is a refiner's margin for turning crude into diesel, so its near-halving cuts refining profits. Fuel buyers such as truckers and airlines benefit, while crude producers are affected by the crude price itself, not by this margin.",
+    "id": "2026-12-05:q05",
+    "kind": "today",
+    "options": [
+     "Trucking firms that buy diesel",
+     "Airlines that buy jet fuel",
+     "Refiners, whose profit comes from the gap between crude and fuel prices",
+     "Oil producers that sell crude under long-term contracts"
+    ],
+    "prompt": "The diesel crack spread fell to about $63 a barrel from almost $120 in September. Who loses most from that change?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-05-05",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Meta pays for the power during its exclusive supply period, and the order stops El Paso Electric charging other customers for McCloud's costs. The plant serves Meta while the grid is expanded, so it does not replace the grid permanently.",
+    "id": "2026-12-05:q06",
+    "kind": "today",
+    "options": [
+     "It keeps households from paying for power plants built for one large tech customer",
+     "It lets the utility avoid needing any regulatory approval",
+     "It guarantees the data center will never need the regional grid",
+     "It allows Meta to sell power to neighboring states at a profit"
+    ],
+    "prompt": "Texas approved a $500 million gas plant that serves only a Meta data center and barred the utility from charging other customers for it. What problem does this structure solve?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-05-10",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Exchanges earn mostly from trading fees, and those fall when crypto prices drop, as bitcoin has this month. Stocks bring more stable trading volume and widen the customer base; Binance's stock and commodity futures volume grew from about $30 billion to $445 billion a month between January and July.",
+    "id": "2026-11-29:q05",
+    "kind": "review",
+    "options": [
+     "Stock trades carry no regulatory requirements for offshore exchanges",
+     "Their fee income shrinks when coin prices slump, so stocks add steadier volume",
+     "Stock exchanges pay crypto platforms a fee for every new listing",
+     "Hong Kong requires crypto exchanges to offer stocks to keep a license"
+    ],
+    "prompt": "Binance is adding more than 1,000 Hong Kong stocks and ETFs. What is the main business reason crypto exchanges add stock trading?",
+    "sector": "financial-services",
+    "storyId": "2026-11-29-05",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 0,
+    "explanation": "Beating the market leader directly in a global trial gives doctors a reason to switch in Keytruda's biggest use. Nothing in the result changes patents, prices or royalties. Survival data, still pending, will decide how fast any switch happens.",
+    "id": "2026-11-30:q02",
+    "kind": "review",
+    "options": [
+     "It challenges Keytruda in its largest market with a head-to-head win",
+     "It forces Merck to cut Keytruda's price immediately by law",
+     "It ends Merck's patent on Keytruda earlier than planned",
+     "It means Merck must pay royalties to Summit on Keytruda sales"
+    ],
+    "prompt": "Summit's ivonescimab cut the risk of progression or death by 30% against Keytruda in first-line lung cancer. Why does this matter so much for Merck?",
+    "sector": "healthcare",
+    "storyId": "2026-11-30-03",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Night-vision and thermal sights are among the fastest-growing parts of rising European defense budgets, and few listed companies make them. Safran targets about €100 million a year of added operating profit to justify the price.",
+    "id": "2026-12-03:q03",
+    "kind": "review",
+    "options": [
+     "Theon's founder demanded a premium to give up voting control in the tender",
+     "Safran needs Theon's factories to build more jet engines",
+     "Listed defense electronics firms are scarce while European armies re-equip soldiers",
+     "European rules require a minimum 60% premium in defense takeovers"
+    ],
+    "prompt": "Safran is paying a 62% premium to buy control of night-vision maker Theon. What best explains a premium that large?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-03-03",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 3,
+    "explanation": "The combined ratio is claims plus expenses as a share of premiums, and below 100% means an underwriting profit. Moving the target from 85% to 87% means Swiss Re expects to keep less of each premium as softer property pricing bites.",
+    "id": "2026-12-05:q10",
+    "kind": "profile",
+    "options": [
+     "The insurer is writing more policies than a year earlier",
+     "Investment income has risen as interest rates climbed",
+     "The insurer holds more capital than regulators require",
+     "Claims and costs take a larger share of each premium, leaving less underwriting profit"
+    ],
+    "prompt": "Swiss Re loosened its property reinsurance target to a combined ratio below 87% from below 85%. In insurance, what does a higher combined ratio mean?",
+    "sector": "financial-services",
+    "storyId": null,
+    "subindustry": "insurance"
+   }
+  ]
  }
 }
