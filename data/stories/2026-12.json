@@ -2219,5 +2219,365 @@
   "subindustry": "pharma-biotech",
   "summary": "The FDA approved SYBDENSI and FIDONCY, biosimilar versions of Amgen's denosumab drugs Prolia and Xgeva, Alvotech said on December 4. Alvotech developed and makes the drugs, while India's Dr. Reddy's holds the US approvals and exclusive US sales rights under a 2024 partnership. Prolia treats osteoporosis and Xgeva prevents bone problems in cancer patients. It was Alvotech's third FDA approval in a single day, alongside its interchangeable copy of Regeneron's eye drug Eylea.",
   "tags": []
+ },
+ "2026-12-06-01": {
+  "companies": [
+   "qatarenergy",
+   "exxonmobil"
+  ],
+  "date": "2026-12-06",
+  "headline": "Qatar says two LNG trains hit in March will stay offline until 2029, but its North Field East expansion starts in 2027",
+  "numbers": [
+   "Capacity offline until 2029: ~12.8 Mt/yr (~17%)",
+   "Lost revenue: ~$20B a year",
+   "North Field East: 32 Mt/yr, first train H1 2027",
+   "Capacity after NFE: 77 → 110 Mt/yr"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Qatar is the swing supplier in global LNG, so a three-year outage on 17% of its capacity keeps the market tight well beyond the war itself and supports prices for US and Australian exporters. North Field East is the counterweight: it lifts Qatar's capacity from 77 to 110 million tonnes a year, part of the wave of new supply expected from 2027. Buyers with Qatari contracts under force majeure, such as Italy's Edison, must keep paying spot prices to replace lost cargoes. The open question is how much of the new capacity can actually reach customers while Hormuz traffic stays thin.",
+  "sources": [
+   {
+    "title": "CNBC: Hormuz disruption has cost Qatar 'billions and billions of dollars'",
+    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+   },
+   {
+    "title": "Energy News Beat: Qatar's 17% LNG loss lasts until 2029",
+    "url": "https://energynewsbeat.co/lng/qatars-17-lng-loss-lasts-until-2029-and-hormuz-is-delaying-its-expansion/"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "At the Doha Forum on December 5, Qatar's energy minister Saad al-Kaabi said the two Ras Laffan liquefaction trains knocked out by Iranian missiles in March will not return until mid to late 2029. The two trains hold about 12.8 million tonnes a year, roughly 17% of Qatar's 77 million tonnes of capacity, and the outage costs about $20 billion of revenue a year. He said the 32 million tonne North Field East expansion is on track, with the first train starting in the first half of 2027 and at least three trains running next year. Parts of the later North Field South and West expansions are delayed because large custom equipment cannot be shipped through the Strait of Hormuz. Qatar has bought about 7 million tonnes of US LNG and aims to trade 25-30 million tonnes a year of LNG produced elsewhere.",
+  "tags": []
+ },
+ "2026-12-06-02": {
+  "companies": [
+   "saudi-aramco"
+  ],
+  "date": "2026-12-06",
+  "headline": "Saudi Aramco cuts January crude prices to Asia for a third month, but by less than buyers expected",
+  "numbers": [
+   "Arab Light to Asia: $8 below Oman/Dubai (-$1)",
+   "Cut expected by survey: $5",
+   "Brent fall in November: ~20%, to ~$95",
+   "Third straight monthly cut to Asia"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "Official selling prices are how Saudi Arabia competes for market share: a lower discount-adjusted price makes its barrels more attractive to Asian refiners choosing among Middle East, Russian and US crude. Cutting by only $1 when buyers expected $5 signals Riyadh is protecting revenue rather than chasing volume, which leaves Asian refiners with thinner margins than they hoped. Restored flows through the East-West pipeline let Saudi crude bypass Hormuz via the Red Sea, so supply is less of a constraint than price. The open question is whether a growing 2027 surplus forces deeper cuts in the months ahead.",
+  "sources": [
+   {
+    "title": "MLQ: Saudi Aramco cuts January crude prices to Asia for a third straight month",
+    "url": "https://mlq.ai/news/saudi-aramco-cuts-january-crude-prices-to-asia-for-a-third-straight-month/"
+   },
+   {
+    "title": "Argaam: Saudi Aramco sets Arab crude OSP for January 2027",
+    "url": "https://www.argaam.com/en/article/articledetail/id/1958932"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Saudi Aramco on December 5 cut its official selling prices for all crude grades sold to Asia for January. Its flagship Arab Light will sell at $8 a barrel below the Oman/Dubai benchmark average, $1 less than in December, while a Bloomberg survey of refiners and traders had expected a $5 cut. Prices for Northwest Europe and the Mediterranean also fell by $1, and US prices were unchanged. The cuts come as refining margins slump, Brent fell nearly 20% in November to about $95, and the crude market moved into surplus in October for the first time since the Iran war began.",
+  "tags": []
+ },
+ "2026-12-06-03": {
+  "companies": [],
+  "date": "2026-12-06",
+  "headline": "The Fed is expected to raise rates to 4.00-4.25% on Wednesday, the day before November inflation data",
+  "numbers": [
+   "Current range: 3.75-4.00%",
+   "Expected after Dec 9: 4.00-4.25%",
+   "Odds of a hike: ~92-97%",
+   "November payrolls: -6,000; unemployment 4.0%",
+   "Hikes priced for 2027: two"
+  ],
+  "order": 3,
+  "sector": "macro",
+  "soWhat": "Raising rates while payrolls shrink shows the Fed is treating inflation near 4% as the bigger risk, which keeps borrowing costs high for housing, private equity buyouts and capital-heavy AI projects. Banks earn more on loans, but borrowers with floating-rate debt and companies refinancing in 2027 pay more. The dot plot matters because markets price the path of rates, not one meeting. The open question is whether weak hiring pushes the Fed to signal fewer hikes than the two now priced for 2027.",
+  "sources": [
+   {
+    "title": "Regards of Wall Street: Stock market week ahead, Dec 7-11",
+    "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Federal Reserve meets December 8-9, and futures traders price a quarter-point increase from the current 3.75-4.00% range as all but certain, with odds of 92-97%. The decision comes after November payrolls fell by 6,000 against forecasts near 90,000, while unemployment dipped to 4.0% and October PCE inflation was 3.8%. Traders now expect two more hikes in 2027, down from three before the jobs report, so the new dot plot is the main market risk. November CPI follows on Thursday, and federal funding expires at the end of Friday, December 11. The S&P 500 ended last week roughly flat at 7,297 after a 1.5% fall on Friday.",
+  "tags": []
+ },
+ "2026-12-06-04": {
+  "companies": [
+   "barrick"
+  ],
+  "date": "2026-12-06",
+  "headline": "Barrick suspends all work at Pakistan's Reko Diq copper-gold project after militants kill eight hostages",
+  "numbers": [
+   "Killed: 8 (4 employees, 4 contractors)",
+   "Workers evacuated: 1,000+",
+   "Barrick stake: 50%",
+   "Project review extended to: mid-2027"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "Reko Diq is one of the largest undeveloped copper-gold deposits in the world, and copper miners are counting on such projects to meet demand from power grids and data centers. An attack on a flagship site, rather than on smaller mines or transport routes, raises the security cost and political risk of building in Balochistan and may delay first production further. That tightens the future copper pipeline and supports producers with assets in safer places, such as the Americas and Australia. The open question is whether Barrick and its lenders still commit full development capital in 2027.",
+  "sources": [
+   {
+    "title": "KPBS/AP: Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+    "url": "https://www.kpbs.org/news/international/2026/12/06/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Barrick suspended all operations at its Reko Diq copper-gold project in Pakistan's Balochistan province after a militant attack on the mining camp on December 5. About two dozen people were taken hostage and eight were killed, four Barrick employees and four contractors, before security forces killed all seven attackers. More than 1,000 workers were evacuated, and the Balochistan Liberation Front claimed the attack. Barrick owns half of the project, with Pakistani state companies and the provincial government holding the rest, and gave no timeline for restarting. It had already slowed development and extended its project review to mid-2027 over security concerns.",
+  "tags": []
+ },
+ "2026-12-06-05": {
+  "companies": [
+   "oracle",
+   "openai"
+  ],
+  "date": "2026-12-06",
+  "headline": "Oracle's cost of default insurance hits a record as doubts over OpenAI's revenue spread to its biggest cloud partner",
+  "numbers": [
+   "5-year CDS: ~385 bp (record)",
+   "Mid-2025 level: ~35 bp",
+   "Debt: ~$125B plus ~$288B of leases",
+   "S&P rating: BBB-, negative outlook"
+  ],
+  "order": 5,
+  "sector": "tmt",
+  "soWhat": "Oracle has borrowed heavily to build data centers for a few AI customers, so its credit spreads now act as a market gauge of whether AI demand can pay for the buildout. Higher spreads raise the cost of every new bond Oracle sells, squeezing returns on projects already contracted. A downgrade to junk would shrink the pool of investors able to hold its debt, which matters for other borrowers funding AI capacity such as CoreWeave. The open question is whether OpenAI's commitments to Oracle hold if its revenue keeps lagging plan.",
+  "sources": [
+   {
+    "title": "Crypto Briefing: Oracle's five-year credit default swaps widen to a record 384.87 basis points",
+    "url": "https://cryptobriefing.com/oracle-credit-default-swaps-record-high/"
+   },
+   {
+    "title": "Regards of Wall Street: Week ahead, Dec 7-11",
+    "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "The price of five-year credit default swaps on Oracle debt widened by 21 basis points to a record 384.87 basis points on December 4, according to Reuters data. That compares with about 35 basis points in mid-2025 and a peak near 200 during the 2008 financial crisis. Yields on Oracle's 2031 bonds also hit a record of about 8.5%. The move followed a report that OpenAI, Oracle's largest cloud customer, is running at about $50 billion of annual revenue, roughly 20% below its own plan. Oracle carries about $125 billion of debt plus about $288 billion of data center lease commitments, and S&P rates it BBB-, the lowest investment-grade grade, with a negative outlook.",
+  "tags": []
+ },
+ "2026-12-06-06": {
+  "companies": [],
+  "date": "2026-12-06",
+  "headline": "The Pentagon says $1.5 trillion is the 'bare minimum' for 2027 as munitions run short after the Iran war",
+  "numbers": [
+   "2027 request: $1.5T",
+   "2026 enacted: $901B",
+   "Patriot interceptors awaiting approval for Ukraine: 60",
+   "Funding deadline: December 11"
+  ],
+  "order": 6,
+  "sector": "advanced-industries",
+  "soWhat": "A budget anywhere near $1.5 trillion would be the largest jump in US defense spending in decades, and the first money would go to missiles, interceptors and drones, where makers have long order backlogs. Prime contractors and munitions suppliers gain, but only if Congress funds multi-year contracts that justify new factories. Limiting new money to defensive systems would favor interceptor and counter-drone makers over offensive weapons programs. The open question is how much of the topline survives a Congress where both parties call it unrealistic.",
+  "sources": [
+   {
+    "title": "Free Malaysia Today/Reuters: US defence chief presses for massive Pentagon spending boost",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/us-defence-chief-presses-for-massive-pentagon-spending-boost"
+   },
+   {
+    "title": "Breaking Defense: What Trump, Hegseth and Vought said at Reagan",
+    "url": "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "Defense Secretary Pete Hegseth told the Reagan National Defense Forum on December 5 that the Pentagon needs at least $1.5 trillion in 2027, up from the $901 billion Congress approved for 2026. He said the money would rebuild munitions stockpiles and fund drones, shipbuilding and AI, and that a bigger budget would attract more companies into defense. US forces used up interceptors and missiles defending Gulf bases during the Iran war, and a sale of 60 Patriot interceptors to Ukraine has waited since August. Federal funding expires on December 11, and Democrats want any munitions money limited to defensive weapons such as interceptors and counter-drone systems.",
+  "tags": []
+ },
+ "2026-12-06-07": {
+  "companies": [
+   "nasdaq",
+   "intercontinental-exchange"
+  ],
+  "date": "2026-12-06",
+  "headline": "Nasdaq and NYSE Arca start overnight stock trading, moving US equities to a 23-hour, five-day week",
+  "numbers": [
+   "Overnight session: 9 p.m.-4 a.m. ET",
+   "Daily pause: 8-9 p.m. ET",
+   "Overnight volume (Aug): ~$7.4B/day, +249% y/y",
+   "Share of US stock trading: <1%"
+  ],
+  "order": 7,
+  "sector": "financial-services",
+  "soWhat": "Exchanges earn fees on every trade, so longer hours are a bid to capture volume that has been flowing to brokers' own overnight venues and to serve investors in Asia and Europe in their daytime. Overnight liquidity is thin, which means wider bid-ask spreads and bigger price swings, so retail investors face higher hidden trading costs than in the day session. Market makers and brokers must staff and fund risk systems around the clock. The open question is whether overnight volume grows enough to cover the cost of running a near-continuous market.",
+  "sources": [
+   {
+    "title": "Meridian: Nasdaq and NYSE Arca launch 23/5 trading",
+    "url": "https://meridian.news/p/3590336452683800586/"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Nasdaq and NYSE Arca begin a new overnight session at 9 p.m. ET on Sunday, December 6, running until 4 a.m. ET, with a one-hour pause from 8 to 9 p.m. each day. Other venues joining include Cboe EDGX, MEMX and 24X National Exchange. Market orders are not accepted overnight, so investors must use limit orders, and access depends on whether a broker routes orders to these venues. Overnight trading averaged $7.4 billion a day in August, up 249% from a year earlier but still under 1% of total US stock trading. Robinhood has offered 24-hour, five-day trading since 2023.",
+  "tags": []
+ },
+ "2026-12-06-08": {
+  "companies": [
+   "mercedes-benz"
+  ],
+  "date": "2026-12-06",
+  "headline": "Mercedes-Benz and the UAW back a revised bill that would bar Chinese cars from the US until at least 2042",
+  "numbers": [
+   "Ban runs until: at least 2042",
+   "Ownership threshold: 20% to 2029, 15% from 2030",
+   "Chinese ownership of Mercedes: just under 20%",
+   "House vote needed: two-thirds"
+  ],
+  "order": 8,
+  "sector": "advanced-industries",
+  "soWhat": "The US is one of the most profitable car markets in the world, and a ban of this length would keep Chinese makers such as BYD out of it for a generation, protecting US, European, Japanese and Korean brands from low-cost competition. The ownership thresholds turn shareholder registers into a market-access issue, so carmakers with Chinese investors may need to cap or reduce those stakes. Chinese brands would focus even harder on Europe, Latin America and Southeast Asia. The open question is how the Commerce Department uses its waiver power for carmakers just above the threshold.",
+  "sources": [
+   {
+    "title": "Manila Times/Reuters: Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US",
+    "url": "https://www.manilatimes.net/2026/12/05/business/foreign-business/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us/2484109"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Lawmakers reached a deal on revised legislation that would ban Chinese vehicles from the US until at least 2042, with the Commerce Department able to extend it on national security grounds. The revised bill covers carmakers with 20% or more Chinese ownership until 2029 and 15% or more from 2030, with waivers possible for specific companies. An earlier July version with a flat 15% threshold could have barred Mercedes-Benz, which is just under 20% Chinese-owned through BAIC and Geely chairman Li Shufu. Mercedes and the United Auto Workers both said on December 3 they support the bill, and a House vote needing a two-thirds majority is expected next week.",
+  "tags": []
+ },
+ "2026-12-06-09": {
+  "companies": [
+   "skydance"
+  ],
+  "date": "2026-12-06",
+  "headline": "Skydance disputes a report that up to 8,000 Warner Bros. jobs could go as it chases $6 billion of merger savings",
+  "numbers": [
+   "Savings target: $6B+ a year within 3 years",
+   "Reported possible job cuts: up to 8,000 (disputed)",
+   "Gross debt: ~$87B",
+   "Share price vs deal close: -30%+"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "Large media mergers are paid for with cost cuts, because the combined company carries heavy debt while TV audiences and advertising keep shrinking. Hitting the $6 billion target is what lets Skydance reduce leverage toward investment grade, so investors watch delivery closely. The losers are studio and news staff and the Los Angeles production economy, while vendors face a 35% cut in technology spending. The open question is whether deep cuts weaken the content pipeline that streaming revenue depends on.",
+  "sources": [
+   {
+    "title": "StockAnalysis: Skydance may be planning early 2027 layoffs after Warner Bros. deal",
+    "url": "https://stockanalysis.com/news/skydance-layoffs-warner-bros-merger/"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "The Los Angeles Times reported on December 3 that Skydance has signaled to investors that as many as 8,000 jobs could be cut, about half of Warner Bros.' US and Canadian staff, with layoffs expected early in 2027. Skydance called the number incorrect and said it never disclosed a labor target. Its November shareholder letter set a goal of at least $6 billion of annual savings within three years, including at least $2.2 billion from overhead and real estate and $1.4 billion from technology. The company had $87 billion of gross debt after the $111 billion deal closed on October 6, and its shares, at $6.38, are more than 30% below their level at closing.",
+  "tags": []
+ },
+ "2026-12-06-10": {
+  "companies": [],
+  "date": "2026-12-06",
+  "headline": "Asia-Europe container rates jump about 15% in a week, lifting Drewry's global index 7% to $4,308",
+  "numbers": [
+   "Drewry WCI: $4,308/FEU (+7%)",
+   "Shanghai-Genoa: $5,577 (+16%)",
+   "Shanghai-Rotterdam: $3,994 (+15%)",
+   "Shanghai-New York: $7,405 (-3%)"
+  ],
+  "order": 10,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Spot rates matter most right now because carriers and shippers are about to negotiate annual Asia-Europe contracts, and a December spike gives carriers leverage. Higher rates help container lines such as MSC, Maersk and Hapag-Lloyd offset a large orderbook of new ships, but raise costs for European retailers and manufacturers. As more ships return to Suez, voyages shorten and effective capacity rises, which would normally push rates down. The open question is whether that extra capacity arrives before or after contracts are signed.",
+  "sources": [
+   {
+    "title": "FBJNA: Drewry index rises as Asia-Europe rates surge",
+    "url": "https://www.fbjna.com/drewry-index-rises-as-asia-europe-rates-surge/"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Drewry's World Container Index rose 7% to $4,308 per 40-foot container in the week to December 3. Shanghai-Genoa rates rose 16% to $5,577 and Shanghai-Rotterdam 15% to $3,994, driven by demand ahead of annual contract talks and Lunar New Year, plus new surcharges. The early return of some ships to the Suez Canal route is adding port congestion and schedule disruption in Europe. Transpacific lanes were mixed, with Shanghai-New York down 3% to $7,405 and Shanghai-Los Angeles up 4% to $6,696, and Drewry expects transpacific rates to keep falling.",
+  "tags": []
+ },
+ "2026-12-06-11": {
+  "companies": [],
+  "date": "2026-12-06",
+  "headline": "The World Bank aims to match its record $100 billion package for the poorest countries as donor budgets tighten",
+  "numbers": [
+   "IDA22 target: $100B (Jul 2028-Jun 2031)",
+   "Last round donor pledges: $23.7B",
+   "Countries served: 78",
+   "Commitments at Nov: ~34% of current round"
+  ],
+  "order": 11,
+  "sector": "infrastructure-logistics",
+  "soWhat": "IDA turns each dollar from donors into roughly four dollars of lending by borrowing against its balance sheet, so a fall in pledges shrinks the whole package. More than half of IDA countries receive some grants rather than loans because they are in or near debt distress, so less IDA money means harder choices for governments in Africa and South Asia. Contractors and suppliers on development projects depend on this pipeline. The open question is how far donor cuts can be offset by more borrowing without hurting the bank's credit rating.",
+  "sources": [
+   {
+    "title": "GV Wire/Reuters: World Bank aims to match record $100 billion funding round",
+    "url": "https://gvwire.com/2026/12/05/world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations/"
+   }
+  ],
+  "subindustry": "public-sector",
+  "summary": "The World Bank said on December 5 it aims for a $100 billion financing package in the next three-year round of its International Development Association, which lends to and makes grants to 78 of the poorest countries. The previous round reached a record $100 billion by combining $23.7 billion of donor pledges with loan repayments and bond market borrowing. Donors met in Tashkent to review the current round, which runs to June 2028, and launch the next one covering July 2028 to June 2031. Managing director Anna Bjerde described the donor environment as tight, as many governments shift money to defense while carrying higher debt.",
+  "tags": []
+ },
+ "2026-12-06-12": {
+  "companies": [],
+  "date": "2026-12-06",
+  "headline": "China's securities regulator says major shareholders at 37 listed companies returned 19.6 billion yuan of misused funds",
+  "numbers": [
+   "Funds returned: 19.6B yuan (~$2.9B)",
+   "Companies: 37",
+   "Improper guarantees resolved: ~6.7B yuan",
+   "Criminal cases referred: 38"
+  ],
+  "order": 12,
+  "sector": "financial-services",
+  "soWhat": "Controlling shareholders treating listed companies as their own wallets has long been a reason global investors discount Chinese stocks. Forcing repayment and threatening delisting improves the odds that minority shareholders, including funds and pension savers, actually share in company profits. Beijing wants more household savings in equities, and better governance supports that. The open question is whether enforcement stays strict once markets recover.",
+  "sources": [
+   {
+    "title": "Longbridge/Wallstreetcn: CSRC says illicit fund misappropriation down 98% from peak",
+    "url": "https://longbridge.com/en/news/307853728"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "The China Securities Regulatory Commission said on December 6 that, in a governance campaign launched in April, it has pressed major shareholders of 37 listed companies to return more than 19.6 billion yuan (about $2.9 billion) of company money they had misused. It also resolved about 6.7 billion yuan of improper guarantees at 8 companies, punished 15 companies and individuals, and passed 38 suspected criminal cases to the police. The regulator said misappropriated funds are down 98% from their peak and warned that failure to repay will lead to delisting. Next it will add rules on dividends, acquisitions and auditor rotation.",
+  "tags": []
+ },
+ "2026-12-06-13": {
+  "companies": [],
+  "date": "2026-12-06",
+  "headline": "Ukraine says its strikes forced Russia to cut oil drilling by 8% and shut about 20,000 wells this year",
+  "numbers": [
+   "Drilling cut: 8% (Ukraine's estimate)",
+   "Wells shut in 2026: ~20,000 (~12%)",
+   "Refinery runs drop in November: ~1M b/d",
+   "Refineries struck Oct 30-Nov 25: 16"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "When refineries are hit, Russia has fewer outlets for its crude, and wells that cannot sell oil get shut, which can permanently damage older fields. Less drilling today means lower Russian output in future years, tightening supply as other producers expect a surplus. Russian diesel exports fall when refineries go offline, supporting fuel margins for refiners elsewhere. The open question is how quickly Russia can repair refineries and restart shut wells.",
+  "sources": [
+   {
+    "title": "Kyiv Post: Ukrainian strikes cut Russian oil drilling 8%",
+    "url": "https://www.kyivpost.com/post/92091"
+   },
+   {
+    "title": "UAWire: Ukraine says its strikes force Russia to cut oil drilling by 8%",
+    "url": "https://www.uawire.org/ukraine-says-its-strikes-force-russia-to-cut-oil-drilling-by-8"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Ukraine's foreign minister Andrii Sybiha told a Paris conference on sanctions on December 4 that Ukrainian strikes on Russian refineries and tankers have forced Russia to cut oil drilling by 8%, the steepest drop since the war began. He said Russian companies shut nearly 20,000 wells in the first 11 months of 2026, about 12% of the January count. Industry estimates show Russian refineries processed about 1 million fewer barrels a day in November than in October, after drone strikes on 16 major refineries between October 30 and November 25. The figures are Ukraine's own assessment and have not been independently verified.",
+  "tags": []
+ },
+ "2026-12-06-14": {
+  "companies": [],
+  "date": "2026-12-06",
+  "headline": "Hungary plans to stop importing Russian gas by November 2027, ahead of the EU's deadline",
+  "numbers": [
+   "Target exit from Russian gas: November 2027",
+   "EU deadline: end-2027",
+   "Neighbors without a gas link: Slovenia only",
+   "Russian oil end date: none set"
+  ],
+  "order": 14,
+  "sector": "energy-materials",
+  "soWhat": "Hungary has been one of the last large EU buyers of Russian gas, so a firm exit date removes a key holdout from the EU's plan to end Russian gas by the end of 2027. The winners are suppliers on new routes: Romania's Neptun Deep, LNG exporters sending cargoes to Krk, and pipeline and storage operators in Croatia and Austria. Central Europe will need more LNG at a time when Qatar's capacity is constrained. The open question is whether new routes have enough capacity to cover Hungary's winter demand without price spikes.",
+  "sources": [
+   {
+    "title": "Daily News Hungary: Hungary could end Russian gas imports by November 2027",
+    "url": "https://dailynewshungary.com/hungary-end-russian-gas-imports-november-2027/"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Hungary's economy and energy minister István Kapitány said on December 3 the country is preparing to end Russian natural gas imports by November 2027. Replacement supply would come from Romania's Neptun Deep field in the Black Sea, LNG through Croatia's Krk terminal and pipeline gas via Austria, and Hungary has interconnectors with every neighbor except Slovenia. Because its gas prices are linked to the Dutch TTF benchmark, the government says switching should not raise purchase prices, though transport costs may vary. No date has been set for ending Russian oil, which still arrives through the Druzhba pipeline.",
+  "tags": []
  }
 }

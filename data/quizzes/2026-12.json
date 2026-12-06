@@ -1233,5 +1233,412 @@
     "subindustry": "insurance"
    }
   ]
+ },
+ "2026-12-06": {
+  "date": "2026-12-06",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "Gathering and processing firms charge producers fees for moving and treating gas, mostly under long-term contracts, so income depends on volumes rather than prices. Kinetik's contracts are described as long-term and fee-based. They do not own the reserves, and unlike regulated utilities they get no guaranteed return.",
+    "id": "2026-11-30:q01",
+    "kind": "today",
+    "options": [
+     "They own the gas reserves, so they gain whenever prices rise",
+     "Governments guarantee them a fixed return on every new pipeline",
+     "They are paid fees on volumes moved and processed, under long-term contracts",
+     "They sell gas forward for many years at fixed prices"
+    ],
+    "prompt": "Targa is paying about $13.3 billion for Kinetik's Permian gathering pipes and processing plants. Why do businesses like these usually earn steadier profits than the gas producers they serve?",
+    "sector": "energy-materials",
+    "storyId": "2026-11-30-01",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "Output above 50 with a headline below 50 and weak orders means factories are making more than buyers are ordering. That tends to push prices and margins down. A reading of 49.4 is below the 50 line, so overall activity is still contracting.",
+    "id": "2026-11-30:q04",
+    "kind": "today",
+    "options": [
+     "Strong demand that factories cannot keep up with",
+     "Factories producing ahead of demand, which tends to push prices down",
+     "A sharp fall in output with rising orders",
+     "Rising export orders replacing weak domestic demand"
+    ],
+    "prompt": "China's manufacturing PMI was 49.4 in November while the production sub-index rose to 50.5 and new orders stayed weak. What does that combination signal?",
+    "sector": "macro",
+    "storyId": "2026-11-30-05",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "New ships cost a lot up front and earn back over many years, which suits patient private capital. The other options are not features of private ownership.",
+    "id": "2026-11-30:x01",
+    "kind": "today",
+    "options": [
+     "It can fund costly ships that pay back over decades without quarterly pressure",
+     "It can sell tickets below cost forever",
+     "It removes the need for any safety regulation",
+     "It guarantees National Geographic will merge with Lindblad"
+    ],
+    "prompt": "Advance is paying $41 a share, a 26% premium and about $3.2 billion in enterprise value, for Lindblad. Why can a family owner suit an expedition cruise business?",
+    "sector": "consumer-retail",
+    "storyId": "2026-11-30-09",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 3,
+    "explanation": "Intel needed money and was already owed grants, so the stake was largely a conversion. Nvidia is highly profitable, so any leverage comes from the export licenses Washington controls, which is why investors watch whether a stake would be tied to them.",
+    "id": "2026-12-01:q02",
+    "kind": "today",
+    "options": [
+     "Nvidia is not listed on a US stock exchange",
+     "US law bans government stakes in chip designers",
+     "Nvidia is losing money and cannot issue new shares",
+     "Nvidia has no grants to convert and needs export licenses, not capital"
+    ],
+    "prompt": "Washington took a 9.9% stake in Intel in 2025 by converting CHIPS Act grants. Why is the same approach hard to repeat at Nvidia?",
+    "sector": "tmt",
+    "storyId": "2026-12-01-02",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Big discount days reward retailers that can absorb lower margins and ship quickly, so scale players gain share. Part of the 9.5% growth also reflects higher prices, so dollar records overstate volume gains.",
+    "id": "2026-12-01:q03",
+    "kind": "today",
+    "options": [
+     "Large platforms and retailers with scale to fund discounts and fast delivery",
+     "Small independent stores with limited online presence",
+     "Mall landlords that depend on in-store foot traffic",
+     "Retailers that refuse to run holiday promotions"
+    ],
+    "prompt": "US Cyber Monday online spending hit a record $15.6 billion, up 9.5%. Which group is best placed to benefit from sales concentrated on a few deep-discount days?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-01-03",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 0,
+    "explanation": "Regulated utilities earn a set return on their assets, so heavy debt leaves little room when costs rise. The plan cuts gearing to about 52% and keeps bills within Ofwat's existing settlement; customers cannot switch suppliers, so competition was not the problem.",
+    "id": "2026-12-01:q05",
+    "kind": "today",
+    "options": [
+     "It borrowed so heavily, about 86% gearing, that allowed returns could not cover interest and investment",
+     "Ofwat let it raise bills without limit, which drove customers away",
+     "It lost its monopoly and faced new rival water suppliers",
+     "Its water sales fell because Londoners used much less water"
+    ],
+    "prompt": "Under the Thames Water creditor plan, lenders write off £6.4 billion (40%) of Class A debt and existing shareholders lose everything. What made a regulated utility end up here?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-01-05",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Big projects often wait five years or more for approvals, and every year of delay adds risk and cost for lenders. Faster, more predictable reviews help all developers; the bill does not guarantee approvals or cap prices.",
+    "id": "2026-12-02:q01",
+    "kind": "today",
+    "options": [
+     "It guarantees every proposed power plant will be approved",
+     "Long, uncertain permitting raises financing risk and delays projects",
+     "It removes the need to sign long-term power contracts",
+     "It caps electricity prices for households and small firms"
+    ],
+    "prompt": "Congress passed a bill that targets two-year environmental reviews and gives opponents 150 days to sue. Why does this matter most for power developers?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-02-01",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 3,
+    "explanation": "Export controls depend on tracking chips after they ship, so the admission strengthens the case for verification rules; Nvidia already tracks over 100,000 GPUs by location. Sales of its top chips to China remain banned.",
+    "id": "2026-12-02:q03",
+    "kind": "today",
+    "options": [
+     "Nvidia can now legally sell its most advanced chips in China",
+     "Chinese cloud firms will stop buying all US technology",
+     "Nvidia's data center chip prices will fall sharply",
+     "Tighter rules to prove where chips end up, adding cost and slowing some overseas sales"
+    ],
+    "prompt": "Nvidia's chief acknowledged under oath that some of its AI chips reached China through diversion. What is the most likely business consequence?",
+    "sector": "tmt",
+    "storyId": "2026-12-02-03",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "The regulator found the deal could reduce competition in local deposit and loan markets. Selling branches where both banks overlap keeps another competitor in those towns.",
+    "id": "2026-12-02:x02",
+    "kind": "today",
+    "options": [
+     "Branches are the most profitable part of any bank",
+     "Banking competition is local, so selling branches keeps rivals in overlapping towns",
+     "Regulators want banks to close all physical branches",
+     "Selling branches lets the buyer avoid capital rules"
+    ],
+    "prompt": "Italy's antitrust authority made Intesa sell 635 Monte dei Paschi branches to Unipol. Why are branch sales the usual fix in bank mergers?",
+    "sector": "financial-services",
+    "storyId": "2026-12-02-07",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 0,
+    "explanation": "Enterprise value counts debt as well as equity, so the roughly $24 billion difference is debt the buyers take on. Power developers that build wind, solar and batteries borrow heavily, so equity was only about a third of the price.",
+    "id": "2026-12-03:q01",
+    "kind": "today",
+    "options": [
+     "Debt the company carries, which the buyers take on with the business",
+     "A special dividend paid to shareholders before closing",
+     "Fees paid to the banks and advisers on the deal",
+     "Cash the buyers set aside to build new plants"
+    ],
+    "prompt": "AES was taken private at an enterprise value of about $35.1 billion, but shareholders received only about $10.7 billion. What mostly explains the gap?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-03-01",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "With comparable-store sales up 15.9%, existing stores sold much more without a matching rise in rent or staffing, a pattern called operating leverage. Tariffs remain a risk, not a tailwind, because much of its merchandise is imported.",
+    "id": "2026-12-03:q06",
+    "kind": "today",
+    "options": [
+     "Higher prices on every item after tariffs were removed",
+     "Store rent and staff costs are largely fixed, so extra sales drop heavily into profit",
+     "A one-time gain from selling stores to a landlord",
+     "Lower tax rates on retail profits this year"
+    ],
+    "prompt": "Five Below's sales rose 25% but its net income more than doubled to $84.6 million. What best explains profit growing faster than sales?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-03-14",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "The labor force fell by 178,000 and participation slipped to 61.8%, so the unemployment rate fell even as payrolls dropped. Health care and manufacturing did add jobs, but not enough to offset cuts elsewhere, and government jobs fell.",
+    "id": "2026-12-04:q01",
+    "kind": "today",
+    "options": [
+     "Strong hiring in health care and manufacturing",
+     "The labor force shrank, so fewer people counted as job seekers",
+     "Government agencies hired more temporary workers",
+     "Wages rose faster than inflation, drawing people into work"
+    ],
+    "prompt": "US payrolls fell by 6,000 in November, yet the unemployment rate dipped to 4.0%. What mainly explains the lower jobless rate?",
+    "sector": "macro",
+    "storyId": "2026-12-04-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "$2.8 billion divided by $500 million is about 5.6 times sales, or about 4.6 times after roughly $500 million of tax benefits. A multiple that high only pays off if BUILT keeps growing near its 17% pace.",
+    "id": "2026-12-04:q05",
+    "kind": "today",
+    "options": [
+     "About 2 times",
+     "About 4 times",
+     "About 8 times",
+     "About 5.6 times"
+    ],
+    "prompt": "Hershey is paying $2.8 billion for BUILT, which expects about $500 million of sales in 2026. Roughly what multiple of sales is that, before tax benefits?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-04-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 0,
+    "explanation": "Flat revenue against huge fixed compute commitments squeezes OpenAI's cash, raising the risk that orders to its suppliers are delayed or renegotiated. That is why chip and AI cloud stocks such as Nvidia and CoreWeave fell hardest on December 4.",
+    "id": "2026-12-05:q02",
+    "kind": "today",
+    "options": [
+     "Suppliers such as Oracle and AI cloud firms that built capacity for OpenAI's orders",
+     "Consumer electronics retailers that sell laptops and phones",
+     "Banks that lend to small businesses using AI tools",
+     "Utilities in regions with no data centers"
+    ],
+    "prompt": "OpenAI's annualized revenue stalled near $50 billion while it has about $750 billion of computing commitments through 2030. Who is most exposed if this gap persists?",
+    "sector": "tmt",
+    "storyId": "2026-12-05-02",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "The crack spread is a refiner's margin for turning crude into diesel, so its near-halving cuts refining profits. Fuel buyers such as truckers and airlines benefit, while crude producers are affected by the crude price itself, not by this margin.",
+    "id": "2026-12-05:q05",
+    "kind": "today",
+    "options": [
+     "Trucking firms that buy diesel",
+     "Airlines that buy jet fuel",
+     "Refiners, whose profit comes from the gap between crude and fuel prices",
+     "Oil producers that sell crude under long-term contracts"
+    ],
+    "prompt": "The diesel crack spread fell to about $63 a barrel from almost $120 in September. Who loses most from that change?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-05-05",
+    "subindustry": "oil-gas-upstream"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Two trains with about 12.8 million tonnes a year are out, roughly 17% of Qatar's 77 million tonnes of capacity, costing about $20 billion of revenue a year. Current output is much lower than 83% of capacity because Hormuz traffic is thin, but that is a shipping problem, not lost capacity.",
+    "id": "2026-12-06:q01",
+    "kind": "today",
+    "options": [
+     "About 5%",
+     "About 17%",
+     "About 40%",
+     "About 70%"
+    ],
+    "prompt": "Roughly how much of Qatar's LNG export capacity will stay offline until 2029 after the March missile strikes?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-06-01",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 0,
+    "explanation": "A smaller-than-expected cut keeps Saudi barrels pricier than buyers hoped, which favors revenue over volume. Exports can bypass Hormuz through the East-West pipeline to the Red Sea, so supply is not the constraint.",
+    "id": "2026-12-06:q02",
+    "kind": "today",
+    "options": [
+     "Saudi Arabia is protecting revenue per barrel rather than chasing more market share",
+     "Asian refiners are paying record margins and can absorb any price",
+     "Saudi crude can no longer reach Asia because Hormuz is closed",
+     "OPEC+ has ordered members to raise prices together"
+    ],
+    "prompt": "Aramco cut its January Arab Light price to Asia by $1 a barrel when buyers expected a $5 cut. What does the small cut signal?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-06-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 2,
+    "explanation": "October PCE inflation was 3.8% and unemployment actually dipped to 4.0%, so the Fed is prioritizing inflation. The weak jobs data mainly reduced how many further hikes markets expect in 2027, from three to two.",
+    "id": "2026-12-06:q03",
+    "kind": "today",
+    "options": [
+     "Unemployment jumped above 6%, forcing an emergency move",
+     "The Fed must match rate hikes by the ECB",
+     "Inflation near 4% is seen as the bigger risk than weak hiring",
+     "Congress ordered the Fed to raise rates before the funding deadline"
+    ],
+    "prompt": "The Fed is expected to raise rates even though November payrolls fell by 6,000. What best explains that choice?",
+    "sector": "macro",
+    "storyId": "2026-12-06-03",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "CDS spreads price the risk of default, and wider spreads mean Oracle pays more on every new bond. With about $125 billion of debt and a BBB- rating, Oracle is not in default, but a cut to junk would shrink its investor base.",
+    "id": "2026-12-06:q04",
+    "kind": "today",
+    "options": [
+     "It means Oracle has missed a bond payment",
+     "It forces Oracle to cancel its OpenAI contract",
+     "It lowers Oracle's tax bill on new data centers",
+     "It raises the cost of the new debt Oracle needs to fund its buildout"
+    ],
+    "prompt": "Oracle's five-year credit default swaps hit a record of about 385 basis points. Why does this matter for its AI data center business?",
+    "sector": "tmt",
+    "storyId": "2026-12-06-05",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "The revised bill applies to carmakers with 20% or more Chinese ownership until 2029 and 15% or more from 2030, with possible waivers. Mercedes-Benz, just under 20%, would be covered by the 15% threshold from 2030 unless it gets a waiver or its Chinese holders sell down.",
+    "id": "2026-12-06:q05",
+    "kind": "today",
+    "options": [
+     "Whether its Chinese ownership rises to 20% before 2030 or reaches 15% from 2030",
+     "Whether its cars are assembled in Germany or Mexico",
+     "Whether the UAW represents its US workers",
+     "Whether it sells electric or petrol models"
+    ],
+    "prompt": "A European premium carmaker is about 18% owned by Chinese investors and sells many cars in the US. Under the revised US bill, which factor matters most?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-06-08",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 1,
+    "explanation": "With few participants, the gap between buy and sell prices widens, so investors pay more in hidden trading costs. That is also why market orders are banned overnight and limit orders are required.",
+    "id": "2026-12-06:q06",
+    "kind": "today",
+    "options": [
+     "Overnight trades are taxed at a higher rate",
+     "Thin liquidity means wider spreads and bigger price swings",
+     "Shares bought overnight cannot be sold for a week",
+     "Exchanges charge a fixed $100 fee per overnight order"
+    ],
+    "prompt": "Nasdaq and NYSE Arca began overnight trading, which already averages about $7.4 billion a day but under 1% of US volume. What is the main cost for investors trading overnight?",
+    "sector": "financial-services",
+    "storyId": "2026-12-06-07",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 1,
+    "explanation": "For giant AI campuses, the grid connection often sets the timeline, so builders generate their own power. The plant still needs gas, which is why a SpaceX affiliate filed for an eight-mile pipeline.",
+    "id": "2026-12-01:q04",
+    "kind": "review",
+    "options": [
+     "Fuel cells produce electricity more cheaply than any grid power",
+     "It avoids waiting years for a large grid connection",
+     "Texas bans data centers from buying grid electricity",
+     "Fuel cells need no fuel supply once installed"
+    ],
+    "prompt": "SpaceX plans about 4.3 GW of on-site Bloom fuel cells running on natural gas for a Texas AI data center. What is the main business reason to generate power on site?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-01-04",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Core inflation fell to 2.4% while energy inflation was 18.1%. Higher rates cannot add oil or gas supply but would hurt borrowers, so the case for a hike rests mostly on keeping expectations in check.",
+    "id": "2026-12-02:q05",
+    "kind": "review",
+    "options": [
+     "About 5%: wages are rising fast across the bloc",
+     "About 2.4%: most inflation comes from energy, which rate hikes cannot fix",
+     "About 1%: the euro area faces deflation",
+     "About 3.7%: all categories rise at the same pace"
+    ],
+    "prompt": "Eurozone inflation fell to 3.7% in November. Roughly where is core inflation, and why does that make an ECB hike harder to justify?",
+    "sector": "macro",
+    "storyId": "2026-12-02-05",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "Informatica added about 4 percentage points, so the existing business grew roughly 9%. The 4% option confuses the acquisition's contribution with the core growth rate.",
+    "id": "2026-12-03:q04",
+    "kind": "review",
+    "options": [
+     "About 9%",
+     "About 13%",
+     "About 17%",
+     "About 4%"
+    ],
+    "prompt": "Salesforce's quarterly revenue rose 13% to $11.6 billion, including $470 million from Informatica. Roughly how fast did the rest of the business grow?",
+    "sector": "tmt",
+    "storyId": "2026-12-03-04",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "Linehaul carriers earn rates per container, mile or kilogram, with spot rates moving daily, while fuel, crews and vessels are large fixed costs. Ports and warehouses earn steadier handling and storage fees, which is why they are less volatile.",
+    "id": "2026-12-06:q10",
+    "kind": "profile",
+    "options": [
+     "Its fees are set by government regulators each year",
+     "It earns only fixed storage fees under long contracts",
+     "Its rates swing with capacity and demand, and a glut of ships or trucks can erase margins",
+     "It has no fuel or crew costs, so profits never change"
+    ],
+    "prompt": "In transport and logistics, why is linehaul (ocean, air, rail, truck) the most cyclical part of the chain?",
+    "sector": "infrastructure-logistics",
+    "storyId": null,
+    "subindustry": "transport-logistics"
+   }
+  ]
  }
 }
