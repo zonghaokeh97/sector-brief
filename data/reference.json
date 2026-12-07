@@ -726,6 +726,22 @@
    "ticker": "Nasdaq: ARM",
    "updated": "2026-11-14"
   },
+  "array-digital-infrastructure": {
+   "businessModel": "Formerly UScellular; after selling its wireless business and spectrum it rents space on its cell towers to mobile carriers under long-term leases.",
+   "competitors": [
+    "American Tower",
+    "Crown Castle",
+    "SBA Communications",
+    "Vertical Bridge"
+   ],
+   "hq": "Chicago, IL",
+   "name": "Array Digital Infrastructure",
+   "sector": "tmt",
+   "size": "Approx. 4,000+ towers (approx., 2025); spectrum sales of ~$3.5B since 2026",
+   "subindustry": "telecom",
+   "ticker": "NYSE: AD",
+   "updated": "2026-12-07"
+  },
   "array-technologies": {
    "businessModel": "Makes the tracker systems that tilt solar panels to follow the sun and sells them to utility-scale solar developers and installers.",
    "competitors": [
@@ -1143,6 +1159,23 @@
    "ticker": "NYSE: BJ",
    "updated": "2026-11-21"
   },
+  "bkv": {
+   "businessModel": "Produces natural gas, mainly in the Barnett and Marcellus, and sells it at market prices; it also owns gas-fired power plants and carbon-capture projects that turn its gas into electricity sales.",
+   "competitors": [
+    "EQT",
+    "Expand Energy",
+    "Range Resources",
+    "Antero Resources",
+    "Comstock Resources"
+   ],
+   "hq": "Denver, CO",
+   "name": "BKV Corporation",
+   "sector": "energy-materials",
+   "size": "Market cap approx. $2B (2025); 2027 pro forma output ~1.3 Bcfe/d after the Eagle Ford deal",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "NYSE: BKV",
+   "updated": "2026-12-07"
+  },
   "blackstone": {
    "businessModel": "Manages private equity, real estate, credit and infrastructure funds and earns management fees on assets plus a share of investment profits.",
    "competitors": [
@@ -1245,6 +1278,23 @@
    "ticker": "Private (nonprofit Catholic health system)",
    "updated": "2026-10-28"
   },
+  "boston-scientific": {
+   "businessModel": "Develops and sells medical devices for heart, vascular, digestive and urological procedures, earning most revenue from repeat sales of disposable devices to hospitals.",
+   "competitors": [
+    "Medtronic",
+    "Abbott",
+    "Johnson & Johnson MedTech",
+    "Edwards Lifesciences",
+    "Stryker"
+   ],
+   "hq": "Marlborough, MA",
+   "name": "Boston Scientific",
+   "sector": "healthcare",
+   "size": "Revenue approx. $20B (2025)",
+   "subindustry": "medtech",
+   "ticker": "NYSE: BSX",
+   "updated": "2026-12-07"
+  },
   "bp": {
    "businessModel": "Integrated energy company that produces oil and gas, refines and trades fuels, sells fuel and convenience retail, and runs a smaller low-carbon business.",
    "competitors": [
@@ -1294,6 +1344,23 @@
    "subindustry": "pharma-biotech",
    "ticker": "NASDAQ: BBIO",
    "updated": "2026-11-29"
+  },
+  "brighthouse-financial": {
+   "businessModel": "Sells annuities and life insurance through banks and brokers, earning the spread between investment returns and what it credits policyholders, plus fees on variable annuities.",
+   "competitors": [
+    "Jackson Financial",
+    "Corebridge Financial",
+    "Lincoln Financial",
+    "Equitable Holdings",
+    "Prudential Financial"
+   ],
+   "hq": "Charlotte, NC",
+   "name": "Brighthouse Financial",
+   "sector": "financial-services",
+   "size": "Statutory total adjusted capital $4.8B (Sep 2026); total assets approx. $240B (2024)",
+   "subindustry": "insurance",
+   "ticker": "Nasdaq: BHF",
+   "updated": "2026-12-07"
   },
   "bristol-myers-squibb": {
    "businessModel": "Develops and sells prescription medicines for cancer, heart disease, immune disorders and neuroscience, earning revenue from patent-protected drugs such as Eliquis and Opdivo.",
@@ -2705,6 +2772,23 @@
    "ticker": "NYSE and Milan: RACE",
    "updated": "2026-11-04"
   },
+  "fidium": {
+   "businessModel": "Formerly Consolidated Communications; sells fiber broadband and legacy phone and copper internet service to homes and businesses, mainly in smaller US markets.",
+   "competitors": [
+    "Charter Communications",
+    "Comcast",
+    "Frontier (Verizon)",
+    "TDS Telecom",
+    "Breezeline"
+   ],
+   "hq": "Mattoon, IL",
+   "name": "Fidium",
+   "sector": "tmt",
+   "size": "~1.5M fiber passings (2026); price $6.5B",
+   "subindustry": "telecom",
+   "ticker": "Private (Searchlight Capital and BCI; being acquired by Verizon)",
+   "updated": "2026-12-07"
+  },
   "firefly-aerospace": {
    "businessModel": "Builds launch vehicles, rocket engines and lunar landers, earning revenue from launch services, engine sales and government and commercial space contracts.",
    "competitors": [
@@ -3998,6 +4082,22 @@
    "ticker": "NASDAQ: LSTR",
    "updated": "2026-10-29"
   },
+  "letterboxd": {
+   "businessModel": "Free social app for logging and reviewing films, earning money from paid membership tiers and advertising.",
+   "competitors": [
+    "IMDb (Amazon)",
+    "Rotten Tomatoes (Fandango)",
+    "Trakt",
+    "Mubi"
+   ],
+   "hq": "Auckland, New Zealand",
+   "name": "Letterboxd",
+   "sector": "tmt",
+   "size": "35M members (2026); price $330M",
+   "subindustry": "internet-platforms",
+   "ticker": "Private (Tiny Ltd and founders; being acquired by The New York Times)",
+   "updated": "2026-12-07"
+  },
   "lindblad-expeditions": {
    "businessModel": "Sells high-priced small-ship and land expeditions to remote places, including trips co-branded with National Geographic, to about 60,000 guests a year.",
    "competitors": [
@@ -4405,6 +4505,23 @@
    "ticker": "ETR: MRK",
    "updated": "2026-10-20"
   },
+  "merit-medical": {
+   "businessModel": "Makes and sells single-use devices for minimally invasive procedures, such as catheters, guide wires and embolization products, mostly to hospitals.",
+   "competitors": [
+    "Boston Scientific",
+    "Teleflex",
+    "Terumo",
+    "Cook Medical",
+    "Penumbra"
+   ],
+   "hq": "South Jordan, UT",
+   "name": "Merit Medical Systems",
+   "sector": "healthcare",
+   "size": "Revenue approx. $1.4B (2025)",
+   "subindustry": "medtech",
+   "ticker": "Nasdaq: MMSI",
+   "updated": "2026-12-07"
+  },
   "meta": {
    "businessModel": "Sells advertising across Facebook, Instagram, WhatsApp and Messenger, and spends heavily on AI models, data centers and smart glasses.",
    "competitors": [
@@ -4706,6 +4823,23 @@
    "subindustry": "pharma-biotech",
    "ticker": "Nasdaq: NBIX",
    "updated": "2026-11-04"
+  },
+  "new-york-times": {
+   "businessModel": "Earns most revenue from digital subscriptions to a bundle of news, games, cooking, sports and product reviews, plus advertising and licensing.",
+   "competitors": [
+    "News Corp (Wall Street Journal)",
+    "The Washington Post",
+    "The Guardian",
+    "Axel Springer",
+    "Bloomberg Media"
+   ],
+   "hq": "New York, NY",
+   "name": "The New York Times Company",
+   "sector": "tmt",
+   "size": "Revenue approx. $2.6B (2024); 13M+ subscribers (2026)",
+   "subindustry": "media-entertainment",
+   "ticker": "NYSE: NYT",
+   "updated": "2026-12-07"
   },
   "nio": {
    "businessModel": "Designs and sells premium electric cars under the Nio, Onvo and Firefly brands, plus battery-swap services and battery subscriptions.",
@@ -5336,6 +5470,23 @@
    "subindustry": "retail-ecommerce",
    "ticker": "Private (Gordon Brothers)",
    "updated": "2026-11-03"
+  },
+  "premier-foods": {
+   "businessModel": "Makes and sells branded grocery staples such as Mr Kipling cakes, Bisto gravy and Oxo stock through supermarkets, and is expanding abroad and into healthier brands.",
+   "competitors": [
+    "Unilever",
+    "Kraft Heinz",
+    "Associated British Foods",
+    "Nestlé",
+    "McCormick"
+   ],
+   "hq": "St Albans, UK",
+   "name": "Premier Foods",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. £1.1B (FY2025)",
+   "subindustry": "cpg",
+   "ticker": "LSE: PFD",
+   "updated": "2026-12-07"
   },
   "procter-gamble": {
    "businessModel": "Makes and sells branded household and personal-care products (Tide, Pampers, Gillette, Oral-B, Olay) through retailers worldwide. Profit comes from brand strength, scale in manufacturing and advertising, and regular price increases.",
@@ -6200,6 +6351,23 @@
    "subindustry": "semiconductors",
    "ticker": "Nasdaq: SWKS",
    "updated": "2026-11-04"
+  },
+  "sm-energy": {
+   "businessModel": "Drills shale wells and sells oil, natural gas liquids and gas at market prices; after selling its South Texas assets it focuses on its remaining core basins.",
+   "competitors": [
+    "Permian Resources",
+    "Matador Resources",
+    "Diamondback Energy",
+    "Ovintiv",
+    "Coterra Energy"
+   ],
+   "hq": "Denver, CO",
+   "name": "SM Energy",
+   "sector": "energy-materials",
+   "size": "Revenue approx. $2.5B (2024)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "NYSE: SM",
+   "updated": "2026-12-07"
   },
   "snowflake": {
    "businessModel": "Sells a cloud data platform that companies use to store, analyze and prepare data, charging by how much computing and storage they consume.",

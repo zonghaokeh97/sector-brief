@@ -1640,5 +1640,252 @@
     "subindustry": "transport-logistics"
    }
   ]
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "$2 billion divided by $555 million is about 3.6 times, a typical price for mature shale assets. BKV wants the oil and liquids cash flow to fund gas-fired power for data centers.",
+    "id": "2026-12-07:x01",
+    "kind": "today",
+    "options": [
+     "About 1.5 times",
+     "About 3.6 times",
+     "About 7 times",
+     "About 12 times"
+    ],
+    "prompt": "BKV is paying $2 billion for SM Energy's Eagle Ford assets, which earned about $555 million of annualized EBITDAX last quarter. Roughly what multiple is that?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-07-08",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "Its capital ratio is 415-435%, inside its 400-450% target, so the drop is not about solvency. Annuity books with guarantees are hard to value, and regulators now test buyers' funding closely, which narrows the list of bidders.",
+    "id": "2026-12-07:x02",
+    "kind": "today",
+    "options": [
+     "Brighthouse's capital ratio fell below its target range",
+     "Regulators ordered Brighthouse to stop selling annuities",
+     "Brighthouse must pay Aquarian a large penalty",
+     "Investors doubt another buyer will pay close to the old offer"
+    ],
+    "prompt": "Brighthouse ended its $70-a-share sale to Aquarian, and its shares fell to well under $40. What does the low share price signal?",
+    "sector": "financial-services",
+    "storyId": "2026-12-07-09",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 0,
+    "explanation": "The deal is set to close alongside Boston Scientific's acquisition of Penumbra and depends on divestments tied to that deal. A seller under that kind of pressure rarely gets top price: $750 million is about 3.1 times the unit's $240 million of sales.",
+    "id": "2026-12-07:x03",
+    "kind": "today",
+    "options": [
+     "To ease antitrust concerns linked to its purchase of Penumbra",
+     "Because the coils were recalled by regulators",
+     "Because coil sales in China are growing too fast to supply",
+     "To raise cash to pay down debt from an earlier bond default"
+    ],
+    "prompt": "Why is Boston Scientific selling its embolization coil business to Merit Medical for $750 million?",
+    "sector": "healthcare",
+    "storyId": "2026-12-07-11",
+    "subindustry": "medtech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Rates depend on the balance of cargo and space. Capacity was flat for a second month and carriers shifted freighters to higher-paying lanes, while e-commerce to Europe actually fell after new EU fees.",
+    "id": "2026-12-07:x04",
+    "kind": "today",
+    "options": [
+     "Jet fuel prices fell sharply",
+     "E-commerce parcels from China to Europe surged",
+     "Capacity was flat, so even small demand growth kept planes full and pricing strong",
+     "Airlines cut the number of passenger flights by half"
+    ],
+    "prompt": "Air cargo demand grew only 3% in November, yet spot rates were up 32% on a year earlier. What mainly explains this?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-07-12",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 1,
+    "explanation": "Household staples like cakes and gravy grow slowly, so adding fast-growing healthy brands raises the group's growth and pricing power. Premier paid 10 times EBITDA and expects the deal to double its international business.",
+    "id": "2026-12-07:x05",
+    "kind": "today",
+    "options": [
+     "To cut their factory count",
+     "To lift overall growth, since their core staples grow slowly",
+     "Because healthy brands need no marketing",
+     "To exit their home market"
+    ],
+    "prompt": "Why do large packaged food makers like Premier Foods buy small 'better-for-you' brands such as Openway?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-07-14",
+    "subindustry": "cpg"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 0,
+    "explanation": "Investors had priced in some chance that Tesla would absorb SpaceX's launch, satellite and AI businesses. With the talks over on valuation, the focus returns to Tesla's own car sales and robotaxi plans. Nothing in the filings mentions a break-up fee.",
+    "id": "2026-12-07:q01",
+    "kind": "today",
+    "options": [
+     "Part of Tesla's value rested on hopes of folding in SpaceX, and that support is gone",
+     "Tesla must pay SpaceX a large break-up fee for ending the talks",
+     "Regulators fined Tesla for discussing the deal with its shareholders",
+     "SpaceX said it would build cars that compete directly with Tesla"
+    ],
+    "prompt": "Tesla shares fell more than 11% after talks to merge with SpaceX ended. What best explains the drop?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-07-01",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 1,
+    "explanation": "Inflation is about 3.7%, well above the 2% target, so the Fed is expected to lift its range by a quarter point to 4.00-4.25%. All 93 economists in a Reuters poll expect the hike, whatever the White House says.",
+    "id": "2026-12-07:q02",
+    "kind": "today",
+    "options": [
+     "About 2.5%; down to 3.50-3.75%",
+     "About 3.7%; up to 4.00-4.25%",
+     "About 5%; up to 4.50-4.75%",
+     "About 3.7%; unchanged at 3.75-4.00%"
+    ],
+    "prompt": "Markets put the odds of a Fed hike this week near 95% despite calls from the White House for a big cut. Roughly where is US inflation, and where is the Fed's range expected to go?",
+    "sector": "macro",
+    "storyId": "2026-12-07-02",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "TSMC makes Nvidia's chips and Taiwanese firms assemble its servers, so stricter licensing in Taiwan would slow deliveries and raise costs across the island's biggest industry. Nvidia has not said any rules were broken; the drop reflects added regulatory risk.",
+    "id": "2026-12-07:q03",
+    "kind": "today",
+    "options": [
+     "Nvidia said it will stop buying chips from TSMC",
+     "Taiwan's government banned exports of AI servers",
+     "Taiwan makes and assembles much of Nvidia's hardware, so tighter US rules there would hit the whole supply chain",
+     "Nvidia announced a loss for the quarter"
+    ],
+    "prompt": "Taiwan's stock index fell as much as 5% after Nvidia said it is reviewing some chip shipments in Taiwan for US export compliance. Why did Taiwan's market react so strongly?",
+    "sector": "tmt",
+    "storyId": "2026-12-07-03",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Ovintiv is the plants' main customer, so buying them removes about $80 million a year of fees and adds third-party fees and synergies, about $170 million in all. The cost is more debt (about $4.5 billion by early 2027) and smaller buybacks in the near term.",
+    "id": "2026-12-07:q04",
+    "kind": "today",
+    "options": [
+     "Owning the plants turns processing fees it pays into cash flow it keeps, about $170 million a year",
+     "It lets Ovintiv stop producing natural gas liquids",
+     "Canadian law requires producers to own their processing plants",
+     "The plants will be converted to make LNG on site"
+    ],
+    "prompt": "Ovintiv is paying about $1.2 billion for the CSV gas plants that already process about 70% of its own Montney gas. What is the main business logic?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-07-05",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 2,
+    "explanation": "Retatrutide delivered 25.7% average weight loss against 20.3% for Zepbound. It hits three hormone targets versus two for Zepbound, but more patients quit due to side effects (7.9% vs 3.9%).",
+    "id": "2026-12-07:q05",
+    "kind": "today",
+    "options": [
+     "About 15% vs 12%",
+     "About 20% vs 25%",
+     "About 26% vs 20%",
+     "About 35% vs 30%"
+    ],
+    "prompt": "In Lilly's head-to-head trial, roughly how much weight did patients lose on retatrutide versus Zepbound after 80 weeks?",
+    "sector": "healthcare",
+    "storyId": "2026-12-07-06",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 1,
+    "explanation": "Carriers buy fiber because customers who take both broadband and mobile cancel less and pay more in total. Verizon is paying $6.5 billion for Fidium, about double the $3.1 billion paid in 2024, so the deal depends on selling bundles across those 2 million fiber locations.",
+    "id": "2026-12-07:q06",
+    "kind": "today",
+    "options": [
+     "How many retail stores the regional operator owns",
+     "How many of the carrier's mobile customers also take its fiber, reducing cancellations",
+     "Whether the fiber network keeps its old brand name",
+     "Whether the carrier's share price rose earlier this year"
+    ],
+    "prompt": "A national carrier pays about twice what private owners paid two years earlier for a regional fiber network covering about 2 million fiber locations. Which factor matters most for whether the price pays off?",
+    "sector": "tmt",
+    "storyId": "2026-12-07-04",
+    "subindustry": "telecom"
+   },
+   {
+    "answer": 3,
+    "explanation": "Building in a shipyard and towing to a remote site reduces construction risk. The project still needs more than 520 km of new pipelines from Vaca Muerta, so pipelines are not avoided.",
+    "id": "2026-12-03:q02",
+    "kind": "review",
+    "options": [
+     "Floating units avoid the need for any pipelines from the gas field",
+     "Floating units let the gas be sold without long-term contracts",
+     "Floating units qualify for a lower Argentine tax rate than onshore plants",
+     "Floating units are built in a shipyard and towed in, cutting cost and schedule risk"
+    ],
+    "prompt": "Argentina LNG will use two floating liquefaction vessels of 6 million tonnes a year each. Why choose floating units over a large onshore plant?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-03-02",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "$2.8 billion divided by $500 million is about 5.6 times sales, or about 4.6 times after roughly $500 million of tax benefits. A multiple that high only pays off if BUILT keeps growing near its 17% pace.",
+    "id": "2026-12-04:q05",
+    "kind": "review",
+    "options": [
+     "About 2 times",
+     "About 4 times",
+     "About 8 times",
+     "About 5.6 times"
+    ],
+    "prompt": "Hershey is paying $2.8 billion for BUILT, which expects about $500 million of sales in 2026. Roughly what multiple of sales is that, before tax benefits?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-04-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 3,
+    "explanation": "Samsung's reported ~$15 billion price for Modexus is about double its ~$7.6 billion market value, so the deal relies on cooling demand staying strong. AI chips run so hot that cooling is a bottleneck, but that demand depends on data center building continuing at pace.",
+    "id": "2026-12-05:q03",
+    "kind": "review",
+    "options": [
+     "The target's history as a maker of car radiators",
+     "How quickly the buyer can change the target's name",
+     "Whether the buyer's own shares rose earlier in the year",
+     "Whether data center construction keeps growing as AI chips run hotter"
+    ],
+    "prompt": "A large electronics maker considers paying about twice market value for a data center cooling specialist. Which factor matters most for whether the price pays off?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-05-03",
+    "subindustry": "industrial-machinery"
+   },
+   {
+    "answer": 0,
+    "explanation": "Tower and fiber owners sign multi-year tenant contracts with operators, so their income is predictable even when operators compete hard for customers. Equipment makers, by contrast, are cyclical, with orders surging during rollouts and slumping afterwards.",
+    "id": "2026-12-07:q10",
+    "kind": "profile",
+    "options": [
+     "They collect long-term rent from operators, usually with built-in annual increases",
+     "They earn one-off auction fees each time spectrum is sold",
+     "Their sales surge whenever a new network generation such as 5G is rolled out",
+     "They keep most of each subscriber's monthly bill"
+    ],
+    "prompt": "In the telecom value chain, why do tower and fiber owners usually have steadier cash flow than the mobile operators that rent from them?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "telecom"
+   }
+  ]
  }
 }

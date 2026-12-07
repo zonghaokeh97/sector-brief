@@ -2579,5 +2579,400 @@
   "subindustry": "midstream-lng",
   "summary": "Hungary's economy and energy minister István Kapitány said on December 3 the country is preparing to end Russian natural gas imports by November 2027. Replacement supply would come from Romania's Neptun Deep field in the Black Sea, LNG through Croatia's Krk terminal and pipeline gas via Austria, and Hungary has interconnectors with every neighbor except Slovenia. Because its gas prices are linked to the Dutch TTF benchmark, the government says switching should not raise purchase prices, though transport costs may vary. No date has been set for ending Russian oil, which still arrives through the Druzhba pipeline.",
   "tags": []
+ },
+ "2026-12-07-01": {
+  "companies": [
+   "tesla",
+   "spacex"
+  ],
+  "date": "2026-12-07",
+  "headline": "Tesla and SpaceX end merger talks over valuation, and Tesla shares fall about 11%",
+  "numbers": [
+   "Tesla share move: down 11%+",
+   "Price analysts say Tesla needed: above $475/share",
+   "SpaceX at the open: down ~2%"
+  ],
+  "order": 1,
+  "sector": "advanced-industries",
+  "soWhat": "Part of Tesla's share price rested on the hope of folding in SpaceX's launch, satellite and AI businesses, so ending the talks removes a source of support and puts the focus back on Tesla's car sales and robotaxi plans. The breakdown also shows how hard it is to merge two companies controlled by the same founder: each side's independent committee must prove it got a fair price for its own shareholders. Analysts also pointed to regulatory risk, since SpaceX is a large US defense contractor and Tesla depends heavily on China.",
+  "sources": [
+   {
+    "title": "CNBC: SpaceX and Tesla terminate merger talks after valuation clash",
+    "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+   },
+   {
+    "title": "Yahoo Finance: Tesla and SpaceX call off merger talks",
+    "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Tesla and SpaceX said on Monday that the special committees each board set up to negotiate a combination could not agree on terms, including valuation, and have ended the talks. Tesla disclosed the decision in an SEC filing, and SpaceX said it would focus on its stand-alone strategy. Tesla shares fell more than 11%, while SpaceX shares rose in early trading before slipping about 2% at the open. One analyst firm estimated Tesla needed a value above $475 a share for a deal to work, a level the SpaceX side would not accept. Tesla's chair had told shareholders on December 3 that a deal was not guaranteed.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-07-02": {
+  "companies": [],
+  "date": "2026-12-07",
+  "headline": "Trump demands a 'giant' rate cut days before a Fed meeting that markets price as a near-certain hike",
+  "numbers": [
+   "Expected move: +0.25 pt to 4.00-4.25%",
+   "Hike odds (CME FedWatch): ~95%",
+   "US inflation: ~3.7% vs 2% target",
+   "Existing home sales: 3.75M pace, lowest since 2010"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "Rate hikes raise mortgage and corporate borrowing costs, so housing, commercial property and heavily indebted companies feel them first, while banks and savers earn more on cash. Open pressure from the White House adds a political risk premium: if investors start to doubt the Fed will keep fighting 3.7% inflation, long-term bond yields can rise even as the White House asks for cuts. The open question is how many more hikes the Fed signals for 2027, which matters more for markets than this week's move.",
+  "sources": [
+   {
+    "title": "Al Jazeera: Trump calls for 'giant' rate cut ahead of Federal Reserve meeting",
+    "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+   },
+   {
+    "title": "FXStreet: Trump demands Fed make 'giant' rate cut ahead of expected hike",
+    "url": "https://www.fxstreet.com/news/us-president-donald-trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike-202612070014"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "President Trump on Sunday called for a giant interest-rate cut and blamed the Federal Reserve for a dead housing market, ahead of the Fed's December 8-9 meeting. Markets expect the opposite: CME FedWatch puts the odds of a quarter-point hike to 4.00-4.25% near 95%, and all 93 economists in a Reuters poll expect one. The Fed's range has been 3.75-4.00% since its first hike in three years in September, with inflation near 3.7% against a 2% target. Existing home sales fell 5.5% in October to a 3.75 million annual pace, the lowest since August 2010.",
+  "tags": []
+ },
+ "2026-12-07-03": {
+  "companies": [
+   "nvidia",
+   "tsmc"
+  ],
+  "date": "2026-12-07",
+  "headline": "Taiwan stocks fall as much as 5% after Nvidia says it is reviewing chip shipments in Taiwan for US export compliance",
+  "numbers": [
+   "Taiwan index: down as much as 5%",
+   "TSMC: down 4%+",
+   "Nvidia Friday: -7.7%, ~$281B of value lost",
+   "Citi target: $190, from $240"
+  ],
+  "order": 3,
+  "sector": "tmt",
+  "soWhat": "Taiwan is the center of AI hardware: TSMC makes Nvidia's chips and local firms assemble its servers, so any doubt about where those products end up hits the whole island's market. If shipments were diverted to banned buyers, Washington could tighten licensing on Taiwan itself, slowing deliveries and raising compliance costs across the supply chain. Investors are now adding a regulatory risk premium on top of worries about AI spending, which helps explain why chip stocks fell harder than the wider market.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (Bloomberg): Taiwan stocks tumble 5% as Nvidia reviews chip shipments",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"
+   },
+   {
+    "title": "Investing.com: Nvidia reviews Taiwan chip shipments amid US export compliance concerns",
+    "url": "https://www.investing.com/news/company-news/nvidia-reviews-taiwan-chip-shipments-amid-us-export-compliance-concerns-5068711"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Nvidia said in its delayed quarterly filing that it is reviewing certain shipments of controlled products in Taiwan for compliance with US rules, and assessing the accounting and internal-control implications. It has not said how large the shipments are or whether any rules were broken. Taiwan's main index fell as much as 5% on Monday and TSMC dropped more than 4%. Nvidia shares had already fallen 7.7% to $138.92 on Friday, erasing about $281 billion of value, and Citi cut its price target to $190 from $240.",
+  "tags": []
+ },
+ "2026-12-07-04": {
+  "companies": [
+   "verizon",
+   "fidium",
+   "array-digital-infrastructure"
+  ],
+  "date": "2026-12-07",
+  "headline": "Verizon agrees to buy fiber operator Fidium for $6.5 billion and Array's C-band spectrum for $1.5 billion",
+  "numbers": [
+   "Fidium price: $6.5B",
+   "Added locations: ~2.5M, incl. 2M fiber",
+   "Array spectrum: $1.5B, 98 markets",
+   "Verizon fiber goal: 40-50M homes"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "US carriers are racing to own fiber because a home with both fiber broadband and a mobile plan cancels less often and generates more revenue per customer. Buying networks already built is faster than digging new ones, but the price roughly doubles what Fidium's owners paid two years ago, and some analysts call it hard to justify. The spectrum deal adds mid-band capacity for 5G data growth, and it continues the sale of the old UScellular assets, which turned Array into a pure tower landlord.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (Reuters): Verizon to acquire fiber-optic broadband operator Fidium in $6.5 billion deal",
+    "url": "https://ca.finance.yahoo.com/news/verizon-acquire-fiber-optic-broadband-140242605.html"
+   },
+   {
+    "title": "Array Digital Infrastructure 8-K: C-band sale to Verizon",
+    "url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000054/array20268-kcxbandex991.htm"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "Verizon agreed to buy Fidium, the former Consolidated Communications, for $6.5 billion, adding about 2.5 million locations, including 2 million fiber locations across 13 states such as Maine, New Hampshire and Texas. Fidium's owners, Searchlight Capital and British Columbia Investment Management, bought it in 2024 for $3.1 billion. In a separate deal, Verizon will pay $1.5 billion in cash for all of Array Digital Infrastructure's C-band spectrum licenses across 98 markets, while Array keeps its towers. The purchases follow Verizon's $20 billion takeover of Frontier, which added 2.2 million fiber subscribers.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-07-05": {
+  "companies": [
+   "ovintiv"
+  ],
+  "date": "2026-12-07",
+  "headline": "Ovintiv buys the CSV Midstream gas plants that process its Montney output for $1.2 billion",
+  "numbers": [
+   "Price: ~US$1.2B (C$1.7B) cash",
+   "Gas capacity: ~650 MMcf/d",
+   "Extra cash flow: ~$170M/yr",
+   "Net debt by Q1 2027: ~$4.5B"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "Producers often sell their processing plants to infrastructure investors to raise cash, then pay fees to use them for years; Ovintiv is reversing that trade because it is the plants' main customer. Owning the plants turns a fixed cost into owned cash flow, lifting returns on more than 800 Montney well sites by about 30 percentage points. The trade-off is more debt and smaller buybacks in the near term, and a bet that Canadian gas volumes, helped by new LNG export capacity, stay high enough to fill the plants.",
+  "sources": [
+   {
+    "title": "Ovintiv: Agreement to acquire CSV Midstream Solutions",
+    "url": "https://investor.ovintiv.com/2026-12-07-Ovintiv-Announces-Agreement-to-Acquire-CSV-Midstream-Solutions-Corp"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Ovintiv agreed to buy CSV Midstream Solutions from funds managed by Northleaf Capital for about US$1.2 billion (C$1.7 billion) in cash. CSV owns stakes in five gas processing plants and one compression facility in Alberta's Montney, with about 650 million cubic feet a day of gas and 50,000 barrels a day of liquids capacity, and Ovintiv already supplies about 70% of the volumes. Ovintiv expects about $170 million a year of extra operating cash flow: $80 million of processing fees it no longer pays, $40 million from third-party fees and $50 million of synergies. Net debt should rise to about $4.5 billion by the end of the first quarter of 2027, and 2026 shareholder returns drop to about 50% of free cash flow.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-07-06": {
+  "companies": [
+   "eli-lilly",
+   "novo-nordisk"
+  ],
+  "date": "2026-12-07",
+  "headline": "Lilly's retatrutide beats its own Zepbound on weight loss, 25.7% to 20.3%, in a head-to-head trial",
+  "numbers": [
+   "Weight loss at 80 weeks: 25.7% vs 20.3%",
+   "Quit due to side effects: 7.9% vs 3.9%",
+   "US filing: Q1 2027",
+   "Lilly market value: $1.3T+"
+  ],
+  "order": 6,
+  "sector": "healthcare",
+  "soWhat": "Retatrutide hits three hormone targets (GLP-1, GIP and glucagon) where Zepbound hits two and Novo Nordisk's Wegovy one, and each extra target has delivered more weight loss. Lilly is competing with its own product, which protects its lead as Zepbound faces cheaper rivals and price pressure. For Novo the gap widens, and for payers a stronger drug raises the question of who should get the most potent and expensive option. The open question is whether the higher dropout rate limits its use to patients with the most weight to lose.",
+  "sources": [
+   {
+    "title": "CNBC: Eli Lilly's next-generation obesity drug beats Zepbound in head-to-head trial",
+    "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Eli Lilly said its experimental obesity drug retatrutide produced average weight loss of 25.7% after 80 weeks, against 20.3% for its blockbuster Zepbound, the first drug to beat Zepbound in a head-to-head late-stage trial. In people without diabetes the gap was 28.9% to 23.5%. Side effects were mostly stomach-related, but 7.9% of retatrutide patients quit because of them, double the 3.9% on Zepbound. Lilly plans to file for US approval in the first quarter of 2027; one analyst projects $15 billion of sales by 2032.",
+  "tags": []
+ },
+ "2026-12-07-07": {
+  "companies": [],
+  "date": "2026-12-07",
+  "headline": "Brent rises 1.3% to $92.87 after the CIA chief says the US blockade will halt Iran's oil exports by year-end",
+  "numbers": [
+   "Brent: $92.87 (+1.3%)",
+   "WTI: $83.12 (+1.3%)",
+   "Iran exports target: zero by end-December"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "Taking Iran's barrels fully off the market removes supply that had mostly gone to Chinese independent refiners, who now have to buy elsewhere and bid up other grades. The rise is modest because Saudi Arabia is cutting prices to Asia and forecasters expect a surplus in 2027, so spare supply is cushioning the loss. For producers outside the Gulf, prices near $90 support cash flow; for refiners and airlines, they keep fuel costs high.",
+  "sources": [
+   {
+    "title": "Daily Market Forces: Oil prices climb as US targets total shutdown of Iranian exports",
+    "url": "https://dmarketforces.com/oil-prices-climb-as-u-s-targets-total-shutdown-of-iranian-exports/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude for February rose 1.3% to $92.87 a barrel on Monday and US WTI gained 1.3% to $83.12. CIA Director John Ratcliffe said the US naval blockade will bring Iran's oil exports to a complete stop by the end of December and cut off its oil revenue. Iran's Revolutionary Guards said a tanker exploded after hitting a mine east of the Strait of Hormuz, a claim not independently confirmed. Western countries also agreed to keep sanctions on Russia's shadow fleet of tankers.",
+  "tags": []
+ },
+ "2026-12-07-08": {
+  "companies": [
+   "bkv",
+   "sm-energy"
+  ],
+  "date": "2026-12-07",
+  "headline": "BKV buys SM Energy's Eagle Ford assets for $2 billion to fund its push into power",
+  "numbers": [
+   "Price: $2B",
+   "Production: ~278 MMcfe/d",
+   "Annualized EBITDAX: ~$555M",
+   "Bridge loan: up to $1.475B"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "BKV is a gas producer that also owns power plants, and it wants cash flow from oil and liquids to fund more gas-fired power for data centers. The Eagle Ford sits close to Gulf Coast LNG terminals and industrial buyers, so its gas can earn better prices than gas from inland basins. For SM Energy, the sale completes its exit from South Texas and lets it focus capital on its core basins. The price, about 3.6 times annual EBITDAX, is typical for mature shale assets, but the bridge loan adds debt until it is refinanced.",
+  "sources": [
+   {
+    "title": "StocksToFind: BKV agrees to acquire Eagle Ford assets from SM Energy for $2 billion",
+    "url": "https://stockstofind.com/news/bkv-corporation-agrees-to-acquire-eagle-ford-shale-assets-from-sm-energy-for-2-billion"
+   },
+   {
+    "title": "6ix: SM Energy to divest remaining South Texas assets for $2 billion",
+    "url": "https://6ix.com/news/sm-energy-to-divest-remaining-south-texas-assets-for-dollar2-billion"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Gas producer BKV agreed to pay $2 billion for SM Energy's remaining South Texas assets: about 95,000 net acres in Webb and Dimmit counties producing about 278 million cubic feet equivalent a day, split roughly 37% oil, 32% NGLs and 31% gas. The assets generated about $555 million of annualized EBITDAX last quarter and come with about 500 drilling locations, more than 20 years at a one-rig pace. Citigroup committed up to $1.475 billion of bridge loans. The deal should close in the first quarter of 2027 and roughly doubles BKV's liquids output, taking 2027 production to about 1.3 Bcfe a day.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-07-09": {
+  "companies": [
+   "brighthouse-financial"
+  ],
+  "date": "2026-12-07",
+  "headline": "Brighthouse scraps its $4.1 billion sale to Aquarian after the buyer fails to show full funding, and its shares sink",
+  "numbers": [
+   "Terminated price: $70/share, ~$4.1B",
+   "Share drop: ~13-17%",
+   "Risk-based capital ratio: 415-435%",
+   "Holding company liquidity: ~$1.0B"
+  ],
+  "order": 9,
+  "sector": "financial-services",
+  "soWhat": "Private-capital firms have been buying life insurers to gain large pools of long-term assets to invest, but regulators now look harder at whether buyers can support policyholders through a downturn. Annuity books with guarantees, like Brighthouse's, are hard to value, which narrows the list of buyers able to fund a deal. The share price far below the old offer shows investors doubt another bidder will pay as much.",
+  "sources": [
+   {
+    "title": "Brighthouse Financial press release (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001685040/000162828026077530/exhibit991-brighthousepres.htm"
+   },
+   {
+    "title": "Brighthouse Financial 8-K, December 7, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001685040/000162828026077530/bhf-20261207.htm"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Annuity and life insurer Brighthouse Financial ended its agreement to be bought by an affiliate of Aquarian Capital for $70 a share in cash, about $4.1 billion, after the December 6 deadline passed. The board said Aquarian could not provide binding commitment letters for a fully funded deal, and insurance regulators in Delaware, New York and Massachusetts had not approved it. Brighthouse said it will still pursue a sale. Its shares fell about 13-17% to around $36-39, far below the $70 offer, though its estimated capital ratio is 415-435% with about $1.0 billion of cash at the holding company.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-07-10": {
+  "companies": [],
+  "date": "2026-12-07",
+  "headline": "China's offshore wind capacity passes 50 GW, halfway to its 2030 target",
+  "numbers": [
+   "China offshore wind: 51.27 GW (end-Oct)",
+   "2030 target: 100 GW",
+   "Investment needed: 700B+ yuan (~$105B)"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "China builds offshore wind at a pace no other region matches, which gives its turbine makers and cable suppliers scale and lower costs to compete abroad. Europe's developers face higher interest rates and supply-chain costs, and the US has paused offshore leasing, so global growth now leans heavily on China. Projects near the east coast put power close to the big coastal cities and factories that use most of it, cutting the need for long transmission lines.",
+  "sources": [
+   {
+    "title": "Bloomberg: China expands offshore wind power capacity beyond 50 gigawatts",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-expands-offshore-wind-power-capacity-beyond-50-gigawatts"
+   },
+   {
+    "title": "GazeWire: China offshore wind hits 51 GW",
+    "url": "https://gazewire.com/energy-climate/renewables-and-nuclear/china-offshore-wind-hits-51-gw-halfway-to-2030-target"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "China had 51.27 gigawatts of offshore wind capacity at the end of October, the National Energy Administration said on Sunday, the first time the total has passed 50 GW. The country targets 100 GW by the end of 2030. Reaching that goal could require more than 700 billion yuan (about $105 billion) of investment. China has led the world in both new and cumulative offshore wind installations for five straight years.",
+  "tags": []
+ },
+ "2026-12-07-11": {
+  "companies": [
+   "merit-medical",
+   "boston-scientific"
+  ],
+  "date": "2026-12-07",
+  "headline": "Merit Medical buys Boston Scientific's embolization coil business for $750 million, a sale tied to the Penumbra deal",
+  "numbers": [
+   "Price: $750M cash",
+   "Portfolio revenue: ~$240M (2026)",
+   "Coil market: $1.6B+",
+   "Merit leverage after deal: ~2.1x"
+  ],
+  "order": 11,
+  "sector": "healthcare",
+  "soWhat": "Embolization coils are tiny metal coils placed in blood vessels to block bleeding or cut blood flow to tumors, part of a market worth more than $1.6 billion. Boston Scientific is selling to ease antitrust concerns over its Penumbra purchase, and a forced seller rarely gets top price: about 3.1 times sales. Merit gains a product line it had not offered and can sell through its existing hospital sales force. The catch is slow growth: projected at 1-3% a year to 2029, held back by China.",
+  "sources": [
+   {
+    "title": "Merit Medical press release (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm"
+   }
+  ],
+  "subindustry": "medtech",
+  "summary": "Merit Medical agreed to pay $750 million in cash for Boston Scientific's peripheral embolization coil portfolio, including the EMBOLD, IDC, INTERLOCK and VortX products. The business should bring in about $240 million of revenue in 2026, with 41% from the US, 25% from China and 34% from the rest of the world. The deal is expected to close in early 2027 alongside Boston Scientific's acquisition of Penumbra and depends on divestments linked to that deal. Merit's net leverage will rise to about 2.1 times from 1.5 times.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-07-12": {
+  "companies": [],
+  "date": "2026-12-07",
+  "headline": "Air cargo demand growth slows to 3% in November, but spot rates are still up 32% on a year ago",
+  "numbers": [
+   "Demand: +3% y/y (Oct: +6%)",
+   "Spot rate: $3.50/kg, +32% y/y",
+   "Load factor: 63%",
+   "2027 rate outlook: -5% to -10%"
+  ],
+  "order": 12,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Air freight prices are set by the balance between cargo and available belly and freighter space, so flat capacity can push rates up even when demand barely grows. E-commerce, the main growth engine, is weakening: new EU fees on small parcels cut China's low-value exports to Europe 55% in October. Carriers enjoy high yields now, but shippers should expect relief in 2027 once Gulf flights fully return.",
+  "sources": [
+   {
+    "title": "Beinsure (Xeneta data): Global air freight demand slows as rates face downward pressure",
+    "url": "https://beinsure.com/news/global-air-freight-demand-slows-as-rates-face-downward-pressure/"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Global air cargo volumes rose 3% from a year earlier in November, down from 6% in October, according to Xeneta. Capacity was flat for a second month, which kept the load factor at 63% and lifted the average spot rate to $3.50 a kilogram, up 32% on the year. Freighter capacity from China to Europe fell 16% as carriers moved planes to better-paying routes, and Asia-Europe capacity via the Middle East was 22% lower. Xeneta expects 2027 demand growth of 2-4% and rates to fall 5-10%, mostly in the second half as Gulf capacity returns.",
+  "tags": []
+ },
+ "2026-12-07-13": {
+  "companies": [
+   "new-york-times",
+   "letterboxd"
+  ],
+  "date": "2026-12-07",
+  "headline": "The New York Times buys film-logging app Letterboxd for $330 million",
+  "numbers": [
+   "Price: $330M cash",
+   "Letterboxd members: 35M",
+   "NYT subscribers: 13M+",
+   "Closing: Q1 2027"
+  ],
+  "order": 13,
+  "sector": "tmt",
+  "soWhat": "The Times makes money by bundling: news plus games, cooking, sports and product reviews, so each new product gives readers another reason to keep paying. Letterboxd adds a large, engaged audience of film fans that the Times can later steer toward its bundle. Buying a community that already works is cheaper than building one, and the open question is whether its users accept closer ties to a news brand without leaving.",
+  "sources": [
+   {
+    "title": "StocksToFind: New York Times agrees to acquire Letterboxd for $330 million in cash",
+    "url": "https://stockstofind.com/news/new-york-times-agrees-to-acquire-letterboxd-for-330-million-in-cash"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "The New York Times agreed to buy Letterboxd, a social network where 35 million members log and review films, for $330 million in cash. The Times said Letterboxd is profitable and fast-growing and the deal will add to its adjusted operating profit right away. Letterboxd will run as a standalone product from Auckland, New Zealand, under its founders, and stay free to use with paid tiers. The Times has more than 13 million subscribers, and the deal should close in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-07-14": {
+  "companies": [
+   "premier-foods"
+  ],
+  "date": "2026-12-07",
+  "headline": "Mr Kipling owner Premier Foods buys Australia's Openway for A$165 million, doubling its international business",
+  "numbers": [
+   "Price: A$165M (~£84M)",
+   "Multiple: 10x EBITDA",
+   "International business: doubles",
+   "Share move: +2.1%"
+  ],
+  "order": 14,
+  "sector": "consumer-retail",
+  "soWhat": "Large packaged food makers own slow-growing household staples, so they buy small, fast-growing 'better-for-you' brands to lift overall growth and pricing power. Paying 10 times EBITDA is moderate for such brands, and Premier can push them through its existing distribution in Australia, its largest overseas market. It follows Danone's purchase of Australia's MADE Group in June, a sign that big food firms see Australia's health-food brands as a source of growth.",
+  "sources": [
+   {
+    "title": "Food Ingredients First: Premier Foods to acquire Openway Food Group",
+    "url": "https://foodingredientsfirst.com/news/premier-foods-openway-acquisition.html"
+   },
+   {
+    "title": "Investing.com: Why is Premier Foods stock rallying today?",
+    "url": "https://investing.com/news/stock-market-news/why-is-premier-foods-stock-rallying-today-93CH-5070184"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Premier Foods agreed to buy Australian food maker Openway Food Group for A$165 million (about £84 million) on a cash- and debt-free basis, or 10 times EBITDA, with extra payments tied to future performance. Openway owns the Table of Plenty (rice cakes, kefir drinks) and Red Tractor (oats, granola) brands and a factory in Melbourne, and has grown revenue at double digits for five years. Premier said the deal doubles its international business and adds to earnings per share in the first full year. Its shares rose about 2% to 193.8p.",
+  "tags": [
+   "deal"
+  ]
  }
 }
