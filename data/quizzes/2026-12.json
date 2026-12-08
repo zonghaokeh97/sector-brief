@@ -1887,5 +1887,252 @@
     "subindustry": "telecom"
    }
   ]
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Thyssenkrupp guided to free cash flow of minus EUR 400-700 million as it restructures its steel and car-parts plants. Restructuring costs cash upfront, so operating profit can improve while cash still flows out; nothing in its guidance points to a doubling of steel prices or a forced debt repayment.",
+    "id": "2026-12-08:x01",
+    "kind": "today",
+    "options": [
+     "Restructuring at its steel and auto units costs cash before savings arrive",
+     "It is paying a special dividend to shareholders",
+     "Steel prices are set to double next year",
+     "It must repay all its debt within twelve months"
+    ],
+    "prompt": "Thyssenkrupp's adjusted operating profit rose 26%, yet it expects cash to keep flowing out next year. What best explains the gap?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-08-07",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 1,
+    "explanation": "The treasury model works when shares trade above the value of the coins. With a $24.4 billion paper loss, the roughly $1.5 billion a year in interest and preferred dividends must come from its about $4.5 billion of cash or from selling coins, as it already did this year.",
+    "id": "2026-12-08:x02",
+    "kind": "today",
+    "options": [
+     "It must hand its coins to lenders when prices fall",
+     "Issuing new shares to buy bitcoin now destroys value, so fixed payments rely on cash or coin sales",
+     "US rules forbid companies from holding bitcoin below cost",
+     "Its bitcoin can no longer be traded on exchanges"
+    ],
+    "prompt": "Strategy holds 853,000 bitcoin bought at about $75,400 each, while bitcoin trades near $47,000. Why does this make its business model harder?",
+    "sector": "financial-services",
+    "storyId": "2026-12-08-14",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 3,
+    "explanation": "Exports were revised down sharply and external demand cut 0.7 points from growth. Business investment was actually revised up to 1.8%, led by chipmaking equipment, so it is the tempting wrong answer.",
+    "id": "2026-12-08:x03",
+    "kind": "today",
+    "options": [
+     "Business investment in chip equipment",
+     "Public spending on defense",
+     "Housing construction",
+     "Exports, which fell 0.9% instead of 0.2%"
+    ],
+    "prompt": "Japan's third-quarter GDP was revised to a 0.8% annualised contraction. Which part of the economy drove the downgrade?",
+    "sector": "macro",
+    "storyId": "2026-12-08-06",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "Loans and bonds bought when rates were near zero are replaced at today's rates, so income rises on the same balance sheet. That repricing helps explain why KeyCorp raised its 2027 return target to 17-19% even as fee growth slows.",
+    "id": "2026-12-08:x04",
+    "kind": "today",
+    "options": [
+     "It lifts interest income without needing new customers",
+     "It forces the bank to raise deposit rates by the same amount",
+     "It lowers the capital the bank must hold",
+     "It turns fee income into interest income"
+    ],
+    "prompt": "KeyCorp expects about $24 billion of low-yielding assets to reprice roughly 1.65 points higher by end-2027. Why does this matter for regional banks?",
+    "sector": "financial-services",
+    "storyId": "2026-12-08-11",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 2,
+    "explanation": "New mines take years to build, and much new copper sits in risky places. When a large project is delayed, the expected supply later in the decade falls, which supports prices for mines already operating elsewhere.",
+    "id": "2026-12-08:x05",
+    "kind": "today",
+    "options": [
+     "They lower copper prices by freeing up smelter capacity",
+     "They have no effect because recycling covers demand",
+     "They tighten expected future supply, supporting prices for producers in safer places",
+     "They force China to stop buying copper"
+    ],
+    "prompt": "Barrick suspended Reko Diq, a project with about 14.6 million tonnes of copper reserves. Why do delays at such projects matter for the copper market?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-08-09",
+    "subindustry": "metals-mining"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Capital Economics said the surge mostly reflected higher import prices rather than materially stronger domestic demand. Chinese consumers remain cautious amid a property slump, which is also why the trade surplus keeps growing toward a record of over $1.2 trillion.",
+    "id": "2026-12-08:q01",
+    "kind": "today",
+    "options": [
+     "Most imports were re-exported to the US under tariff exemptions",
+     "Higher import prices, not bigger volumes, explain most of the jump",
+     "The figures include a one-off purchase of aircraft and ships",
+     "Imports were boosted by a temporary cut in Chinese sales tax"
+    ],
+    "prompt": "China's imports jumped 41.8% in November, the fastest in over five years. Why do some economists doubt this signals stronger demand inside China?",
+    "sector": "macro",
+    "storyId": "2026-12-08-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "A big exporter that cuts its selling price while OPEC+ keeps quotas unchanged into 2027 is choosing volume over price. That is why Brent slipped to a two-week low near $90 despite mine strikes on tankers: traders weighed supply above shipping risk.",
+    "id": "2026-12-08:q02",
+    "kind": "today",
+    "options": [
+     "Saudi Arabia expects the war to cut its own exports sharply",
+     "Asian refiners have stopped buying Middle East crude",
+     "Aramco is trying to clear storage tanks before maintenance",
+     "Saudi Arabia is defending market share in a well-supplied market"
+    ],
+    "prompt": "Saudi Aramco cut January crude prices for Asian buyers to their lowest in decades, even as tankers were hit in the Strait of Hormuz. What does the cut most likely signal?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-08-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "J&J guided to $10.90-$11.10 and said about $1.43 a share of dilution comes from deals such as Firefly Bio, Sail Biomedicines and Ollin Biosciences. The $0.25 figure is the currency hit, a tempting but smaller number; without the deals, growth would be 5.9%.",
+    "id": "2026-12-08:q03",
+    "kind": "today",
+    "options": [
+     "About $1.43 a share",
+     "About $0.25 a share",
+     "About $4.00 a share",
+     "Nothing; the deals add to profit at once"
+    ],
+    "prompt": "Johnson & Johnson's 2027 profit guidance came in below forecasts. Roughly how much did recent biotech acquisitions reduce its expected earnings per share?",
+    "sector": "healthcare",
+    "storyId": "2026-12-08-03",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "The proposal spares smaller companies and open-weight models, so the testing burden falls on the few labs building frontier systems. Such fixed compliance costs are easier for large players to absorb, which is a common reason market leaders support regulation.",
+    "id": "2026-12-08:q04",
+    "kind": "today",
+    "options": [
+     "Every company that uses AI tools at work",
+     "Developers of small open-weight models",
+     "The handful of labs that train the largest models",
+     "Chipmakers that sell processors to data centers"
+    ],
+    "prompt": "Microsoft's proposed AI law would require government safety testing only for models at the frontier. Who would bear most of the direct cost?",
+    "sector": "tmt",
+    "storyId": "2026-12-08-04",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 1,
+    "explanation": "Airbus and Boeing have order backlogs stretching years ahead, so a new order joins the back of the queue. That gives the planemakers long revenue visibility and pricing power; the A321neo is already flying, so design time is not the reason.",
+    "id": "2026-12-08:q05",
+    "kind": "today",
+    "options": [
+     "Airlines prefer to delay deliveries to save cash",
+     "Narrowbody production slots are sold out for years, giving makers visibility",
+     "Airbus needs years to design the A321neo from scratch",
+     "Regulators must approve each airline's fleet change for five years"
+    ],
+    "prompt": "Flydubai's 150-jet Airbus order will not start delivering until 2031. What does that long wait mainly show about the industry?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-08-05",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 3,
+    "explanation": "Albemarle spent more than three years cutting costs at Kemerton and still could not make it viable, and a Canaccord analyst pointed to structural power, labour and logistics costs rather than prices alone. Albemarle already owns stakes in nearby mines, so mine ownership did not save the refinery.",
+    "id": "2026-12-08:q06",
+    "kind": "today",
+    "options": [
+     "Owning the lithium mine that supplies it",
+     "Having a plant near a port for shipping",
+     "Securing a high lithium price for one year",
+     "Running costs for power, labour and logistics versus Chinese converters"
+    ],
+    "prompt": "A Western company plans a plant to turn mined lithium concentrate into battery chemicals. Based on Albemarle's Kemerton closure, which factor matters most for whether it pays?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-08-08",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 2,
+    "explanation": "Night-vision and thermal sights are among the fastest-growing parts of rising European defense budgets, and few listed companies make them. Safran targets about €100 million a year of added operating profit to justify the price.",
+    "id": "2026-12-03:q03",
+    "kind": "review",
+    "options": [
+     "Theon's founder demanded a premium to give up voting control in the tender",
+     "Safran needs Theon's factories to build more jet engines",
+     "Listed defense electronics firms are scarce while European armies re-equip soldiers",
+     "European rules require a minimum 60% premium in defense takeovers"
+    ],
+    "prompt": "Safran is paying a 62% premium to buy control of night-vision maker Theon. What best explains a premium that large?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-03-03",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 3,
+    "explanation": "$2.8 billion divided by $500 million is about 5.6 times sales, or about 4.6 times after roughly $500 million of tax benefits. A multiple that high only pays off if BUILT keeps growing near its 17% pace.",
+    "id": "2026-12-04:q05",
+    "kind": "review",
+    "options": [
+     "About 2 times",
+     "About 4 times",
+     "About 8 times",
+     "About 5.6 times"
+    ],
+    "prompt": "Hershey is paying $2.8 billion for BUILT, which expects about $500 million of sales in 2026. Roughly what multiple of sales is that, before tax benefits?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-04-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 1,
+    "explanation": "Core inflation fell to 2.4% while energy inflation was 18.1%. Higher rates cannot add oil or gas supply but would hurt borrowers, so the case for a hike rests mostly on keeping expectations in check.",
+    "id": "2026-12-02:q05",
+    "kind": "review",
+    "options": [
+     "About 5%: wages are rising fast across the bloc",
+     "About 2.4%: most inflation comes from energy, which rate hikes cannot fix",
+     "About 1%: the euro area faces deflation",
+     "About 3.7%: all categories rise at the same pace"
+    ],
+    "prompt": "Eurozone inflation fell to 3.7% in November. Roughly where is core inflation, and why does that make an ECB hike harder to justify?",
+    "sector": "macro",
+    "storyId": "2026-12-02-05",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "The spread between loan rates and funding costs is banks' biggest line, so falling rates and rising credit losses hit it hardest. Fee businesses like payments are steadier, and advisory income is cyclical but smaller.",
+    "id": "2026-12-08:q10",
+    "kind": "profile",
+    "options": [
+     "Payments, squeezed when card spending slows",
+     "Investment banking, squeezed when share prices rise",
+     "Lending, where the loan spread shrinks when rates fall or defaults rise",
+     "Wealth management, squeezed when deposits grow"
+    ],
+    "prompt": "In banking, which step is usually the largest profit pool, and what squeezes it?",
+    "sector": "financial-services",
+    "storyId": null,
+    "subindustry": "banking"
+   }
+  ]
  }
 }

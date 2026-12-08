@@ -2974,5 +2974,440 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-08-01": {
+  "companies": [],
+  "date": "2026-12-08",
+  "headline": "China's November exports rise 30% and imports 42%, putting a record trade surplus within reach",
+  "numbers": [
+   "Exports: +30.2% y/y",
+   "Imports: +41.8% y/y",
+   "November surplus: $117.5B",
+   "Surplus, Jan-Nov: $1.16T"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "A surplus this large means China is selling far more to the world than it buys, while its own consumers stay cautious amid a property slump and high youth unemployment. That keeps pressure on factories in Europe and elsewhere that compete with Chinese cars, machinery and electronics, and makes more tariffs and trade cases likely. Commodity sellers gain if the import jump is real demand, but if it is mainly higher prices, it adds little volume. The open question is how hard other countries push back as China's share of world exports grows.",
+  "sources": [
+   {
+    "title": "AP via WTOP: China's trade surplus is on track for a record year as November exports soar",
+    "url": "https://wtop.com/world/2026/12/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar-30-2-from-a-year-earlier"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's exports rose 30.2% from a year earlier in November, just below the 30.5% economists expected and slower than October's 35.2%. Imports jumped 41.8%, the fastest pace in more than five years, though Capital Economics said that mostly reflects higher import prices rather than stronger demand at home. The monthly surplus widened to $117.5 billion from $105.3 billion in October, taking the total for the first 11 months to $1.16 trillion, close to last year's record of nearly $1.2 trillion. Exports to the US rose 40.2% from a low, tariff-hit base and exports to the EU rose 24.6%, helped by chips and cars, including EVs.",
+  "tags": []
+ },
+ "2026-12-08-02": {
+  "companies": [
+   "saudi-aramco"
+  ],
+  "date": "2026-12-08",
+  "headline": "Brent slips to a two-week low near $90 as supply signals outweigh mine strikes on tankers in Hormuz",
+  "numbers": [
+   "Brent: ~$90/bbl, two-week low",
+   "WTI: ~$82/bbl",
+   "China crude imports (Nov): 12.24 mb/d",
+   "US SPR: 267.1M bbl, lowest since 1982"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "When the world's largest exporter cuts its official selling price, it is choosing to defend market share over price, which caps how high crude can go even during a shipping war. Upstream producers face a market that prices a surplus first and war risk second, so a PVM analyst puts Brent in a range of roughly $88 to $98. Asian refiners gain from cheaper Saudi barrels, while tanker owners and insurers carry the risk in the Gulf. The open question is whether attacks spread to Fujairah, where ship-to-ship transfers happen outside the strait, which analysts say would put much more supply at risk.",
+  "sources": [
+   {
+    "title": "Reuters via Business Recorder: Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+    "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, Tuesday Dec. 8",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Oil fell for a fourth session on Tuesday, with Brent touching its lowest level in two weeks, briefly below $90 a barrel, before steadying near $90; US crude traded near $82. Iran's Revolutionary Guards said tankers had struck naval mines in the Strait of Hormuz, and an LNG tanker was hit by a projectile and caught fire near Khasab, Oman. Traders focused on supply instead: Russia said OPEC+ will keep current output quotas into 2027, and Saudi Aramco cut January crude prices for Asian buyers to their lowest in decades. China's November crude imports rose to 12.24 million barrels a day, the highest daily rate since February, while the US Strategic Petroleum Reserve fell to 267.1 million barrels, the lowest in records going back to 1982.",
+  "tags": []
+ },
+ "2026-12-08-03": {
+  "companies": [
+   "johnson-johnson",
+   "ollin-biosciences"
+  ],
+  "date": "2026-12-08",
+  "headline": "J&J guides 2027 profit below forecasts as recent biotech deals cost about $1.43 a share",
+  "numbers": [
+   "2027 adj. EPS guide: $10.90-$11.10",
+   "Consensus (FactSet): $11.52",
+   "Deal dilution: ~$1.43/share",
+   "Sales growth target: 7-9% a year, 2026-29"
+  ],
+  "order": 3,
+  "sector": "healthcare",
+  "soWhat": "Big drugmakers buy young biotechs to refill pipelines before older drugs lose patent protection, but those targets bring research costs years before they bring revenue, so earnings take a hit now. J&J is asking investors to accept slower profit growth in 2027 in exchange for faster sales growth later in the decade. Biotech founders and their investors gain from the high prices big pharma pays, while J&J shareholders carry the dilution. The open question is whether the acquired drugs reach the market on time to deliver the promised acceleration.",
+  "sources": [
+   {
+    "title": "GuruFocus: JNJ sets 2027 outlook with 5%-6% sales growth and $10.90-$11.10 EPS range",
+    "url": "https://www.gurufocus.com/news/9244444/jnj-sets-2027-outlook-with-56-sales-growth-and-10901110-eps-range"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves, Dec. 8",
+    "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Johnson & Johnson expects 2027 adjusted earnings of $10.90 to $11.10 a share, 7.8% growth at the midpoint but below the FactSet consensus of $11.52. The outlook absorbs about $1.43 a share of dilution from recent acquisitions, including Firefly Bio, Sail Biomedicines and Ollin Biosciences, plus a $0.25 hit from the stronger dollar; without the deals, growth would be 5.9%. J&J expects operational sales growth of 5% to 6% in 2027, or 6% to 7% excluding an extra 53rd week, and sales growth of 7% to 9% a year from 2026 through 2029. The shares fell about 0.8% before the open.",
+  "tags": []
+ },
+ "2026-12-08-04": {
+  "companies": [
+   "microsoft"
+  ],
+  "date": "2026-12-08",
+  "headline": "Microsoft asks Congress for an AI safety law that would let regulators delay risky frontier models",
+  "numbers": [
+   "Proposed deadline: first half of 2027",
+   "Scope: frontier models only",
+   "Open-weight and smaller models: exempt"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "When a market leader asks for regulation, the new rules mostly add fixed costs that only the largest labs face, because only a handful of companies train frontier models. Testing before release could slow product launches, but it also gives buyers in banking, healthcare and government a clearer standard, which can speed adoption. Know-your-customer rules would make cloud providers act as gatekeepers, adding compliance work but also deepening their role between AI developers and customers. The open question is whether a divided Congress acts on the 2027 timetable.",
+  "sources": [
+   {
+    "title": "Reuters via Business Recorder: Microsoft president urges mandatory safety testing for advanced AI",
+    "url": "https://www.brecorder.com/news/40452639/microsoft-president-urges-mandatory-safety-testing-for-advanced-ai"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, Tuesday Dec. 8",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Microsoft President Brad Smith on Tuesday called for a bipartisan US law, passed in the first half of 2027, that would require mandatory government safety testing of the most advanced AI models before release, saying voluntary disclosure is not enough. The testing would apply only at the frontier, sparing smaller companies and open-weight models, and regulators could delay a launch until safety fixes are made; Smith pointed to the UK's AI Security Institute as a model. The proposal also calls for limits on AI tools built to break encryption and for know-your-customer rules that make cloud providers vet AI customers and flag misuse. Anthropic has made a similar call.",
+  "tags": []
+ },
+ "2026-12-08-05": {
+  "companies": [
+   "flydubai",
+   "airbus",
+   "boeing"
+  ],
+  "date": "2026-12-08",
+  "headline": "Flydubai firms up a $24 billion order for 150 Airbus A321neos, ending its all-Boeing strategy",
+  "numbers": [
+   "Order: 150 A321neo family jets",
+   "Value: ~$24B",
+   "First deliveries: 2031",
+   "All-Boeing fleet since: 2009"
+  ],
+  "order": 5,
+  "sector": "advanced-industries",
+  "soWhat": "Airlines usually stick to one aircraft family because a single type keeps pilot training, spare parts and maintenance cheap, so switching suppliers is a big signal. Airbus wins share in a Gulf market Boeing long dominated, helped by having a long-range single-aisle jet that Boeing's 737 range does not match. A first delivery in 2031 shows how full the narrowbody order books are, which gives Airbus years of revenue visibility and pricing power. The open question is whether Airbus and its engine suppliers can raise output fast enough to deliver its backlog on time.",
+  "sources": [
+   {
+    "title": "The National: Flydubai confirms $24bn order for 150 Airbus aircraft",
+    "url": "https://www.thenationalnews.com/business/aviation/2026/12/08/flydubai-confirms-24bn-order-for-150-airbus-aircraft/"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "Flydubai has formalised an order for 150 Airbus A321neo jets, including the long-range A321LR and extra-long-range A321XLR versions, valued at about $24 billion. The deal follows an initial agreement signed at the Dubai Airshow in 2025, and deliveries are due to start in 2031. The Dubai carrier has flown an all-Boeing fleet since it began operations in June 2009 and serves more than 120 destinations in 57 countries. Airbus says the A321neo burns up to 30% less fuel per seat than older single-aisle jets, and the XLR's range of up to 4,700 nautical miles would let Flydubai fly direct from Dubai to more of Africa, Europe and South-East Asia.",
+  "tags": []
+ },
+ "2026-12-08-06": {
+  "companies": [],
+  "date": "2026-12-08",
+  "headline": "Japan's economy shrank at a 0.8% annualised pace in the third quarter, worse than first reported",
+  "numbers": [
+   "Q3 GDP: -0.8% annualised (from -0.1%)",
+   "Exports: -0.9% q/q",
+   "Business investment: +1.8% q/q",
+   "Private consumption: -0.2% q/q"
+  ],
+  "order": 6,
+  "sector": "macro",
+  "soWhat": "A shrinking economy would normally argue against a rate rise, but Japan's central bank is watching inflation and wages more than one weak quarter. Exporters such as carmakers and machinery makers carry the slowdown, while companies building chip and computer capacity keep investing. A higher Japanese policy rate also matters for global markets, because cheap yen funding has long supported investment abroad. The open question is whether consumer spending recovers enough to justify further rate rises in 2027.",
+  "sources": [
+   {
+    "title": "Xinhua: Japan's Q3 real GDP shrinks 0.8 pct in downward revision",
+    "url": "https://english.news.cn/20261208/6cb0fa58b24b4e46bc4d48aa720b3a50/c.html"
+   },
+   {
+    "title": "investingLive: Japan Q3 GDP revised to -0.8% annualised as exports drag",
+    "url": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Japan's real GDP contracted at an annualised 0.8% in July to September, revised from a first estimate of a 0.1% decline; economists had expected no revision. Exports fell 0.9%, much more than the 0.2% first reported, and external demand cut 0.7 points from growth. Private consumption fell 0.2%, its second straight decline, as higher prices linked to Middle East tensions and bad weather weighed on spending. Business investment was revised up to a 1.8% rise, led by chipmaking equipment and computers, and reports say the Bank of Japan is still expected to raise rates at its December 17-18 meeting.",
+  "tags": []
+ },
+ "2026-12-08-07": {
+  "companies": [
+   "thyssenkrupp"
+  ],
+  "date": "2026-12-08",
+  "headline": "Thyssenkrupp guides to another year of cash burn, up to EUR 700 million, and its shares slide about 6%",
+  "numbers": [
+   "FCF guide 2026/27: -EUR 400M to -EUR 700M",
+   "FCF 2025/26: -EUR 398M",
+   "Adj. EBIT 2025/26: EUR 804M (+26%)",
+   "Share of sales from carmakers: ~1/3"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "Thyssenkrupp shows how hard it is to run steel and car-parts plants in Germany, where energy and labour costs are high and carmakers are cutting orders. Restructuring costs cash upfront even when it lifts profit later, which is why operating profit can rise while cash keeps flowing out. Lenders and investors look first at cash, because a company that burns cash must rely on its liquidity or sell assets to fund itself. The open question is whether the steel and auto restructuring finishes before the cash cushion runs down.",
+  "sources": [
+   {
+    "title": "GazeWire: Thyssenkrupp guides to deeper cash burn as shares slide",
+    "url": "https://gazewire.com/economy/capital-markets/thyssenkrupp-guides-to-another-year-of-cash-burn-as-shares-slide-premarket"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Thyssenkrupp expects free cash flow before acquisitions and disposals of minus EUR 400 million to minus EUR 700 million in its 2026/27 fiscal year, after minus EUR 398 million in the year just ended. For 2025/26 it posted a net loss of EUR 26 million, against a EUR 465 million profit a year earlier that was lifted by about EUR 1.2 billion of one-off gains, while adjusted EBIT rose 26% to EUR 804 million and orders rose 3% to EUR 38.9 billion. It guided to sales growth of 1% to 4% and adjusted EBIT of EUR 600 million to EUR 1.0 billion, with further restructuring at its steel and automotive units. Car industry customers make up roughly a third of its sales, and the shares fell about 6% before the open.",
+  "tags": []
+ },
+ "2026-12-08-08": {
+  "companies": [
+   "albemarle"
+  ],
+  "date": "2026-12-08",
+  "headline": "Albemarle permanently closes its Kemerton lithium refinery in Western Australia, cutting up to 275 jobs",
+  "numbers": [
+   "Jobs cut: up to 275",
+   "Restructuring cost: >3.5B dollars, mostly write-offs",
+   "Last unit idled: Feb 2026"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "Western governments want lithium refined outside China, but Kemerton shows that building the plant is the easy part: running it at competitive cost is harder. A Canaccord analyst pointed to structural problems with power, labour and logistics rather than prices alone. Mines keep selling concentrate, so the value of turning it into battery chemicals stays with the lowest-cost converters, most of them in China. The open question is whether subsidies or long-term offtake deals can make non-Chinese refining pay at all.",
+  "sources": [
+   {
+    "title": "ABC News: Albemarle to shut down Kemerton lithium refinery permanently",
+    "url": "https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Albemarle will permanently close its Kemerton lithium hydroxide refinery about 160 km south of Perth, with up to 275 jobs lost. The restructuring is expected to cost more than 3.5 billion dollars, mostly from writing off the plant and other assets. The last operating unit was put into care and maintenance in February 2026 after more than three years of efforts to cut costs; the company cited lithium price swings, weak demand and too little commercial support. Albemarle's stakes in the Greenbushes and Wodgina lithium mines are not affected, and the state government hopes a buyer will take over the plant.",
+  "tags": []
+ },
+ "2026-12-08-09": {
+  "companies": [
+   "barrick"
+  ],
+  "date": "2026-12-08",
+  "headline": "Barrick suspends its Reko Diq copper-gold project in Pakistan after militants kill eight people",
+  "numbers": [
+   "Barrick stake: 50%",
+   "Probable reserves: ~14.6 Mt copper, ~26 Moz gold",
+   "Workers evacuated: 1,000+",
+   "Review extended to: mid-2027"
+  ],
+  "order": 9,
+  "sector": "energy-materials",
+  "soWhat": "New copper supply is increasingly found in places with high political or security risk, so large deposits can sit undeveloped for years even when prices are high. Every delay at a project of this size tightens the expected supply of copper later in the decade, which supports prices for producers already operating in safer places. For Barrick, the attack raises the cost and risk of its main growth project and may push it to seek more partners or guarantees. The open question is whether Reko Diq can restart under a security plan that lenders and staff accept.",
+  "sources": [
+   {
+    "title": "Arab News: Barrick suspends Pakistan gold-copper mine operations after attack kills eight",
+    "url": "https://www.arabnews.pk/pakistan/barrick-suspends-pakistan-gold-copper-mine-operations-after-attack-kills-eight-3009148"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Barrick has suspended all operations at its Reko Diq copper-gold project in Pakistan's Balochistan province after militants attacked a workers' camp and took hostages; Barrick said four employees and four contractors were killed. Security forces evacuated more than 1,000 workers, and the Balochistan Liberation Front claimed the attack. Barrick owns 50% of the project, three Pakistani state-owned companies own 25% and the Balochistan government 25%. The deposit holds probable reserves of about 14.6 million tonnes of copper and 26 million ounces of gold, and Barrick had already slowed development in April and extended its review to mid-2027 because of security risks.",
+  "tags": []
+ },
+ "2026-12-08-10": {
+  "companies": [
+   "opentext"
+  ],
+  "date": "2026-12-08",
+  "headline": "OpenText sells its Webroot, Carbonite and Zix unit to Vista-backed Securonix for $800 million, half paid later",
+  "numbers": [
+   "Price: $800M",
+   "Cash at closing: $400M",
+   "Seller note: ~$400M",
+   "Carbonite cost in 2019: ~$1.42B"
+  ],
+  "order": 10,
+  "sector": "tmt",
+  "soWhat": "Selling for well under what it paid shows how much value consumer antivirus and backup products have lost as operating systems and cloud suites build in similar features. Taking half the price as a note means the seller is effectively lending to the buyer, a sign that cash buyers for slow-growing software assets are scarce. Private equity owners like Vista buy such units to combine them and cut costs, while OpenText narrows its focus to enterprise information software. The open question is whether Securonix can grow the unit enough to repay the note.",
+  "sources": [
+   {
+    "title": "OpenText press release: OpenText to divest non-core cybersecurity SMB/C business for US$800 million",
+    "url": "https://investors.opentext.com/press-releases/press-releases-details/2026/OpenText-to-Divest-Non-Core-Cybersecurity-SMBC-Business-for-US800-Million/default.aspx"
+   },
+   {
+    "title": "SC Media: OpenText sells security and backup units to Securonix for $800 million",
+    "url": "https://www.scworld.com/brief/opentext-sells-security-and-backup-units-to-securonix-for-800-million"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "OpenText agreed on Monday to sell its small-business and consumer cybersecurity unit, which includes Carbonite, Webroot and Zix, to Securonix, a Vista Equity Partners portfolio company, for $800 million before adjustments. OpenText gets $400 million in cash at closing and a promissory note of about $400 million from Securonix. It will use most of the proceeds to pay down debt, and expects the deal to close in its 2027 fiscal year. OpenText paid about $1.42 billion for Carbonite in 2019 and about $860 million for Zix in 2021.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-08-11": {
+  "companies": [
+   "keycorp"
+  ],
+  "date": "2026-12-08",
+  "headline": "KeyCorp raises its 2027 return target to 17-19% but trims 2026 fee growth as deal markets cool",
+  "numbers": [
+   "ROTCE target (Q4 2027): 17-19%",
+   "Assets repricing by end-2027: ~$24B at ~+1.65 pt",
+   "2026 fee growth: ~4% (from 4-5%)",
+   "Middle-market M&A: -11% y/y"
+  ],
+  "order": 11,
+  "sector": "financial-services",
+  "soWhat": "Regional banks are still digesting loans and bonds bought when rates were near zero; as those roll off and are replaced at today's rates, income rises without any new customers. That repricing is the main reason mid-sized banks can promise higher returns even as loan growth slows. Fee businesses such as advisory are more cyclical, so slower deal markets hit them first. The open question is whether credit losses stay low enough for the higher return target to hold if the economy weakens.",
+  "sources": [
+   {
+    "title": "Investing.com: KeyCorp at Goldman Sachs conference: higher return target lifts outlook",
+    "url": "https://ca.investing.com/news/stock-market-news/keycorp-at-goldman-sachs-conference-higher-return-target-lifts-outlook-93CH-5002057"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "KeyCorp raised its target for return on tangible common equity in the fourth quarter of 2027 to 17%-19%, from 15% plus, above the roughly 16.5% the market expected. About $24 billion of low-yielding loans, swaps and bonds will reprice roughly 1.65 points higher by the end of 2027. The bank trimmed 2026 fee growth to about 4% from 4%-5% because of market volatility, as its chief executive said middle-market M&A is down 11% from a year ago. KeyCorp said it is not pursuing whole-bank acquisitions and raised its CET1 capital target to 9.5%-10%.",
+  "tags": []
+ },
+ "2026-12-08-12": {
+  "companies": [
+   "cogent-biosciences"
+  ],
+  "date": "2026-12-08",
+  "headline": "Cogent Biosciences falls about 30% after the FDA demands a liver-safety program for its mastocytosis drug",
+  "numbers": [
+   "Share move: ~-30% premarket",
+   "Decision date: Dec 30, likely extended",
+   "Stifel target: $30 (from $45)"
+  ],
+  "order": 12,
+  "sector": "healthcare",
+  "soWhat": "A restricted safety program slows a launch because only certified doctors and pharmacies can prescribe and dispense, and patients need regular blood tests. That makes a drug harder to sell against rivals without such limits, even if it works well. For small biotechs with one main drug, a regulatory delay hits the valuation hard because all the expected revenue moves further out. The open question is how restrictive the final label will be.",
+  "sources": [
+   {
+    "title": "Investing.com: Why is Cogent Biosciences stock plunging today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-cogent-biosciences-stock-plunging-today-93CH-5073445"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves, Dec. 8",
+    "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Cogent Biosciences said the FDA will require a Risk Evaluation and Mitigation Strategy with Elements to Assure Safe Use for any approval of bezuclastinib in non-advanced systemic mastocytosis, a rare blood disorder. The agency cited the risk of serious liver injury in patients with near-normal life expectancy, based on data from the SUMMIT trial, and flagged prescribers' adherence to early liver-enzyme monitoring. Cogent expects the December 30 decision date to be extended. The shares fell about 30% before the open, Stifel cut its rating to hold with a $30 target from $45, and Raymond James kept a strong buy with a $50 target from $60.",
+  "tags": []
+ },
+ "2026-12-08-13": {
+  "companies": [
+   "autozone"
+  ],
+  "date": "2026-12-08",
+  "headline": "AutoZone's quarterly sales rise 7.2% to $5.0 billion and earnings per share jump 21%",
+  "numbers": [
+   "Net sales: ~$5.0B (+7.2%)",
+   "Same-store sales: +4.1%",
+   "Diluted EPS: $37.51 (from $31.04)",
+   "Stores: 8,081"
+  ],
+  "order": 13,
+  "sector": "consumer-retail",
+  "soWhat": "Auto parts retail holds up in uncertain times because people repair older cars instead of buying new ones, and repairs cannot wait. AutoZone also sells to professional repair shops, a larger market where fast delivery from a dense store network wins business. Heavy buybacks shrink the share count, which is why EPS grows much faster than sales. The open question is how much of the margin gain repeats once the inventory accounting benefit fades.",
+  "sources": [
+   {
+    "title": "Stocktitan: AutoZone 1st quarter total company same store sales increase",
+    "url": "https://www.stocktitan.net/news/AZO/auto-zone-1st-quarter-total-company-same-store-sales-increase-3-7-74so8pun2qax.html"
+   },
+   {
+    "title": "StocksToFind: AutoZone reports Q1 fiscal 2027 net sales of $5.0 billion",
+    "url": "https://stockstofind.com/news/autozone-reports-q1-fiscal-2027-net-sales-of-5-0-billion-diluted-eps-of-37-51"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "AutoZone's net sales rose 7.2% to about $5.0 billion in the 12 weeks to November 21, slightly ahead of the roughly $4.94 billion analysts expected. Same-store sales grew 4.1%, or 3.7% in constant currency, with domestic stores up 3.5%. Diluted EPS rose to $37.51 from $31.04 and operating profit rose about 15% to $899.4 million, helped by a 170 basis-point gain in gross margin to 52.7%, partly from a non-cash inventory accounting (LIFO) benefit. The company opened 50 net new stores to reach 8,081, plans about 350 this year, and spent $876.6 million buying back shares.",
+  "tags": []
+ },
+ "2026-12-08-14": {
+  "companies": [
+   "strategy"
+  ],
+  "date": "2026-12-08",
+  "headline": "Strategy keeps buying bitcoin as its paper loss reaches about $24 billion",
+  "numbers": [
+   "Holdings: 853,000 BTC",
+   "Average cost: ~$75,400/BTC",
+   "Unrealised loss: ~$24.4B",
+   "Annual interest + preferred dividends: ~$1.5B"
+  ],
+  "order": 14,
+  "sector": "financial-services",
+  "soWhat": "A bitcoin treasury company works while its shares trade above the value of its coins, because it can sell stock and buy more bitcoin. With bitcoin well below its cost, issuing shares destroys value, so fixed payments to lenders and preferred holders must come from its cash pile or from selling coins at low prices. That creates a risk of forced selling by one of the largest holders, which would weigh on the whole crypto market. The open question is how long the cash reserve lasts if bitcoin stays below $50,000.",
+  "sources": [
+   {
+    "title": "Briefs: Strategy adds 500 bitcoin while reporting $24.4 billion unrealized loss",
+    "url": "https://www.briefs.co/news/strategy-adds-500-bitcoin-while-reporting-24-4-billion-unrea/"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, Tuesday Dec. 8",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Strategy said on Monday it bought 500 bitcoin between November 30 and December 6 at an average of $48,270, taking its holdings to 853,000 coins bought at an average cost of about $75,400. With bitcoin near $46,800, the holdings were worth about $39.9 billion, an unrealised loss of $24.4 billion. The company has about $4.5 billion in cash against roughly $1.5 billion a year in interest and preferred dividends, and it sold nearly 7,000 bitcoin this year, its first sales since 2022. Its shares fell 9.2% to $64.40 on Friday, about 21% for the week.",
+  "tags": []
+ },
+ "2026-12-08-15": {
+  "companies": [
+   "d-wave-quantum"
+  ],
+  "date": "2026-12-08",
+  "headline": "D-Wave agrees to buy defense contractor Davidson Technologies to sell quantum computing to the Pentagon",
+  "numbers": [
+   "Davidson revenue (FY2026): >$100M",
+   "Partnership since: 2022",
+   "Expected close: Q1 2027"
+  ],
+  "order": 15,
+  "sector": "advanced-industries",
+  "soWhat": "Quantum computing firms have little revenue, so buying a profitable contractor gives D-Wave steady sales plus the security clearances and contract relationships needed to sell to the military. Defense agencies are among the earliest buyers of new computing tools, especially for logistics, optimisation and cybersecurity problems. Investors have funded quantum companies on hopes of future revenue, and deals like this swap some of that promise for today's earnings. The open question is whether defense customers buy quantum services at scale or mainly fund pilot projects.",
+  "sources": [
+   {
+    "title": "The Quantum Insider: D-Wave announces agreement to acquire Davidson Technologies",
+    "url": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "Quantum computing company D-Wave agreed to buy Davidson Technologies, a defense and aerospace contractor based in Huntsville, Alabama, that has worked with the US Department of Defense for 30 years. Terms were not disclosed. D-Wave said Davidson is on track for more than $100 million of revenue in fiscal 2026, is profitable on an EBITDA basis, and will add to D-Wave's adjusted EBITDA. The two firms have worked together since 2022, and a D-Wave Advantage2 system has run at Davidson's headquarters since November 2025; the deal is expected to close in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-08-16": {
+  "companies": [
+   "ollies-bargain-outlet"
+  ],
+  "date": "2026-12-08",
+  "headline": "Ollie's raises its full-year outlook on 10.8% sales growth, but its shares fall about 7%",
+  "numbers": [
+   "Net sales: $680.2M (+10.8%)",
+   "Comparable-store sales: +1.1%",
+   "Stores: 718 (+11.3%)",
+   "Tariff refunds in outlook: $28.4M"
+  ],
+  "order": 16,
+  "sector": "consumer-retail",
+  "soWhat": "Closeout retailers like Ollie's buy surplus branded goods cheaply from manufacturers and other retailers, so they grow when others have excess stock, and much of their growth comes from new stores rather than higher sales per store. A 1.1% comparable-store gain shows existing stores are barely growing, which is why investors focused less on the raised outlook. One-off tariff refunds flatter this year's profit and will not repeat. The open question is whether price cuts bring enough extra shoppers to lift comparable sales in 2027.",
+  "sources": [
+   {
+    "title": "Stocktitan: Ollie's Bargain Outlet announces third quarter fiscal 2026 results",
+    "url": "https://www.stocktitan.net/news/OLLI/ollie-s-bargain-outlet-holdings-inc-announces-third-quarter-fiscal-7nna9xv7qoan.html"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves, Dec. 8",
+    "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Ollie's Bargain Outlet's net sales rose 10.8% to $680.2 million in the third quarter, while comparable-store sales grew 1.1% and adjusted EPS rose 6.7% to $0.80. Gross margin slipped 40 basis points to 40.9% as the discount retailer cut prices. It opened 33 stores to reach 718 in 36 states, 11.3% more than a year earlier. It raised its full-year adjusted EPS outlook to $4.63-$4.67 and planned buybacks to about $250 million, but the outlook includes $28.4 million of refunds of IEEPA tariffs, and the shares fell more than 7%.",
+  "tags": []
  }
 }

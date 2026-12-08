@@ -287,6 +287,23 @@
    "ticker": "HKEX: 9926",
    "updated": "2026-11-15"
   },
+  "albemarle": {
+   "businessModel": "The largest Western lithium producer; it mines and refines lithium for batteries and also sells bromine and refining catalysts, so earnings track lithium prices.",
+   "competitors": [
+    "SQM",
+    "Ganfeng Lithium",
+    "Tianqi Lithium",
+    "Rio Tinto (Arcadium)",
+    "Pilbara Minerals"
+   ],
+   "hq": "Charlotte, North Carolina, US",
+   "name": "Albemarle",
+   "sector": "energy-materials",
+   "size": "Revenue approx. $5.4B (2024, approx.)",
+   "subindustry": "refining-chemicals",
+   "ticker": "NYSE: ALB",
+   "updated": "2026-12-08"
+  },
   "alibaba": {
    "businessModel": "Earns advertising and commission fees from its Taobao and Tmall marketplaces, plus cloud computing revenue from Alibaba Cloud and fees from logistics arm Cainiao.",
    "competitors": [
@@ -892,6 +909,23 @@
    "subindustry": "software-cloud",
    "ticker": "NASDAQ: ADSK",
    "updated": "2026-11-25"
+  },
+  "autozone": {
+   "businessModel": "The largest US auto parts retailer; it sells replacement parts and accessories to do-it-yourself drivers and to professional repair shops from more than 8,000 stores.",
+   "competitors": [
+    "O'Reilly Automotive",
+    "Advance Auto Parts",
+    "Genuine Parts (NAPA)",
+    "Walmart",
+    "Amazon"
+   ],
+   "hq": "Memphis, Tennessee, US",
+   "name": "AutoZone",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. $18.9B (FY2025, approx.)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NYSE: AZO",
+   "updated": "2026-12-08"
   },
   "axon-enterprise": {
    "businessModel": "Sells Tasers, body cameras and drones to police, then earns recurring subscription revenue for cloud evidence storage and software.",
@@ -2035,6 +2069,23 @@
    "ticker": "NYSE: CVS",
    "updated": "2026-11-05"
   },
+  "d-wave-quantum": {
+   "businessModel": "Builds quantum computers and sells access to them mainly as a cloud service, plus systems and consulting for optimisation problems.",
+   "competitors": [
+    "IonQ",
+    "Rigetti Computing",
+    "IBM",
+    "Quantinuum",
+    "Google"
+   ],
+   "hq": "Palo Alto, California, US",
+   "name": "D-Wave Quantum",
+   "sector": "tmt",
+   "size": "Revenue approx. $9M (2024, approx.)",
+   "subindustry": "software-cloud",
+   "ticker": "NYSE: QBTS",
+   "updated": "2026-12-08"
+  },
   "dai-ichi-life": {
    "businessModel": "Collects life insurance and annuity premiums, invests them, and has been buying overseas insurers and retirement businesses to offset a shrinking Japanese market.",
    "competitors": [
@@ -2904,6 +2955,23 @@
    "subindustry": "renewables-transition",
    "ticker": "Nasdaq: FLNC",
    "updated": "2026-11-24"
+  },
+  "flydubai": {
+   "businessModel": "A Dubai-based airline that sells tickets on short- and medium-haul flights across the Middle East, Africa, Asia and Europe, increasingly with premium seats and connections with Emirates.",
+   "competitors": [
+    "Air Arabia",
+    "flynas",
+    "IndiGo",
+    "Pegasus Airlines",
+    "Emirates"
+   ],
+   "hq": "Dubai, UAE",
+   "name": "flydubai",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. $3.4B (2024, approx.)",
+   "subindustry": "travel-hospitality",
+   "ticker": "Private (Investment Corporation of Dubai)",
+   "updated": "2026-12-08"
   },
   "ford": {
    "businessModel": "Builds and sells cars, trucks and commercial vehicles through Ford Blue and Ford Pro, runs an EV unit (Model e) and earns financing income through Ford Credit.",
@@ -3914,6 +3982,23 @@
    "subindustry": "real-estate-construction",
    "ticker": "SGX: BN4",
    "updated": "2026-11-25"
+  },
+  "keycorp": {
+   "businessModel": "A US regional bank that earns interest on commercial and consumer loans funded by deposits, plus fees from investment banking, payments and wealth management.",
+   "competitors": [
+    "Huntington Bancshares",
+    "Fifth Third",
+    "PNC",
+    "Citizens Financial",
+    "Regions Financial"
+   ],
+   "hq": "Cleveland, Ohio, US",
+   "name": "KeyCorp",
+   "sector": "financial-services",
+   "size": "Assets approx. $185B (2025, approx.)",
+   "subindustry": "banking",
+   "ticker": "NYSE: KEY",
+   "updated": "2026-12-08"
   },
   "kinetik": {
    "businessModel": "Gathers, processes and transports natural gas and liquids in the Delaware Basin under long-term fee-based contracts with producers.",
@@ -5149,6 +5234,23 @@
    "ticker": "Private",
    "updated": "2026-11-23"
   },
+  "ollies-bargain-outlet": {
+   "businessModel": "A closeout retailer that buys surplus and discontinued branded goods cheaply and resells them at deep discounts in more than 700 US stores.",
+   "competitors": [
+    "TJX",
+    "Ross Stores",
+    "Burlington",
+    "Five Below",
+    "Dollar General"
+   ],
+   "hq": "Harrisburg, Pennsylvania, US",
+   "name": "Ollie's Bargain Outlet",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. $2.9B (FY2026 guidance)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NASDAQ: OLLI",
+   "updated": "2026-12-08"
+  },
   "ollin-biosciences": {
    "businessModel": "Develops eye-disease drugs, led by OLN324 for retinal disease; as a clinical-stage company it has no product sales and is funded by investors.",
    "competitors": [
@@ -5182,6 +5284,23 @@
    "subindustry": "software-cloud",
    "ticker": "Private (OpenAI Foundation, Microsoft, SoftBank and others)",
    "updated": "2026-11-11"
+  },
+  "opentext": {
+   "businessModel": "Sells enterprise software that stores, manages and secures business documents and data, mostly through recurring cloud subscriptions and support contracts.",
+   "competitors": [
+    "Microsoft",
+    "IBM",
+    "Hyland",
+    "Box",
+    "Broadcom"
+   ],
+   "hq": "Waterloo, Ontario, Canada",
+   "name": "OpenText",
+   "sector": "tmt",
+   "size": "Revenue approx. $5.2B (FY2025, approx.)",
+   "subindustry": "software-cloud",
+   "ticker": "NASDAQ: OTEX",
+   "updated": "2026-12-08"
   },
   "oracle": {
    "businessModel": "Sells database and business software through subscriptions and licenses, and rents out cloud computing capacity (Oracle Cloud Infrastructure), including large AI contracts.",
@@ -7054,6 +7173,23 @@
    "subindustry": "asset-wealth",
    "ticker": "Private (permanent-capital holding company)",
    "updated": "2026-11-01"
+  },
+  "thyssenkrupp": {
+   "businessModel": "A German industrial group that makes flat steel, car components and industrial equipment and runs materials trading and naval shipbuilding; profit swings with steel prices and car production.",
+   "competitors": [
+    "ArcelorMittal",
+    "Salzgitter",
+    "Tata Steel",
+    "voestalpine",
+    "Schaeffler"
+   ],
+   "hq": "Essen, Germany",
+   "name": "Thyssenkrupp",
+   "sector": "energy-materials",
+   "size": "Sales approx. EUR 33B (FY2025/26, approx.)",
+   "subindustry": "metals-mining",
+   "ticker": "XETRA: TKA",
+   "updated": "2026-12-08"
   },
   "tjx": {
    "businessModel": "An off-price retailer (TJ Maxx, Marshalls, HomeGoods) that buys brand-name excess inventory cheaply and resells it below department-store prices, earning on fast turnover.",
