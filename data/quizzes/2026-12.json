@@ -2134,5 +2134,252 @@
     "subindustry": "banking"
    }
   ]
+ },
+ "2026-12-09": {
+  "date": "2026-12-09",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Pipeline income is mostly steady fees, so a storm or price spike gives a one-time boost that must be lapped the next year. Excluding those items, Kinder expects about 4% growth, and it is raising the dividend to $1.21.",
+    "id": "2026-12-09:x01",
+    "kind": "today",
+    "options": [
+     "2026 was lifted by one-offs, such as about $335 million from winter storm Fern",
+     "Its pipeline contracts expire at the end of 2026",
+     "It plans to cut its dividend sharply",
+     "Natural gas demand in the US is falling"
+    ],
+    "prompt": "Kinder Morgan expects 2027 adjusted EPS to fall 4% even as its backlog grows to $14.4 billion. What mainly explains the dip?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-09-05",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "Chip design software is sold on multi-year licences, so backlog shows revenue customers have already committed to. A jump means chipmakers expect to design more chips, including AI accelerators, in the years ahead.",
+    "id": "2026-12-09:x02",
+    "kind": "today",
+    "options": [
+     "Customers are delaying payments for software already used",
+     "Chip companies are committing to more multi-year design work",
+     "The company is cutting prices to win new customers",
+     "Its Ansys simulation unit is being sold"
+    ],
+    "prompt": "Synopsys's backlog rose by more than $3 billion in one quarter to about $14 billion. What does a rising backlog signal for a chip design software company?",
+    "sector": "tmt",
+    "storyId": "2026-12-09-07",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "Soup and sauces benefit when people eat at home to save money, while snacks such as crackers and chips face cheaper store brands and changing eating habits. Snacks operating earnings fell 59.5% as volumes dropped about 8%.",
+    "id": "2026-12-09:x03",
+    "kind": "today",
+    "options": [
+     "Soup prices were cut by half",
+     "Snacks were sold to another company",
+     "Shoppers cook more at home while snacks face trading down and health trends",
+     "Campbell's stopped advertising its soup brands"
+    ],
+    "prompt": "Campbell's Meals and Beverages unit grew organic sales 2.4% while Snacks sales fell 8.3%. What is the most likely reason for the split?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-09-12",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 3,
+    "explanation": "Pet food is a regular purchase, and subscriptions turn it into recurring revenue without paying again to win each sale. That helped Chewy lift its adjusted EBITDA margin by a full point to 6.8%.",
+    "id": "2026-12-09:x04",
+    "kind": "today",
+    "options": [
+     "It lets Chewy avoid paying for shipping",
+     "It means Chewy no longer needs to hold inventory",
+     "It ends competition from Amazon",
+     "Repeat orders are predictable and cheap to win, which supports margins"
+    ],
+    "prompt": "Autoship subscriptions now make up about 85% of Chewy's sales. Why does that matter for its economics?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-09-15",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 0,
+    "explanation": "Without branches, each extra customer costs little to serve, so profit grows faster than revenue as the base passes 143 million. That surplus capital is why Nu can fund a $2 billion buyback.",
+    "id": "2026-12-09:x05",
+    "kind": "today",
+    "options": [
+     "A branchless bank's costs grow far slower than its customer base",
+     "Nu charges higher card fees than traditional banks",
+     "Nu has stopped making loans",
+     "Nu earns most of its money from US customers"
+    ],
+    "prompt": "Nu says its efficiency ratio fell from 75% to 19% and it serves customers for about $1 a month each. What business advantage does this show?",
+    "sector": "financial-services",
+    "storyId": "2026-12-09-16",
+    "subindustry": "payments-fintech"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "A late-filing notice gives five extra days while still counting as timely; missing that turns Nvidia into a delinquent filer, which can bring a Nasdaq deficiency notice and cuts off quick shelf registrations. It is not an immediate delisting, and Nvidia has said it does not expect to restate past results.",
+    "id": "2026-12-09:q01",
+    "kind": "today",
+    "options": [
+     "It must restate several years of past revenue",
+     "It loses its listing on Nasdaq immediately",
+     "It becomes a delinquent filer and loses access to fast shelf registrations for raising capital",
+     "It has to stop selling chips to customers in Singapore"
+    ],
+    "prompt": "Nvidia has until December 9 to file its overdue quarterly report under a five-day extension. What is the main practical cost if it misses that extended deadline?",
+    "sector": "tmt",
+    "storyId": "2026-12-09-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Every state that regulates the companies must sign off, and regulators usually ask for bill credits and local commitments in return. Shareholders accept the upfront cost because they then earn regulated returns on a much bigger asset base; the package does not free them from rate reviews.",
+    "id": "2026-12-09:q02",
+    "kind": "today",
+    "options": [
+     "State regulators must approve the deal, and a larger regulated asset base earns allowed returns for decades",
+     "Federal law requires utilities to refund customers whenever they merge",
+     "The payment replaces the price NextEra pays Dominion shareholders",
+     "It lets the merged company raise rates freely after closing"
+    ],
+    "prompt": "NextEra and Dominion offered South Carolina $499 million of shareholder-funded benefits, mostly to end a nuclear surcharge early. Why do merging utilities pay for packages like this?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-09-02",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 3,
+    "explanation": "Morgan Stanley sees a possible surplus of about 2.8 million barrels a day in 2027, between Goldman's roughly 2 million and Rystad's high case of up to 5 million. Its $95 forecast still sits about $10 above futures because it thinks markets underprice Middle East supply risk.",
+    "id": "2026-12-09:q03",
+    "kind": "today",
+    "options": [
+     "About 0.5 million barrels a day",
+     "About 10 million barrels a day",
+     "About 1 million barrels a day",
+     "About 2.8 million barrels a day"
+    ],
+    "prompt": "Morgan Stanley cut its early-2027 Brent forecast to $95. Roughly how large an oil surplus does the bank see for 2027?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-09-03",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "The Americas, still its largest market, fell 16% with comparable sales down 19%, while international revenue rose 8% and mainland China 12%. Growth abroad is not yet big enough to offset the US slump, which is why profit fell 39%.",
+    "id": "2026-12-09:q04",
+    "kind": "today",
+    "options": [
+     "Both fell by about 9%",
+     "Americas revenue fell 16% while international revenue rose 8%",
+     "Americas grew 8% while China fell 16%",
+     "International fell 19% while Americas was flat"
+    ],
+    "prompt": "Lululemon's quarterly revenue fell 9%. How did its two main regions compare?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-09-04",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "An early drug has a high chance of failing, so paying mostly on milestones limits Roche's loss if PRO-1562 does not work while still offering sellers a high total price. Roche also already has MS sales teams through Ocrevus, so success would plug into an existing franchise.",
+    "id": "2026-12-09:q05",
+    "kind": "today",
+    "options": [
+     "Swiss law bans large upfront payments for US biotechs",
+     "Milestones let Roche pay most of the price only if the early-stage drug succeeds",
+     "Milestone payments are tax-free for the buyer",
+     "Progentos's investors asked to be paid in Roche shares instead"
+    ],
+    "prompt": "Roche is paying up to $1.45 billion for Progentos, mostly through milestone payments, for a myelin-repair drug that has just entered Phase 1. Why structure the deal this way?",
+    "sector": "healthcare",
+    "storyId": "2026-12-09-08",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "Term premiums rise when buyers care more about guaranteed supply than price; the Ukraine and Middle East wars threaten diesel flows, and refineries that delayed maintenance will shut more units in 2027. Crude is expected to be in surplus, so a crude shortage is not the reason.",
+    "id": "2026-12-09:q06",
+    "kind": "today",
+    "options": [
+     "A collapse in global crude production",
+     "New taxes on diesel in Taiwan",
+     "Lower freight costs for shipping diesel to Europe",
+     "Fear of supply disruption from the wars plus more refinery maintenance in 2027"
+    ],
+    "prompt": "A Taiwanese refiner is pricing diesel term contracts for 2027 at about $1.50 a barrel over Singapore, up from $0.80-0.90 this year. Which factor best explains why buyers accept the higher premium?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-09-09",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 1,
+    "explanation": "Bitcoin uses elliptic-curve signatures to prove who owns coins, and upgrading them needs developers, miners and holders to agree, which can take years. A bank or website can switch encryption through a central upgrade, so the same warning hurts it less.",
+    "id": "2026-12-04:q03",
+    "kind": "review",
+    "options": [
+     "Banks do not use any encryption for payments",
+     "Bitcoin's ownership rests on its signature math, and changing it needs broad agreement across the network",
+     "Bitcoin is already illegal in most countries",
+     "Banks are insured against all cyber losses by the government"
+    ],
+    "prompt": "After US agencies warned that AI could weaken some encryption, bitcoin fell about 12% while officials said there was no immediate threat. Why is bitcoin more exposed than a bank to this kind of warning?",
+    "sector": "financial-services",
+    "storyId": "2026-12-04-03",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 0,
+    "explanation": "Meta pays for the power during its exclusive supply period, and the order stops El Paso Electric charging other customers for McCloud's costs. The plant serves Meta while the grid is expanded, so it does not replace the grid permanently.",
+    "id": "2026-12-05:q06",
+    "kind": "review",
+    "options": [
+     "It keeps households from paying for power plants built for one large tech customer",
+     "It lets the utility avoid needing any regulatory approval",
+     "It guarantees the data center will never need the regional grid",
+     "It allows Meta to sell power to neighboring states at a profit"
+    ],
+    "prompt": "Texas approved a $500 million gas plant that serves only a Meta data center and barred the utility from charging other customers for it. What problem does this structure solve?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-05-10",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "With comparable-store sales up 15.9%, existing stores sold much more without a matching rise in rent or staffing, a pattern called operating leverage. Tariffs remain a risk, not a tailwind, because much of its merchandise is imported.",
+    "id": "2026-12-03:q06",
+    "kind": "review",
+    "options": [
+     "Higher prices on every item after tariffs were removed",
+     "Store rent and staff costs are largely fixed, so extra sales drop heavily into profit",
+     "A one-time gain from selling stores to a landlord",
+     "Lower tax rates on retail profits this year"
+    ],
+    "prompt": "Five Below's sales rose 25% but its net income more than doubled to $84.6 million. What best explains profit growing faster than sales?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-03-14",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 2,
+    "explanation": "Refiners earn the gap between product prices and crude, the crack spread, so profit follows margins rather than the oil price. Outages and seasonal demand make that spread swing sharply, while fuel retailing earns thin margins and specialty chemicals tend to be steadier.",
+    "id": "2026-12-09:q10",
+    "kind": "profile",
+    "options": [
+     "Crude supply, because oil prices rise every year",
+     "Fuel retailing, because station margins per litre are high",
+     "Refining, because profit is the crack spread, which swings with outages, demand and seasons",
+     "Specialty chemicals, because their prices follow crude one for one"
+    ],
+    "prompt": "In the refining and chemicals chain, which step is usually the largest profit pool, and why is it also volatile?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "refining-chemicals"
+   }
+  ]
  }
 }

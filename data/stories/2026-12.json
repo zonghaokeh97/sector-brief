@@ -3409,5 +3409,435 @@
   "subindustry": "retail-ecommerce",
   "summary": "Ollie's Bargain Outlet's net sales rose 10.8% to $680.2 million in the third quarter, while comparable-store sales grew 1.1% and adjusted EPS rose 6.7% to $0.80. Gross margin slipped 40 basis points to 40.9% as the discount retailer cut prices. It opened 33 stores to reach 718 in 36 states, 11.3% more than a year earlier. It raised its full-year adjusted EPS outlook to $4.63-$4.67 and planned buybacks to about $250 million, but the outlook includes $28.4 million of refunds of IEEPA tariffs, and the shares fell more than 7%.",
   "tags": []
+ },
+ "2026-12-09-01": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-09",
+  "headline": "Nvidia faces a Wednesday deadline for its overdue quarterly filing as some directors push for more time",
+  "numbers": [
+   "Extended deadline: Dec 9",
+   "Share drop on first delay: ~6%",
+   "Restatement expected: none",
+   "Huang House testimony: Dec 10"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "Missing the extended deadline would make Nvidia a delinquent filer, which can trigger a Nasdaq deficiency notice and cut off access to fast shelf registrations for raising capital. For the leading AI chip supplier, the bigger risk is trust: investors price AI chip demand partly on how clean the reported sales by customer and region are. Moving Megaspeed revenue would not change total sales but would show more clearly how much business touches export-controlled markets. The open question is whether the filing reveals anything beyond reclassification that changes how investors read Nvidia's growth.",
+  "sources": [
+   {
+    "title": "investingLive: Nvidia's 10-Q could slip past Wednesday as some directors push for more time",
+    "url": "https://investinglive.com/stocks/nvidia-s-10-q-could-slip-past-wednesday-as-some-directors-push-for-more-time/"
+   },
+   {
+    "title": "Investing.com: Nvidia 10-Q filing risks: delay, disclosure and governance concerns",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-10q-filing-risks-delay-disclosure-and-governance-concerns-93CH-5075328"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves premarket, Dec. 9",
+    "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Nvidia has until Wednesday, December 9, to file its 10-Q for the quarter ended October 25, after missing the original deadline last week and using the five-day grace period a late-filing notice allows. The company has said it found material weaknesses in its internal controls, partly linked to the conduct of its chief executive, and Semafor reported that some directors want more time rather than rush the filing. The report may expand risk disclosures and reclassify revenue tied to Megaspeed, a Singapore customer under export-control review, though Nvidia does not expect to restate past results. The shares fell about 6% on the first delay and swung between losses and gains on Wednesday morning.",
+  "tags": []
+ },
+ "2026-12-09-02": {
+  "companies": [
+   "nextera-energy",
+   "dominion-energy"
+  ],
+  "date": "2026-12-09",
+  "headline": "NextEra and Dominion offer South Carolina $499 million in customer benefits to clear a path for their merger",
+  "numbers": [
+   "Customer benefits: $499M",
+   "Nuclear surcharge relief: $494M",
+   "Local contracting pledge: up to $1.75B over 5 years",
+   "Final order due: Jan 29, 2027"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "Utility mergers need approval from every state where the companies serve customers, and regulators usually extract bill credits and local commitments as the price of a yes. Shareholders pay for these benefits up front in exchange for a bigger regulated asset base on which they earn allowed returns for decades. A combined NextEra-Dominion would be the largest US utility, with more scale to finance the grid and generation that data centers need. The open question is whether South Carolina regulators accept a package critics have called weaker than Virginia's.",
+  "sources": [
+   {
+    "title": "Oilprice.com: NextEra, Dominion strike $499 million South Carolina merger settlement",
+    "url": "https://oilprice.com/Company-News/NextEra-Dominion-Strike-499-Million-South-Carolina-Merger-Settlement.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "NextEra Energy and Dominion Energy reached a settlement with South Carolina stakeholders worth $499 million in shareholder-funded customer benefits. Of that, $494 million would speed up the end of a surcharge customers still pay for the abandoned V.C. Summer nuclear project: homes and churches would stop paying once the merger closes, expected in 2027, while businesses keep paying until 2030 or 2036. The companies also pledged up to $1.75 billion of contracts for South Carolina firms over five years, $22 million for workforce training and $22 million for energy assistance, and state utility Santee Cooper agreed not to oppose the deal. The state regulator is expected to issue a final order by January 29, 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-09-03": {
+  "companies": [],
+  "date": "2026-12-09",
+  "headline": "Morgan Stanley trims its early-2027 Brent forecast to $95 as banks warn of a supply glut next year",
+  "numbers": [
+   "MS Q1 2027 Brent: $95 (from $100)",
+   "Implied Q1 futures: ~$86",
+   "2027 surplus (MS): ~2.8 mb/d",
+   "Rystad high case: up to 5 mb/d"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Oil now carries two opposite risks at once: a physical war premium from attacks on Gulf shipping and a structural surplus as new supply outpaces demand. Futures that sit below bank forecasts show traders weighting the glut more heavily. For upstream producers, a surplus year means pressure to cut spending and protect dividends, while shale firms with higher costs are the first to slow drilling. The open question is whether OPEC+ cuts output to defend prices or keeps volumes to defend market share.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Morgan Stanley cuts oil price forecast as 2027 supply glut looms",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Morgan Stanley cut its forecast for Brent in the first quarter of 2027 to $95 a barrel from $100, while still sitting about $10 above the roughly $86 implied by futures, because it thinks prices understate the risk of Middle East supply disruption. The bank sees a possible surplus of about 2.8 million barrels a day in 2027. Goldman Sachs warns supply could exceed demand by about 2 million barrels a day next year, and Rystad Energy sees a surplus of as much as 5 million barrels a day, which could push OPEC+ to cut output. Tanker attacks have spread beyond the Strait of Hormuz to waters off Fujairah in the UAE.",
+  "tags": []
+ },
+ "2026-12-09-04": {
+  "companies": [
+   "lululemon"
+  ],
+  "date": "2026-12-09",
+  "headline": "Lululemon's sales fall 9% as US demand slumps, and it will stop selling footwear next year",
+  "numbers": [
+   "Q3 revenue: $2.34B (-9%)",
+   "Americas comparable sales: -19%",
+   "Operating income: $266.2M (-39%)",
+   "FY revenue guide: $10.26B-$10.36B"
+  ],
+  "order": 4,
+  "sector": "consumer-retail",
+  "soWhat": "Premium apparel brands depend on full-price selling, and when a brand loses heat in its home market, discounts and lower volumes hit margins at the same time. Lululemon's growth abroad cannot yet offset a shrinking Americas business, still its largest market, while cheaper rivals and newer athleisure brands take share. Dropping footwear shows a company cutting categories where it lacks scale to focus capital on its core. The open question is whether new leadership can stabilise US comparable sales in 2027.",
+  "sources": [
+   {
+    "title": "Lululemon Q3 fiscal 2026 results (SEC exhibit 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000149/lulu-20261101xex991.htm"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves premarket, Dec. 9",
+    "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Lululemon's net revenue fell 9% to $2.34 billion in its third quarter, with Americas revenue down 16% and comparable sales there down 19%, while international revenue rose 8% and mainland China rose 12%. Operating income fell 39% to $266.2 million and diluted EPS fell to $1.74 from $2.59, even with $0.56 a share from refunds of tariffs. The company cut its full-year revenue outlook to $10.26 billion to $10.36 billion, a 7% to 8% decline, and plans to exit footwear in the first half of 2027. The shares fell about 9% before the open and are down about 53% this year.",
+  "tags": []
+ },
+ "2026-12-09-05": {
+  "companies": [
+   "kinder-morgan"
+  ],
+  "date": "2026-12-09",
+  "headline": "Kinder Morgan sees 2027 profit dipping 4% after a record year, but a $14.4 billion gas backlog keeps growing",
+  "numbers": [
+   "2027 adj. EPS: $1.50 (-4%)",
+   "2027 adj. EBITDA: ~$9.2B",
+   "Project backlog: $14.4B",
+   "Backlog EBITDA: ~$2.5B a year"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "Pipeline owners earn most of their money from long-term fees for capacity, so a storm or price spike gives a one-time lift that then has to be lapped the following year. The durable growth comes from new gas pipes to supply LNG terminals, power plants and data centers, which are contracted before they are built. That is why a flat 2027 matters less to investors than a backlog that keeps rising. The open question is whether construction costs and permitting allow these projects to start service on time.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Kinder Morgan bets on $14.4 billion project backlog as earnings growth slows",
+    "url": "https://oilprice.com/Company-News/Kinder-Morgan-Bets-on-144-Billion-Project-Backlog-as-Earnings-Growth-Slows.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Kinder Morgan expects adjusted EPS of $1.50 in 2027, down 4%, and adjusted EBITDA of nearly $9.2 billion, up 1%, after a record 2026 boosted by about $335 million from winter storm Fern and higher commodity prices linked to the Iran war. Excluding those one-offs, it expects about 4% growth in both measures. Its project backlog stands at $14.4 billion, mainly long-distance natural gas pipelines and storage expected to add about $2.5 billion of annual EBITDA, with a capital-weighted in-service date in the first half of 2029. It plans $4.4 billion of discretionary spending in 2027, a dividend of $1.21 a share, and leverage of 3.7 times EBITDA.",
+  "tags": []
+ },
+ "2026-12-09-06": {
+  "companies": [
+   "dangote-refinery"
+  ],
+  "date": "2026-12-09",
+  "headline": "Dangote Group plans up to $68 billion of African investment, with two-thirds going to oil refining",
+  "numbers": [
+   "Planned investment: up to $68B",
+   "Share to refining: >2/3",
+   "New refineries: 2 x 700,000 b/d",
+   "Lagos target: 1.4M b/d"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Africa produces a lot of crude but imports much of its gasoline and diesel, so local refining can replace imported fuel and keep the processing margin at home. Very large refineries have low costs per barrel, which threatens smaller African plants and fuel traders who ship products from Europe and Asia. Pipelines and storage hubs matter as much as refineries, because selling across borders depends on getting fuel to inland markets cheaply. The open question is whether the group can finance and build several mega-projects at once while securing steady crude supply.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Dangote Group plans $68 billion expansion in Africa",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Group-Plans-68-Billion-Expansion-in-Africa.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Nigeria's Dangote Group set out plans to invest up to $68 billion across Africa in refining, fertilizer, power and mining at its Vision 2030 strategy event. More than two-thirds would go to refining, including 700,000 barrel-a-day refineries in Egypt and Kenya, with the Kenyan project worth up to $20 billion, and doubling its Lagos refinery to 1.4 million barrels a day. About 11% would go to fertilizer and about 16% to new businesses such as power and mining. The refinery company recently raised $2 billion in Africa's largest IPO, and the group broke ground last month on a $2.5 billion fuel hub in Namibia with a 1,700 km pipeline to Botswana and South Africa.",
+  "tags": []
+ },
+ "2026-12-09-07": {
+  "companies": [
+   "synopsys"
+  ],
+  "date": "2026-12-09",
+  "headline": "Synopsys beats forecasts with record quarterly revenue and a $14 billion backlog, and guides above expectations",
+  "numbers": [
+   "Q4 revenue: $2.61B",
+   "FY2026 revenue: $9.77B (+39%)",
+   "Backlog: ~$14B",
+   "FY2027 revenue guide: $11.1B-$11.2B"
+  ],
+  "order": 7,
+  "sector": "tmt",
+  "soWhat": "Every new chip, including AI accelerators, must be designed and verified with electronic design automation software, a market dominated by Synopsys and Cadence. Customers sign multi-year licences, so a jump in backlog shows chipmakers committing to more design work years ahead. Adding Ansys lets Synopsys sell simulation for whole systems, such as chips, packages and cooling, not just the chip itself. The open question is how much export rules on Chinese customers limit growth, since the guidance assumes no further restrictions.",
+  "sources": [
+   {
+    "title": "Synopsys Q4 fiscal 2026 results (SEC exhibit 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves premarket, Dec. 9",
+    "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Chip design software maker Synopsys reported fiscal fourth-quarter revenue of $2.61 billion, up about 16% and above the $2.56 billion FactSet consensus, and non-GAAP EPS of $4.42 against $4.12 expected. Full-year revenue rose about 39% to $9.77 billion, including $3.03 billion from Ansys, the simulation company it bought. Backlog reached about $14 billion, up more than $3 billion in a quarter. It guided fiscal 2027 revenue to $11.1 billion to $11.2 billion and non-GAAP EPS of $19.04 to $19.12, and the shares rose as much as 6% before the open.",
+  "tags": []
+ },
+ "2026-12-09-08": {
+  "companies": [
+   "roche",
+   "progentos-therapeutics"
+  ],
+  "date": "2026-12-09",
+  "headline": "Roche buys multiple sclerosis biotech Progentos for up to $1.45 billion to add a myelin-repair drug",
+  "numbers": [
+   "Deal value: up to $1.45B",
+   "Stage: Phase 1",
+   "Ocrevus sales (9M 2026): ~CHF 5.3B",
+   "Progentos Series A (2024): $65M"
+  ],
+  "order": 8,
+  "sector": "healthcare",
+  "soWhat": "Today's MS drugs mostly slow the disease by calming the immune system; repairing damaged nerves would be a new kind of treatment and could extend a franchise beyond current patents. Paying mostly through milestones lets Roche limit its risk on an early drug, while the biotech's investors get a quick exit at a high potential price. Big drugmakers often buy early science in areas where they already have sales teams and doctor relationships. The open question is whether myelin repair works in people, a goal several earlier drugs have missed.",
+  "sources": [
+   {
+    "title": "BioPharma Dive: Roche to acquire multiple sclerosis drugmaker Progentos",
+    "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Roche agreed to acquire Massachusetts-based Progentos Therapeutics, whose shareholders could receive up to $1.45 billion including milestone payments; the upfront amount was not disclosed. Progentos's lead drug, PRO-1562, is designed to help the body regrow myelin, the protective coating on nerves that multiple sclerosis damages, and has just entered an early Phase 1 trial. Roche's Ocrevus is its top-selling drug, with sales of about 5.3 billion Swiss francs, roughly $6.6 billion, in the first nine months of the year, and it is seeking approval for the MS pill fenebrutinib. Progentos was formed in 2023 and raised a $65 million Series A in 2024.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-09-09": {
+  "companies": [
+   "formosa-petrochemical"
+  ],
+  "date": "2026-12-09",
+  "headline": "Asian refiners sell 2027 diesel at up to triple this year's premiums as buyers lock in supply",
+  "numbers": [
+   "Diesel term premiums: up to 3x 2026",
+   "Formosa diesel premium: ~$1.50/bbl (from $0.80-0.90)",
+   "Jet fuel premiums: nearly 2x",
+   "Asia seaborne crude imports: record (Kpler, since 2013)"
+  ],
+  "order": 9,
+  "sector": "energy-materials",
+  "soWhat": "Term premiums are what buyers pay above a benchmark to guarantee supply, so higher premiums mean they fear shortages more than they fear paying too much. Diesel is the fuel most exposed to disruption because Russia and the Middle East are big exporters and many refineries cannot easily make more. Asian refiners with spare capacity and secure crude win, while fuel importers and airlines pay more. The open question is whether the expected 2027 crude surplus eases product markets, or whether refinery maintenance keeps diesel tight anyway.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Asian diesel premiums triple as buyers scramble to secure 2027 supplies",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Refiners in Japan, Taiwan and South Korea are selling diesel for 2027 delivery at term premiums up to three times this year's levels, and jet fuel premiums are nearly double, according to a Reuters report. Taiwan's Formosa Petrochemical agreed diesel deals at about $1.50 a barrel over Singapore benchmarks, against $0.80 to $0.90 this year. Its president said buyers want as much secure supply as possible because of the wars in Ukraine and the Middle East, and that more refineries will shut for maintenance next year after delaying work to run harder. Seaborne crude imports into Asia hit their highest level in Kpler records going back to 2013 last month.",
+  "tags": []
+ },
+ "2026-12-09-10": {
+  "companies": [],
+  "date": "2026-12-09",
+  "headline": "Japan asks the US to drop a pre-Christmas request to fund nuclear and minerals projects from its $550 billion pledge",
+  "numbers": [
+   "Investment pledge: $550B",
+   "US tariff on Japan: 15% (from 25%)",
+   "SMR funding announced: up to $40B",
+   "Gas power funding announced: up to $33B"
+  ],
+  "order": 10,
+  "sector": "macro",
+  "soWhat": "Investment pledges tied to tariff deals turn governments into project financiers, and the dispute shows the tension between political deadlines and normal investment checks. If Japan refuses, the US could threaten to raise tariffs again, which would hit Japanese carmakers and machinery exporters. US nuclear and minerals developers had counted on Japanese money to lower their financing costs. The open question is whether the two sides agree on which projects qualify before the deadline.",
+  "sources": [
+   {
+    "title": "Oilprice.com: U.S.-Japan row over $550 billion Japanese investment escalates",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Japan-Row-over-550-Billion-Japanese-Investment-Escalates.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Japan's trade minister Ryosei Akazawa wrote to US Commerce Secretary Howard Lutnick asking Washington to withdraw a request that Japan fund small modular reactors and critical-minerals projects by a deadline shortly before Christmas, the Financial Times reported. Japan pledged in 2025 to invest $550 billion in US energy, chips and minerals in exchange for a cut in US tariffs on Japanese goods from 25% to 15%. Tokyo says the reactor project still lacks agreements on nuclear accident liability and that some minerals projects are still being checked for commercial viability. Earlier announcements included up to $40 billion for GE Vernova Hitachi reactors in Tennessee and Alabama and up to $33 billion for gas power plants in Pennsylvania and Texas.",
+  "tags": []
+ },
+ "2026-12-09-11": {
+  "companies": [],
+  "date": "2026-12-09",
+  "headline": "US home solar installs fall to a six-year low after tax credits end, even as utility-scale solar grows its pipeline",
+  "numbers": [
+   "Residential Q3: 995 MW (-12% y/y)",
+   "Total Q3: 10.4 GW (-13%)",
+   "Cumulative US solar: 310 GW",
+   "Solar + storage share of new capacity: 76%"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Home solar depends heavily on subsidies because each rooftop carries high sales, permitting and installation costs, so losing the tax credit hits installers and lenders first. Utility-scale solar is much cheaper per watt and is being pulled forward by data center and grid demand, so the industry is shifting toward large projects. Installers and residential solar finance firms lose, while developers of big solar-plus-storage parks gain. The open question is whether new permitting and virtual power plant rules can revive home solar without direct subsidies.",
+  "sources": [
+   {
+    "title": "Oilprice.com: US residential solar installations hit a six-year low after tax credits end",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Residential-Solar-Installations-Hit-a-Six-Year-Low-After-Tax-Credits-End.html"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "US residential solar installations fell 12% from a year earlier to 995 megawatts in the third quarter, the lowest quarterly level since 2020, according to SEIA and Wood Mackenzie, after federal tax credits for homeowners ended. Total US solar installations fell 13% to 10.4 gigawatts, though cumulative capacity passed 300 GW to reach 310 GW. Solar and storage made up 76% of new US generating capacity added in the first three quarters of 2026. The groups raised their 2026-2031 outlook by 5.4% on a stronger utility-scale pipeline and still expect the US fleet to double in five years.",
+  "tags": []
+ },
+ "2026-12-09-12": {
+  "companies": [
+   "campbells"
+  ],
+  "date": "2026-12-09",
+  "headline": "Campbell's adjusted EPS falls 42% as snack volumes drop 8%, though soup sales keep growing",
+  "numbers": [
+   "Net sales: $2.6B (-1.3%)",
+   "Snacks sales: -8.3%",
+   "Adj. EPS: $0.45 (-41.6%)",
+   "FY27 adj. EPS guide: $1.65-$1.80"
+  ],
+  "order": 12,
+  "sector": "consumer-retail",
+  "soWhat": "Packaged food makers are caught between higher costs for ingredients, packaging and tariffs and shoppers who trade down to store brands, so they can neither raise prices nor hold volumes easily. Snacks such as crackers and chips face extra pressure from weight-loss drugs and health trends, while soup and pasta sauce benefit from people cooking at home. Retailers' private labels gain share as branded volumes fall. The open question is whether cost savings and price changes rebuild margins in the second half as the company expects.",
+  "sources": [
+   {
+    "title": "Campbell's Q1 fiscal 2027 results (SEC exhibit 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000040/exhibit991-q12027.htm"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Campbell's net sales fell 1.3% to $2.6 billion in its first quarter to November 1, with organic sales down 1.5%. Meals and Beverages grew organic sales 2.4% on higher volumes, with US soup up 2.7%, but Snacks sales fell 8.3% as volumes dropped and its operating earnings fell 59.5% to $47 million. Adjusted EBIT fell 27.2% to $279 million and adjusted EPS fell 41.6% to $0.45. The company reaffirmed full-year guidance for sales down 2% to 4% and adjusted EPS of $1.65 to $1.80, down 17% to 24%.",
+  "tags": []
+ },
+ "2026-12-09-13": {
+  "companies": [
+   "hanwha-ocean",
+   "venture-global"
+  ],
+  "date": "2026-12-09",
+  "headline": "Hanwha Ocean wins a record $2.45 billion order for ten LNG carriers, reportedly for Venture Global",
+  "numbers": [
+   "Order value: ~$2.45B",
+   "Ships: 10 LNG carriers",
+   "Per ship: ~$245M"
+  ],
+  "order": 13,
+  "sector": "advanced-industries",
+  "soWhat": "Korean yards build most of the world's large LNG carriers, and orders tend to come in waves when new export terminals are approved. An exporter that owns its ships controls more of the chain from liquefaction to delivery and can capture shipping margins, but it also carries the risk of idle vessels when charter rates are low. Shipyards gain years of order visibility and pricing power, since berth slots for complex gas carriers are scarce. The open question is whether new export capacity grows fast enough to keep these ships busy when they arrive.",
+  "sources": [
+   {
+    "title": "LNG Prime: South Korea's Hanwha Ocean scores record LNG carrier order",
+    "url": "https://lngprime.com/asia/south-koreas-hanwha-ocean-scores-record-lng-carrier-order/201248/"
+   },
+   {
+    "title": "Pipeline & Gas Journal: Asia spot LNG prices slip as supply rises",
+    "url": "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "South Korean shipbuilder Hanwha Ocean has won a record order worth about $2.45 billion for ten liquefied natural gas carriers, LNG Prime reported on Wednesday. Shipbuilding sources linked the order to Venture Global, the US LNG exporter that has been building its own fleet. That works out to roughly $245 million per ship. The order comes as US LNG export capacity expands and as freight rates for LNG carriers in the Atlantic sit at record lows for the season.",
+  "tags": []
+ },
+ "2026-12-09-14": {
+  "companies": [
+   "minimax",
+   "sandisk",
+   "micron"
+  ],
+  "date": "2026-12-09",
+  "headline": "Memory stocks slip after China's MiniMax open-sources software that moves AI memory onto cheap SSDs",
+  "numbers": [
+   "HBM cost: ~$220/GB",
+   "DRAM cost: $10-$34/GB",
+   "SSD cost: ~$1.25/GB",
+   "SanDisk premarket: ~-4.5%"
+  ],
+  "order": 14,
+  "sector": "tmt",
+  "soWhat": "High-bandwidth memory has become one of the most profitable parts of the chip industry because AI chips need lots of it next to the processor. Software that shifts long conversation histories to cheaper storage could slow how much HBM each AI server needs, while lifting demand for flash storage. The market reacted by selling memory stocks, but cheaper inference usually means more AI use overall, which can raise total memory demand. The open question is whether large AI operators adopt the approach widely.",
+  "sources": [
+   {
+    "title": "Wccftech: MiniMax open-sources MFlashKV NVMe SSD KV cache engine",
+    "url": "https://wccftech.com/minimax-open-sources-mflashkv-nvme-ssd-kv-cache-engine-ai-inference/"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves premarket, Dec. 9",
+    "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "SanDisk fell about 4.5% and Micron nearly 2% before the open on Wednesday after Chinese AI company MiniMax released MFlashKV, open-source software that stores much of a model's working memory on ordinary SSDs instead of expensive high-bandwidth memory. MiniMax estimates SSD storage at about $1.25 per gigabyte against $10 to $34 for DRAM and roughly $220 for HBM. In its own test with 768 sessions, it said SSD-backed memory matched an all-HBM setup at 14.2 milliseconds per output token. The software does not remove the need for HBM or DRAM, and the results have not been independently checked.",
+  "tags": []
+ },
+ "2026-12-09-15": {
+  "companies": [
+   "chewy"
+  ],
+  "date": "2026-12-09",
+  "headline": "Chewy's sales rise 8.3% to $3.38 billion as Autoship reaches 85% of revenue",
+  "numbers": [
+   "Net sales: $3.38B (+8.3%)",
+   "Autoship share of sales: 84.7%",
+   "Active customers: 21.9M",
+   "Adj. EBITDA margin: 6.8%"
+  ],
+  "order": 15,
+  "sector": "consumer-retail",
+  "soWhat": "Pet food is a repeat purchase that owners rarely skip, so a subscription model turns it into predictable revenue and lowers the cost of winning each sale. Higher-margin lines such as pharmacy, vet clinics and its own brands help lift profit faster than sales. Specialty pet chains and grocers lose share as more owners move routine buying online. The open question is whether Chewy can keep adding customers fast enough once most of its current buyers are already on Autoship.",
+  "sources": [
+   {
+    "title": "Chewy Q3 fiscal 2026 results (SEC exhibit 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwyq32026exhibit991.htm"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Online pet retailer Chewy grew third-quarter net sales 8.3% to $3.38 billion, or 6.4% excluding its SmartPak and Modern Animal acquisitions, above the top of its guidance. Sales from Autoship, its repeat-delivery subscription, rose 9.4% to $2.86 billion, or 84.7% of the total. Active customers rose 3.5% to 21.9 million and spent $608 each, up 2.2%. Adjusted EBITDA rose 27% to $229.8 million, a 6.8% margin, and the company has bought back $600 million of shares so far this fiscal year.",
+  "tags": []
+ },
+ "2026-12-09-16": {
+  "companies": [
+   "nu-holdings"
+  ],
+  "date": "2026-12-09",
+  "headline": "Nubank owner Nu doubles its buyback to $2 billion at its first investor day, five years after listing",
+  "numbers": [
+   "New buyback: up to $2B",
+   "Customers: >143M",
+   "LTM revenue: ~$22B",
+   "Efficiency ratio: 19% (from 75%)"
+  ],
+  "order": 16,
+  "sector": "financial-services",
+  "soWhat": "Digital banks win by running without branches, so each new customer costs little to serve and profits grow faster than revenue once the base is large. Nu makes most of its money from credit cards and personal loans in Brazil, Mexico and Colombia, where incumbent banks have charged high rates and fees. A large buyback signals that the bank generates more capital than it needs for loan growth. The open question is whether credit losses stay manageable as it lends to more customers in new countries.",
+  "sources": [
+   {
+    "title": "Stocktitan: Nu Holdings authorizes new share repurchase program of up to US$2.0 billion",
+    "url": "https://www.stocktitan.net/news/NU/nu-holdings-authorizes-new-share-repurchase-program-of-up-to-us-2-0-4qk1ugoj2mna.html"
+   },
+   {
+    "title": "Stocktitan: Nu Holdings, five years after our NYSE debut: a letter to our investors",
+    "url": "https://www.stocktitan.net/news/NU/nu-holdings-ltd-five-years-after-our-nyse-debut-a-letter-to-our-2if19dku2e8f.html"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Nu Holdings authorised a new share buyback of up to $2 billion running from December 9, 2026 to the end of 2027, after fully using its previous $1 billion program, at its first investor day in New York. In a letter to investors, the Latin American digital bank said revenue has grown from $1.7 billion at its 2021 listing to about $22 billion over the last twelve months, and net income from a loss of about $0.2 billion to $3.9 billion. It serves more than 143 million customers, up from 48 million, and its efficiency ratio has fallen from 75% to 19%, with a monthly cost to serve of about $1 per customer. The shares rose about 7% on Wednesday morning.",
+  "tags": []
  }
 }

@@ -1512,6 +1512,23 @@
    "ticker": "Private (being acquired by Eli Lilly)",
    "updated": "2026-11-16"
   },
+  "campbells": {
+   "businessModel": "Makes branded soups, sauces and snacks (such as Campbell's, Rao's, Pepperidge Farm and Goldfish) and sells them through grocers and mass retailers.",
+   "competitors": [
+    "General Mills",
+    "Conagra Brands",
+    "Kraft Heinz",
+    "Mondelez",
+    "PepsiCo"
+   ],
+   "hq": "Camden, New Jersey, US",
+   "name": "The Campbell's Company",
+   "sector": "consumer-retail",
+   "size": "Net sales $9.7B (FY2026)",
+   "subindustry": "cpg",
+   "ticker": "NASDAQ: CPB",
+   "updated": "2026-12-09"
+  },
   "canaccord-genuity": {
    "businessModel": "Earns advisory, underwriting and trading fees from investment banking and capital markets, and fees on client assets in wealth management.",
    "competitors": [
@@ -1663,6 +1680,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE: CVX",
    "updated": "2026-10-30"
+  },
+  "chewy": {
+   "businessModel": "Sells pet food, supplies and pharmacy products online, mostly through Autoship subscriptions, and adds higher-margin own brands, ads and vet clinics.",
+   "competitors": [
+    "Amazon",
+    "Petco",
+    "PetSmart",
+    "Walmart",
+    "Tractor Supply"
+   ],
+   "hq": "Plantation, Florida, US",
+   "name": "Chewy",
+   "sector": "consumer-retail",
+   "size": "Net sales ~$13B (approx., 2026 run rate)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NYSE: CHWY",
+   "updated": "2026-12-09"
   },
   "cinven": {
    "businessModel": "Raises buyout funds from institutions and earns management fees plus a share of profits when it sells companies it has bought.",
@@ -2321,6 +2355,23 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NYSE: DKS",
    "updated": "2026-11-24"
+  },
+  "dominion-energy": {
+   "businessModel": "Regulated electric and gas utility in Virginia, the Carolinas and elsewhere, earning allowed returns on its grid, power plants and pipelines; agreed to merge with NextEra Energy.",
+   "competitors": [
+    "Duke Energy",
+    "Southern Company",
+    "NextEra Energy",
+    "American Electric Power",
+    "Exelon"
+   ],
+   "hq": "Richmond, Virginia, US",
+   "name": "Dominion Energy",
+   "sector": "energy-materials",
+   "size": "Revenue ~$15B; market cap ~$50B (approx., 2025)",
+   "subindustry": "power-utilities",
+   "ticker": "NYSE: D",
+   "updated": "2026-12-09"
   },
   "doordash": {
    "businessModel": "Runs a local delivery marketplace for restaurants, grocery and retail, earning a commission from merchants plus delivery fees, a DashPass subscription and advertising.",
@@ -2990,6 +3041,23 @@
    "ticker": "NYSE: F",
    "updated": "2026-10-30"
   },
+  "formosa-petrochemical": {
+   "businessModel": "Runs Taiwan's largest refinery complex at Mailiao, selling fuels such as diesel and jet fuel and petrochemical feedstocks in Taiwan and across Asia.",
+   "competitors": [
+    "CPC Corporation",
+    "SK Innovation",
+    "S-Oil",
+    "ENEOS",
+    "Reliance Industries"
+   ],
+   "hq": "Taipei, Taiwan",
+   "name": "Formosa Petrochemical",
+   "sector": "energy-materials",
+   "size": "Revenue ~TWD 700B (approx., 2024)",
+   "subindustry": "refining-chemicals",
+   "ticker": "TWSE: 6505",
+   "updated": "2026-12-09"
+  },
   "fortinet": {
    "businessModel": "Sells firewalls and other network security products plus subscription security services that run on them, earning recurring service revenue from its installed base.",
    "competitors": [
@@ -3294,6 +3362,22 @@
    "subindustry": "insurance",
    "ticker": "XETRA: HNR1",
    "updated": "2026-11-26"
+  },
+  "hanwha-ocean": {
+   "businessModel": "Builds LNG carriers, container ships, offshore platforms, submarines and warships, paid in instalments as each vessel moves through construction.",
+   "competitors": [
+    "HD Hyundai Heavy Industries",
+    "Samsung Heavy Industries",
+    "China State Shipbuilding",
+    "Mitsubishi Heavy Industries"
+   ],
+   "hq": "Geoje, South Korea",
+   "name": "Hanwha Ocean",
+   "sector": "advanced-industries",
+   "size": "Revenue ~KRW 10T (approx., 2024)",
+   "subindustry": "industrial-machinery",
+   "ticker": "KRX: 042660",
+   "updated": "2026-12-09"
   },
   "hapag-lloyd": {
    "businessModel": "Operates one of the world's largest container shipping fleets, charging freight rates per container moved, and owns stakes in port terminals.",
@@ -4000,6 +4084,23 @@
    "ticker": "NYSE: KEY",
    "updated": "2026-12-08"
   },
+  "kinder-morgan": {
+   "businessModel": "Charges fees, mostly under long-term contracts, to move and store natural gas, refined products and CO2 through its pipelines and terminals.",
+   "competitors": [
+    "Williams",
+    "Energy Transfer",
+    "Enterprise Products Partners",
+    "Enbridge",
+    "TC Energy"
+   ],
+   "hq": "Houston, Texas, US",
+   "name": "Kinder Morgan",
+   "sector": "energy-materials",
+   "size": "~78,000 miles of pipelines; adj. EBITDA ~$9B (2026 est.)",
+   "subindustry": "midstream-lng",
+   "ticker": "NYSE: KMI",
+   "updated": "2026-12-09"
+  },
   "kinetik": {
    "businessModel": "Gathers, processes and transports natural gas and liquids in the Delaware Basin under long-term fee-based contracts with producers.",
    "competitors": [
@@ -4282,6 +4383,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "MOEX: LKOH",
    "updated": "2026-11-15"
+  },
+  "lululemon": {
+   "businessModel": "Designs premium athletic and leisure apparel and sells it mostly directly to consumers through its own stores and website at full price.",
+   "competitors": [
+    "Nike",
+    "Adidas",
+    "Alo Yoga",
+    "Vuori",
+    "Gap (Athleta)"
+   ],
+   "hq": "Vancouver, Canada",
+   "name": "Lululemon Athletica",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$10.3B (FY2026 guidance)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NASDAQ: LULU",
+   "updated": "2026-12-09"
   },
   "lumentum": {
    "businessModel": "Makes lasers and optical components used in data-center links and telecom networks, selling to transceiver makers and network equipment companies.",
@@ -4742,6 +4860,23 @@
    "ticker": "NYSE: MTX",
    "updated": "2026-11-30"
   },
+  "minimax": {
+   "businessModel": "Develops large AI models and sells access to them through apps and APIs to consumers and businesses.",
+   "competitors": [
+    "DeepSeek",
+    "Moonshot AI",
+    "Zhipu (Z.AI)",
+    "Alibaba (Qwen)",
+    "OpenAI"
+   ],
+   "hq": "Shanghai, China",
+   "name": "MiniMax",
+   "sector": "tmt",
+   "size": "Not disclosed",
+   "subindustry": "software-cloud",
+   "ticker": "HKEX-listed",
+   "updated": "2026-12-09"
+  },
   "moderna": {
    "businessModel": "Develops mRNA medicines, selling respiratory vaccines and partnering with Merck on a personalized cancer vaccine.",
    "competitors": [
@@ -4925,6 +5060,23 @@
    "subindustry": "media-entertainment",
    "ticker": "NYSE: NYT",
    "updated": "2026-12-07"
+  },
+  "nextera-energy": {
+   "businessModel": "Earns regulated returns from Florida Power & Light's grid and power plants, and sells wind, solar and storage output under long-term contracts through NextEra Energy Resources.",
+   "competitors": [
+    "Duke Energy",
+    "Southern Company",
+    "Dominion Energy",
+    "Brookfield Renewable",
+    "AES"
+   ],
+   "hq": "Juno Beach, Florida, US",
+   "name": "NextEra Energy",
+   "sector": "energy-materials",
+   "size": "Revenue ~$25B; market cap ~$150B (approx., 2025)",
+   "subindustry": "power-utilities",
+   "ticker": "NYSE: NEE",
+   "updated": "2026-12-09"
   },
   "nio": {
    "businessModel": "Designs and sells premium electric cars under the Nio, Onvo and Firefly brands, plus battery-swap services and battery subscriptions.",
@@ -5112,6 +5264,23 @@
    "subindustry": "software-cloud",
    "ticker": "Private (Nvidia-backed; filed for US IPO Sept 2026)",
    "updated": "2026-10-20"
+  },
+  "nu-holdings": {
+   "businessModel": "Branchless digital bank in Brazil, Mexico and Colombia that earns interest and fees on credit cards, personal loans and deposits, at about $1 a month cost to serve per customer.",
+   "competitors": [
+    "Itau Unibanco",
+    "Banco Bradesco",
+    "Mercado Pago",
+    "Inter&Co",
+    "BBVA Mexico"
+   ],
+   "hq": "Sao Paulo, Brazil (incorporated in Cayman Islands)",
+   "name": "Nu Holdings (Nubank)",
+   "sector": "financial-services",
+   "size": "Revenue ~$22B (LTM 2026); >143M customers",
+   "subindustry": "payments-fintech",
+   "ticker": "NYSE: NU",
+   "updated": "2026-12-09"
   },
   "nutanix": {
    "businessModel": "Sells software subscriptions that let companies run and manage applications and storage across their own data centers and public clouds.",
@@ -5625,6 +5794,22 @@
    "ticker": "NYSE: PG",
    "updated": "2026-10-22"
   },
+  "progentos-therapeutics": {
+   "businessModel": "Clinical-stage biotech developing myelin-repair drugs for multiple sclerosis; it has no product revenue and is funded by venture capital until a sale or partnership.",
+   "competitors": [
+    "Biogen",
+    "Sanofi",
+    "Novartis",
+    "Roche"
+   ],
+   "hq": "Massachusetts, US",
+   "name": "Progentos Therapeutics",
+   "sector": "healthcare",
+   "size": "Series A $65M (2024)",
+   "subindustry": "pharma-biotech",
+   "ticker": "Private (being acquired by Roche)",
+   "updated": "2026-12-09"
+  },
   "proofpoint": {
    "businessModel": "Subscription software that protects employees from email threats, phishing and data loss, sold to enterprise security teams. Grows by bolting on adjacent products.",
    "competitors": [
@@ -5910,6 +6095,23 @@
    "subindustry": "automotive-mobility",
    "ticker": "Nasdaq: RIVN",
    "updated": "2026-10-30"
+  },
+  "roche": {
+   "businessModel": "Develops and sells branded drugs in cancer, neurology and immunology, and is the largest maker of diagnostic tests and instruments used by labs and hospitals.",
+   "competitors": [
+    "Novartis",
+    "Merck & Co.",
+    "AstraZeneca",
+    "Johnson & Johnson",
+    "Abbott"
+   ],
+   "hq": "Basel, Switzerland",
+   "name": "Roche",
+   "sector": "healthcare",
+   "size": "Revenue ~CHF 61B (approx., 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "SIX: ROG",
+   "updated": "2026-12-09"
   },
   "rockwool": {
    "businessModel": "Makes stone wool insulation and building panels by melting rock in energy-intensive furnaces, selling to builders and renovators mainly in Europe and North America.",
@@ -6855,6 +7057,22 @@
    "ticker": "SIX: SREN",
    "updated": "2026-12-01"
   },
+  "synopsys": {
+   "businessModel": "Licenses electronic design automation and simulation software (including Ansys) and reusable chip design blocks (IP) to chipmakers and system companies, mostly under multi-year contracts.",
+   "competitors": [
+    "Cadence Design Systems",
+    "Siemens EDA",
+    "Arm Holdings",
+    "Dassault Systemes"
+   ],
+   "hq": "Sunnyvale, California, US",
+   "name": "Synopsys",
+   "sector": "tmt",
+   "size": "Revenue $9.77B (FY2026)",
+   "subindustry": "semiconductors",
+   "ticker": "NASDAQ: SNPS",
+   "updated": "2026-12-09"
+  },
   "take-two": {
    "businessModel": "Develops and publishes video games such as Grand Theft Auto and NBA 2K, earning from game sales and recurring in-game spending.",
    "competitors": [
@@ -7627,6 +7845,23 @@
    "subindustry": "software-cloud",
    "ticker": "NASDAQ: VRNS",
    "updated": "2026-10-19"
+  },
+  "venture-global": {
+   "businessModel": "Builds and runs modular LNG export plants in Louisiana, selling LNG under long-term contracts and on the spot market, and is building its own fleet of carriers.",
+   "competitors": [
+    "Cheniere Energy",
+    "QatarEnergy",
+    "Sempra",
+    "Shell",
+    "NextDecade"
+   ],
+   "hq": "Arlington, Virginia, US",
+   "name": "Venture Global",
+   "sector": "energy-materials",
+   "size": "Revenue ~$5B (approx., 2024)",
+   "subindustry": "midstream-lng",
+   "ticker": "NYSE: VG",
+   "updated": "2026-12-09"
   },
   "verizon": {
    "businessModel": "Charges monthly subscriptions for mobile phone service and home broadband (fiber and fixed wireless), and sells phones and business network services.",
