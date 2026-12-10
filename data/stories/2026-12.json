@@ -3839,5 +3839,530 @@
   "subindustry": "payments-fintech",
   "summary": "Nu Holdings authorised a new share buyback of up to $2 billion running from December 9, 2026 to the end of 2027, after fully using its previous $1 billion program, at its first investor day in New York. In a letter to investors, the Latin American digital bank said revenue has grown from $1.7 billion at its 2021 listing to about $22 billion over the last twelve months, and net income from a loss of about $0.2 billion to $3.9 billion. It serves more than 143 million customers, up from 48 million, and its efficiency ratio has fallen from 75% to 19%, with a monthly cost to serve of about $1 per customer. The shares rose about 7% on Wednesday morning.",
   "tags": []
+ },
+ "2026-12-10-01": {
+  "companies": [],
+  "date": "2026-12-10",
+  "headline": "The Fed raises rates a quarter point to 4.00-4.25% and signals at least two more hikes in 2027",
+  "numbers": [
+   "New range: 4.00-4.25%",
+   "Median 2027 rate: 4.6%",
+   "2027 core inflation forecast: 2.7%",
+   "October PCE inflation: 3.8%"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "Rising rates raise the cost of everything financed with debt: mortgages, buyouts, data centers, LNG plants and utility grids. Banks with cheap deposits can earn wider lending margins, while heavily indebted companies and long-duration growth stocks lose. A stronger dollar after the decision also weighed on oil, since crude is priced in dollars. The open question is whether a weakening job market forces the Fed to stop sooner than its projections suggest.",
+  "sources": [
+   {
+    "title": "CNBC: Fed interest rate decision December 2026 live updates",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   },
+   {
+    "title": "Federal Reserve: FOMC statement, December 9, 2026",
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Federal Reserve raised its benchmark rate by 0.25 points to a 4.00-4.25% range on December 9, its second hike of 2026 after September, in a unanimous vote. Its new projections put the median rate at 4.6% at the end of 2027, implying at least two more hikes, and raised the long-run neutral rate to 3.4%. Officials lifted their 2027 core inflation forecast to 2.7% and their 2026 growth estimate to 2.9%. The decision came even though November payrolls fell by 6,000; October PCE inflation was 3.8%.",
+  "tags": []
+ },
+ "2026-12-10-02": {
+  "companies": [
+   "nvidia",
+   "anthropic"
+  ],
+  "date": "2026-12-10",
+  "headline": "Nvidia's delayed quarterly filing discloses SEC, DOJ and Commerce probes and possibly material export fines",
+  "numbers": [
+   "China + Taiwan share of Q3 sales: 36% ($41.35B)",
+   "Gain on Anthropic stake: $12.7B",
+   "Share fall from October record: ~44%",
+   "First late 10-Q since: 2006"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "For the dominant AI chip supplier, the filing turns a delay into a list of open legal risks: fines, possible suspended sales to some customers, and lawsuits. Export controls matter because a large share of revenue still flows through Asian distributors and cloud firms, and regulators are now auditing where chips end up. Buyers of AI hardware are unlikely to switch quickly, so the bigger effect is on how much investors will pay for Nvidia's earnings. The open question is how large the eventual penalties are and whether any customer sales get cut off.",
+  "sources": [
+   {
+    "title": "CNBC: Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+   },
+   {
+    "title": "The Next Web: Nvidia discloses SEC, DOJ and Commerce probes in its delayed 10-Q",
+    "url": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Nvidia filed its overdue 10-Q on December 9, its first late quarterly filing since 2006, after citing material weaknesses in internal controls. The filing says the SEC, the Justice Department, the Commerce Department and several states are investigating matters including its customer Megaspeed, export-control compliance and CEO Jensen Huang's conduct. Nvidia said fines tied to chip deliveries in Taiwan could be material and that it cannot estimate a possible loss. Greater China and Taiwan made up $41.35 billion, or 36%, of quarterly sales, and the company booked a $12.7 billion gain on its Anthropic stake.",
+  "tags": []
+ },
+ "2026-12-10-03": {
+  "companies": [
+   "broadcom"
+  ],
+  "date": "2026-12-10",
+  "headline": "Broadcom's AI chip sales jump 245% to $22.3 billion and it lifts its 2027 AI revenue forecast to $125 billion",
+  "numbers": [
+   "Q4 revenue: $35.44B (+97%)",
+   "AI chip revenue: $22.3B (+245%)",
+   "FY2027 AI revenue guide: $125B",
+   "Buyback: up to $20B"
+  ],
+  "order": 3,
+  "sector": "tmt",
+  "soWhat": "Broadcom's numbers show big AI buyers increasingly designing their own chips with a partner instead of buying only Nvidia's off-the-shelf GPUs. Custom chips (XPUs) can be cheaper to run for a single company's workloads, which shifts some profit from GPU makers to design partners like Broadcom and Marvell. The catch is concentration: a handful of customers such as Google, Meta, OpenAI and Anthropic drive most of the growth. Gross margin is guided down to about 71% because AI products carry more costly memory content.",
+  "sources": [
+   {
+    "title": "CNBC: Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+   },
+   {
+    "title": "Benzinga: Broadcom posts Q4 double beat, strong outlook",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Broadcom's fiscal fourth-quarter revenue rose 97% to $35.44 billion, above the $34.88 billion analysts expected, with adjusted EPS of $3.91. AI semiconductor revenue rose 245% to $22.3 billion, driven by custom AI chips it designs for cloud and AI companies. It guided first-quarter revenue to $38.7 billion, including $26 billion of AI chips, and raised its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. The board approved buybacks of up to $20 billion through 2027, and shares rose about 4% after hours.",
+  "tags": []
+ },
+ "2026-12-10-04": {
+  "companies": [
+   "melrose-industries"
+  ],
+  "date": "2026-12-10",
+  "headline": "Advent and Bain propose an £8.8 billion buyout of GKN Aerospace owner Melrose, and its board is minded to accept",
+  "numbers": [
+   "Proposed price: up to 705.4p a share",
+   "Equity value: ~£8.8B",
+   "Premium to prior close: ~31%",
+   "Firm offer deadline: Jan 6, 2027"
+  ],
+  "order": 4,
+  "sector": "advanced-industries",
+  "soWhat": "Melrose owns GKN Aerospace, which makes airframe structures and engine parts for Airbus, Boeing and defense programs. Private equity likes these suppliers because aftermarket parts and long engine programs generate predictable cash for decades, which supports heavy debt. The main risk is political: GKN works on the F-35, Typhoon and the next-generation fighter program, so the UK government can review or attach conditions on national security grounds. Shares trading below the offer price show the market is not yet sure the deal will close.",
+  "sources": [
+   {
+    "title": "Yahoo News UK: Melrose Industries receives £8.8bn takeover bid",
+    "url": "https://uk.news.yahoo.com/melrose-industries-receives-8-8bn-140000248.html"
+   },
+   {
+    "title": "Bloomberg: Melrose gets takeover bid from Advent and Bain",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/melrose-gets-bain-consortium-takeover-bid-backs-proposal"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "A consortium of private equity firms Advent International and Bain Capital proposed to buy Melrose Industries for up to 705.4 pence a share, made up of 700p in cash plus a final dividend of up to 5.4p. That values the FTSE 100 company at about £8.8 billion and is about 31% above Tuesday's close. Melrose's board said it would be minded to recommend a firm offer and opened its books for due diligence. The buyers have until January 6, 2027 to make a firm offer or walk away, and shares rose about 23%.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-10-05": {
+  "companies": [],
+  "date": "2026-12-10",
+  "headline": "US power demand is set for a third straight record in 2026 as AI data centers drive commercial use, EIA says",
+  "numbers": [
+   "2026 US demand: 4,311B kWh (record)",
+   "2027 demand: 4,368B kWh",
+   "Gas share of generation: ~40%",
+   "Renewables share 2027: ~28%"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "After nearly two decades of flat demand, US utilities are now planning for steady growth, which justifies more spending on plants and wires and lifts their regulated earnings. Gas producers and pipelines gain because gas still sets the margin in most power markets, while solar, wind and batteries take most new capacity. Households and regulators bear the bill: more investment pushes up rates, and data centers are being asked to pay more of the cost. The open question is whether data center demand grows as fast as forecast or leaves utilities with stranded investment.",
+  "sources": [
+   {
+    "title": "BOE Report (Reuters): US power demand to beat record highs in 2026 and 2027 as AI use surges",
+    "url": "https://boereport.com/2026/12/08/us-power-demand-to-beat-record-highs-in-2026-and-2027-as-ai-use-surges-eia-says-2/"
+   },
+   {
+    "title": "EnergyNow: US power demand to beat record highs, EIA says",
+    "url": "https://energynow.com/2026/12/us-power-demand-to-beat-record-highs-in-2026-and-2027-as-ai-use-surges-eia-says-2/"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "The US Energy Information Administration's December outlook projects electricity use rising from a record 4,216 billion kWh in 2025 to 4,311 billion kWh in 2026 and 4,368 billion kWh in 2027. Commercial demand, which includes data centers, is forecast at 1,562 billion kWh in 2026, up from 1,503 billion. Natural gas is expected to keep about 40% of generation, while renewables rise from about 24% in 2025 to 28% in 2027 and coal falls to 15%. Gas burned for power is forecast at a record 37.5 billion cubic feet a day in 2026.",
+  "tags": []
+ },
+ "2026-12-10-06": {
+  "companies": [
+   "sanofi"
+  ],
+  "date": "2026-12-10",
+  "headline": "Sanofi cuts its clinical pipeline by a fifth and retreats from cancer and Alzheimer's in an R&D reset",
+  "numbers": [
+   "Clinical projects: 77 to 61",
+   "R&D share in 3 core areas: ~80%",
+   "Dupixent sales last year: $17.8B",
+   "Dupixent patent expiry begins: 2031"
+  ],
+  "order": 6,
+  "sector": "healthcare",
+  "soWhat": "Big drugmakers are concentrating money where they already lead, because late-stage trials cost hundreds of millions and failures in crowded fields like cancer are expensive. Sanofi's bet is that immunology, where Dupixent gives it scale with doctors and payers, earns more per dollar than chasing leaders like Merck and AstraZeneca in oncology. Chinese biotechs gain as a cheaper source of early-stage drug candidates. The open question is whether Sanofi can replace Dupixent's revenue before 2031, which is why it is also buying Insmed for $41 billion.",
+  "sources": [
+   {
+    "title": "BioPharma Dive: Sanofi cuts down drug pipeline in an R&D reset",
+    "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/"
+   },
+   {
+    "title": "Yahoo (Reuters): Sanofi retreats from cancer, neurology in R&D reset",
+    "url": "https://www.yahoo.com/news/articles/sanofi-retreats-cancer-neurology-r-171327496.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Sanofi said it will cut its clinical pipeline from 77 projects to 61 and put about 80% of R&D investment into immunology, rare diseases and vaccines. It will start no new oncology work and deprioritize common brain diseases such as Alzheimer's and Parkinson's, and is reviewing options for late-stage studies of cancer drug Sarclisa. The company wants half of new products to come from outside, and its R&D chief said assets sourced from China could rise four- to five-fold. Its top drug Dupixent, which sold $17.8 billion last year, starts losing patent protection in 2031.",
+  "tags": []
+ },
+ "2026-12-10-07": {
+  "companies": [
+   "nexans",
+   "viakable"
+  ],
+  "date": "2026-12-10",
+  "headline": "Nexans agrees to buy Mexican cable maker Viakable for €4.1 billion to expand in US electrification",
+  "numbers": [
+   "Deal value: €4.1B ($4.4B)",
+   "Viakable 2026 sales: ~€3.4B",
+   "Implied multiple: ~11x EBITDA",
+   "Rights issue: ~€2.1B"
+  ],
+  "order": 7,
+  "sector": "advanced-industries",
+  "soWhat": "Cables are the physical link in electrification: every new data center, grid upgrade and factory needs power and building wire. Buying a US-focused producer gives Nexans scale in the fastest-growing market without waiting years to build plants, while Mexico-based production can serve the US under regional trade rules. The share drop reflects the cost: a large rights issue dilutes current owners, and copper-based cable is a cyclical, price-competitive business. The open question is whether US grid and construction demand stays strong enough to justify the price.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Nexans to buy Viakable from Xignux in $4.4bn deal",
+    "url": "https://finance.yahoo.com/news/nexans-buy-viakable-xignux-4-140432827.html"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "French cable maker Nexans will buy Viakable from Mexico's Xignux for €4.1 billion ($4.4 billion) on a cash-free, debt-free basis. Viakable expects about €3.4 billion of 2026 sales and €370 million of adjusted EBITDA, with about 65% of sales in the US, implying roughly 11 times EBITDA. Nexans will fund it with a rights issue of about €2.1 billion and about €2 billion of new bonds, and expects €150 million of annual synergies. North America would rise to about 43% of combined sales from 24%; closing is expected in the second quarter of 2027, and Nexans shares fell about 20%.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-10-08": {
+  "companies": [],
+  "date": "2026-12-10",
+  "headline": "Brent falls to $89.70, a two-week low, as US crude and fuel stocks rise more than expected",
+  "numbers": [
+   "Brent settle: $89.70 (-1.16%)",
+   "US crude stocks: 424.6M bbl (+2.4M)",
+   "Fuel stock builds: +4.4M gasoline, +5.9M distillates",
+   "Gulf exports vs 2025: ~88%"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "Weekly US inventory data is one of the clearest real-time signals of whether supply is outrunning demand, and large fuel builds point to weaker consumption heading into winter. The market is weighing two forces: Middle East shipping risk that can cut supply suddenly, and a growing surplus as Gulf exports recover. Lower crude helps refiners' input costs and airlines, while producers with high break-even costs feel the squeeze first. The open question is whether the expected 2027 glut arrives before or after the risk in the Gulf fades.",
+  "sources": [
+   {
+    "title": "Nation Thailand: Brent falls 1.16% on December 9 as US crude stocks rise",
+    "url": "https://www.nationthailand.com/news/world/40074465"
+   },
+   {
+    "title": "HDFC Sky: Oil prices today, Dec 9, 2026",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude settled down $1.05 at $89.70 a barrel on December 9, its lowest close in more than two weeks, and US crude fell to $82.01. US crude inventories rose 2.4 million barrels to 424.6 million, nearly double the build analysts expected, while gasoline stocks rose 4.4 million barrels and diesel and heating oil 5.9 million. A firmer dollar after the Fed's rate hike added pressure. Goldman Sachs said Gulf oil exports in November were 88% of their 2025 average daily level despite attacks on tankers near the Strait of Hormuz.",
+  "tags": []
+ },
+ "2026-12-10-09": {
+  "companies": [
+   "gulfstream-lng"
+  ],
+  "date": "2026-12-10",
+  "headline": "New US LNG projects cost far more to build, so long-term buyers must accept higher prices, a developer says",
+  "numbers": [
+   "Liquefaction fee floor (view): >$2.75/MMBtu",
+   "Gulfstream plan: 3 trains x ~1.4 Mtpa",
+   "US LNG feedgas, Dec avg: ~19.8 bcfd"
+  ],
+  "order": 9,
+  "sector": "energy-materials",
+  "soWhat": "In US LNG, the developer's income is mostly a fixed liquefaction fee paid by long-term buyers, so higher construction and financing costs must show up in that fee or the project cannot get financed. That favors operating plants and projects that locked in contracts and costs earlier, such as those of Cheniere and Venture Global, over late entrants. Buyers in Europe and Asia may face higher long-term LNG costs at a time when the Iran war has disrupted Qatari supply. The open question is whether buyers accept higher fees or wait for cheaper supply in the coming glut.",
+  "sources": [
+   {
+    "title": "BOE Report (Reuters): US LNG market faces high development costs, Gulfstream LNG CEO says",
+    "url": "https://boereport.com/2026/12/08/us-lng-market-faces-high-development-costs-limits-on-expansion-gulfstream-lng-ceo-says/"
+   },
+   {
+    "title": "Morgan Downey Commodity News, December 8, 2026",
+    "url": "https://commoditynews.morgandowney.com/news/2026-12-08"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Vivek Chandra, CEO of developer Gulfstream LNG, said US LNG development costs have risen sharply and buyers are still asking for long-term deals priced on old cost estimates. He said higher interest rates are inflating capital budgets and expects US liquefaction fees to stay above $2.75 per million British thermal units. Plants already producing have a large advantage over projects still in development, he said. He also argued there is little room for more US expansion because only Texas and Louisiana have enough land and ship channels.",
+  "tags": []
+ },
+ "2026-12-10-10": {
+  "companies": [
+   "jpmorgan-chase",
+   "bank-of-america"
+  ],
+  "date": "2026-12-10",
+  "headline": "JPMorgan lifts 2027 spending to as much as $117 billion as Bank of America sees deal fees falling 10%",
+  "numbers": [
+   "JPM 2027 expense guide: $116-117B",
+   "JPM 2027 NII ex-markets: ~$107B",
+   "BofA Q4 IB fees: ~-10%",
+   "Industry Q4 IB fees: ~-12-13%"
+  ],
+  "order": 10,
+  "sector": "financial-services",
+  "soWhat": "Big banks are split between a strong core lending business and a choppy deal market. Advisory and underwriting fees swing with buyouts and IPOs, which slowed as rates and tech-stock volatility rose. JPMorgan's choice to spend more while holding its revenue forecast shows the largest banks using their scale to out-invest rivals in technology, which smaller banks cannot match. Higher rates help lending margins but can hurt deal volumes and loan quality.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (MarketBeat): JPMorgan raises 2027 expense outlook to $117 billion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-raises-2027-181229810.html"
+   },
+   {
+    "title": "Investing.com: BofA investment banking fees set to drop 10% in Q4",
+    "url": "https://www.investing.com/news/company-news/bofa-investment-banking-fees-set-to-drop-10-in-q4-93CH-5077504"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "JPMorgan Chase now expects 2027 expenses of about $116 billion to $117 billion, a few billion dollars above its earlier view, citing new investment in consumer banking, technology and cybersecurity. It kept its 2027 net interest income forecast, excluding markets, at about $107 billion and expects fourth-quarter investment banking fees up by a low-teens percentage. Bank of America CEO Brian Moynihan said his bank's fourth-quarter investment banking fees should fall about 10%, versus an industry drop of about 12-13%. Both spoke at an industry conference on December 9.",
+  "tags": []
+ },
+ "2026-12-10-11": {
+  "companies": [
+   "adobe"
+  ],
+  "date": "2026-12-10",
+  "headline": "Adobe beats on quarterly results but guides recurring revenue growth to just 3%, and its shares fall",
+  "numbers": [
+   "Q4 revenue: $6.87B (+11%)",
+   "Year-end ARR: $28.10B (+9.5%)",
+   "FY2027 ARR growth guide: ~3%",
+   "Non-GAAP operating margin: ~45%"
+  ],
+  "order": 11,
+  "sector": "tmt",
+  "soWhat": "ARR measures the subscription revenue a software company has locked in for the next year, so a slump to 3% growth matters more than one good quarter. Adobe's creative tools face AI image and video generators that make some design work cheaper and open the market to new rivals. Adobe is protecting profits instead, keeping a 45% operating margin and growing EPS faster than sales. The open question is whether AI features win back growth or mainly defend existing customers.",
+  "sources": [
+   {
+    "title": "Investing.com: Adobe shares fall after Q4 beat as FY27 outlook disappoints",
+    "url": "https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409"
+   },
+   {
+    "title": "Yahoo Finance: Adobe shares fall more than 5% as ARR misses guidance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-more-5-104412066.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Adobe's fiscal fourth-quarter revenue rose 11% to a record $6.87 billion and adjusted EPS was $6.38, both slightly above forecasts. But annual recurring revenue (ARR) ended the year at $28.10 billion, up 9.5%, short of its 10.2% target. For fiscal 2027 it expects ARR growth of only about 3%, against analyst hopes of about 8%, and revenue of $27.9 billion to $28.1 billion, below the roughly $29 billion expected. Shares fell 5.66% in regular trading and dropped again after the report.",
+  "tags": []
+ },
+ "2026-12-10-12": {
+  "companies": [
+   "bristol-myers-squibb",
+   "halia-therapeutics"
+  ],
+  "date": "2026-12-10",
+  "headline": "Bristol Myers buys blood-disorder biotech Halia for $1.8 billion upfront ahead of its patent cliff",
+  "numbers": [
+   "Upfront cash: $1.8B",
+   "Total with milestone: ~$2B",
+   "Lead drug stage: mid-stage (Phase 2)"
+  ],
+  "order": 12,
+  "sector": "healthcare",
+  "soWhat": "Bristol faces patent expiries on blood thinner Eliquis and cancer drug Opdivo later this decade, which together put billions of dollars of yearly sales at risk. Buying mid-stage drugs in areas where it already sells to the same specialists, here blood cancers and disorders, lets it reuse its sales force and trial know-how. Small biotechs gain an exit at a time when IPO markets are thin. The risk is that mid-stage drugs often fail in larger late-stage trials.",
+  "sources": [
+   {
+    "title": "CNBC: Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
+    "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html"
+   },
+   {
+    "title": "Yahoo Finance (Reuters): Bristol Myers strikes about $2 billion deal for Halia",
+    "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-strikes-2-billion-112043670.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Bristol Myers Squibb agreed to buy privately held Halia Therapeutics of Utah for $1.8 billion in cash at closing, plus a contingent payment tied to a commercial milestone that takes the total to about $2 billion. Halia's lead drug, ofirnoflast, is an oral drug in mid-stage trials for adults with lower-risk myelodysplastic syndromes, a bone marrow disorder. It is Bristol's first acquisition this year. The deal needs US antitrust clearance.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-10-13": {
+  "companies": [
+   "johnson-johnson"
+  ],
+  "date": "2026-12-10",
+  "headline": "J&J raises its long-term sales growth target to 7-9% a year, but its 2027 profit guide falls short",
+  "numbers": [
+   "New growth target: 7-9% a year to 2032",
+   "2027 adj. EPS guide: $10.90-11.10",
+   "Consensus 2027 EPS: ~$11.55",
+   "Deal-related EPS hit: $1.43"
+  ],
+  "order": 13,
+  "sector": "healthcare",
+  "soWhat": "J&J is one of the few large drugmakers raising its long-term outlook while peers face patent cliffs, helped by newer immunology, cancer and neuroscience drugs and a medical device arm growing 5-7% a year. The trade-off is near-term profit: buying early-stage biotechs puts research costs on today's income statement in exchange for growth later. Investors reacted coolly because most of the acceleration comes after 2027.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Johnson & Johnson lifts long-term sales growth target",
+    "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-lifts-long-term-145500824.html"
+   },
+   {
+    "title": "SEC: Johnson & Johnson 8-K press release, December 8, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000207/a2026ebrpressrelease1282.htm"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Johnson & Johnson now targets 7% to 9% annual operational sales growth from 2026 to 2032, up from 5% to 7% set in 2023, and expects double-digit growth in 2029. It aims for drug sales above $100 billion a year by 2032 and free cash flow of about $30 billion in 2029. Its 2027 guidance, adjusted EPS of $10.90 to $11.10, came in below the roughly $11.55 analysts expected, partly because of a $1.43 per share hit from recent biotech deals. 2027 sales growth is guided at 5% to 6%.",
+  "tags": []
+ },
+ "2026-12-10-14": {
+  "companies": [
+   "nscale",
+   "anyscale",
+   "anthropic"
+  ],
+  "date": "2026-12-10",
+  "headline": "AI cloud builder Nscale drops its $1.65 billion Anyscale deal and pauses its giant campus as cash runs short",
+  "numbers": [
+   "Anyscale deal dropped: $1.65B",
+   "Anthropic contract: ~$44.6B over 6 years",
+   "Monarch funding need: $30B+",
+   "Indicated IPO value: $16-19B"
+  ],
+  "order": 14,
+  "sector": "tmt",
+  "soWhat": "Neoclouds rent out GPU capacity under long contracts, but they must borrow tens of billions upfront before the customer pays. When financing markets tighten, as rising rates and AI-stock volatility have caused, the weakest-capitalized builders stall first. Anthropic can end the contract if financing or timing slips, which shifts bargaining power to well-funded rivals and hyperscalers. The open question is whether a promised Nvidia credit backstop materializes.",
+  "sources": [
+   {
+    "title": "investingLive: Nscale pauses Monarch build, drops $1.65bn Anyscale deal",
+    "url": "https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/"
+   },
+   {
+    "title": "Bloomberg: Nscale axes $1.65 billion Anyscale deal in deepening cash crunch",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "British AI infrastructure company Nscale scrapped its $1.65 billion all-stock purchase of software firm Anyscale, announced in July, and the two will offer a joint service instead. Nscale has begun a managed ramp-down of its Monarch campus in West Virginia, built for Anthropic under a six-year contract worth about $44.6 billion, because full financing is not in place. Bloomberg reports the project needs at least $30 billion of debt and equity. Nscale also froze hiring and delayed its New York IPO to 2027, with investors reportedly indicating a $16-19 billion valuation versus hopes above $30 billion.",
+  "tags": []
+ },
+ "2026-12-10-15": {
+  "companies": [],
+  "date": "2026-12-10",
+  "headline": "China's November exports jump 30% and its trade surplus heads for a record $1.2 trillion year",
+  "numbers": [
+   "November exports: +30.2% ($429.7B)",
+   "November imports: +41.8%",
+   "Jan-Nov surplus: $1.16T (record)",
+   "Monthly surplus: $117.5B"
+  ],
+  "order": 15,
+  "sector": "macro",
+  "soWhat": "China's export surge shows its factories winning global market share in electronics, vehicles and machinery, which pressures manufacturers elsewhere on price. A surplus this size invites trade defenses: the US has proposed tariffs of up to 20% on Chinese goods over excess capacity, and Europe is weighing similar steps. Faster import growth partly reflects higher commodity and chip prices rather than stronger Chinese consumers. The open question is whether new tariffs slow the export machine in 2027.",
+  "sources": [
+   {
+    "title": "mlq.ai: China's November exports rise 30.2% as imports jump 41.8%",
+    "url": "https://mlq.ai/news/chinas-november-exports-rise-302-as-imports-jump-418/"
+   },
+   {
+    "title": "Trading Economics: China exports YoY",
+    "url": "https://tradingeconomics.com/china/exports-yoy"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's exports rose 30.2% from a year earlier in November to $429.7 billion, slightly below forecasts and slower than October's 35.2%. Imports grew faster, up 41.8% to $312.2 billion, the quickest pace since May 2021. The monthly trade surplus was $117.5 billion, and the January-November surplus reached a record $1.16 trillion. Chip exports more than doubled, and the surplus with the US widened slightly to $33 billion.",
+  "tags": []
+ },
+ "2026-12-10-16": {
+  "companies": [
+   "nu-skin"
+  ],
+  "date": "2026-12-10",
+  "headline": "Nu Skin agrees to go private for $320 million as sales of the direct-selling company keep shrinking",
+  "numbers": [
+   "Price: $5.30 a share",
+   "Enterprise value: ~$320M",
+   "Premium: 46.8%",
+   "2025 revenue: $1.49B (-14%)"
+  ],
+  "order": 16,
+  "sector": "consumer-retail",
+  "soWhat": "Direct selling relies on networks of independent sellers who buy products and recruit others, and that model has shrunk as social media and e-commerce let brands reach shoppers directly. A falling seller count, down 13% here, feeds straight into lower sales. Going private lets owners restructure without quarterly scrutiny, but with founders on both sides, outside shareholders depend on the board's process for a fair price.",
+  "sources": [
+   {
+    "title": "Utah Business: Nu Skin to go private in $320M deal led by Sandlot Partners",
+    "url": "https://www.utahbusiness.com/industry/2026/12/09/nu-skin-to-go-private-in-320m-deal-led-by-sandlot-partners/"
+   },
+   {
+    "title": "Investing.com: Nu Skin to go private in $320M deal at 46.8% premium",
+    "url": "https://www.investing.com/news/company-news/nu-skin-to-go-private-in-320m-deal-at-468-premium-93CH-5076759"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Nu Skin, a Utah seller of skincare and wellness products through independent distributors, agreed to be taken private by a group led by Sandlot Partners for $5.30 a share in cash, valuing it at about $320 million. The price is 46.8% above the December 8 close, which was a 52-week low, and shares jumped about 42%. Company co-founders are investing alongside the buyer. Revenue fell 14% in 2025 to $1.49 billion and third-quarter 2026 sales dropped 14.6% to $311 million.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-10-17": {
+  "companies": [
+   "stellantis",
+   "marelli"
+  ],
+  "date": "2026-12-10",
+  "headline": "Stellantis in advanced talks to buy back Marelli's Italian suspension plants as the parts maker restructures",
+  "numbers": [
+   "Suspension sites: 3 plants + Turin office",
+   "Workers involved: ~650-820",
+   "Lighting plant workers: ~800",
+   "2018-19 sale price of Magneti Marelli: €5.8B"
+  ],
+  "order": 17,
+  "sector": "advanced-industries",
+  "soWhat": "Carmakers outsourced parts making for years to cut costs, but a supplier's collapse can halt their own assembly lines. Bringing critical parts back in house secures supply and eases political pressure over Italian jobs, at the cost of tying up capital in low-margin factories. Suppliers squeezed between automakers' price demands and higher costs are the losers of the current auto slowdown. Stellantis calls it a targeted decision, not a return to full vertical integration.",
+  "sources": [
+   {
+    "title": "Global Banking & Finance (Reuters): Stellantis in talks to buy back Italian assets from Marelli",
+    "url": "https://www.globalbankingandfinance.com/stellantis-talks-buy-back-italian-assets-parts-maker-marelli/"
+   },
+   {
+    "title": "Automotive News: Stellantis in talks to buy Marelli's Italian assets",
+    "url": "https://www.autonews.com/stellantis/ane-stellantis-marelli-assets-back-in-house-1210/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Stellantis is in advanced talks to buy the Italian suspension business of parts maker Marelli, which is restructuring under US Chapter 11 bankruptcy protection. The unit includes plants in Rivalta, Sulmona and Melfi and a Turin office, with roughly 650 to 820 workers by different counts. Stellantis is also discussing gradually absorbing about 800 workers from Marelli's Venaria lighting plant, which Marelli plans to close by the end of 2027. A deal is expected next year; Fiat Chrysler sold Magneti Marelli in 2018-19 for €5.8 billion.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-10-18": {
+  "companies": [
+   "aeromexico"
+  ],
+  "date": "2026-12-10",
+  "headline": "Aeromexico targets mid-teens operating margins by 2029-2031 as premium seats drive revenue",
+  "numbers": [
+   "2026 revenue: ~$6.1B (+13.7%)",
+   "Premium share of passenger revenue: 43%",
+   "2029-31 EBITDAR margin target: 28-32%",
+   "Capacity growth 2026: 2.3%"
+  ],
+  "order": 18,
+  "sector": "consumer-retail",
+  "soWhat": "Airlines increasingly make money by selling premium seats and loyalty programs, not just filling planes: revenue per seat mile here rose about 11% while capacity barely grew. Co-branded credit cards pay airlines for miles, an income stream that is steadier than ticket sales. Dependence on a single hub concentrates risk in Mexico City's crowded airport. These are medium-term targets, so the outcome depends on fuel prices and demand.",
+  "sources": [
+   {
+    "title": "Panabee: Aeromexico targets 28%-32% adjusted EBITDAR margin for 2029-2031",
+    "url": "https://www.panabee.com/news/aeromexico-targets-28-32-adjusted-ebitdar-margin-for-2029-2031"
+   },
+   {
+    "title": "SEC: Grupo Aeromexico Form 6-K, Investor Day 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001561861/000156186126000095/aeroinvestorday2026cover6-.htm"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "At its investor day on December 9, Grupo Aeromexico said it expects 2026 revenue of about $6.1 billion, up 13.7% on only 2.3% more capacity, with an operating margin of about 9%. It targets a mid-teens operating margin and an adjusted EBITDAR margin of 28-32% in 2029-2031, with $300-500 million of annual free cash flow and net leverage near 1.0 times. Premium cabins now bring 43% of passenger revenue, up from 25% in 2019. Its Mexico City hub produces about 88% of revenue.",
+  "tags": []
  }
 }

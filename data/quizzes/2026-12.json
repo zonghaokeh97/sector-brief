@@ -2381,5 +2381,252 @@
     "subindustry": "refining-chemicals"
    }
   ]
+ },
+ "2026-12-10": {
+  "date": "2026-12-10",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "Neoclouds spend tens of billions upfront on data centers and GPUs, then earn rent over multi-year contracts such as Nscale's ~$44.6 billion, six-year Anthropic deal. Without financing the build stalls, and Anthropic can terminate if timing slips.",
+    "id": "2026-12-10:x01",
+    "kind": "today",
+    "options": [
+     "Their chips lose value within weeks",
+     "They must borrow huge sums before customers pay",
+     "Their customers pay only after five years",
+     "They cannot sign contracts longer than one year"
+    ],
+    "prompt": "Nscale paused its Monarch campus for Anthropic, which needs at least $30 billion of funding. Why are AI cloud builders like Nscale vulnerable when financing tightens?",
+    "sector": "tmt",
+    "storyId": "2026-12-10-14",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "ARR tracks subscription revenue a software company can expect over the next year, so a slowdown from 9.5% to about 3% signals weaker future sales. A single quarter's beat matters less than that outlook.",
+    "id": "2026-12-10:x02",
+    "kind": "today",
+    "options": [
+     "ARR shows the subscription revenue locked in ahead",
+     "ARR is the same as quarterly net income",
+     "ARR measures only one-time license sales",
+     "ARR excludes all creative software products"
+    ],
+    "prompt": "Adobe beat quarterly forecasts but guided annual recurring revenue (ARR) growth to about 3%. Why did investors focus on ARR?",
+    "sector": "tmt",
+    "storyId": "2026-12-10-11",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 1,
+    "explanation": "Eliquis and Opdivo lose patent protection later this decade, putting billions of dollars of yearly sales at risk, so Bristol buys drugs that can replace that revenue. Buying in blood disorders lets it reuse its existing specialist sales force.",
+    "id": "2026-12-10:x03",
+    "kind": "today",
+    "options": [
+     "Lower US drug prices on new medicines",
+     "Patent expiries on big existing drugs",
+     "Government grants for blood disorder research",
+     "Rising sales of Eliquis and Opdivo"
+    ],
+    "prompt": "Bristol Myers paid $1.8 billion upfront for Halia, whose drug is in mid-stage trials for a bone marrow disorder. What mainly drives deals like this?",
+    "sector": "healthcare",
+    "storyId": "2026-12-10-12",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "The January-November surplus hit about $1.16 trillion, a record for the period. The $117.5 billion figure is a single month's surplus and $429.7 billion is November's exports.",
+    "id": "2026-12-10:x04",
+    "kind": "today",
+    "options": [
+     "About $120 billion",
+     "About $430 billion",
+     "About $1.2 trillion",
+     "About $3 trillion"
+    ],
+    "prompt": "China's trade surplus for January-November 2026 reached a record. Roughly how large was it?",
+    "sector": "macro",
+    "storyId": "2026-12-10-15",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "Advisory and underwriting fees are earned only when deals and listings happen, and those slowed as rates and tech-stock volatility rose. Lending income is steadier because loans keep earning interest each month.",
+    "id": "2026-12-10:x05",
+    "kind": "today",
+    "options": [
+     "Regulators cap advisory fees each quarter",
+     "They depend on deal and IPO volumes",
+     "They are paid only on loans that default",
+     "They are fixed under multi-year contracts"
+    ],
+    "prompt": "Bank of America expects fourth-quarter investment banking fees to fall about 10%. Why are these fees more volatile than lending income?",
+    "sector": "financial-services",
+    "storyId": "2026-12-10-10",
+    "subindustry": "banking"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Banks with cheap, sticky deposits can earn a wider gap between what they pay depositors and what loans earn when rates rise. The other three all lose because their debt or valuation depends on low rates; buyout financing in particular gets more expensive.",
+    "id": "2026-12-10:q01",
+    "kind": "today",
+    "options": [
+     "Heavily indebted companies that refinance often",
+     "Banks with large, cheap deposit bases",
+     "Long-duration growth stocks",
+     "Leveraged buyout firms financing new deals"
+    ],
+    "prompt": "The Fed raised rates to 4.00-4.25% and projects a 4.6% median rate for end-2027. Which group is most likely to benefit from this path?",
+    "sector": "macro",
+    "storyId": "2026-12-10-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Large AI buyers such as Google, Meta, OpenAI and Anthropic are co-designing custom chips (XPUs) with Broadcom instead of buying only off-the-shelf GPUs. That shifts some profit to design partners. Demand is clearly not falling: Broadcom raised its 2027 AI revenue forecast to $125 billion.",
+    "id": "2026-12-10:q02",
+    "kind": "today",
+    "options": [
+     "Demand for AI computing has started to fall",
+     "Chip factories are losing pricing power to designers",
+     "Memory makers are capturing most AI profits",
+     "Big buyers are designing their own chips with partners"
+    ],
+    "prompt": "Broadcom's AI chip sales rose 245% to $22.3 billion, led by custom chips it designs for cloud and AI companies. What does this trend mainly show about the AI chip industry?",
+    "sector": "tmt",
+    "storyId": "2026-12-10-03",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "GKN works on the F-35, Typhoon and the next-generation fighter program, so the UK government can review or attach conditions on security grounds. The board has already said it is minded to recommend the offer, so rejection is less likely than a political hurdle.",
+    "id": "2026-12-10:q03",
+    "kind": "today",
+    "options": [
+     "A UK national security review of defense work",
+     "Melrose's board rejecting the price outright",
+     "A collapse in commercial aircraft orders",
+     "Lack of debt financing for aerospace buyouts"
+    ],
+    "prompt": "Advent and Bain proposed about £8.8 billion for GKN Aerospace owner Melrose, a 31% premium. What is the biggest risk to the deal closing?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-10-04",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "The EIA expects gas to keep about 40% of US generation in 2026 and 39% in 2027. Renewables are about 25% in 2026 and nuclear holds at 18%, which are the tempting distractors.",
+    "id": "2026-12-10:q04",
+    "kind": "today",
+    "options": [
+     "About 18%",
+     "About 25%",
+     "About 40%",
+     "About 60%"
+    ],
+    "prompt": "US power demand is heading for a third straight record. Roughly what share of US electricity does the EIA expect natural gas to supply in 2026?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-10-05",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Sanofi will put about 80% of R&D into its three core areas, where it already has scale, such as Dupixent in immunology. The 50% figure is its target for externally sourced products, not its R&D focus.",
+    "id": "2026-12-10:q05",
+    "kind": "today",
+    "options": [
+     "About 50%",
+     "About 80%",
+     "About 35%",
+     "About 95%"
+    ],
+    "prompt": "Sanofi cut its clinical pipeline from 77 to 61 projects. Roughly what share of its R&D investment will now go to immunology, rare diseases and vaccines?",
+    "sector": "healthcare",
+    "storyId": "2026-12-10-06",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 0,
+    "explanation": "US LNG plants are financed against long-term liquefaction fees paid by buyers, so higher capex and financing costs must show up in those fees. Gulfstream's CEO expects fees above $2.75/MMBtu and says buyers are still asking for deals based on old cost numbers.",
+    "id": "2026-12-10:q06",
+    "kind": "today",
+    "options": [
+     "Signing long-term fee contracts that cover the higher costs",
+     "Winning short-term spot cargo sales in Asia",
+     "Cutting the number of planned trains to one",
+     "Waiting for global LNG prices to spike"
+    ],
+    "prompt": "A Louisiana LNG developer faces construction costs and interest rates well above those of plants built a few years ago. Which factor matters most for getting its project financed?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-10-09",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "The labor force fell by 178,000 and participation slipped to 61.8%, so the unemployment rate fell even as payrolls dropped. Health care and manufacturing did add jobs, but not enough to offset cuts elsewhere, and government jobs fell.",
+    "id": "2026-12-04:q01",
+    "kind": "review",
+    "options": [
+     "Strong hiring in health care and manufacturing",
+     "The labor force shrank, so fewer people counted as job seekers",
+     "Government agencies hired more temporary workers",
+     "Wages rose faster than inflation, drawing people into work"
+    ],
+    "prompt": "US payrolls fell by 6,000 in November, yet the unemployment rate dipped to 4.0%. What mainly explains the lower jobless rate?",
+    "sector": "macro",
+    "storyId": "2026-12-04-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "Ovintiv is the plants' main customer, so buying them removes about $80 million a year of fees and adds third-party fees and synergies, about $170 million in all. The cost is more debt (about $4.5 billion by early 2027) and smaller buybacks in the near term.",
+    "id": "2026-12-07:q04",
+    "kind": "review",
+    "options": [
+     "Owning the plants turns processing fees it pays into cash flow it keeps, about $170 million a year",
+     "It lets Ovintiv stop producing natural gas liquids",
+     "Canadian law requires producers to own their processing plants",
+     "The plants will be converted to make LNG on site"
+    ],
+    "prompt": "Ovintiv is paying about $1.2 billion for the CSV gas plants that already process about 70% of its own Montney gas. What is the main business logic?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-07-05",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 2,
+    "explanation": "Retatrutide delivered 25.7% average weight loss against 20.3% for Zepbound. It hits three hormone targets versus two for Zepbound, but more patients quit due to side effects (7.9% vs 3.9%).",
+    "id": "2026-12-07:q05",
+    "kind": "review",
+    "options": [
+     "About 15% vs 12%",
+     "About 20% vs 25%",
+     "About 26% vs 20%",
+     "About 35% vs 30%"
+    ],
+    "prompt": "In Lilly's head-to-head trial, roughly how much weight did patients lose on retatrutide versus Zepbound after 80 weeks?",
+    "sector": "healthcare",
+    "storyId": "2026-12-07-06",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Transmission owners earn an allowed return on the lines they build, so more investment raises earnings if regulators approve the cost. Generation profits swing with power and gas prices, and distribution earnings are steady but politically exposed when bills rise.",
+    "id": "2026-12-10:q10",
+    "kind": "profile",
+    "options": [
+     "Retail supply, because customers rarely switch suppliers",
+     "Generation, because power prices are always rising",
+     "Transmission, because new lines earn an allowed regulated return",
+     "Distribution, because regulators never refuse rate increases"
+    ],
+    "prompt": "In the US power value chain, which step is the clearest growing profit pool, and why?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "power-utilities"
+   }
+  ]
  }
 }

@@ -102,6 +102,23 @@
    "ticker": "Private",
    "updated": "2026-11-05"
   },
+  "adobe": {
+   "businessModel": "Sells subscriptions to creative software (Photoshop, Premiere), document tools (Acrobat) and marketing software to businesses.",
+   "competitors": [
+    "Canva",
+    "Figma",
+    "Microsoft",
+    "Salesforce",
+    "Midjourney"
+   ],
+   "hq": "San Jose, California",
+   "name": "Adobe",
+   "sector": "tmt",
+   "size": "Revenue $26.6B (FY2026)",
+   "subindustry": "software-cloud",
+   "ticker": "Nasdaq: ADBE",
+   "updated": "2026-12-10"
+  },
   "adore-beauty": {
    "businessModel": "Sells beauty and skincare brands online and through a small store network, earning a retail margin on each product plus advertising income from brands.",
    "competitors": [
@@ -185,6 +202,22 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "TSX: AAV",
    "updated": "2026-11-16"
+  },
+  "aeromexico": {
+   "businessModel": "Mexico's flag carrier, earning ticket revenue from a Mexico City hub plus premium cabins, loyalty and co-branded card income; partnered with Delta.",
+   "competitors": [
+    "Volaris",
+    "Viva Aerobus",
+    "American Airlines",
+    "United Airlines"
+   ],
+   "hq": "Mexico City, Mexico",
+   "name": "Grupo Aeromexico",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$6.1B (2026 est.)",
+   "subindustry": "travel-hospitality",
+   "ticker": "NYSE: AERO; BMV: AEROMEX",
+   "updated": "2026-12-10"
   },
   "aes": {
    "businessModel": "Builds and runs power plants, mostly wind, solar and batteries, selling electricity under long-term contracts, and owns regulated utilities in Indiana and Ohio.",
@@ -608,6 +641,22 @@
    "subindustry": "software-cloud",
    "ticker": "Nasdaq: ANT",
    "updated": "2026-11-19"
+  },
+  "anyscale": {
+   "businessModel": "Sells a managed platform built on the open-source Ray framework for running AI training and inference across many computers.",
+   "competitors": [
+    "Databricks",
+    "Modal",
+    "Together AI",
+    "AWS SageMaker"
+   ],
+   "hq": "San Francisco, California",
+   "name": "Anyscale",
+   "sector": "tmt",
+   "size": "Valued at ~$1.65B in Nscale's dropped all-stock deal (2026)",
+   "subindustry": "software-cloud",
+   "ticker": "Private (venture-backed)",
+   "updated": "2026-12-10"
   },
   "apl-apollo": {
    "businessModel": "India's largest maker of structural steel tubes and pipes: buys steel coil, forms it into branded tubes and sells through dealers for construction and infrastructure.",
@@ -3313,6 +3362,38 @@
    "ticker": "NYSE: GWRE",
    "updated": "2026-10-27"
   },
+  "gulfstream-lng": {
+   "businessModel": "Develops a proposed Louisiana LNG export plant that would earn fixed liquefaction fees from long-term buyers once built.",
+   "competitors": [
+    "Cheniere Energy",
+    "Venture Global",
+    "Commonwealth LNG",
+    "Woodside Louisiana LNG"
+   ],
+   "hq": "Louisiana, US",
+   "name": "Gulfstream LNG",
+   "sector": "energy-materials",
+   "size": "Pre-FID project: 3 trains of ~1.4 Mtpa each",
+   "subindustry": "midstream-lng",
+   "ticker": "Private",
+   "updated": "2026-12-10"
+  },
+  "halia-therapeutics": {
+   "businessModel": "Develops drugs for inflammation-driven diseases, led by ofirnoflast for lower-risk myelodysplastic syndromes; earns money only through partnering or sale until a drug is approved.",
+   "competitors": [
+    "Geron",
+    "Keros Therapeutics",
+    "Disc Medicine",
+    "Bristol Myers Squibb (Reblozyl)"
+   ],
+   "hq": "Utah, US",
+   "name": "Halia Therapeutics",
+   "sector": "healthcare",
+   "size": "Clinical-stage biotech; deal value $1.8B upfront (2026)",
+   "subindustry": "pharma-biotech",
+   "ticker": "Private (being acquired by Bristol Myers Squibb)",
+   "updated": "2026-12-10"
+  },
   "halliburton": {
    "businessModel": "Provides drilling, hydraulic fracturing, well completion and production services to oil and gas producers and is paid per job and per day of equipment use.",
    "competitors": [
@@ -4018,6 +4099,23 @@
    "ticker": "NYSE: JNJ",
    "updated": "2026-10-19"
   },
+  "jpmorgan-chase": {
+   "businessModel": "Earns interest on loans funded by a large deposit base, plus fees from investment banking, trading, cards, payments and asset management.",
+   "competitors": [
+    "Bank of America",
+    "Citigroup",
+    "Wells Fargo",
+    "Goldman Sachs",
+    "Morgan Stanley"
+   ],
+   "hq": "New York, US",
+   "name": "JPMorgan Chase",
+   "sector": "financial-services",
+   "size": "Total assets ~$4T; revenue ~$180B (2025, approx.)",
+   "subindustry": "banking",
+   "ticker": "NYSE: JPM",
+   "updated": "2026-12-10"
+  },
   "julius-baer": {
    "businessModel": "A Swiss private bank that manages and advises on the money of wealthy clients, earning fees, commissions and interest as a share of client assets.",
    "competitors": [
@@ -4536,6 +4634,23 @@
    "ticker": "NYSE: MPC",
    "updated": "2026-11-03"
   },
+  "marelli": {
+   "businessModel": "Supplies lighting, electronics, suspension and powertrain parts to carmakers under multi-year supply contracts.",
+   "competitors": [
+    "Valeo",
+    "Forvia",
+    "ZF",
+    "Continental",
+    "Koito"
+   ],
+   "hq": "Saitama, Japan and Corbetta, Italy",
+   "name": "Marelli",
+   "sector": "advanced-industries",
+   "size": "Revenue once above €15B (approx.)",
+   "subindustry": "automotive-mobility",
+   "ticker": "Private (restructuring under Chapter 11)",
+   "updated": "2026-12-10"
+  },
   "markel-group": {
    "businessModel": "Underwrites specialty insurance and reinsurance, invests the premiums, and owns a group of non-insurance businesses.",
    "competitors": [
@@ -4654,6 +4769,23 @@
    "subindustry": "semiconductors",
    "ticker": "TWSE: 2454",
    "updated": "2026-11-21"
+  },
+  "melrose-industries": {
+   "businessModel": "Owns GKN Aerospace, which makes airframe structures and engine components for Airbus, Boeing and defense programs and earns long-term aftermarket income from engine parts.",
+   "competitors": [
+    "Spirit AeroSystems",
+    "Safran",
+    "Rolls-Royce",
+    "Howmet Aerospace",
+    "MTU Aero Engines"
+   ],
+   "hq": "London, UK",
+   "name": "Melrose Industries (GKN Aerospace)",
+   "sector": "advanced-industries",
+   "size": "Market cap ~£8.2B (Dec 2026); revenue ~£3.5B (2025, approx.)",
+   "subindustry": "aerospace-defense",
+   "ticker": "LSE: MRO",
+   "updated": "2026-12-10"
   },
   "mercedes-benz": {
    "businessModel": "Designs, builds and sells premium cars and vans, and earns financing and leasing income through its mobility arm; profit relies on high prices for luxury models.",
@@ -5061,6 +5193,23 @@
    "ticker": "NYSE: NYT",
    "updated": "2026-12-07"
   },
+  "nexans": {
+   "businessModel": "Makes power cables for grids, subsea links and buildings, earning a margin over the copper and aluminum it passes through to customers.",
+   "competitors": [
+    "Prysmian",
+    "NKT",
+    "Southwire",
+    "LS Cable & System",
+    "Sumitomo Electric"
+   ],
+   "hq": "Paris, France",
+   "name": "Nexans",
+   "sector": "advanced-industries",
+   "size": "Sales ~€9B (2026 est., implied by deal release)",
+   "subindustry": "industrial-machinery",
+   "ticker": "Euronext Paris: NEX",
+   "updated": "2026-12-10"
+  },
   "nextera-energy": {
    "businessModel": "Earns regulated returns from Florida Power & Light's grid and power plants, and sells wind, solar and storage output under long-term contracts through NextEra Energy Resources.",
    "competitors": [
@@ -5281,6 +5430,22 @@
    "subindustry": "payments-fintech",
    "ticker": "NYSE: NU",
    "updated": "2026-12-09"
+  },
+  "nu-skin": {
+   "businessModel": "Sells skincare and wellness products through independent distributors who earn commissions on their own sales and those of people they recruit.",
+   "competitors": [
+    "Herbalife",
+    "Amway",
+    "USANA Health Sciences",
+    "Avon"
+   ],
+   "hq": "Provo, Utah",
+   "name": "Nu Skin Enterprises",
+   "sector": "consumer-retail",
+   "size": "Revenue $1.49B (2025)",
+   "subindustry": "cpg",
+   "ticker": "NYSE: NUS (going private)",
+   "updated": "2026-12-10"
   },
   "nutanix": {
    "businessModel": "Sells software subscriptions that let companies run and manage applications and storage across their own data centers and public clouds.",
@@ -7912,6 +8077,22 @@
    "subindustry": "industrial-machinery",
    "ticker": "NYSE: VRT",
    "updated": "2026-10-29"
+  },
+  "viakable": {
+   "businessModel": "Makes building wire and power and electrical cables in Mexico, with about 65% of sales in the US.",
+   "competitors": [
+    "Southwire",
+    "Prysmian (Encore Wire)",
+    "Nexans",
+    "Condumex"
+   ],
+   "hq": "Monterrey, Mexico",
+   "name": "Viakable",
+   "sector": "advanced-industries",
+   "size": "Sales ~€3.4B (2026 est.)",
+   "subindustry": "industrial-machinery",
+   "ticker": "Private (Xignux; being acquired by Nexans)",
+   "updated": "2026-12-10"
   },
   "visa": {
    "businessModel": "Earns fees for authorizing, clearing and settling card payments between banks, with extra fees on cross-border transactions; banks issue the cards and take the credit risk.",
