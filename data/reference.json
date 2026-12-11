@@ -1259,6 +1259,23 @@
    "ticker": "NYSE: BKV",
    "updated": "2026-12-07"
   },
+  "blackrock": {
+   "businessModel": "The world's largest asset manager, earning fees on index funds, ETFs (iShares), active funds, technology (Aladdin) and, through Global Infrastructure Partners, infrastructure investing.",
+   "competitors": [
+    "vanguard",
+    "state-street",
+    "fidelity",
+    "blackstone",
+    "amundi"
+   ],
+   "hq": "New York, USA",
+   "name": "BlackRock",
+   "sector": "financial-services",
+   "size": "Assets under management ~$13T (2025, approx.)",
+   "subindustry": "asset-wealth",
+   "ticker": "NYSE: BLK",
+   "updated": "2026-12-11"
+  },
   "blackstone": {
    "businessModel": "Manages private equity, real estate, credit and infrastructure funds and earns management fees on assets plus a share of investment profits.",
    "competitors": [
@@ -1292,6 +1309,23 @@
    "subindustry": "power-utilities",
    "ticker": "NYSE: BE",
    "updated": "2026-10-23"
+  },
+  "blue-owl": {
+   "businessModel": "Alternative asset manager earning management and performance fees on private credit, GP stakes and real assets funds, including data center developer Stack Infrastructure.",
+   "competitors": [
+    "blackstone",
+    "apollo-global-management",
+    "ares-management",
+    "kkr",
+    "brookfield"
+   ],
+   "hq": "New York, USA",
+   "name": "Blue Owl Capital",
+   "sector": "financial-services",
+   "size": "Assets under management ~$270B (2025, approx.)",
+   "subindustry": "asset-wealth",
+   "ticker": "NYSE: OWL",
+   "updated": "2026-12-11"
   },
   "bluescope": {
    "businessModel": "Makes flat steel and coated steel products, including Colorbond roofing, in Australia, North America and Asia, earning the spread between steel prices and its input costs.",
@@ -1747,6 +1781,23 @@
    "ticker": "NYSE: CHWY",
    "updated": "2026-12-09"
   },
+  "ciena": {
+   "businessModel": "Sells optical networking equipment, routing gear and software that move data over fiber, to telecom carriers, cloud providers and data center operators.",
+   "competitors": [
+    "nokia",
+    "cisco",
+    "huawei",
+    "infinera",
+    "lumentum"
+   ],
+   "hq": "Hanover, Maryland, USA",
+   "name": "Ciena",
+   "sector": "tmt",
+   "size": "Revenue $6.47B (FY2026)",
+   "subindustry": "telecom",
+   "ticker": "NYSE: CIEN",
+   "updated": "2026-12-11"
+  },
   "cinven": {
    "businessModel": "Raises buyout funds from institutions and earns management fees plus a share of profits when it sells companies it has bought.",
    "competitors": [
@@ -2066,6 +2117,23 @@
    "subindustry": "agriculture-food",
    "ticker": "NYSE: CTVA",
    "updated": "2026-11-12"
+  },
+  "costco": {
+   "businessModel": "Runs membership warehouse clubs that sell a limited range of goods in bulk at thin markups; annual membership fees supply a large share of operating profit.",
+   "competitors": [
+    "walmart",
+    "bjs-wholesale",
+    "amazon",
+    "target",
+    "kroger"
+   ],
+   "hq": "Issaquah, Washington, USA",
+   "name": "Costco Wholesale",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$275B (FY2025, approx.); 84.6M paid members (Nov 2026)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NASDAQ: COST",
+   "updated": "2026-12-11"
   },
   "covetrus": {
    "businessModel": "Distributes drugs, vaccines and supplies to veterinary clinics and sells practice-management software and pharmacy services.",
@@ -4399,6 +4467,23 @@
    "ticker": "NASDAQ: LIND (being acquired by Advance)",
    "updated": "2026-11-30"
   },
+  "lockheed-martin": {
+   "businessModel": "The largest US defense contractor, earning money from building and supporting military aircraft such as the F-35, missiles, helicopters and space systems, mostly for the US government.",
+   "competitors": [
+    "rtx",
+    "northrop-grumman",
+    "boeing",
+    "general-dynamics",
+    "bae-systems"
+   ],
+   "hq": "Bethesda, Maryland, USA",
+   "name": "Lockheed Martin",
+   "sector": "advanced-industries",
+   "size": "Revenue ~$75B (2025)",
+   "subindustry": "aerospace-defense",
+   "ticker": "NYSE: LMT",
+   "updated": "2026-12-11"
+  },
   "logan-energy": {
    "businessModel": "Canadian producer that develops oil-rich Montney acreage in Alberta and sells oil, condensate and gas.",
    "competitors": [
@@ -5686,6 +5771,23 @@
    "subindustry": "cpg",
    "ticker": "Nasdaq and TSX: OGI",
    "updated": "2026-11-04"
+  },
+  "organon": {
+   "businessModel": "Sells more than 70 women's health, off-patent branded and biosimilar medicines in about 140 countries; acquired by Sun Pharma in December 2026.",
+   "competitors": [
+    "viatris",
+    "teva",
+    "bayer",
+    "sandoz",
+    "pfizer"
+   ],
+   "hq": "Jersey City, New Jersey, USA",
+   "name": "Organon",
+   "sector": "healthcare",
+   "size": "Revenue $6.2B (2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "Private (subsidiary of Sun Pharma since Dec 2026)",
+   "updated": "2026-12-11"
   },
   "orlen": {
    "businessModel": "Refines and sells fuels and petrochemicals across Central Europe, and also produces and imports oil and gas and runs power plants and retail stations.",
@@ -7190,6 +7292,23 @@
    "ticker": "Nasdaq: SMMT",
    "updated": "2026-11-15"
   },
+  "sun-pharma": {
+   "businessModel": "Sells generic, specialty and branded drugs in India, the US and emerging markets; after buying Organon it also sells women's health products and biosimilars.",
+   "competitors": [
+    "teva",
+    "dr-reddys",
+    "viatris",
+    "cipla",
+    "lupin"
+   ],
+   "hq": "Mumbai, India",
+   "name": "Sun Pharmaceutical Industries",
+   "sector": "healthcare",
+   "size": "Revenue ~$12.4B combined with Organon (2026, approx.)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NSE: SUNPHARMA",
+   "updated": "2026-12-11"
+  },
   "surgery-partners": {
    "businessModel": "Owns or co-owns surgery centers, surgical hospitals and physician practices, earning fees from insurers and Medicare for procedures done in a day, with physician partners sharing ownership.",
    "competitors": [
@@ -7825,6 +7944,23 @@
    "subindustry": "transport-logistics",
    "ticker": "NYSE: UBER",
    "updated": "2026-11-05"
+  },
+  "ubisoft": {
+   "businessModel": "Develops and publishes video games such as Assassin's Creed and Far Cry, earning money from game sales, in-game purchases and subscriptions; its main franchises sit in the Tencent-backed Vantage Studios unit.",
+   "competitors": [
+    "electronic-arts",
+    "take-two",
+    "microsoft",
+    "sony",
+    "tencent"
+   ],
+   "hq": "Saint-Mandé, France",
+   "name": "Ubisoft Entertainment",
+   "sector": "tmt",
+   "size": "Net bookings ~€1.9B (FY2025, approx.)",
+   "subindustry": "media-entertainment",
+   "ticker": "EPA: UBI",
+   "updated": "2026-12-11"
   },
   "ulta-beauty": {
    "businessModel": "Runs about 1,400 US beauty stores and a website selling cosmetics, skincare, fragrance and hair care from mass to prestige brands, plus in-store salon services, and earns extra income from its large loyalty program and brand advertising.",

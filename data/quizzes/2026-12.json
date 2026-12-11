@@ -2628,5 +2628,252 @@
     "subindustry": "power-utilities"
    }
   ]
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "November revenue of NT$561.9 billion was up 63.5% year on year, and January-November sales rose 45.3%. Monthly TSMC sales are an early hard reading of AI chip demand.",
+    "id": "2026-12-11:x01",
+    "kind": "today",
+    "options": [
+     "About 15%",
+     "About 30%",
+     "About 64%",
+     "About 120%"
+    ],
+    "prompt": "TSMC's November revenue rose about how much from a year earlier?",
+    "sector": "tmt",
+    "storyId": "2026-12-11-05",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Swiss inflation is low and mostly imported through energy, while US inflation is 3.7%. A weaker franc, down more than 8% against the dollar this year, is the main risk that could push the SNB to hike in 2027.",
+    "id": "2026-12-11:x02",
+    "kind": "today",
+    "options": [
+     "Swiss inflation is only 1.4% with core at 0.6%, far below US levels",
+     "Switzerland has no central bank mandate on inflation",
+     "The franc rose 20% this year, cutting import prices",
+     "Swiss law forbids rates above zero"
+    ],
+    "prompt": "The Swiss National Bank kept rates at 0% the day after the Fed hiked. What best explains the difference?",
+    "sector": "macro",
+    "storyId": "2026-12-11-09",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "The two sides could not agree on value, with buyers considering a lower bid and tying payments to unfinished projects. Doubts about AI demand and local opposition make unleased data centers harder to price.",
+    "id": "2026-12-11:x03",
+    "kind": "today",
+    "options": [
+     "Regulators in Japan blocked the deal",
+     "Buyers led by BlackRock and IFM would not meet its price amid doubts about demand",
+     "Stack's tenants cancelled all their leases",
+     "Blue Owl needed the assets to back a bank loan"
+    ],
+    "prompt": "Why did Blue Owl shelve the $20-25 billion sale of Stack's Asia-Pacific data centers?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-11-04",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 2,
+    "explanation": "Adjusted EPS of $1.89 missed the $2.08 forecast because of a charge for excess inventory in older product lines. Investors expect AI demand to lift profits as well as sales, so a margin miss was punished even with a $5 billion buyback.",
+    "id": "2026-12-11:x04",
+    "kind": "today",
+    "options": [
+     "It cut its fiscal 2027 revenue forecast in half",
+     "It lost its largest telecom customer",
+     "An inventory charge cut gross margin by about 3.4 points, so earnings missed",
+     "It cancelled its share buyback"
+    ],
+    "prompt": "Ciena beat revenue forecasts with 33% growth, yet its shares fell 11.6%. What drove the drop?",
+    "sector": "tmt",
+    "storyId": "2026-12-11-10",
+    "subindustry": "telecom"
+   },
+   {
+    "answer": 3,
+    "explanation": "The F-35 made up 27% of Lockheed's roughly $75 billion of 2025 revenue. Support work such as maintenance and training keeps earning money for decades after the jets are delivered.",
+    "id": "2026-12-11:x05",
+    "kind": "today",
+    "options": [
+     "About 5%",
+     "About 50%",
+     "About 75%",
+     "About 27%"
+    ],
+    "prompt": "Lockheed Martin won a $3.9 billion F-35 sustainment award. Roughly what share of its 2025 revenue came from the whole F-35 program?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-11-16",
+    "subindustry": "aerospace-defense"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Mortgage rates track long-term Treasury yields, so a jump in yields after a hot inflation report makes homes less affordable and slows sales. The selloff hit rate-sensitive sectors hardest, with Lennar down 4.3% as the S&P 500 fell 2.9%.",
+    "id": "2026-12-11:q01",
+    "kind": "today",
+    "options": [
+     "Builders face higher lumber tariffs from the same report",
+     "Higher yields keep mortgage rates high, which cuts home demand",
+     "The Fed bans new construction loans when inflation tops 3%",
+     "Homebuilders hold large amounts of Nvidia stock"
+    ],
+    "prompt": "After November inflation came in at 3.7%, the 10-year Treasury yield touched 4.99% and homebuilders such as Lennar fell more than 4%. What links these moves?",
+    "sector": "macro",
+    "storyId": "2026-12-11-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "The IEA expects demand to shrink by 2.7 mb/d in 2026 as high, war-driven prices cut use. The 2.2 mb/d figure is the rebound it expects in 2027, not this year's change.",
+    "id": "2026-12-11:q02",
+    "kind": "today",
+    "options": [
+     "Rise by about 1 million barrels a day",
+     "Fall by about 0.5 million barrels a day",
+     "Fall by about 2.7 million barrels a day",
+     "Rise by about 2.2 million barrels a day"
+    ],
+    "prompt": "Roughly how much does the IEA expect global oil demand to change in 2026?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-11-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Many projects are speculative bets on securing a grid connection, as shown by the missing customers and 54% of sites changing owners. Building plants and lines for every request could leave other customers paying for unused capacity, so planners must screen out paper demand.",
+    "id": "2026-12-11:q03",
+    "kind": "today",
+    "options": [
+     "Requests overstate likely demand, so building for all of it risks costly overbuilding",
+     "Texas must import power from other states immediately",
+     "Power prices in Texas will fall because supply is rising",
+     "Data centers will pay nothing toward the grid"
+    ],
+    "prompt": "Texas data center developers requested 184 GW of power by 2032, twice the grid's record peak, but about two-thirds have no customer signed. What does this mainly imply for grid planners?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-11-03",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 3,
+    "explanation": "Fees carry almost no cost, so they supply a large share of profit and allow Costco to keep prices low, which attracts more members. That is why member growth (4.0% to 84.6 million) and renewals (92.4%) matter more than one quarter's sales.",
+    "id": "2026-12-11:q04",
+    "kind": "today",
+    "options": [
+     "They are refunded if members shop less than planned",
+     "They cover the cost of gasoline sold at its stations",
+     "They are paid by suppliers rather than shoppers",
+     "They are nearly pure profit, letting Costco sell goods at very thin markups"
+    ],
+    "prompt": "Costco earned $1.41 billion in membership fees in a quarter when its net income was $2.51 billion. Why are these fees so central to its business model?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-11-07",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "Tencent bought Vantage shares at a €3.8 billion pre-money valuation, more than the market implies for those games inside Ubisoft. The cost is control: Tencent gains a veto over Vantage borrowing above €150 million a year, so the 'no outside say' option is wrong.",
+    "id": "2026-12-11:q05",
+    "kind": "today",
+    "options": [
+     "It removes all of the publisher's existing debt at once",
+     "It raises cash at the unit's higher valuation while limiting dilution of parent shareholders",
+     "It lets the publisher avoid any outside say in its decisions",
+     "It turns the bonds into government-guaranteed loans"
+    ],
+    "prompt": "A video game publisher with weak cash flow and a low share price must refinance its bonds. Why might selling a minority stake in its strongest studio unit, as Ubisoft did with Tencent, appeal more than issuing new parent shares?",
+    "sector": "tmt",
+    "storyId": "2026-12-11-12",
+    "subindustry": "media-entertainment"
+   },
+   {
+    "answer": 0,
+    "explanation": "$11.75 billion divided by $1.9 billion is about 6.2 times. That is low for a drugmaker because Organon's mostly off-patent brands face generic competition and little growth, so buyers pay for steady cash flow rather than growth.",
+    "id": "2026-12-11:q06",
+    "kind": "today",
+    "options": [
+     "About 6 times",
+     "About 2 times",
+     "About 12 times",
+     "About 20 times"
+    ],
+    "prompt": "Sun Pharma paid $11.75 billion including debt for Organon, which had about $1.9 billion of adjusted EBITDA in 2025. Roughly what multiple of EBITDA is that?",
+    "sector": "healthcare",
+    "storyId": "2026-12-11-06",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "$2.8 billion divided by $500 million is about 5.6 times sales, or about 4.6 times after roughly $500 million of tax benefits. A multiple that high only pays off if BUILT keeps growing near its 17% pace.",
+    "id": "2026-12-04:q05",
+    "kind": "review",
+    "options": [
+     "About 2 times",
+     "About 4 times",
+     "About 8 times",
+     "About 5.6 times"
+    ],
+    "prompt": "Hershey is paying $2.8 billion for BUILT, which expects about $500 million of sales in 2026. Roughly what multiple of sales is that, before tax benefits?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-04-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 3,
+    "explanation": "CDS spreads price the risk of default, and wider spreads mean Oracle pays more on every new bond. With about $125 billion of debt and a BBB- rating, Oracle is not in default, but a cut to junk would shrink its investor base.",
+    "id": "2026-12-06:q04",
+    "kind": "review",
+    "options": [
+     "It means Oracle has missed a bond payment",
+     "It forces Oracle to cancel its OpenAI contract",
+     "It lowers Oracle's tax bill on new data centers",
+     "It raises the cost of the new debt Oracle needs to fund its buildout"
+    ],
+    "prompt": "Oracle's five-year credit default swaps hit a record of about 385 basis points. Why does this matter for its AI data center business?",
+    "sector": "tmt",
+    "storyId": "2026-12-06-05",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 1,
+    "explanation": "Airbus and Boeing have order backlogs stretching years ahead, so a new order joins the back of the queue. That gives the planemakers long revenue visibility and pricing power; the A321neo is already flying, so design time is not the reason.",
+    "id": "2026-12-08:q05",
+    "kind": "review",
+    "options": [
+     "Airlines prefer to delay deliveries to save cash",
+     "Narrowbody production slots are sold out for years, giving makers visibility",
+     "Airbus needs years to design the A321neo from scratch",
+     "Regulators must approve each airline's fleet change for five years"
+    ],
+    "prompt": "Flydubai's 150-jet Airbus order will not start delivering until 2031. What does that long wait mainly show about the industry?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-08-05",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "Content costs a lot to make but little to deliver to one more viewer, so each extra subscriber adds mostly profit. Subscription fees are about 89% of streaming revenue in the profile, which is why the biggest services earn the widest margins.",
+    "id": "2026-12-11:q10",
+    "kind": "profile",
+    "options": [
+     "Streaming services pay no costs for the content they show",
+     "Governments subsidize subscriptions in most markets",
+     "A fixed content budget spread over more subscribers lifts margins, so scale wins",
+     "Advertising revenue is banned on subscription tiers"
+    ],
+    "prompt": "In streaming video, why is the subscription segment the industry's largest profit pool for the leaders?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "media-entertainment"
+   }
+  ]
  }
 }

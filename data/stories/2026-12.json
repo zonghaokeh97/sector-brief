@@ -4364,5 +4364,448 @@
   "subindustry": "travel-hospitality",
   "summary": "At its investor day on December 9, Grupo Aeromexico said it expects 2026 revenue of about $6.1 billion, up 13.7% on only 2.3% more capacity, with an operating margin of about 9%. It targets a mid-teens operating margin and an adjusted EBITDAR margin of 28-32% in 2029-2031, with $300-500 million of annual free cash flow and net leverage near 1.0 times. Premium cabins now bring 43% of passenger revenue, up from 25% in 2019. Its Mexico City hub produces about 88% of revenue.",
   "tags": []
+ },
+ "2026-12-11-01": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-11",
+  "headline": "US inflation holds at 3.7% and stocks suffer their worst day in three weeks as rate fears return",
+  "numbers": [
+   "November CPI: 3.7% y/y (core 2.9%)",
+   "S&P 500: -2.9%, 9.9% below record",
+   "Market value lost Thursday: ~$1.9T",
+   "10-year yield high: 4.99%"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "Inflation stuck well above the Fed's 2% target means borrowing costs are likely to rise further, which hits the most rate-sensitive parts of the economy first: housing, highly valued growth stocks and debt-funded AI infrastructure. Bond investors gain higher yields, while companies refinancing debt in 2027 face bigger interest bills. The selloff was broad, with nearly 95% of S&P 500 stocks falling, so it reflects a repricing of rates rather than one sector's problem. The open question is whether a cooling job market slows inflation before the Fed's hikes start to hurt growth.",
+  "sources": [
+   {
+    "title": "AP via WXXV: The S&P 500 sinks 2.9% and the Dow drops 1,500 as inflation stays high",
+    "url": "https://www.wxxv25.com/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
+   },
+   {
+    "title": "Yahoo Finance: Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+    "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "US consumer prices rose 3.7% in the year to November, roughly as expected, with core inflation stuck at 2.9%, a day after the Fed raised rates and signaled two more hikes in 2027. On December 10 the S&P 500 fell 2.9% to 7,046.57, leaving it 9.9% below its record, while the Dow lost 1,587 points (3.1%) and the Nasdaq 3%. The 10-year Treasury yield touched 4.99% after the report before easing to 4.92%. Nvidia fell 5.5% amid scrutiny of AI chips reaching China, and homebuilders such as Lennar dropped on fears that mortgage rates will stay high.",
+  "tags": []
+ },
+ "2026-12-11-02": {
+  "companies": [],
+  "date": "2026-12-11",
+  "headline": "IEA expects world oil demand to shrink 2.7 million barrels a day in 2026 as war-driven prices destroy demand",
+  "numbers": [
+   "2026 demand change: -2.7 mb/d",
+   "2027 demand: 104.4 mb/d (+2.2 mb/d)",
+   "2027 supply forecast: 106.9 mb/d (cut 1.3 mb/d)",
+   "Gulf exports: 28% below pre-war"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "A fall of this size is rare outside recessions: it shows how high prices and supply disruption since the Gulf conflict pushed buyers to cut use or switch fuels. On paper, 2027 supply exceeds demand by about 2.5 mb/d, which would weigh on prices and hurt high-cost producers, but countries refilling emergency stocks could absorb much of that surplus. Producers outside the Gulf with secure export routes, such as US shale and Brazil, keep gaining share while Gulf exporters lose volume. The open question is how fast Gulf exports recover, because that decides whether the surplus is real or stays on paper.",
+  "sources": [
+   {
+    "title": "Tribune India (ANI): Global oil demand to fall by 2.7 million barrels per day in 2026, IEA",
+    "url": "https://www.tribuneindia.com/news/business/global-oil-demand-to-fall-by-2-7-million-barrels-per-day-in-2026-despite-strong-economic-growth-iea"
+   },
+   {
+    "title": "IEA: Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+   },
+   {
+    "title": "AP via WXXV: Wall Street wipeout (Brent settlement)",
+    "url": "https://www.wxxv25.com/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "The International Energy Agency's December report expects global oil demand to fall by 2.7 million barrels per day (mb/d) in 2026, with the same drop in the fourth quarter, before rebounding by 2.2 mb/d to 104.4 mb/d in 2027. It cut its 2027 supply forecast by 1.3 mb/d to 106.9 mb/d, citing security risks and the absence of new OPEC+ targets. Global supply fell 2.3 mb/d in November to 103.1 mb/d, and Gulf exports remain 28% below pre-war levels. North Sea Dated crude averaged $95 a barrel in November, $30 lower than in October, and Brent settled at $90.18 on December 10.",
+  "tags": []
+ },
+ "2026-12-11-03": {
+  "companies": [],
+  "date": "2026-12-11",
+  "headline": "Texas data center developers seek 184 GW of power by 2032, twice the grid's record, but most have no customer yet",
+  "numbers": [
+   "Requested peak demand 2032: 184.3 GW",
+   "Grid record peak: 91.1 GW",
+   "Planned capital: ~$4T",
+   "Projects with no end customer: ~2/3"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Grid operators must plan power plants and transmission years ahead, so inflated requests can lead to overbuilding that ordinary customers pay for, while real demand that arrives too fast can threaten reliability. The high share of projects with no tenant and frequent ownership changes suggest many sites are speculative bets on securing a grid connection to resell. Gas turbine makers, pipeline owners and generators in Texas benefit from any real build-out, but utilities and regulators now have to separate firm demand from paper demand. The open question is how many of these projects sign customers and pay for their connections once Texas tightens its rules for large loads.",
+  "sources": [
+   {
+    "title": "The Company Chronicle: Texas data centers, two-thirds have no customer, ERCOT report finds",
+    "url": "https://thecompanychronicle.com/story/texas-data-centers-two-thirds-no-customer-ercot-report-december-11-2026"
+   },
+   {
+    "title": "Yahoo News: Data center boom could triple Texas electricity demand by 2032",
+    "url": "https://www.yahoo.com/news/us/articles/data-center-boom-could-triple-091500284.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "A report from ERCOT, the Texas grid operator, found that developers of proposed data centers and other large loads expect combined peak demand of 184.3 gigawatts by 2032, about twice the grid's record peak of 91.1 GW set in July. Developers report about $4 trillion of planned spending, roughly $1.5 trillion of it linked to Texas companies or residents, and expect about $214 billion of public support, mostly a $167 billion sales tax exemption. About two-thirds of the projects have no end customer signed, and 54% of sites have recently changed owners or expect to. The figures are self-reported and not verified, and ERCOT will present them to Texas regulators on December 17.",
+  "tags": []
+ },
+ "2026-12-11-04": {
+  "companies": [
+   "blue-owl",
+   "blackrock"
+  ],
+  "date": "2026-12-11",
+  "headline": "Blue Owl shelves a $20-25 billion sale of Stack's Asia-Pacific data centers after buyers balk at the price",
+  "numbers": [
+   "Sale value: $20-25B incl. debt",
+   "Bidders: BlackRock and IFM Investors",
+   "Markets: Japan, Australia, Malaysia"
+  ],
+  "order": 4,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Data center valuations rest on long leases with big tech tenants, so when buyers start doubting future demand or face local opposition to new sites, they bid less for projects that are not yet leased. A failed sale means the seller keeps carrying the construction risk and capital needs, which matters for funds that recycle money by selling mature assets. Coming the same week as Nscale's financing troubles, it signals that private capital is becoming more selective about AI infrastructure. The open question is whether the gap between buyer and seller prices closes as more projects sign tenants, or widens if AI spending slows.",
+  "sources": [
+   {
+    "title": "Stock Analysis: Blue Owl shelves $20B-$25B sale of Stack's Asia Pacific data centers",
+    "url": "https://stockanalysis.com/news/blue-owl-shelves-stack-asia-data-center-sale/"
+   },
+   {
+    "title": "Bloomberg: Blue Owl said to shelve $25 billion sale of Stack data centers",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Blue Owl Capital has put on hold the sale of Stack Infrastructure's Asia-Pacific data centers, which would have valued the portfolio at $20 billion to $25 billion including debt, after failing to agree a price with a group led by BlackRock and IFM Investors, Bloomberg reported. The buyers had been weighing a lower offer and had discussed tying some payments to projects still under construction. Stack's regional campuses are in Tokyo, Osaka, Melbourne, Sydney and Johor Bahru in Malaysia. Blue Owl will keep the assets for now and may relaunch the sale later; its shares fell 1.5% premarket.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-11-05": {
+  "companies": [
+   "tsmc"
+  ],
+  "date": "2026-12-11",
+  "headline": "TSMC's November sales jump 63.5% from a year ago, keeping it on track for about 45% growth in 2026",
+  "numbers": [
+   "November revenue: NT$561.9B (+63.5% y/y)",
+   "Jan-Nov revenue: NT$5,047.5B (+45.3%)",
+   "Change vs October: -4.3%"
+  ],
+  "order": 5,
+  "sector": "tmt",
+  "soWhat": "TSMC makes most of the world's advanced AI processors, so its monthly sales are one of the earliest hard readings of real AI chip demand, as opposed to announced plans. Strong numbers support suppliers of chipmaking tools and packaging, and confirm that customers like Nvidia and Broadcom are still ordering heavily. The gap between booming chip sales and falling chip stocks shows investors now worry more about whether AI customers can finance their data centers than about current demand. The open question is whether data center financing problems eventually feed back into chip orders in 2027.",
+  "sources": [
+   {
+    "title": "TSMC Form 6-K: November 2026 revenue report",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "TSMC reported November revenue of NT$561.9 billion, up 63.5% from a year earlier, though 4.3% below October's record NT$586.9 billion. Revenue for January to November reached NT$5,047.5 billion, up 45.3% from the same period in 2025. The figures came a day after Broadcom reported a 245% jump in AI chip sales, much of it produced by TSMC. Chip stocks still fell on December 10 as the wider market sold off on rate fears.",
+  "tags": []
+ },
+ "2026-12-11-06": {
+  "companies": [
+   "sun-pharma",
+   "organon"
+  ],
+  "date": "2026-12-11",
+  "headline": "Sun Pharma completes its $11.75 billion takeover of Organon, creating a $12 billion-revenue generic and biosimilar group",
+  "numbers": [
+   "Deal value: $11.75B (EV), $14.00/share",
+   "Organon 2025 revenue: $6.2B",
+   "Combined revenue: ~$12.4B",
+   "Net debt/EBITDA after deal: ~2.3x"
+  ],
+  "order": 6,
+  "sector": "healthcare",
+  "soWhat": "The deal shows how emerging-market drugmakers use cheap, mature Western portfolios to buy scale: the price is only about six times Organon's EBITDA because its brands face little growth and generic competition. Sun gains a US and European sales network and a biosimilars business, while Organon's investors exit after years of falling shares. Combined net debt of about 2.3 times EBITDA leaves room to pay down debt from steady cash flows. The open question is whether Sun can grow the women's health brands or will mainly cut costs.",
+  "sources": [
+   {
+    "title": "Organon Form 8-K exhibit: Sun Pharma completes acquisition of Organon",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001821825/000119312526493929/d269449dex991.htm"
+   },
+   {
+    "title": "Yahoo Finance: Sun Pharma to acquire Organon for $11.75bn",
+    "url": "https://finance.yahoo.com/sectors/healthcare/articles/sun-pharma-acquire-organon-11-102602130.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "India's Sun Pharmaceutical completed its all-cash purchase of Organon on December 11 at $14.00 per share, a deal valuing the US company at $11.75 billion including debt. Organon, spun off from Merck in 2021, had $6.2 billion of revenue and $1.9 billion of adjusted EBITDA in 2025 from more than 70 women's health, off-patent and biosimilar products. The combined company has about $12.4 billion of revenue across 150 countries and is the seventh-largest biosimilars company in the world. Organon's shares are being delisted from the New York Stock Exchange.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-11-07": {
+  "companies": [
+   "costco"
+  ],
+  "date": "2026-12-11",
+  "headline": "Costco's comparable sales rise 11% and members reach 84.6 million, but one-off gains flatter its profit",
+  "numbers": [
+   "Net sales: $74.4B (+12.7%)",
+   "Comparable sales ex gas and FX: +7.7%",
+   "Paid members: 84.6M (+4.0%)",
+   "Membership fees: $1.41B (+6.2%)"
+  ],
+  "order": 7,
+  "sector": "consumer-retail",
+  "soWhat": "Costco's model is to sell goods at very thin markups and earn much of its profit from annual membership fees, so member growth and renewals matter more than any single quarter's sales. Rising traffic in a period of high inflation shows bulk, low-price retailers winning shoppers from supermarkets and department stores. Tariff refunds are a one-time boost that Costco says it will mostly pass back to members through prices. The open question is whether fee growth, which slowed to about 6%, keeps pace as the effect of the last fee increase fades.",
+  "sources": [
+   {
+    "title": "Stock Analysis: Costco's Q1 comparable sales grow 11%, one-time gains lift EPS to $5.66",
+    "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
+   },
+   {
+    "title": "Costco: First quarter fiscal 2027 operating results",
+    "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Costco's net sales rose 12.7% to $74.4 billion in the 12 weeks to November 22, with comparable sales up 11.0%, or 7.7% excluding gasoline and currency effects. Shopper traffic rose 4.5%, the average ticket 6.2% and digital sales 19.6%. Earnings per share were $5.66, including $0.73 of one-off tax benefits and refunds of tariffs struck down under the IEEPA law; excluding them, EPS was $4.93, in line with forecasts. Membership fee income rose 6.2% to $1.41 billion, paid members grew 4.0% to 84.6 million and the US and Canada renewal rate was 92.4%.",
+  "tags": []
+ },
+ "2026-12-11-08": {
+  "companies": [],
+  "date": "2026-12-11",
+  "headline": "US natural gas tops $4 for a 10-month high as LNG export plants pull record volumes",
+  "numbers": [
+   "Henry Hub futures: >$4/MMBtu (+~10% in a day)",
+   "7-week gain: ~47%",
+   "LNG feedgas: 20.0 Bcf/d (record pace)",
+   "US production: 115.3 Bcf/d"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "LNG exports now take roughly one-sixth of US gas output, linking American prices more closely to demand in Europe and Asia, especially while Qatari supply is curtailed. Higher Henry Hub prices help gas producers such as EQT and Range Resources but raise costs for power generators, chemical makers and, eventually, household heating bills. For LNG exporters, a higher feedgas cost narrows the margin between US gas and overseas prices. The open question is whether winter weather drains the storage surplus, which would make the price rise last.",
+  "sources": [
+   {
+    "title": "BOE Report: Daily wrap, US natural gas hits 10-month high",
+    "url": "https://boereport.com/2026/12/10/boe-report-daily-wrap-tamaracks-clearwater-transformation-u-s-natural-gas-hits-10-month-high-and-barclays-raises-2027-oil-price-forecast/"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "US natural gas futures jumped about 10% on December 10 to over $4 per million British thermal units, putting the January contract on course for its highest close since late January. Prices have risen about 47% in seven weeks as colder forecasts arrive. Gas flowing to US LNG export plants averaged 20.0 billion cubic feet per day so far in December, up from 19.6 in November and on pace for a monthly record, while production averaged 115.3 Bcf/d. Storage remains above seasonal norms, which has limited the rally.",
+  "tags": []
+ },
+ "2026-12-11-09": {
+  "companies": [],
+  "date": "2026-12-11",
+  "headline": "The Swiss National Bank holds rates at 0% while the Fed hikes, as Swiss inflation stays at 1.4%",
+  "numbers": [
+   "SNB policy rate: 0%",
+   "Swiss inflation (Nov): 1.4%, core 0.6%",
+   "Franc vs dollar in 2026: down >8%",
+   "Odds of March hike: 63%"
+  ],
+  "order": 9,
+  "sector": "macro",
+  "soWhat": "The gap between a 0% Swiss rate and a 4% US rate shows how differently economies have been hit by the energy shock: Switzerland imports inflation through energy but has little domestic price pressure. A weaker franc helps Swiss exporters such as watchmakers, drugmakers and machinery firms, while a low rate keeps Swiss mortgages and corporate borrowing cheap. Washington has criticized Swiss currency policy and proposed tariffs of up to 20% on some Swiss goods, which limits how far the SNB can let the franc weaken. The open question is whether rising imported inflation forces the SNB to follow other central banks in 2027.",
+  "sources": [
+   {
+    "title": "CNBC: How Switzerland is staying at zero",
+    "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Swiss National Bank kept its policy rate at 0% on December 10, the level it has held all year, a day after the US Federal Reserve raised rates. Swiss inflation was 1.4% in November, with core inflation of 0.6%, and the SNB forecasts average inflation of 0.9% in 2027 and 2028. The franc has fallen more than 8% against the dollar this year after rising almost 13% in 2025, and the Swiss 10-year bond yield dropped about 8 basis points to roughly 0.50%. Markets cut the odds of a March rate hike to 63% from close to 80%.",
+  "tags": []
+ },
+ "2026-12-11-10": {
+  "companies": [
+   "ciena"
+  ],
+  "date": "2026-12-11",
+  "headline": "Ciena shares fall 12% as an inventory charge hits margins, despite 33% sales growth from AI networking",
+  "numbers": [
+   "Q4 revenue: $1.80B (+33%)",
+   "Adjusted EPS: $1.89 vs $2.08 expected",
+   "FY2027 revenue guide: $8.4-8.8B",
+   "Buyback: $5B"
+  ],
+  "order": 10,
+  "sector": "tmt",
+  "soWhat": "AI data centers need fast fiber links within and between campuses, which has turned optical equipment from a slow telecom business into a growth market, with cloud companies now among the biggest buyers. Investors punished the margin miss because valuations assume AI demand lifts profits, not only sales, and because they worry that data center financing troubles could slow orders. Rivals such as Nokia, Cisco and component makers like Lumentum face the same test. The open question is whether margins recover in 2027 as older product lines shrink.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (Investing.com): Ciena stock drops after Q4 earnings miss estimates",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ciena-stock-drops-q4-earnings-124030417.html"
+   },
+   {
+    "title": "AP via WXXV: Wall Street wipeout (Ciena share move)",
+    "url": "https://www.wxxv25.com/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "Optical networking maker Ciena reported fiscal fourth-quarter revenue of $1.80 billion, up 33% and above forecasts, driven by $1.30 billion of optical networking sales. Adjusted earnings of $1.89 a share missed the $2.08 consensus because a charge for excess inventory in older routing and 6500 product lines cut gross margin by about 3.4 points. For fiscal 2026 revenue rose 36% to $6.47 billion, and Ciena guided fiscal 2027 revenue of $8.4-8.8 billion and announced a $5 billion buyback. The shares fell 11.6% on December 10.",
+  "tags": []
+ },
+ "2026-12-11-11": {
+  "companies": [
+   "spacex"
+  ],
+  "date": "2026-12-11",
+  "headline": "SpaceX wins a key Arizona vote for its $50 billion, 6-gigawatt Colossus 3 AI data center",
+  "numbers": [
+   "Investment: ~$50B",
+   "Power draw: 6 GW (~20% of Arizona capacity)",
+   "Vote: 7-2",
+   "Extra annual fees: >$430M"
+  ],
+  "order": 11,
+  "sector": "tmt",
+  "soWhat": "Power, not chips, is now the main limit on building AI computing capacity, so developers seek rural sites where they can add gigawatts of supply and pay communities directly for the strain. Payments like SpaceX's offer small utilities and counties large new revenue, but water use, noise and wildlife concerns are making local approval harder and slower. The vote came the same week that financing problems stalled other large AI campuses, showing that well-funded builders can still move ahead. The open question is how SpaceX will source 6 GW of power in a state where that equals a fifth of existing capacity.",
+  "sources": [
+   {
+    "title": "AZFamily: Cochise County commission votes 7-2 to advance $50B SpaceX data center project",
+    "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
+   },
+   {
+    "title": "Tom's Hardware: SpaceX wins vote for $50 billion Colossus 3 AI data center in Arizona",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "The Cochise County planning and zoning commission in Arizona voted 7-2 to grant a land-use permit for SpaceX's proposed $50 billion Colossus 3 data center near Willcox, after a hearing of nearly 10 hours with heavy public opposition. The campus would draw 6 gigawatts of power, about 20% of Arizona's current generating capacity, on more than 1,300 acres. SpaceX committed to more than $430 million a year in extra fees, about $300 million of which would go to the local electric cooperative, and pledged 1,000 jobs. A binding agreement with the county and a building permit are still needed, and SpaceX hopes to break ground in April 2027.",
+  "tags": []
+ },
+ "2026-12-11-12": {
+  "companies": [
+   "tencent",
+   "ubisoft"
+  ],
+  "date": "2026-12-11",
+  "headline": "Tencent commits €448 million to help Ubisoft refinance debt, raising its stake in the Assassin's Creed unit",
+  "numbers": [
+   "Total investment: €448M",
+   "Vantage pre-money valuation: €3.8B",
+   "Tencent stake in Vantage: 29.56% (up to 32.53%)",
+   "Borrowing veto: above €150M a year"
+  ],
+  "order": 12,
+  "sector": "tmt",
+  "soWhat": "Video game publishing is a hit-driven business with long, costly development cycles, so a publisher with weak releases can run short of cash even while owning valuable brands. Selling minority stakes in its best unit lets Ubisoft raise money at a higher valuation than its own depressed shares would fetch, but it hands Tencent more control over its most profitable games. Tencent gains a deeper hold on Western franchises at a modest price, adding to its stakes in many major studios. The open question is whether Ubisoft's coming releases restore positive cash flow by fiscal 2027-28, as it targets.",
+  "sources": [
+   {
+    "title": "Inven Global: Tencent to invest €448m in Ubisoft and raise its Vantage Studios stake",
+    "url": "https://www.invenglobal.com/articles/29775/tencent-to-invest-448m-in-ubisoft-and-raise-its-vantage-studios-stake"
+   },
+   {
+    "title": "Dealroom: Tencent backs Ubisoft with €448m to refinance debt",
+    "url": "https://dealroom.co/news/180450-tencent-backs-ubisoft-with-448m-to-refinance-debt/"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "Ubisoft's board approved a €448 million investment from Tencent in three parts: €175 million of new shares in Vantage Studios, the unit that holds Assassin's Creed, Far Cry and Rainbow Six, at a €3.8 billion pre-money valuation; €175 million of interest-free bonds convertible into Vantage shares; and €98 million of bonds convertible into Ubisoft shares at €7.20. Tencent would own 29.56% of Vantage, or 32.53% if it converts all its Vantage bonds, and gains a veto over Vantage borrowing above €150 million in any 12-month period. Ubisoft must keep majority control of Vantage for four years and calls this the first of two steps to refinance its debt.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-11-13": {
+  "companies": [],
+  "date": "2026-12-11",
+  "headline": "EU lawmakers agree the rules for a digital euro, with free basic use for consumers and capped merchant fees",
+  "numbers": [
+   "Suggested holding limit: ~€3,000",
+   "Consumer fees for basic use: free",
+   "Pilot: 36 payment firms, H2 2027"
+  ],
+  "order": 13,
+  "sector": "financial-services",
+  "soWhat": "Most European card payments run on US networks such as Visa and Mastercard, and the digital euro is designed to give Europe its own payment rail with lower merchant fees. Retailers gain from capped fees, while card networks and banks lose some fee income; banks also feared deposit outflows, which is why holdings will be capped. The cash rules protect people who do not use digital payments. The open question is whether consumers adopt a public digital wallet when bank cards and apps already work well.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (Unchained): EU digital euro deal lets the ECB set holding limits under a Council ceiling",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/eu-digital-euro-deal-lets-191000631.html"
+   },
+   {
+    "title": "Council of the EU: Agreement on digital euro and cash safeguards",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "EU governments and the European Parliament reached a provisional agreement on December 10 on the law creating a digital euro, alongside a second law strengthening cash as legal tender. The European Central Bank would set a single holding limit per person within a ceiling set by EU governments and reviewed every two years; ECB President Christine Lagarde has suggested about €3,000. Basic services would be free for consumers, and merchant fees would be capped first at levels tied to comparable digital payments, then at cost-based levels. Shops would largely be barred from refusing cash, and the ECB plans a pilot with 36 payment firms in the second half of 2027.",
+  "tags": []
+ },
+ "2026-12-11-14": {
+  "companies": [],
+  "date": "2026-12-11",
+  "headline": "UK economy stalls in October as consumer services shrink under high energy prices",
+  "numbers": [
+   "October GDP: 0.0% m/m (0.1% expected)",
+   "3 months to October: +0.6%",
+   "Consumer-facing services: -0.7%",
+   "Manufacturing: -0.4%"
+  ],
+  "order": 14,
+  "sector": "macro",
+  "soWhat": "A stalling economy with energy-driven inflation is the hardest mix for a central bank: raising rates fights prices but deepens the slowdown. Consumer businesses such as restaurants, retailers and leisure firms feel it first as energy bills squeeze household budgets, while technology services keep growing. Car dealers saw sales drop after September's new number plates. The open question is whether the Bank of England, which meets on December 17, prioritizes inflation or the weakening economy.",
+  "sources": [
+   {
+    "title": "Yahoo News UK (ITV): UK economy flatlines in October with no growth recorded",
+    "url": "https://uk.news.yahoo.com/uk-economy-flatlines-october-no-071140587.html"
+   },
+   {
+    "title": "ONS: GDP monthly estimate, UK, October 2026",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "UK gross domestic product was flat in October, missing forecasts of 0.1% growth, after a revised 0.2% rise in September, the Office for National Statistics said on December 11. Services output fell 0.1%, offsetting gains of 0.7% in construction and 0.3% in production, while manufacturing shrank 0.4%. Consumer-facing services contracted 0.7%, which was linked to high energy prices from the Middle East conflict. Over the three months to October the economy still grew 0.6%, and AI-related services grew 2.2% over that period.",
+  "tags": []
+ },
+ "2026-12-11-15": {
+  "companies": [
+   "rivian",
+   "uber"
+  ],
+  "date": "2026-12-11",
+  "headline": "Rivian unveils its D2 driverless robotaxi for Uber, due in 2028, and its shares fall 9%",
+  "numbers": [
+   "Uber partnership: up to $1.25B",
+   "Robotaxi launch target: 2028",
+   "Point-to-point price: $2,500 or $49.99/month",
+   "Rivian shares: -8.7% to $10.81"
+  ],
+  "order": 15,
+  "sector": "advanced-industries",
+  "soWhat": "Ride-hailing platforms want to cut their biggest cost, the driver, but building self-driving cars is costly, so Uber is paying carmakers and tech firms to supply vehicles rather than build its own. For Rivian, the deal brings outside cash and a large fleet customer while it works toward profitability. Investors sold the shares because the driverless revenue is at least two years away and Tesla and Waymo are already operating. The open question is whether Rivian can fund itself until robotaxi and R2 sales scale up.",
+  "sources": [
+   {
+    "title": "CNBC: Rivian details new AI integration and Tesla-like driving technologies",
+    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Rivian showed the D2, a driverless ride-hailing vehicle based on its R2 SUV, at its Autonomy and AI Day on December 9 and expects to deploy it with Uber in 2028. The vehicle is the second milestone in a partnership worth up to $1.25 billion that Uber announced in March, unlocking further investment. Rivian also launched a hands-free 'point-to-point' driving system that handles intersections under driver supervision, sold for $2,500 or $49.99 a month. Its shares closed down 8.7% at $10.81 and are about 45% lower this year.",
+  "tags": []
+ },
+ "2026-12-11-16": {
+  "companies": [
+   "lockheed-martin"
+  ],
+  "date": "2026-12-11",
+  "headline": "Lockheed Martin wins a $3.9 billion F-35 sustainment award, showing how fighter jets earn money for decades",
+  "numbers": [
+   "Contract: >$3.9B",
+   "F-35 share of 2025 revenue: 27%",
+   "Lockheed 2025 revenue: ~$75B",
+   "F-35s in service: >1,400"
+  ],
+  "order": 16,
+  "sector": "advanced-industries",
+  "soWhat": "Selling a fighter jet is only the start: keeping a fleet flying for 30 to 40 years usually costs far more than building it, which gives prime contractors steady, recurring revenue long after production. That makes large fleets like the F-35 valuable for Lockheed and for engine and parts suppliers such as RTX's Pratt & Whitney. For governments, rising support costs compete with buying new weapons. The open question is whether the Pentagon pushes for more competition on sustainment work to cut costs.",
+  "sources": [
+   {
+    "title": "Motley Fool: Lockheed Martin wins new $4 billion F-35 contract modification",
+    "url": "https://fool.com/investing/2026/12/11/lockheed-martin-wins-new-4-billion-f-35-contract-modification"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "The US Defense Department awarded Lockheed Martin a contract modification worth more than $3.9 billion for F-35 sustainment, covering maintenance, logistics, supply chain and training through December 2027. It is the third straight year Lockheed has received such an award. The F-35 program, products and services together, made up 27% of Lockheed's roughly $75 billion of revenue in 2025, and services such as F-35 support brought in about $12.4 billion. More than 1,400 F-35s are in service worldwide.",
+  "tags": []
  }
 }
