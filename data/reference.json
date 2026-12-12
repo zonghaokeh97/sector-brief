@@ -2015,6 +2015,23 @@
    "ticker": "Xetra: CBK",
    "updated": "2026-11-09"
   },
+  "con-edison": {
+   "businessModel": "Delivers electricity, gas and steam in New York City and Westchester, earning a regulated return on the grid it builds and owns.",
+   "competitors": [
+    "National Grid",
+    "Eversource",
+    "PSEG",
+    "Exelon",
+    "Avangrid"
+   ],
+   "hq": "New York, New York, US",
+   "name": "Consolidated Edison (Con Edison)",
+   "sector": "energy-materials",
+   "size": "Approx. $15B revenue (2024, from memory)",
+   "subindustry": "power-utilities",
+   "ticker": "NYSE: ED",
+   "updated": "2026-12-12"
+  },
   "conocophillips": {
    "businessModel": "The largest independent US oil and gas producer: finds, develops and produces crude, gas and LNG worldwide and sells at market prices, with a focus on US shale.",
    "competitors": [
@@ -2271,6 +2288,24 @@
    "ticker": "NGX (listing December 2026)",
    "updated": "2026-11-30"
   },
+  "dassault-aviation": {
+   "businessModel": "Builds Rafale fighter jets and Falcon business jets, earning from aircraft sales and long-term support contracts.",
+   "competitors": [
+    "Airbus",
+    "Boeing",
+    "Lockheed Martin",
+    "Saab",
+    "Gulfstream (General Dynamics)",
+    "Bombardier"
+   ],
+   "hq": "Paris, France",
+   "name": "Dassault Aviation",
+   "sector": "advanced-industries",
+   "size": "Approx. €6.2B revenue (2024, from memory)",
+   "subindustry": "aerospace-defense",
+   "ticker": "EPA: AM",
+   "updated": "2026-12-12"
+  },
   "databricks": {
    "businessModel": "Sells a cloud platform for storing, processing and analyzing company data and building AI applications, charged mainly by usage.",
    "competitors": [
@@ -2320,6 +2355,24 @@
    "subindustry": "agriculture-food",
    "ticker": "Private (cooperative)",
    "updated": "2026-11-05"
+  },
+  "deepseek": {
+   "businessModel": "Develops large AI models, releasing many openly, and earns money from paid access to its models through apps and an API.",
+   "competitors": [
+    "OpenAI",
+    "Anthropic",
+    "Alibaba (Qwen)",
+    "Moonshot AI",
+    "MiniMax",
+    "ByteDance"
+   ],
+   "hq": "Hangzhou, China",
+   "name": "DeepSeek",
+   "sector": "tmt",
+   "size": "Valued at ~$90B (October 2026 funding round)",
+   "subindustry": "software-cloud",
+   "ticker": "Private (state and private investors)",
+   "updated": "2026-12-12"
   },
   "deere": {
    "businessModel": "Makes tractors, combines, sprayers, construction and forestry machines under the John Deere brand, sold through dealers, and earns interest by financing customers' purchases. Precision-farming software is a growing source of fees.",
@@ -2573,6 +2626,24 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE: EROK",
    "updated": "2026-11-23"
+  },
+  "ebay": {
+   "businessModel": "Runs an online marketplace and earns fees on the value of goods third-party sellers sell, plus advertising and payments revenue.",
+   "competitors": [
+    "Amazon",
+    "Etsy",
+    "Walmart",
+    "Mercari",
+    "Temu",
+    "Meta (Facebook Marketplace)"
+   ],
+   "hq": "San Jose, California, US",
+   "name": "eBay",
+   "sector": "consumer-retail",
+   "size": "Approx. $10.3B revenue (2024, from memory)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NASDAQ: EBAY",
+   "updated": "2026-12-12"
   },
   "el-paso-electric": {
    "businessModel": "Regulated utility that generates, transmits and sells electricity in west Texas and southern New Mexico, earning an approved return on the plants and lines it builds.",
@@ -3242,6 +3313,23 @@
    "subindustry": "metals-mining",
    "ticker": "NYSE: FCX",
    "updated": "2026-11-05"
+  },
+  "gamestop": {
+   "businessModel": "Sells new and used video games, consoles and collectibles through stores and online, and earns interest on a large cash pile raised from share sales.",
+   "competitors": [
+    "Amazon",
+    "Walmart",
+    "Best Buy",
+    "Target",
+    "eBay"
+   ],
+   "hq": "Grapevine, Texas, US",
+   "name": "GameStop",
+   "sector": "consumer-retail",
+   "size": "Approx. $3.8B revenue (fiscal 2024, from memory)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NYSE: GME",
+   "updated": "2026-12-12"
   },
   "ge-aerospace": {
    "businessModel": "Sells jet engines (often at thin margins) and earns most of its profit over decades from spare parts, repairs and service contracts on the installed fleet.",
@@ -5923,6 +6011,24 @@
    "ticker": "Private (founders and venture investors)",
    "updated": "2026-11-22"
   },
+  "pepsico": {
+   "businessModel": "Makes and sells snacks (Frito-Lay, Quaker) and drinks (Pepsi, Gatorade), much of it through its own store-delivery networks and bottlers.",
+   "competitors": [
+    "Coca-Cola",
+    "Mondelez",
+    "Keurig Dr Pepper",
+    "Nestlé",
+    "General Mills",
+    "Kellanova"
+   ],
+   "hq": "Purchase, New York, US",
+   "name": "PepsiCo",
+   "sector": "consumer-retail",
+   "size": "Approx. $92B revenue (2024, from memory)",
+   "subindustry": "cpg",
+   "ticker": "NASDAQ: PEP",
+   "updated": "2026-12-12"
+  },
   "perion": {
    "businessModel": "Sells AI-driven advertising technology that lets brands buy media across connected TV, out-of-home, retail media and social channels, and earns a share of the ad spend it places.",
    "competitors": [
@@ -6042,6 +6148,24 @@
    "subindustry": "cpg",
    "ticker": "LSE: PFD",
    "updated": "2026-12-07"
+  },
+  "principal-financial": {
+   "businessModel": "Earns fees for running employer retirement plans and managing investments, plus premiums from life and specialty benefits insurance.",
+   "competitors": [
+    "Fidelity",
+    "Empower",
+    "Voya Financial",
+    "Prudential Financial",
+    "MetLife",
+    "T. Rowe Price"
+   ],
+   "hq": "Des Moines, Iowa, US",
+   "name": "Principal Financial Group",
+   "sector": "financial-services",
+   "size": "Approx. $16B revenue (2024, from memory); >$1.8T assets managed (2025)",
+   "subindustry": "asset-wealth",
+   "ticker": "NASDAQ: PFG",
+   "updated": "2026-12-12"
   },
   "procter-gamble": {
    "businessModel": "Makes and sells branded household and personal-care products (Tide, Pampers, Gillette, Oral-B, Olay) through retailers worldwide. Profit comes from brand strength, scale in manufacturing and advertising, and regular price increases.",
@@ -6295,6 +6419,23 @@
    "ticker": "NYSE: QSR",
    "updated": "2026-11-01"
   },
+  "rh": {
+   "businessModel": "Sells luxury furniture and home furnishings through large design galleries, catalogs and online, supported by a paid membership program.",
+   "competitors": [
+    "Williams-Sonoma",
+    "Arhaus",
+    "Ethan Allen",
+    "Wayfair",
+    "Crate & Barrel"
+   ],
+   "hq": "Corte Madera, California, US",
+   "name": "RH",
+   "sector": "consumer-retail",
+   "size": "Approx. $3.2B revenue (fiscal 2024, from memory)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NYSE: RH",
+   "updated": "2026-12-12"
+  },
   "rheinmetall": {
    "businessModel": "Makes ammunition, armored vehicles, air defense systems and, since 2025, warships, selling mainly to European and NATO governments under multi-year contracts.",
    "competitors": [
@@ -6395,6 +6536,24 @@
    "subindustry": "real-estate-construction",
    "ticker": "CPH: ROCK B",
    "updated": "2026-11-27"
+  },
+  "rogo": {
+   "businessModel": "Sells subscriptions to an AI platform that automates research, financial models and memos for banks and investment firms.",
+   "competitors": [
+    "AlphaSense",
+    "Hebbia",
+    "Bloomberg",
+    "FactSet",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "hq": "New York, US",
+   "name": "Rogo",
+   "sector": "financial-services",
+   "size": "Annual recurring revenue >$100M; valued at $3.75B (December 2026)",
+   "subindustry": "payments-fintech",
+   "ticker": "Private (Bessemer, General Catalyst, Sequoia)",
+   "updated": "2026-12-12"
   },
   "roku": {
    "businessModel": "Sells streaming devices and a TV operating system, and earns most revenue from advertising and a cut of subscriptions sold on its platform.",

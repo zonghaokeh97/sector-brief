@@ -4807,5 +4807,363 @@
   "subindustry": "aerospace-defense",
   "summary": "The US Defense Department awarded Lockheed Martin a contract modification worth more than $3.9 billion for F-35 sustainment, covering maintenance, logistics, supply chain and training through December 2027. It is the third straight year Lockheed has received such an award. The F-35 program, products and services together, made up 27% of Lockheed's roughly $75 billion of revenue in 2025, and services such as F-35 support brought in about $12.4 billion. More than 1,400 F-35s are in service worldwide.",
   "tags": []
+ },
+ "2026-12-12-01": {
+  "companies": [
+   "chevron",
+   "exxonmobil"
+  ],
+  "date": "2026-12-12",
+  "headline": "Brent drops 6% to $84.77, its lowest since August, as traders bet the Iran war is winding down",
+  "numbers": [
+   "Brent: $84.77 (-6%)",
+   "WTI: $77.20 (-5.75%)",
+   "Brent weekly fall: ~7.5%",
+   "US crude stock build: 2.4M barrels"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Much of this year's oil price has been a war risk premium, the extra traders pay for the chance that supply through the Strait of Hormuz is disrupted, and that premium is now being priced out. Lower crude helps airlines, chemical makers and consumers and eases inflation, but it cuts cash flow for producers, whose shares move with the oil price. The open question is whether peace actually arrives: markets are pricing the possibility of a deal rather than a deal itself, so prices could jump back if talks stall.",
+  "sources": [
+   {
+    "title": "Nation Thailand: Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war",
+    "url": "https://www.nationthailand.com/news/world/40074539"
+   },
+   {
+    "title": "CNBC: Stock market today, Dec. 11",
+    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude fell $5.41, or 6%, to settle at $84.77 a barrel on Friday, and US benchmark WTI fell 5.75% to $77.20. Both closed at their lowest since August, and Brent lost about 7.5% over the week. The drop followed a 213-208 vote in the US House for a resolution to end US involvement in the Iran war unless Congress authorizes it, and a change of government in Israel that replaced Benjamin Netanyahu with Gadi Eisenkot. US crude stocks also rose 2.4 million barrels, nearly twice what analysts expected, and energy was the worst S&P 500 sector, with Chevron and ExxonMobil each down more than 5%.",
+  "tags": []
+ },
+ "2026-12-12-02": {
+  "companies": [
+   "micron",
+   "meta",
+   "coreweave"
+  ],
+  "date": "2026-12-12",
+  "headline": "A tech rebound lifts the Nasdaq 1.1% on Friday, but the S&P 500 and Dow post a second straight weekly loss of more than 3%",
+  "numbers": [
+   "Nasdaq: +1.09% to 23,587.96",
+   "S&P 500: +0.28% to 7,066.17",
+   "Dow: -0.31% to 48,993.88",
+   "Week: S&P 500 and Dow each down >3%"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "Rising rates hurt richly valued stocks most, because their worth rests on profits far in the future that are discounted at a higher rate. Friday's split, with chipmakers and big platforms bouncing while debt-funded AI cloud builders kept falling, shows investors separating companies that pay for AI from their own cash from those that depend on borrowing. The open question is whether falling oil eases inflation enough for the Fed to stop hiking, which would take pressure off both groups.",
+  "sources": [
+   {
+    "title": "CNBC: Stock market today, Dec. 11",
+    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Nasdaq rose 1.09% to 23,587.96 and the S&P 500 added 0.28% to 7,066.17 on Friday, while the Dow slipped 0.31% to 48,993.88. The bounce followed Thursday's selloff, when the S&P 500 fell nearly 3% after November inflation of 3.7% and a Fed that has raised rates to 4.00-4.25% and projects two more hikes in 2027. Micron and Meta rose about 6% each, but AI cloud providers kept falling, with CoreWeave down more than 5% and Iren down 10%, and energy stocks slid with oil. The Dow and S&P 500 each lost more than 3% on the week, and the Nasdaq is close to erasing its gain for 2026.",
+  "tags": []
+ },
+ "2026-12-12-03": {
+  "companies": [
+   "gamestop",
+   "ebay"
+  ],
+  "date": "2026-12-12",
+  "headline": "GameStop files to sell up to 600 million new shares to help fund its rejected $55.5 billion bid for eBay",
+  "numbers": [
+   "New shares: up to 600M",
+   "Shares outstanding: ~504.9M",
+   "Max gross proceeds: ~$15.2B at $25.33",
+   "eBay bid: $125/share, $55.5B",
+   "eBay stake: 9.9% (~$5.3B)"
+  ],
+  "order": 3,
+  "sector": "consumer-retail",
+  "soWhat": "An at-the-market offering lets a company feed new shares into the market gradually, a cheap way to raise cash while its stock is in demand, but it dilutes every existing holder. GameStop is trying to use its own stock to buy a business many times its size, betting that eBay's marketplace fees are steadier than sales at its own shrinking game stores. The open question is whether eBay's board, which has already said no, can be pushed into talks by a 9.9% stake and a bigger cash pile.",
+  "sources": [
+   {
+    "title": "Coinpaper: GameStop stock plunges 9% after announcing 600 million share offering",
+    "url": "https://coinpaper.com/40225/game-stop-stock-plunges-9-after-announcing-600-million-share-offering"
+   },
+   {
+    "title": "Panabee: GameStop files ATM offering for up to 600 million shares, citing proposed eBay deal",
+    "url": "https://www.panabee.com/news/gamestop-files-atm-offering-for-up-to-600-million-shares-citing-proposed-ebay-deal"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "GameStop filed on December 10 to sell up to 600 million new Class A shares over time through Jefferies at market prices, which would more than double its roughly 504.9 million shares outstanding if fully used. At the December 9 close of $25.33, selling all of them would raise about $15.2 billion before fees. The filing says proceeds could pay part of the cash for a proposed eBay acquisition: GameStop offered $125 per eBay share in cash and stock in May, valuing eBay at $55.5 billion, but eBay's board rejected it. GameStop already owns about 9.9% of eBay, a stake worth $5.3 billion at the end of October, and its shares fell nearly 9% after hours.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-12-04": {
+  "companies": [
+   "principal-financial"
+  ],
+  "date": "2026-12-12",
+  "headline": "Principal Financial shares slide for a third day as a cyber outage keeps retirement savers locked out of their accounts",
+  "numbers": [
+   "Defined contribution assets: $625.3B in 42,000+ plans",
+   "Customers: 83M (June 2026)",
+   "Share drop Thursday: -8.7%",
+   "Outage: 10 days as of Dec 11"
+  ],
+  "order": 4,
+  "sector": "financial-services",
+  "soWhat": "Retirement record-keeping is a scale business: firms like Principal run thousands of employer 401(k) plans for small fees per account, and the relationship rests on employers trusting that savers can always reach their money. A long outage puts contract renewals at risk and gives employers a reason to switch providers in a market where rivals already compete hard on price. The open question is the cost, since Principal has not disclosed estimates or its cyber insurance limits, and every extra day adds to the legal and client-retention bill.",
+  "sources": [
+   {
+    "title": "Beinsure: Principal Financial cybersecurity incident leaves millions without access to 401(k) accounts",
+    "url": "https://beinsure.com/news/principal-financial-cybersecurity-incident-leaves-millions-without-access-to-401k-accounts/"
+   },
+   {
+    "title": "CNBC: Stock market today, Dec. 11",
+    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "Principal Financial Group took its systems offline after detecting suspicious activity on December 2, and its website, app, call centers and retirement withdrawals were still disrupted on December 11, the outage's tenth day. The company says core trading and asset management continue, insurance stays in force and its investigation has found no impact on customer data or accounts, but it has not given a date for full restoration. Its shares fell 8.7% on Thursday and nearly 7% more on Friday, a third straight decline. Plan participants filed a proposed class action under ERISA, the federal retirement plan law, on December 9.",
+  "tags": []
+ },
+ "2026-12-12-05": {
+  "companies": [
+   "eli-lilly",
+   "novo-nordisk"
+  ],
+  "date": "2026-12-12",
+  "headline": "FDA approves Lilly's Foundayo pill for type 2 diabetes after it beat Novo's oral semaglutide head to head",
+  "numbers": [
+   "A1C cut (top dose): 1.9 pts vs 1.5",
+   "Weight loss: 8.2% vs 5.3%",
+   "Trial program: 6,000+ adults",
+   "PBM coverage for diabetes: 2 of top 3"
+  ],
+  "order": 5,
+  "sector": "healthcare",
+  "soWhat": "Pills matter because injectable GLP-1 drugs need complex manufacturing and cold storage, while a tablet can be made in bulk and suits primary-care patients who are reluctant to inject. Diabetes is the larger, longer-established market for these drugs, so the new label widens Lilly's reach and puts direct pressure on Novo Nordisk's oral semaglutide. Insurance coverage is the gate: pharmacy benefit managers decide which drugs patients can get at an affordable price, so Lilly's early coverage deals matter as much as the trial data.",
+  "sources": [
+   {
+    "title": "AJMC: FDA expands orforglipron approval to adults with type 2 diabetes",
+    "url": "https://www.ajmc.com/view/fda-expands-orforglipron-approval-to-adults-with-type-2-diabetes"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The FDA approved Eli Lilly's once-daily pill orforglipron, sold as Foundayo, for adults with type 2 diabetes on December 11, a second use after its earlier approval for weight management. In a 52-week trial against Novo Nordisk's oral semaglutide, the top dose lowered blood sugar (A1C) by 1.9 percentage points versus 1.5 and cut weight 8.2% versus 5.3%. The application was reviewed under the FDA's Commissioner's National Priority Voucher program, and the trial program enrolled more than 6,000 adults. Lilly says two of the three largest pharmacy benefit managers will cover it for diabetes, and all three already cover it for weight loss.",
+  "tags": []
+ },
+ "2026-12-12-06": {
+  "companies": [
+   "qatarenergy"
+  ],
+  "date": "2026-12-12",
+  "headline": "Rystad sees global LNG supply jumping 66 million tonnes in 2027, shifting bargaining power to buyers",
+  "numbers": [
+   "2027 supply growth: ~66 Mt",
+   "US output 2027: ~145 Mt (+13 Mt)",
+   "Global LNG trade 2025: ~437 Mt (IGU)"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "LNG swings between sellers' and buyers' markets depending on whether new plants arrive faster than demand grows. An increase of 66 million tonnes, about 15% of 2025's record global trade, would let importers in Asia and Europe push for lower prices, shorter contracts and more flexible terms. Plants already backed by long-term contracts are protected, but projects still looking for buyers may struggle to sign them. The open question is timing, because Qatar's return depends on security in the Gulf.",
+  "sources": [
+   {
+    "title": "Trend: Global LNG supply set to surge by 66 million tonnes in 2027 - Rystad Energy",
+    "url": "https://www.trend.az/world/4256010.html"
+   },
+   {
+    "title": "Oilprice: Rystad sees global LNG output jumping 66 million tonnes in 2027",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Sees-Global-LNG-Output-Jumping-66-Million-Tonnes-in-2027.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Rystad Energy expects global LNG output to rise by about 66 million tonnes in 2027 in its base case, with recovering supply from Qatar making up a large share of the gain. US output is forecast to rise another 13 million tonnes to around 145 million tonnes, and Mexico, Nigeria and Australia are also expected to add volumes. Rystad says supply growth should outpace demand and move the market toward a surplus, gradually strengthening buyers' hand in negotiations. It warns that the pace of recovery in Qatar and the UAE remains uncertain and depends on conditions in the region.",
+  "tags": []
+ },
+ "2026-12-12-07": {
+  "companies": [
+   "rh"
+  ],
+  "date": "2026-12-12",
+  "headline": "RH slashes its outlook as rising mortgage rates freeze high-end furniture demand, and its shares slide",
+  "numbers": [
+   "Q3 revenue: $909.1M (+2.9%)",
+   "FY growth outlook: 2.7-3.2%",
+   "Q4 growth outlook: 7-9%",
+   "Stock year to date: -54%"
+  ],
+  "order": 7,
+  "sector": "consumer-retail",
+  "soWhat": "Furniture sales follow home sales, because people furnish when they move, so higher mortgage rates mean fewer moves and postponed big-ticket purchases. Luxury sellers like RH carry high fixed costs in large galleries, so a small revenue shortfall becomes a large profit drop. The result ties the Fed's rate hikes directly to retail: while mortgage rates stay in the mid-7% range, housing-linked sellers of furniture, appliances and home improvement goods face weak demand.",
+  "sources": [
+   {
+    "title": "Stocktwits: RH stock drops after-hours on mortgage-rate demand hit",
+    "url": "https://stocktwits.com/news-articles/markets/equity/rh-stock-drops-after-hours-on-mortgage-rate-demand-hit-retail-trader-notes-warren-buffett-exited-this-at-a-good-time/cN5NS0VR9UB"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "RH, formerly Restoration Hardware, said third-quarter revenue rose just 2.9% to $909.1 million, short of its own 5.5% guidance midpoint, and posted an adjusted loss of 16 cents a share when analysts expected a profit. It cut its full-year revenue growth forecast to 2.7-3.2% and expects fourth-quarter growth of 7-9%. The company blamed mortgage rates that climbed from the mid-6% range in late August to the mid-7% range by mid-October, with mortgage purchase applications down about 20% by late October. Shares fell 11% after hours on top of a 7% drop during Thursday's session, leaving them down 54% this year.",
+  "tags": []
+ },
+ "2026-12-12-08": {
+  "companies": [
+   "con-edison"
+  ],
+  "date": "2026-12-12",
+  "headline": "Wholesale power is getting cheaper this winter, but household bills keep rising as grid costs climb",
+  "numbers": [
+   "NY wholesale this winter: $71/MWh (-38%)",
+   "Con Ed bill (280 kWh): +7.2%",
+   "Con Ed grid investment plan: ~$11.7B",
+   "US residential rate 2027: 18.7¢/kWh"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "A power bill has two parts: the energy itself, priced in wholesale markets that track natural gas, and delivery, which pays for poles, wires and substations through rates set by regulators. Utilities earn a regulated return on the grid assets they build, so heavy grid spending raises their profits and customers' bills even when cheaper gas pulls wholesale prices down. That widening gap is why affordability is becoming the central fight in utility rate cases.",
+  "sources": [
+   {
+    "title": "Oilprice: Electricity prices are falling, but household bills keep climbing",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Electricity-Prices-Are-Falling-But-Household-Bills-Keep-Climbing.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "The US Energy Information Administration expects New York wholesale power to average $71 per megawatt-hour this winter, 38% below last winter, with New England down 30% and the average across US trading hubs down 6% to $54. Yet a Con Edison customer using 280 kWh a month could see bills rise $8.52, or 7.2%, because delivery charges are rising under a three-year rate plan that funds about $11.7 billion of grid investment. The plan allows electric revenue increases of $234 million in 2026, $409.7 million in 2027 and $421.1 million in 2028. Nationally, EIA expects average residential rates to rise from 17.2 cents per kWh in 2025 to 18.7 cents in 2027.",
+  "tags": []
+ },
+ "2026-12-12-09": {
+  "companies": [
+   "deepseek"
+  ],
+  "date": "2026-12-12",
+  "headline": "DeepSeek reportedly targets a $250 billion valuation in a Shanghai IPO, nearly triple its October price",
+  "numbers": [
+   "Target valuation: ~$250B",
+   "October valuation: ~$90B",
+   "Filing target: Feb 6, 2027",
+   "Venue: Shanghai STAR Market"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "A listing at that price would make DeepSeek one of China's most valuable tech companies and give Chinese AI developers a domestic source of the large sums needed for chips and data centers, despite US export limits. It also tests whether investors will pay for AI models built at lower cost; DeepSeek priced its newer V4 Pro model well above its cheaper version, a sign it is shifting from winning users to earning money. The open question is investor appetite, since listed Chinese tech valuations have fallen on worries about demand and AI chip access.",
+  "sources": [
+   {
+    "title": "BusinessDay (Reuters): DeepSeek said to seek $250bn valuation for IPO in February",
+    "url": "https://businessday.co.za/world/international-companies/2026-12-10-deepseek-said-to-seek-250bn-valuation-for-ipo-in-february"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Chinese AI developer DeepSeek is seeking a valuation of about $250 billion in an initial public offering on Shanghai's STAR Market, Reuters reported on December 10, citing two people familiar with the plan. That would be nearly three times the roughly $90 billion valuation from a funding round that raised more than 100 billion yuan and closed in October. The Hangzhou company aims to file by February 6, the start of Lunar New Year, with a debut around mid-2027 if the regulatory review is quick. Its financials are not public, and it reportedly expects growth from price increases and wider use by institutions.",
+  "tags": []
+ },
+ "2026-12-12-10": {
+  "companies": [
+   "pepsico"
+  ],
+  "date": "2026-12-12",
+  "headline": "PepsiCo drops its plan to merge its US snack and drink delivery networks after a Texas test, and reshuffles leaders",
+  "numbers": [
+   "Pilot: ~1 year in Texas",
+   "Closed in 2026: 2 bottling plants, 2 warehouses",
+   "New leaders: US foods, US beverages, chief commercial officer"
+  ],
+  "order": 10,
+  "sector": "consumer-retail",
+  "soWhat": "Snacks and drinks share a store shelf but move very differently: chips are light and bulky, drinks are heavy, and both use delivery fleets whose drivers also stock shelves. The failed test shows the limits of merging logistics for products with different handling needs, even inside one company. Without that saving, PepsiCo has to lean on price increases, automation and plant closures to protect margins while volumes stay weak.",
+  "sources": [
+   {
+    "title": "Supply Chain Dive: PepsiCo puts food and beverage supply chain combination on ice",
+    "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "PepsiCo is halting efforts to combine the separate supply chains of its North American food and beverage businesses, according to an internal letter from North America chief Ram Krishnan reported on December 10. A year-long pilot in Texas reduced delivery miles, but the gains were outweighed by added complexity and the resources needed to capture them. The company also named new heads of its US food and beverage businesses and a new chief commercial officer. PepsiCo has closed bottling plants in Tennessee and Maryland and warehouses in Oklahoma and California this year as US demand for snacks and drinks stays sluggish.",
+  "tags": []
+ },
+ "2026-12-12-11": {
+  "companies": [
+   "airbus",
+   "dassault-aviation",
+   "boeing"
+  ],
+  "date": "2026-12-12",
+  "headline": "Airbus resists France's demand for a fixed-price deal on its €12 billion patrol plane, wary of repeating the A400M",
+  "numbers": [
+   "Program cost estimate: ~€12B",
+   "Base aircraft: A321XLR",
+   "Fleet to replace: Atlantique 2"
+  ],
+  "order": 11,
+  "sector": "advanced-industries",
+  "soWhat": "In defense, the contract type decides who carries the risk: under a fixed-price deal the manufacturer absorbs any overrun, while cost-plus contracts pass it to the government. Turning a civil jet into a military aircraft takes heavy new development, which is where overruns usually happen, so Airbus wants to avoid locking in a price before the design is mature. The outcome matters across European defense, as governments push for cheaper, faster procurement while contractors refuse open-ended development risk.",
+  "sources": [
+   {
+    "title": "Air Data News: Airbus wary of repeating A400M experience with French maritime patrol aircraft",
+    "url": "https://www.airdatanews.com/airbus-wary-of-repeating-a400-m-experience-with-french-maritime-patrol-aircraft/"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "France has asked Airbus to commit to a long-term fixed-price contract for PATMAR, a maritime patrol aircraft based on the A321XLR airliner that would replace the Navy's Dassault Atlantique 2 fleet. The program's estimated cost has risen to nearly €12 billion. Airbus chief Guillaume Faury said the company does not want to repeat the A400M military transport, whose delays and renegotiations led to large charges, and acknowledged that development costs have exceeded expectations. Rising costs have raised the possibility that France reconsiders Dassault's rival design based on its Falcon 10X business jet, while Germany chose Boeing's P-8A Poseidon instead.",
+  "tags": []
+ },
+ "2026-12-12-12": {
+  "companies": [
+   "rogo"
+  ],
+  "date": "2026-12-12",
+  "headline": "Wall Street AI startup Rogo raises $400 million at a $3.75 billion valuation, five times its January price",
+  "numbers": [
+   "Round: $400M Series E",
+   "Valuation: $3.75B (vs $750M in January)",
+   "Annual recurring revenue: >$100M",
+   "Clients: 500+"
+  ],
+  "order": 12,
+  "sector": "financial-services",
+  "soWhat": "Banks and buyout firms spend heavily on junior analysts who build models and pitch materials, so software that automates that work targets one of finance's largest cost lines. A valuation of about 37 times recurring revenue shows investors expect AI to change how deal teams are staffed, not just speed them up. The open question is durability: large banks are building their own tools and the big AI labs sell directly to finance firms, so specialist vendors must prove their workflows are hard to replace.",
+  "sources": [
+   {
+    "title": "Unite.AI: Rogo raises $400M Series E at $3.75B valuation",
+    "url": "https://www.unite.ai/rogo-raises-400m-series-e-at-3-75b-valuation-to-expand-financial-ai/"
+   },
+   {
+    "title": "Valueadd: Rogo raises $400M at a $3.75B valuation",
+    "url": "https://valueaddvc.com/pulse/rogo-400m-series-e-3-75b-valuation-100m-arr-2026"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Rogo, which builds AI agents for investment banks, private equity firms and asset managers, raised $400 million in a Series E round at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst. The company says annual recurring revenue has passed $100 million, nearly six times its level at the start of 2026, and its client base has more than tripled to over 500 firms, including seven of the eight largest global investment banks. It was valued at $750 million in a January round led by Sequoia. Rogo's tools draft financial models, memos and due diligence work, and it embeds former bankers with client teams to roll them out.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-12-13": {
+  "companies": [
+   "anthropic"
+  ],
+  "date": "2026-12-12",
+  "headline": "Up to 303 million Anthropic shares become sellable on December 15 in the first big unlock since its IPO",
+  "numbers": [
+   "Shares unlocking Dec 15: up to 303M",
+   "Value at IPO price: >$25B",
+   "IPO price: $83",
+   "IPO proceeds: ~$81B"
+  ],
+  "order": 13,
+  "sector": "tmt",
+  "soWhat": "Lock-ups stop early investors and employees from selling right after an IPO so the new stock is not flooded with supply; when they end, the extra shares can weigh on the price if many holders sell. For AI companies whose valuations rest on expected growth, these dates test how strongly long-term holders believe in that growth. Investors often sell ahead of known unlock dates, so part of the effect may already be in the price.",
+  "sources": [
+   {
+    "title": "Crypto Briefing: Anthropic's first major lock-up expiration arrives December 15",
+    "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/"
+   },
+   {
+    "title": "CNBC: Stock market today, Dec. 11",
+    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Up to 303 million Anthropic shares held by select pre-IPO stockholders become eligible to trade on December 15, worth more than $25 billion at the $83 IPO price. Anthropic priced its IPO on November 18 and began trading on Nasdaq on November 19, raising about $81 billion. Its shares rose 4% on Friday as tech stocks rebounded. Further unlocks follow, with co-founders and larger holders mainly able to sell after first-quarter 2027 results or May 17, 2027, and the last lock-ups ending on November 18, 2027.",
+  "tags": []
  }
 }

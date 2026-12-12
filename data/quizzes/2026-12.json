@@ -2875,5 +2875,252 @@
     "subindustry": "media-entertainment"
    }
   ]
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "An at-the-market program sells new equity gradually at market prices. Full use would lift the share count from about 504.9 million to about 1.1 billion; it adds no debt, and Jefferies only acts as sales agent.",
+    "id": "2026-12-12:x01",
+    "kind": "today",
+    "options": [
+     "Dilution: each share owns a smaller slice of the company",
+     "Higher interest payments on new debt",
+     "Loss of voting control to the selling bank",
+     "An immediate tax on every share sold"
+    ],
+    "prompt": "GameStop filed to sell up to 600 million new shares through an at-the-market program. What is the main cost to existing shareholders?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-12-03",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "Training and serving AI models needs huge sums for chips and data centers. A listing at nearly three times DeepSeek's ~$90 billion October valuation would show Chinese investors will fund that build-out at home.",
+    "id": "2026-12-12:x02",
+    "kind": "today",
+    "options": [
+     "It exempts them from paying for chips",
+     "It gives them a local source of the large capital AI needs despite US limits",
+     "It forces US labs to license their models",
+     "It lets them avoid Chinese regulators"
+    ],
+    "prompt": "DeepSeek reportedly seeks about $250 billion in a Shanghai IPO. Why would a domestic listing matter for Chinese AI developers?",
+    "sector": "tmt",
+    "storyId": "2026-12-12-09",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "The year-long pilot did reduce delivery miles, but the gains were outweighed by complexity and the resources needed to capture them. Snacks and drinks have different handling needs, which limits the savings from combining fleets.",
+    "id": "2026-12-12:x03",
+    "kind": "today",
+    "options": [
+     "Drink sales collapsed during the pilot",
+     "Regulators blocked shared delivery trucks",
+     "Fewer delivery miles did not offset the added complexity and cost",
+     "Retailers refused deliveries of both products"
+    ],
+    "prompt": "PepsiCo stopped merging its US snack and drink supply chains after a Texas pilot. What did the test show?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-12-10",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 3,
+    "explanation": "Under a fixed-price contract the manufacturer carries any cost overrun. Airbus's A400M brought large charges after delays and renegotiations, and PATMAR's development costs have already exceeded expectations.",
+    "id": "2026-12-12:x04",
+    "kind": "today",
+    "options": [
+     "Fixed prices are illegal in French defense",
+     "The government would own the design",
+     "Airbus would lose its civil A321XLR orders",
+     "The maker absorbs overruns, and development on new military variants often runs over"
+    ],
+    "prompt": "France wants Airbus to agree a fixed price for its ~€12 billion PATMAR patrol plane. Why is Airbus reluctant?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-12-11",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "Lock-ups keep early investors from selling right after an IPO. When they end, the extra supply, worth more than $25 billion at the $83 IPO price here, can pressure the price if many holders sell, though markets often price this in early.",
+    "id": "2026-12-12:x05",
+    "kind": "today",
+    "options": [
+     "The company must buy the shares back",
+     "Trading is halted until the shares are sold",
+     "A large supply of shares can suddenly be sold by early holders",
+     "The IPO price is automatically reset"
+    ],
+    "prompt": "Up to 303 million Anthropic shares can be sold from December 15. Why do lock-up expiries often weigh on a newly listed stock?",
+    "sector": "tmt",
+    "storyId": "2026-12-12-13",
+    "subindustry": "software-cloud"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "Traders had been paying extra for the chance that supply through the Strait of Hormuz stays disrupted, and the political moves made peace look more likely. Nothing changed on quotas, taxes or refining; the drop to the lowest close since August reflected a smaller risk premium.",
+    "id": "2026-12-12:q01",
+    "kind": "today",
+    "options": [
+     "A rise in OPEC production quotas",
+     "A new US tax on crude imports",
+     "A war risk premium for Gulf supply disruption",
+     "A sudden loss of US refining capacity"
+    ],
+    "prompt": "Brent fell 6% to $84.77 after a House vote to curb US involvement in the Iran war and a change of Israeli government. What was the market mainly removing from the price?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-12-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Rystad sees about 66 million tonnes of new supply, roughly 15% of 2025's ~437 Mt trade, outpacing demand. A surplus shifts power to importers, who can push for lower prices and more flexible contracts.",
+    "id": "2026-12-12:q02",
+    "kind": "today",
+    "options": [
+     "About 66 Mt; buyers gain leverage",
+     "About 6 Mt; sellers gain leverage",
+     "About 66 Mt; sellers gain leverage",
+     "About 200 Mt; exporters set prices"
+    ],
+    "prompt": "Rystad expects global LNG supply to rise by about how much in 2027, and who gains bargaining power?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-12-06",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "A bill combines wholesale energy and delivery. Con Edison's rate plan funds about $11.7 billion of grid investment through delivery charges, so bills rise even as cheaper gas pulls wholesale prices down to about $71/MWh.",
+    "id": "2026-12-12:q03",
+    "kind": "today",
+    "options": [
+     "Con Edison buys all its power on fixed 20-year contracts",
+     "Federal taxes on electricity doubled this year",
+     "Households use far more power in winter",
+     "Delivery charges fund grid investment and do not track wholesale prices"
+    ],
+    "prompt": "New York wholesale power is forecast 38% cheaper this winter, yet a typical Con Edison bill may rise about 7%. Why?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-12-08",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "The top dose cut weight 8.2% versus 5.3% and lowered A1C by 1.9 points versus 1.5. The 25% versus 20% range is the injectable retatrutide versus Zepbound result from earlier this week, not this pill.",
+    "id": "2026-12-12:q04",
+    "kind": "today",
+    "options": [
+     "About 3% versus 2%",
+     "About 8% versus 5%",
+     "About 15% versus 10%",
+     "About 25% versus 20%"
+    ],
+    "prompt": "In its 52-week head-to-head trial, roughly how much weight did patients lose on Lilly's top Foundayo dose versus Novo's oral semaglutide?",
+    "sector": "healthcare",
+    "storyId": "2026-12-12-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Galleries carry rent and staff costs that don't shrink with sales. RH's revenue still grew 2.9%, but it swung to an adjusted loss of 16 cents a share as mortgage rates in the mid-7% range cut the home sales that drive furniture demand.",
+    "id": "2026-12-12:q05",
+    "kind": "today",
+    "options": [
+     "Furniture prices are capped by regulators",
+     "Customers pay later, delaying revenue",
+     "High fixed costs turn a small sales miss into a big profit drop",
+     "Suppliers raise prices whenever demand slows"
+    ],
+    "prompt": "A luxury furniture retailer with large showroom galleries sees sales growth slow to about 3%. Which factor best explains why its profit falls much faster than its sales?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-12-07",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 0,
+    "explanation": "Principal administers $625.3 billion across more than 42,000 employer plans for small fees per account, so losing employers at renewal is the main risk. Its insurance coverage stays in force and core asset management continued, so the damage is to trust and contracts.",
+    "id": "2026-12-12:q06",
+    "kind": "today",
+    "options": [
+     "Its business rests on employers trusting savers can always reach their money",
+     "Record-keepers earn most revenue from fees charged during outages",
+     "Regulators force it to sell its asset management arm",
+     "Its insurance policies lapse automatically during outages"
+    ],
+    "prompt": "Principal's outage kept savers out of their 401(k) accounts for 10 days. Why is this especially damaging for a retirement record-keeper?",
+    "sector": "financial-services",
+    "storyId": "2026-12-12-04",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 2,
+    "explanation": "The proposal spares smaller companies and open-weight models, so the testing burden falls on the few labs building frontier systems. Such fixed compliance costs are easier for large players to absorb, which is a common reason market leaders support regulation.",
+    "id": "2026-12-08:q04",
+    "kind": "review",
+    "options": [
+     "Every company that uses AI tools at work",
+     "Developers of small open-weight models",
+     "The handful of labs that train the largest models",
+     "Chipmakers that sell processors to data centers"
+    ],
+    "prompt": "Microsoft's proposed AI law would require government safety testing only for models at the frontier. Who would bear most of the direct cost?",
+    "sector": "tmt",
+    "storyId": "2026-12-08-04",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 3,
+    "explanation": "Term premiums rise when buyers care more about guaranteed supply than price; the Ukraine and Middle East wars threaten diesel flows, and refineries that delayed maintenance will shut more units in 2027. Crude is expected to be in surplus, so a crude shortage is not the reason.",
+    "id": "2026-12-09:q06",
+    "kind": "review",
+    "options": [
+     "A collapse in global crude production",
+     "New taxes on diesel in Taiwan",
+     "Lower freight costs for shipping diesel to Europe",
+     "Fear of supply disruption from the wars plus more refinery maintenance in 2027"
+    ],
+    "prompt": "A Taiwanese refiner is pricing diesel term contracts for 2027 at about $1.50 a barrel over Singapore, up from $0.80-0.90 this year. Which factor best explains why buyers accept the higher premium?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-09-09",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 0,
+    "explanation": "GKN works on the F-35, Typhoon and the next-generation fighter program, so the UK government can review or attach conditions on security grounds. The board has already said it is minded to recommend the offer, so rejection is less likely than a political hurdle.",
+    "id": "2026-12-10:q03",
+    "kind": "review",
+    "options": [
+     "A UK national security review of defense work",
+     "Melrose's board rejecting the price outright",
+     "A collapse in commercial aircraft orders",
+     "Lack of debt financing for aerospace buyouts"
+    ],
+    "prompt": "Advent and Bain proposed about £8.8 billion for GKN Aerospace owner Melrose, a 31% premium. What is the biggest risk to the deal closing?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-10-04",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 3,
+    "explanation": "Managers are paid a percentage of assets, and alternatives charge management fees plus a cut of investment gains, far above index-fund fees of a few basis points. Passive funds hold huge assets but earn almost nothing per dollar, which is why they need scale.",
+    "id": "2026-12-12:q10",
+    "kind": "profile",
+    "options": [
+     "They are exempt from most fund regulation",
+     "They own the custody banks that hold assets",
+     "They manage the bulk of pension fund money",
+     "They charge much higher fees per dollar, plus a share of profits"
+    ],
+    "prompt": "In asset and wealth management, why do alternatives (private equity, private credit, real estate) produce over half of industry revenue while holding under a quarter of assets?",
+    "sector": "financial-services",
+    "storyId": null,
+    "subindustry": "asset-wealth"
+   }
+  ]
  }
 }
