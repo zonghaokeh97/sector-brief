@@ -52,6 +52,23 @@
    "ticker": "NYSE: ABT",
    "updated": "2026-12-02"
   },
+  "abbvie": {
+   "businessModel": "Sells patented prescription drugs, led by immunology medicines Skyrizi and Rinvoq, plus cancer, neuroscience and aesthetics products such as Botox.",
+   "competitors": [
+    "Johnson & Johnson",
+    "Eli Lilly",
+    "Pfizer",
+    "Bristol Myers Squibb",
+    "Amgen"
+   ],
+   "hq": "North Chicago, Illinois, US",
+   "name": "AbbVie",
+   "sector": "healthcare",
+   "size": "Revenue approx. $56B (approx., 2024)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NYSE: ABBV",
+   "updated": "2026-12-13"
+  },
   "abercrombie-fitch": {
    "businessModel": "Designs and sells its own Abercrombie and Hollister clothing brands through its stores and websites, keeping the full margin between production cost and retail price.",
    "competitors": [
@@ -3399,6 +3416,40 @@
    "ticker": "NYSE: GM",
    "updated": "2026-10-20"
   },
+  "genmab": {
+   "businessModel": "Designs antibody medicines and earns royalties, largely on Johnson & Johnson's Darzalex, plus sales of its own drugs such as epcoritamab, developed with AbbVie.",
+   "competitors": [
+    "Regeneron",
+    "Roche",
+    "Johnson & Johnson",
+    "argenx",
+    "Amgen"
+   ],
+   "hq": "Copenhagen, Denmark",
+   "name": "Genmab",
+   "sector": "healthcare",
+   "size": "Revenue approx. $3B (approx., 2024)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: GMAB / CPH: GMAB",
+   "updated": "2026-12-13"
+  },
+  "giorgio-armani": {
+   "businessModel": "Designs and sells luxury fashion through its own stores and wholesale partners, and earns royalties by licensing the Armani name for beauty (L'Oréal) and eyewear (EssilorLuxottica).",
+   "competitors": [
+    "LVMH",
+    "Kering",
+    "Prada",
+    "Hugo Boss",
+    "Ralph Lauren"
+   ],
+   "hq": "Milan, Italy",
+   "name": "Giorgio Armani",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. €2.3B (approx., 2024)",
+   "subindustry": "cpg",
+   "ticker": "Private (Armani heirs and foundation)",
+   "updated": "2026-12-13"
+  },
   "gold-fields": {
    "businessModel": "Mines gold in Australia, Ghana, Peru, Chile and South Africa and sells it at market prices, so profit swings with the gold price.",
    "competitors": [
@@ -4587,6 +4638,24 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "TSX Venture-listed (being acquired by Ovintiv)",
    "updated": "2026-10-28"
+  },
+  "loreal": {
+   "businessModel": "The world's largest beauty company: makes and markets make-up, skincare, haircare and fragrances under owned and licensed brands, sold through retailers, pharmacies, salons and online.",
+   "competitors": [
+    "Estée Lauder",
+    "Procter & Gamble",
+    "Unilever",
+    "Shiseido",
+    "Coty",
+    "Beiersdorf"
+   ],
+   "hq": "Clichy, France",
+   "name": "L'Oréal",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. €43B (approx., 2024)",
+   "subindustry": "cpg",
+   "ticker": "EPA: OR",
+   "updated": "2026-12-13"
   },
   "ls-power": {
    "businessModel": "Develops, buys and operates power plants, transmission and energy infrastructure, earning power and capacity market revenue and regulated transmission returns.",
@@ -5909,6 +5978,23 @@
    "ticker": "NYSE: ORA",
    "updated": "2026-11-30"
   },
+  "orsted": {
+   "businessModel": "Develops, builds and operates offshore wind farms, earning from long-term fixed-price power contracts and subsidies and from selling stakes in finished projects.",
+   "competitors": [
+    "RWE",
+    "Iberdrola",
+    "Equinor",
+    "TotalEnergies",
+    "Vattenfall"
+   ],
+   "hq": "Fredericia, Denmark",
+   "name": "Ørsted",
+   "sector": "energy-materials",
+   "size": "Revenue approx. DKK 70B (approx., 2024)",
+   "subindustry": "renewables-transition",
+   "ticker": "CPH: ORSTED",
+   "updated": "2026-12-13"
+  },
   "ovintiv": {
    "businessModel": "Drills for oil, natural gas liquids and gas in North American basins and sells the output at market prices, returning most free cash flow to shareholders.",
    "competitors": [
@@ -6402,6 +6488,23 @@
    "ticker": "Nasdaq: REGN",
    "updated": "2026-12-04"
   },
+  "reliance-industries": {
+   "businessModel": "Conglomerate that earns refining and petrochemical margins at its giant Jamnagar complex, plus subscription revenue from Jio telecom, store sales from India's largest retail chain and gas from its KG-D6 fields.",
+   "competitors": [
+    "Indian Oil",
+    "Sinopec",
+    "Bharti Airtel",
+    "Tata Group",
+    "ExxonMobil"
+   ],
+   "hq": "Mumbai, India",
+   "name": "Reliance Industries",
+   "sector": "energy-materials",
+   "size": "Revenue approx. $115B (approx., FY2025)",
+   "subindustry": "refining-chemicals",
+   "ticker": "NSE: RELIANCE",
+   "updated": "2026-12-13"
+  },
   "restaurant-brands-international": {
    "businessModel": "Franchises Tim Hortons, Burger King, Popeyes and Firehouse Subs and earns royalties on franchisee sales, plus rent and supply income, so it owns few restaurants itself.",
    "competitors": [
@@ -6452,6 +6555,22 @@
    "subindustry": "aerospace-defense",
    "ticker": "XETRA: RHM",
    "updated": "2026-11-28"
+  },
+  "rhythm-pharmaceuticals": {
+   "businessModel": "Develops and sells medicines for rare genetic and acquired forms of obesity, earning revenue from its one marketed drug, Imcivree, sold at high prices to small patient groups.",
+   "competitors": [
+    "Novo Nordisk",
+    "Eli Lilly",
+    "Soleno Therapeutics",
+    "Amgen"
+   ],
+   "hq": "Boston, Massachusetts, US",
+   "name": "Rhythm Pharmaceuticals",
+   "sector": "healthcare",
+   "size": "Imcivree sales $92.1M in Q3 2026",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: RYTM",
+   "updated": "2026-12-13"
   },
   "richemont": {
    "businessModel": "Designs and sells luxury jewellery, watches and fashion through brands such as Cartier, Van Cleef & Arpels and IWC, mostly through its own boutiques. Jewellery brings in about three quarters of sales.",
@@ -6656,6 +6775,23 @@
    "subindustry": "power-utilities",
    "ticker": "XETRA: RWE",
    "updated": "2026-11-12"
+  },
+  "ryanair": {
+   "businessModel": "Europe's largest airline by passengers: sells very low base fares and earns extra from fees for bags, seats and priority boarding, keeping costs low with one aircraft type and secondary airports.",
+   "competitors": [
+    "easyJet",
+    "Wizz Air",
+    "Lufthansa Group",
+    "IAG",
+    "Jet2"
+   ],
+   "hq": "Dublin, Ireland",
+   "name": "Ryanair Holdings",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. €13.9B (approx., FY2025)",
+   "subindustry": "travel-hospitality",
+   "ticker": "Euronext Dublin: RYA",
+   "updated": "2026-12-13"
   },
   "s-oil": {
    "businessModel": "Refines crude oil, mostly supplied by Aramco, into fuels, lubricants and petrochemicals sold in Korea and across Asia, earning the margin between product prices and crude.",
@@ -7029,6 +7165,23 @@
    "subindustry": "cpg",
    "ticker": "NYSE: SLGN",
    "updated": "2026-10-20"
+  },
+  "sinopec": {
+   "businessModel": "China's largest refiner: earns the margin on turning crude into fuels and chemicals and sells fuel through one of the world's biggest filling-station networks, with a smaller oil and gas production business.",
+   "competitors": [
+    "PetroChina",
+    "Reliance Industries",
+    "ExxonMobil",
+    "Rongsheng Petrochemical",
+    "CNOOC"
+   ],
+   "hq": "Beijing, China",
+   "name": "China Petroleum & Chemical Corp. (Sinopec)",
+   "sector": "energy-materials",
+   "size": "Revenue approx. CNY 3 trillion (approx., 2024)",
+   "subindustry": "refining-chemicals",
+   "ticker": "SSE: 600028 / HKEX: 0386",
+   "updated": "2026-12-13"
   },
   "sk-hynix": {
    "businessModel": "Makes DRAM, NAND flash and high-bandwidth memory and sells it to server makers, cloud companies and device makers, earning more when memory prices and AI demand rise.",
@@ -8869,43 +9022,43 @@
  "sectors": {
   "advanced-industries": {
    "overview": "Advanced industries covers engineering-heavy manufacturers: carmakers and their suppliers, aircraft and defense companies, and makers of industrial machinery and equipment. Products take years to design and depend on long, global supply chains, so these companies are shaped by how full their factories are, trade policy and the cost of materials like steel. A large share of their profit often comes from servicing and spare parts after the original sale.",
-   "recap": "Deals led the week: Samsung neared a $15 billion purchase of data center cooling maker Modexus, Safran agreed to buy 70% of Theon at a €3.9 billion valuation, and Core & Main bought Harrington for $2.05 billion. In autos, BYD sold 500,170 vehicles as exports jumped, Ford's US EV sales fell 72.5%, and Mercedes-Benz and the UAW backed a bill to bar Chinese cars from the US until at least 2042. Airbus needs a record ~160 December deliveries to hit its target, and the Pentagon called $1.5 trillion the minimum 2027 defense budget.",
-   "recapUpdated": "2026-12-06"
+   "recap": "Tesla and SpaceX ended merger talks and Tesla shares fell about 11%, while Rivian unveiled a robotaxi for Uber and Stellantis moved to buy back Marelli plants. In aerospace, Flydubai ordered 150 Airbus A321neos worth $24 billion, Advent and Bain proposed an £8.8 billion buyout of Melrose, and Lockheed won a $3.9 billion F-35 support award. Japan unveiled a record ¥66.3 trillion five-year defense plan. Nexans agreed to buy Viakable for €4.1 billion and Hanwha Ocean won a record $2.45 billion LNG carrier order.",
+   "recapUpdated": "2026-12-13"
   },
   "consumer-retail": {
    "overview": "Consumer and retail covers the companies that make and sell what people buy day to day. That includes stores and online retailers, makers of food, drinks and household products, farm and food businesses, and travel and hospitality companies like airlines and hotels. Consumer spending is about two-thirds of the US economy, so these businesses rise and fall with how confident people feel and how much money they have left after essentials.",
-   "recap": "US shoppers spent a record $15.6 billion online on Cyber Monday, up 9.5%. Retail results were mixed: Five Below's sales jumped 25% and Ulta raised its outlook, while Kroger's same-store sales barely grew and Macy's profit guidance trailed estimates. Hershey agreed to buy BUILT for $2.8 billion, Hormel guided below forecasts, and Advance agreed to take Lindblad private for $3.2 billion. High fuel costs grounded India's SpiceJet until December 10.",
-   "recapUpdated": "2026-12-06"
+   "recap": "Retail results split: Costco's comparable sales rose 11% and AutoZone, Chewy and Ollie's grew, while Lululemon's sales fell 9% and RH slashed its outlook as housing froze. GameStop filed to sell up to 600 million shares to fund its rejected eBay bid, and PepsiCo dropped its plan to merge its US snack and drink delivery networks. Campbell's snack volumes fell 8%, Nu Skin agreed to go private and Armani neared a first stake sale to L'Oréal. A federal ban on most hemp THC products took effect, the House passed a five-year farm bill, and Ryanair said a payment partner's breach exposed 500,000 passengers.",
+   "recapUpdated": "2026-12-13"
   },
   "energy-materials": {
    "overview": "Energy and materials covers the companies that pull resources out of the ground and turn them into fuel, power and raw materials. That includes oil and gas producers, the pipelines, ships and terminals that move their output, refineries and chemical plants, electric utilities and renewable developers, and miners and steelmakers. These are capital-heavy businesses that live with commodity prices they don't control, so returns depend on keeping costs low and investing at the right point in the cycle.",
-   "recap": "Dealmaking dominated the week: AES was taken private for $35.1 billion, Targa agreed to buy Kinetik for $13.3 billion, Apollo and CPP agreed to buy Capital Power for C$14 billion, and Clariant agreed to buy Ashland for $4.7 billion. Argentina LNG and a $6 billion-plus Sabine Pass expansion were approved, while Qatar said two damaged LNG trains will not return until 2029. Brent fell back to about $92 as US output hit records and traders braced for a 2027 surplus, and Aramco cut Asian prices for a third month. Congress passed a permitting overhaul, gas plants were approved for AI data centers in Texas, BHP and Lundin approved the $8.7 billion Vicuña copper mine, and an attack halted Barrick's Reko Diq project.",
-   "recapUpdated": "2026-12-06"
+   "recap": "Oil slid as traders bet the Iran war is winding down: Brent fell 6% on Friday to $84.77, its lowest since August, the IEA expects demand to shrink 2.7 million barrels a day in 2026, and Sinopec said China's oil demand peaked in 2025. Iran then said three tankers hit mines in Hormuz on Saturday. In gas, Rystad sees LNG supply jumping 66 million tonnes in 2027, US gas topped $4, and Europe's storage fell to a record low for early December. US power demand is heading for a third straight record, Texas data center developers sought 184 GW, and NextEra and Dominion offered South Carolina $499 million to clear their merger. Albemarle closed its Kemerton lithium refinery and Barrick suspended Reko Diq after a deadly attack.",
+   "recapUpdated": "2026-12-13"
   },
   "financial-services": {
    "overview": "Financial services is the business of managing, lending, investing and moving money. Banks take deposits and make loans, insurers collect premiums to cover risks, asset managers invest on behalf of savers and pension funds, and payments companies handle the flow of money between people and businesses. It is one of the most heavily regulated industries, so how much capital firms must hold and how well they control risk shapes how profitable they can be.",
-   "recap": "Bitcoin fell 12% to a two-year low after US agencies warned AI could weaken some encryption, following a crash in World Liberty's WLFI token. Italy cleared Intesa's takeover of Monte dei Paschi with 635 branches going to Unipol, while Swiss Re signed its largest longevity deal and then fell 6% on a lower 2027 profit target. The SEC charged Freedom Holding with fraud over nearly $4 billion of shares it allegedly never bought, and Australia cut capital requirements on lower-risk loans. Nasdaq and NYSE Arca started overnight trading, and China's regulator said 37 companies' owners returned 19.6 billion yuan of misused funds.",
-   "recapUpdated": "2026-12-06"
+   "recap": "JPMorgan lifted 2027 spending to as much as $117 billion while Bank of America sees deal fees falling 10%, and KeyCorp raised its return target. Nu doubled its buyback to $2 billion, Strategy's bitcoin paper loss reached about $24 billion, and Wall Street AI startup Rogo raised $400 million at a $3.75 billion valuation. EU lawmakers agreed the digital euro rules and the FDIC finalized a path for banks to issue stablecoins. Brighthouse's $4.1 billion sale collapsed, a cyber outage locked Principal's retirement savers out of their accounts, and Anthropic will join the Nasdaq-100 on December 21.",
+   "recapUpdated": "2026-12-13"
   },
   "healthcare": {
    "overview": "Healthcare covers the companies that discover, make, pay for and deliver medical care. Drugmakers and biotech firms develop medicines, device makers build everything from surgical tools to heart implants, insurers pay for care, and hospitals and doctors provide it. In the US the system is large and complex, and prices are set through negotiation between manufacturers, insurers and the middlemen between them, so policy and regulation matter as much as science.",
-   "recap": "Summit's lung cancer drug beat Merck's Keytruda in a global late-stage trial, and its shares jumped more than 70%. The FDA approved a stronger 25 mg Ozempic pill for Novo Nordisk, Abbott's Amulet 360 heart device, and biosimilar copies of Regeneron's Eylea and Amgen's Prolia and Xgeva. Shionogi agreed to buy antifungal developer F2G for $800 million upfront.",
-   "recapUpdated": "2026-12-06"
+   "recap": "Obesity drugs led the week: Lilly's retatrutide beat Zepbound head to head, the FDA approved Lilly's Foundayo pill for diabetes, and AstraZeneca is reportedly in advanced talks to buy Rhythm for about $10 billion. J&J guided 2027 profit below forecasts but raised its long-term growth target, and Sanofi cut its pipeline by a fifth. Sun Pharma closed its $11.75 billion Organon takeover, Bristol Myers bought Halia, Roche bought Progentos and Merit Medical bought a Boston Scientific unit for $750 million. AbbVie, Genmab and J&J reported late-stage blood cancer wins at the ASH meeting.",
+   "recapUpdated": "2026-12-13"
   },
   "infrastructure-logistics": {
    "overview": "Infrastructure and logistics covers the physical networks the rest of the economy runs on. That includes the trucking, rail, shipping and air freight companies that move goods, the developers and builders behind homes, offices and data centers, and the public sector that funds and regulates much of it. These businesses are sensitive to fuel costs and interest rates, because moving goods burns diesel and most buildings are paid for with borrowed money.",
-   "recap": "Hut 8 signed an 18-year, $7.2 billion data center lease, and FedEx ordered 16 Boeing 777 freighters. In UK property, Vistry lost about two-thirds of its value on a planned £500 million share sale and house prices were flat on a year ago. Asia-Europe container rates jumped about 15% ahead of contract talks, and Liberty sold Johannesburg's Sandton City for $823 million. The World Bank aims to raise $100 billion for the poorest countries as donor budgets tighten.",
-   "recapUpdated": "2026-12-06"
+   "recap": "Blue Owl shelved a $20-25 billion sale of Stack's Asia-Pacific data centers after buyers balked at the price. Air cargo demand growth slowed to 3% in November, while container rates rose for a second week to $4,358 per 40-foot box as carriers pushed Asia-Europe prices up before contract talks. Congress passed and the president signed a stopgap that funds most of the government through March 19, setting up another budget fight with a Democratic Congress.",
+   "recapUpdated": "2026-12-13"
   },
   "macro": {
    "overview": "The macro picture covers the forces that move every industry at once: how fast economies are growing, how quickly prices are rising, where central banks set interest rates, and how goods and money flow between countries. When energy costs climb or borrowing gets more expensive, the effects show up in nearly every company's results, so this is the backdrop for reading the rest of the news.",
-   "recap": "US payrolls unexpectedly fell by 6,000 in November even as factory activity grew for an 11th month, and markets still expect the Fed to raise rates to 4.00-4.25% on December 9. Eurozone inflation eased to 3.7% while its factories grew at the fastest pace in 54 months. India's economy grew 7.9% and its central bank raised rates by half a point to 6% as inflation broke its ceiling. China's official factory gauge stayed in contraction at 49.4, Australia grew just 0.3% in the September quarter, and Canada added 24,000 jobs.",
-   "recapUpdated": "2026-12-06"
+   "recap": "The Fed raised rates a quarter point to 4.00-4.25% and signaled at least two more hikes in 2027, and US inflation held at 3.7%, leaving the S&P 500 and Dow with a second straight weekly loss of more than 3%. China's November exports rose 30% and imports 42%, putting a record trade surplus of about $1.2 trillion within reach. Japan's economy shrank at a 0.8% annualised pace in the third quarter, the UK stalled in October and the Swiss National Bank held at 0%. The ECB is expected to hike to 2.75% on December 17, and the Bank of Japan is also expected to raise rates.",
+   "recapUpdated": "2026-12-13"
   },
   "tmt": {
    "overview": "Tech, media and telecom covers the companies behind computing and communication: chipmakers, software and cloud providers, internet platforms like search and social media, entertainment and streaming companies, and the telecom networks that connect everything. Many of these businesses become more profitable as they grow, because serving one more customer costs very little, which is why a handful of very large companies dominate. Much of the sector's investment today is going into the data centers and chips that power AI.",
-   "recap": "Nvidia dominated the week: its chief told lawmakers some AI chips were diverted to China, and it then missed its quarterly filing deadline and reported material weaknesses in its controls. A report that OpenAI's revenue is running about 20% below plan hit AI stocks and pushed Oracle's credit default swaps to a record. Cloud software results were strong, with Snowflake's product growth at 45% and gains at Salesforce, Okta and SentinelOne, while Marvell's data center sales rose 75%. SK Hynix dropped a $45 billion New York plant after export licenses stalled, and Skydance disputed a report of up to 8,000 Warner Bros. job cuts.",
-   "recapUpdated": "2026-12-06"
+   "recap": "Nvidia's delayed filing disclosed SEC, DOJ and Commerce probes over chips diverted to China, and it now plans to lease, not sell, Vera Rubin systems to regional clouds. Broadcom's AI chip sales jumped 245% and TSMC's November sales rose 63.5%, while Synopsys beat forecasts and Adobe's weak guidance hit its shares. Verizon agreed to buy Fidium for $6.5 billion, Nscale dropped its Anyscale deal as cash ran short, and DeepSeek reportedly targets a $250 billion Shanghai IPO. In media, the New York Times bought Letterboxd, Tencent backed Ubisoft's refinancing and Netflix reportedly won US World Cup rights for up to $4 billion.",
+   "recapUpdated": "2026-12-13"
   }
  },
  "subindustries": {

@@ -3122,5 +3122,412 @@
     "subindustry": "asset-wealth"
    }
   ]
+ },
+ "2026-12-13": {
+  "date": "2026-12-13",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Investors had priced in some chance that Tesla would absorb SpaceX's launch, satellite and AI businesses. With the talks over on valuation, the focus returns to Tesla's own car sales and robotaxi plans. Nothing in the filings mentions a break-up fee.",
+    "id": "2026-12-07:q01",
+    "kind": "today",
+    "options": [
+     "Part of Tesla's value rested on hopes of folding in SpaceX, and that support is gone",
+     "Tesla must pay SpaceX a large break-up fee for ending the talks",
+     "Regulators fined Tesla for discussing the deal with its shareholders",
+     "SpaceX said it would build cars that compete directly with Tesla"
+    ],
+    "prompt": "Tesla shares fell more than 11% after talks to merge with SpaceX ended. What best explains the drop?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-07-01",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 2,
+    "explanation": "Retatrutide delivered 25.7% average weight loss against 20.3% for Zepbound. It hits three hormone targets versus two for Zepbound, but more patients quit due to side effects (7.9% vs 3.9%).",
+    "id": "2026-12-07:q05",
+    "kind": "today",
+    "options": [
+     "About 15% vs 12%",
+     "About 20% vs 25%",
+     "About 26% vs 20%",
+     "About 35% vs 30%"
+    ],
+    "prompt": "In Lilly's head-to-head trial, roughly how much weight did patients lose on retatrutide versus Zepbound after 80 weeks?",
+    "sector": "healthcare",
+    "storyId": "2026-12-07-06",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 1,
+    "explanation": "Capital Economics said the surge mostly reflected higher import prices rather than materially stronger domestic demand. Chinese consumers remain cautious amid a property slump, which is also why the trade surplus keeps growing toward a record of over $1.2 trillion.",
+    "id": "2026-12-08:q01",
+    "kind": "today",
+    "options": [
+     "Most imports were re-exported to the US under tariff exemptions",
+     "Higher import prices, not bigger volumes, explain most of the jump",
+     "The figures include a one-off purchase of aircraft and ships",
+     "Imports were boosted by a temporary cut in Chinese sales tax"
+    ],
+    "prompt": "China's imports jumped 41.8% in November, the fastest in over five years. Why do some economists doubt this signals stronger demand inside China?",
+    "sector": "macro",
+    "storyId": "2026-12-08-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "The proposal spares smaller companies and open-weight models, so the testing burden falls on the few labs building frontier systems. Such fixed compliance costs are easier for large players to absorb, which is a common reason market leaders support regulation.",
+    "id": "2026-12-08:q04",
+    "kind": "today",
+    "options": [
+     "Every company that uses AI tools at work",
+     "Developers of small open-weight models",
+     "The handful of labs that train the largest models",
+     "Chipmakers that sell processors to data centers"
+    ],
+    "prompt": "Microsoft's proposed AI law would require government safety testing only for models at the frontier. Who would bear most of the direct cost?",
+    "sector": "tmt",
+    "storyId": "2026-12-08-04",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 3,
+    "explanation": "Albemarle spent more than three years cutting costs at Kemerton and still could not make it viable, and a Canaccord analyst pointed to structural power, labour and logistics costs rather than prices alone. Albemarle already owns stakes in nearby mines, so mine ownership did not save the refinery.",
+    "id": "2026-12-08:q06",
+    "kind": "today",
+    "options": [
+     "Owning the lithium mine that supplies it",
+     "Having a plant near a port for shipping",
+     "Securing a high lithium price for one year",
+     "Running costs for power, labour and logistics versus Chinese converters"
+    ],
+    "prompt": "A Western company plans a plant to turn mined lithium concentrate into battery chemicals. Based on Albemarle's Kemerton closure, which factor matters most for whether it pays?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-08-08",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 2,
+    "explanation": "A late-filing notice gives five extra days while still counting as timely; missing that turns Nvidia into a delinquent filer, which can bring a Nasdaq deficiency notice and cuts off quick shelf registrations. It is not an immediate delisting, and Nvidia has said it does not expect to restate past results.",
+    "id": "2026-12-09:q01",
+    "kind": "today",
+    "options": [
+     "It must restate several years of past revenue",
+     "It loses its listing on Nasdaq immediately",
+     "It becomes a delinquent filer and loses access to fast shelf registrations for raising capital",
+     "It has to stop selling chips to customers in Singapore"
+    ],
+    "prompt": "Nvidia has until December 9 to file its overdue quarterly report under a five-day extension. What is the main practical cost if it misses that extended deadline?",
+    "sector": "tmt",
+    "storyId": "2026-12-09-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 3,
+    "explanation": "Morgan Stanley sees a possible surplus of about 2.8 million barrels a day in 2027, between Goldman's roughly 2 million and Rystad's high case of up to 5 million. Its $95 forecast still sits about $10 above futures because it thinks markets underprice Middle East supply risk.",
+    "id": "2026-12-09:q03",
+    "kind": "today",
+    "options": [
+     "About 0.5 million barrels a day",
+     "About 10 million barrels a day",
+     "About 1 million barrels a day",
+     "About 2.8 million barrels a day"
+    ],
+    "prompt": "Morgan Stanley cut its early-2027 Brent forecast to $95. Roughly how large an oil surplus does the bank see for 2027?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-09-03",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "An early drug has a high chance of failing, so paying mostly on milestones limits Roche's loss if PRO-1562 does not work while still offering sellers a high total price. Roche also already has MS sales teams through Ocrevus, so success would plug into an existing franchise.",
+    "id": "2026-12-09:q05",
+    "kind": "today",
+    "options": [
+     "Swiss law bans large upfront payments for US biotechs",
+     "Milestones let Roche pay most of the price only if the early-stage drug succeeds",
+     "Milestone payments are tax-free for the buyer",
+     "Progentos's investors asked to be paid in Roche shares instead"
+    ],
+    "prompt": "Roche is paying up to $1.45 billion for Progentos, mostly through milestone payments, for a myelin-repair drug that has just entered Phase 1. Why structure the deal this way?",
+    "sector": "healthcare",
+    "storyId": "2026-12-09-08",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "Large AI buyers such as Google, Meta, OpenAI and Anthropic are co-designing custom chips (XPUs) with Broadcom instead of buying only off-the-shelf GPUs. That shifts some profit to design partners. Demand is clearly not falling: Broadcom raised its 2027 AI revenue forecast to $125 billion.",
+    "id": "2026-12-10:q02",
+    "kind": "today",
+    "options": [
+     "Demand for AI computing has started to fall",
+     "Chip factories are losing pricing power to designers",
+     "Memory makers are capturing most AI profits",
+     "Big buyers are designing their own chips with partners"
+    ],
+    "prompt": "Broadcom's AI chip sales rose 245% to $22.3 billion, led by custom chips it designs for cloud and AI companies. What does this trend mainly show about the AI chip industry?",
+    "sector": "tmt",
+    "storyId": "2026-12-10-03",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "Sanofi will put about 80% of R&D into its three core areas, where it already has scale, such as Dupixent in immunology. The 50% figure is its target for externally sourced products, not its R&D focus.",
+    "id": "2026-12-10:q05",
+    "kind": "today",
+    "options": [
+     "About 50%",
+     "About 80%",
+     "About 35%",
+     "About 95%"
+    ],
+    "prompt": "Sanofi cut its clinical pipeline from 77 to 61 projects. Roughly what share of its R&D investment will now go to immunology, rare diseases and vaccines?",
+    "sector": "healthcare",
+    "storyId": "2026-12-10-06",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "The IEA expects demand to shrink by 2.7 mb/d in 2026 as high, war-driven prices cut use. The 2.2 mb/d figure is the rebound it expects in 2027, not this year's change.",
+    "id": "2026-12-11:q02",
+    "kind": "today",
+    "options": [
+     "Rise by about 1 million barrels a day",
+     "Fall by about 0.5 million barrels a day",
+     "Fall by about 2.7 million barrels a day",
+     "Rise by about 2.2 million barrels a day"
+    ],
+    "prompt": "Roughly how much does the IEA expect global oil demand to change in 2026?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-11-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "Tencent bought Vantage shares at a €3.8 billion pre-money valuation, more than the market implies for those games inside Ubisoft. The cost is control: Tencent gains a veto over Vantage borrowing above €150 million a year, so the 'no outside say' option is wrong.",
+    "id": "2026-12-11:q05",
+    "kind": "today",
+    "options": [
+     "It removes all of the publisher's existing debt at once",
+     "It raises cash at the unit's higher valuation while limiting dilution of parent shareholders",
+     "It lets the publisher avoid any outside say in its decisions",
+     "It turns the bonds into government-guaranteed loans"
+    ],
+    "prompt": "A video game publisher with weak cash flow and a low share price must refinance its bonds. Why might selling a minority stake in its strongest studio unit, as Ubisoft did with Tencent, appeal more than issuing new parent shares?",
+    "sector": "tmt",
+    "storyId": "2026-12-11-12",
+    "subindustry": "media-entertainment"
+   },
+   {
+    "answer": 2,
+    "explanation": "Traders had been paying extra for the chance that supply through the Strait of Hormuz stays disrupted, and the political moves made peace look more likely. Nothing changed on quotas, taxes or refining; the drop to the lowest close since August reflected a smaller risk premium.",
+    "id": "2026-12-12:q01",
+    "kind": "today",
+    "options": [
+     "A rise in OPEC production quotas",
+     "A new US tax on crude imports",
+     "A war risk premium for Gulf supply disruption",
+     "A sudden loss of US refining capacity"
+    ],
+    "prompt": "Brent fell 6% to $84.77 after a House vote to curb US involvement in the Iran war and a change of Israeli government. What was the market mainly removing from the price?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-12-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "The top dose cut weight 8.2% versus 5.3% and lowered A1C by 1.9 points versus 1.5. The 25% versus 20% range is the injectable retatrutide versus Zepbound result from earlier this week, not this pill.",
+    "id": "2026-12-12:q04",
+    "kind": "today",
+    "options": [
+     "About 3% versus 2%",
+     "About 8% versus 5%",
+     "About 15% versus 10%",
+     "About 25% versus 20%"
+    ],
+    "prompt": "In its 52-week head-to-head trial, roughly how much weight did patients lose on Lilly's top Foundayo dose versus Novo's oral semaglutide?",
+    "sector": "healthcare",
+    "storyId": "2026-12-12-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 0,
+    "explanation": "Principal administers $625.3 billion across more than 42,000 employer plans for small fees per account, so losing employers at renewal is the main risk. Its insurance coverage stays in force and core asset management continued, so the damage is to trust and contracts.",
+    "id": "2026-12-12:q06",
+    "kind": "today",
+    "options": [
+     "Its business rests on employers trusting savers can always reach their money",
+     "Record-keepers earn most revenue from fees charged during outages",
+     "Regulators force it to sell its asset management arm",
+     "Its insurance policies lapse automatically during outages"
+    ],
+    "prompt": "Principal's outage kept savers out of their 401(k) accounts for 10 days. Why is this especially damaging for a retirement record-keeper?",
+    "sector": "financial-services",
+    "storyId": "2026-12-12-04",
+    "subindustry": "asset-wealth"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "At its current pace Imcivree sells roughly $370 million a year, so the price only makes sense on future growth, with analysts hoping for peak sales near $4.3 billion. It treats rare forms of obesity that the big weight-loss shots do not address well.",
+    "id": "2026-12-13:q01",
+    "kind": "today",
+    "options": [
+     "Rhythm owns factories AstraZeneca needs for its vaccines",
+     "Expected growth toward multibillion-dollar peak sales in rare obesity",
+     "Rhythm's cash pile is worth more than the purchase price",
+     "A rule that forces buyers to pay ten times sales"
+    ],
+    "prompt": "AstraZeneca is reportedly paying about $10 billion for Rhythm, whose drug Imcivree sold $92.1 million last quarter. What best justifies such a high price?",
+    "sector": "healthcare",
+    "storyId": "2026-12-13-01",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Sinopec expects a record 8% fall to about 716 million tonnes, with gasoline down 9.8% and diesel down 11.9%. It says demand peaked in 2025 and will recover only slightly, to about 720 million tonnes, in 2027.",
+    "id": "2026-12-13:q02",
+    "kind": "today",
+    "options": [
+     "Up about 2%",
+     "Down about 3%",
+     "Down about 8%",
+     "Down about 15%"
+    ],
+    "prompt": "Sinopec's research institute expects China's oil consumption to change by roughly how much in 2026?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-13-03",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 0,
+    "explanation": "Every attack makes shipping through the strait riskier and costlier, which hits Gulf exporters and Asian buyers. With much of the war premium already gone after Friday's drop, confirmed strikes could push prices back up quickly.",
+    "id": "2026-12-13:q03",
+    "kind": "today",
+    "options": [
+     "They raise insurance and freight costs and can restore the war premium",
+     "They automatically trigger OPEC output cuts",
+     "They force refiners worldwide to shut down",
+     "They lower prices by flooding the market with crude"
+    ],
+    "prompt": "Brent had just fallen 6% to $84.77 when Iran claimed three tankers hit mines in Hormuz. Why do such attacks matter even if oil keeps flowing?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-13-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "Live events gather big audiences at the same moment, which drives sign-ups and ad sales and gives people a reason not to cancel. Fox's 2026 final drew a record 40 million US viewers, the kind of audience broadcasters now lose.",
+    "id": "2026-12-13:q04",
+    "kind": "today",
+    "options": [
+     "Sports rights are cheaper than making films",
+     "Broadcasters are banned from bidding on streaming rights",
+     "FIFA pays streamers to carry the matches",
+     "They draw huge live audiences that win subscribers, cut cancellations and sell ads"
+    ],
+    "prompt": "Netflix reportedly bid up to $4 billion, about $700 million more than rivals, for US rights to two men's World Cups. What makes live sports worth that much to a streamer?",
+    "sector": "tmt",
+    "storyId": "2026-12-13-04",
+    "subindustry": "media-entertainment"
+   },
+   {
+    "answer": 2,
+    "explanation": "Under Nvidia's plan it keeps ownership of Vera Rubin systems for their useful life, so the hardware stays on its books. That adds control over end users but also financing, oversight and depreciation risk that buyers used to carry.",
+    "id": "2026-12-13:q05",
+    "kind": "today",
+    "options": [
+     "It can no longer sell chips to anyone else",
+     "It must pay the cloud operators' electricity bills",
+     "It carries the financing cost and the risk that older systems rent for less later",
+     "It loses all its patents on the chips"
+    ],
+    "prompt": "A chipmaker decides to lease its top AI systems to smaller cloud operators instead of selling them, to control where they end up. What new risk does it take on?",
+    "sector": "tmt",
+    "storyId": "2026-12-13-06",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "The plan sets a record ¥66.3 trillion military budget over five years, about 50% more than now, reaching around 3% of GDP in fiscal 2031. The current plan targets 2%, so 2% is the old goal, not the new one.",
+    "id": "2026-12-13:q06",
+    "kind": "today",
+    "options": [
+     "About 1%",
+     "About 2%",
+     "About 3%",
+     "About 5%"
+    ],
+    "prompt": "Japan's new five-year defense plan aims for annual spending of roughly what share of GDP by fiscal 2031?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-13-05",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 0,
+    "explanation": "Every state that regulates the companies must sign off, and regulators usually ask for bill credits and local commitments in return. Shareholders accept the upfront cost because they then earn regulated returns on a much bigger asset base; the package does not free them from rate reviews.",
+    "id": "2026-12-09:q02",
+    "kind": "review",
+    "options": [
+     "State regulators must approve the deal, and a larger regulated asset base earns allowed returns for decades",
+     "Federal law requires utilities to refund customers whenever they merge",
+     "The payment replaces the price NextEra pays Dominion shareholders",
+     "It lets the merged company raise rates freely after closing"
+    ],
+    "prompt": "NextEra and Dominion offered South Carolina $499 million of shareholder-funded benefits, mostly to end a nuclear surcharge early. Why do merging utilities pay for packages like this?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-09-02",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Banks with cheap, sticky deposits can earn a wider gap between what they pay depositors and what loans earn when rates rise. The other three all lose because their debt or valuation depends on low rates; buyout financing in particular gets more expensive.",
+    "id": "2026-12-10:q01",
+    "kind": "review",
+    "options": [
+     "Heavily indebted companies that refinance often",
+     "Banks with large, cheap deposit bases",
+     "Long-duration growth stocks",
+     "Leveraged buyout firms financing new deals"
+    ],
+    "prompt": "The Fed raised rates to 4.00-4.25% and projects a 4.6% median rate for end-2027. Which group is most likely to benefit from this path?",
+    "sector": "macro",
+    "storyId": "2026-12-10-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Fees carry almost no cost, so they supply a large share of profit and allow Costco to keep prices low, which attracts more members. That is why member growth (4.0% to 84.6 million) and renewals (92.4%) matter more than one quarter's sales.",
+    "id": "2026-12-11:q04",
+    "kind": "review",
+    "options": [
+     "They are refunded if members shop less than planned",
+     "They cover the cost of gasoline sold at its stations",
+     "They are paid by suppliers rather than shoppers",
+     "They are nearly pure profit, letting Costco sell goods at very thin markups"
+    ],
+    "prompt": "Costco earned $1.41 billion in membership fees in a quarter when its net income was $2.51 billion. Why are these fees so central to its business model?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-11-07",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "Owners sell electricity under long-term contracts, which makes revenue steady, but their returns depend on borrowing cheaply. Equipment makers face thin, cyclical margins because prices fall fast when supply exceeds demand.",
+    "id": "2026-12-13:q10",
+    "kind": "profile",
+    "options": [
+     "Equipment makers, because panel and turbine prices rarely fall",
+     "Owners and operators, whose contracted power sales are steady but need cheap financing",
+     "Project developers, because permits and grid connections are guaranteed",
+     "Households, because rooftop solar is growing fastest everywhere"
+    ],
+    "prompt": "In the renewables value chain, which step is usually the largest stable profit pool, and what does it depend on?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "renewables-transition"
+   }
+  ]
  }
 }

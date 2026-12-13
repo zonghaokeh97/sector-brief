@@ -5165,5 +5165,525 @@
   "subindustry": "software-cloud",
   "summary": "Up to 303 million Anthropic shares held by select pre-IPO stockholders become eligible to trade on December 15, worth more than $25 billion at the $83 IPO price. Anthropic priced its IPO on November 18 and began trading on Nasdaq on November 19, raising about $81 billion. Its shares rose 4% on Friday as tech stocks rebounded. Further unlocks follow, with co-founders and larger holders mainly able to sell after first-quarter 2027 results or May 17, 2027, and the last lock-ups ending on November 18, 2027.",
   "tags": []
+ },
+ "2026-12-13-01": {
+  "companies": [
+   "astrazeneca",
+   "rhythm-pharmaceuticals"
+  ],
+  "date": "2026-12-13",
+  "headline": "AstraZeneca is in advanced talks to buy rare-obesity drugmaker Rhythm for about $10 billion",
+  "numbers": [
+   "Reported value: ~$10B",
+   "October offer: $124/share cash + $10 milestone",
+   "Rhythm close (Dec 11): $125.67",
+   "Imcivree Q3 sales: $92.1M (vs $51.3M)"
+  ],
+  "order": 1,
+  "sector": "healthcare",
+  "soWhat": "Big drugmakers buy small biotechs to add growth they cannot build fast enough in their own labs, and obesity is the largest new drug market of the decade. Rhythm treats rare forms of obesity caused by genetic or brain damage that weight-loss shots like Wegovy and Zepbound do not address well, which gives it pricing power in a small patient group. Paying about $10 billion for a drug selling roughly $370 million a year at its current pace only works if hopes of peak sales near $4.3 billion come true, so the open question is how fast the new approval turns into prescriptions.",
+  "sources": [
+   {
+    "title": "PiQ Markets: AstraZeneca in advanced talks to buy Rhythm Pharmaceuticals for about $10B",
+    "url": "https://piqmarkets.com/story/astrazeneca-in-advanced-talks-to-buy-rhythm-pharmaceuticals-for-about-10b"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "AstraZeneca is in advanced talks to buy Rhythm Pharmaceuticals, maker of the rare-obesity drug Imcivree, for about $10 billion, the Financial Times reported on December 13. AstraZeneca offered $124 a share in cash in October plus $10 a share tied to development milestones, and the two sides are now said to be discussing slightly better terms. Rhythm's shares closed at $125.67 on Friday, already above the cash part of that offer. Imcivree sales rose to $92.1 million in the third quarter from $51.3 million a year earlier, after the FDA cleared it in March for acquired hypothalamic obesity, and a deal could be announced as soon as this week.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-13-02": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "Iran says three oil tankers hit mines in Hormuz overnight, testing a market that had just priced in de-escalation",
+  "numbers": [
+   "Tankers Iran says were hit: 3",
+   "Ships hit since October: 66+ (IMO)",
+   "Brent Friday close: $84.77 (-6%)",
+   "Ships escorted by US: 4,500+"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "Oil prices now carry a smaller war premium, so confirmed attacks on tankers could quickly push them back up when markets reopen. Each incident raises insurance and freight costs for ships using the strait, which hurts Gulf exporters and their Asian buyers most and favors producers outside the region, such as US shale companies. The open question is whether the US escort program, which says it has protected more than 4,500 ships since the summer, can keep exports flowing if mine strikes are confirmed.",
+  "sources": [
+   {
+    "title": "CNBC: Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Iran's Revolutionary Guards navy said three oil tankers struck mines and caught fire in the Strait of Hormuz on Saturday night, one in the eastern strait and two north of Ghanem Island, and claimed it shot down a US MQ-9 drone. The claims could not be independently verified, and US Central Command said on Thursday that the strait remained clear of mines. The International Maritime Organization counts at least 66 commercial ships, mostly tankers, hit since October, with at least two sailors killed. The news follows a 6% fall in Brent on Friday to $84.77, its fifth weekly drop in six, as traders bet the war was winding down.",
+  "tags": []
+ },
+ "2026-12-13-03": {
+  "companies": [
+   "sinopec"
+  ],
+  "date": "2026-12-13",
+  "headline": "Sinopec says China's oil demand peaked in 2025 and will fall a record 8% this year",
+  "numbers": [
+   "2026 oil demand: ~716 Mt (-8%)",
+   "Gasoline: -9.8%",
+   "Diesel: -11.9%",
+   "Jet fuel: +1.3%",
+   "2027 forecast: ~720 Mt"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "China has been the biggest source of oil demand growth for years, so a peak there lowers the long-term ceiling for producers and refiners everywhere. Refiners lose the most: gasoline and diesel are their main products, and Chinese plants built for a growing market will push more fuel into export markets or close. Petrochemicals and jet fuel become the remaining growth areas. The open question is how much of this year's drop is temporary, driven by war prices, and returns once oil gets cheaper.",
+  "sources": [
+   {
+    "title": "OilPrice.com: China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html"
+   },
+   {
+    "title": "Hydrocarbon Processing: Sharp decline in China's oil consumption cements last year as demand peak",
+    "url": "https://hydrocarbonprocessing.com/news/2026/12/sharp-decline-in-chinas-oil-consumption-cements-last-year-as-demand-peak-think-tank-says/"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Sinopec's research institute said China's oil consumption peaked in 2025 and will fall a record 8% in 2026 to about 716 million tonnes, earlier than its previous forecast of a 2026 or 2027 peak. It expects gasoline use to drop 9.8% and diesel 11.9% from 2025, with jet fuel the only transport fuel still growing, up 1.3%. Consumption should recover only slightly in 2027, to about 720 million tonnes, and never regain the 2025 level. The institute said high prices from the Iran war sped up a shift to electric vehicles that was already underway.",
+  "tags": []
+ },
+ "2026-12-13-04": {
+  "companies": [
+   "netflix",
+   "fox-corporation",
+   "amazon"
+  ],
+  "date": "2026-12-13",
+  "headline": "Netflix reportedly wins US rights to the 2030 and 2034 men's World Cups for up to $4 billion",
+  "numbers": [
+   "Reported price: $3.75B–$4B",
+   "Margin over next bid: ~$700M",
+   "2026 final US audience: ~40M (Fox record)",
+   "Tournaments: 2030 and 2034"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "Live sports are one of the few things that still gather huge audiences at the same moment, which makes them valuable for selling ads and for keeping subscribers from cancelling. By outbidding broadcasters, a streamer turns a free-to-air event into a reason to subscribe, while traditional networks lose one of their biggest draws and the ad revenue that comes with it. The open question is whether every match will sit behind a standard Netflix subscription or some games will be sublicensed to broadcast TV to reach the widest audience.",
+  "sources": [
+   {
+    "title": "FOX 4: Netflix reportedly acquires US rights for 2030 and 2034 FIFA World Cups in $4B deal",
+    "url": "https://www.fox4news.com/news/netflix-acquires-us-rights-2030-2034-fifa-world-cups-4b-deal-putting-games-behind-paywall"
+   },
+   {
+    "title": "NBC Washington: Netflix wins US broadcast rights to 2030, 2034 men's World Cups",
+    "url": "https://www.nbcwashington.com/world-cup/netflix-wins-us-broadcast-rights-2030-2034-men-world-cups/4195247/"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "Netflix has won the US and Canadian rights to the 2030 and 2034 men's World Cups with a bid valued at $3.75 billion to $4 billion, according to a source cited by the New York Post. Its offer was reportedly about $700 million above the next bid, beating a joint bid from Fox and Univision and one from Amazon's Prime Video. Fox, which carried the last three men's tournaments and drew a record 40 million viewers for the 2026 final, said FIFA told it it would not keep the rights and criticized moving the games behind a paywall. Neither Netflix nor FIFA has confirmed the terms; Netflix already holds US rights to the 2027 and 2031 Women's World Cups.",
+  "tags": []
+ },
+ "2026-12-13-05": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "Japan unveils a record ¥66.3 trillion five-year defense plan, about 50% more than the current one",
+  "numbers": [
+   "Five-year military budget: ¥66.3T ($411B)",
+   "Increase vs current plan: ~50%",
+   "Total incl. related spending: ~¥90T ($558B)",
+   "Target: ~3% of GDP by FY2031"
+  ],
+  "order": 5,
+  "sector": "advanced-industries",
+  "soWhat": "A multi-year budget tells defense manufacturers how much they can expect to sell, which is what justifies building new factories and hiring. Japanese makers of missiles, ships, drones and ammunition gain most, along with foreign suppliers that sell to Japan's forces. The open question is how a country with heavy public debt pays for it: corporate tax increases are on the table, which would weigh on profits in every other industry.",
+  "sources": [
+   {
+    "title": "Korea Times (AP): Japan announces record defense spending to build up its military",
+    "url": "https://koreatimes.co.kr/world/20261212/japan-announces-record-defense-spending-to-build-up-its-military"
+   },
+   {
+    "title": "Spotlight Nepal: Japan to spend 66.3 trillion yen on defense over 5 years",
+    "url": "https://www.spotlightnepal.com/2026/12/11/japan-spend-663-trillion-yen-defense-over-5-years/"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "Prime Minister Sanae Takaichi announced a five-year military budget of 66.3 trillion yen ($411 billion) starting in April 2027, a record and about 50% more than the current plan. Including related security spending and support for the defense industry, the total reaches about 90 trillion yen ($558 billion). Annual spending would reach about 20 trillion yen in fiscal 2031, around 3% of GDP, up from 2% under the current plan. The money will go to combat drones, artificial intelligence and expanded weapons production to keep enough munitions for a long conflict, while financing, including possible corporate tax increases, is still to be decided.",
+  "tags": []
+ },
+ "2026-12-13-06": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-13",
+  "headline": "Nvidia plans to lease, not sell, its Vera Rubin systems to regional cloud providers to stop chips reaching China",
+  "numbers": [
+   "System: Vera Rubin",
+   "Ownership: kept by Nvidia for useful life",
+   "Conditions: end-user disclosure, inspections, location checks",
+   "Not covered: large US tech companies"
+  ],
+  "order": 6,
+  "sector": "tmt",
+  "soWhat": "Selling chips outright gives Nvidia cash up front and leaves the hardware's fate to buyers; leasing keeps the machines on its own books, adding control but also financing costs and the risk that older systems rent for less when leases end. Smaller clouds such as those in Asia lose flexibility, including the ability to pledge hardware as collateral for loans, which tilts the field toward hyperscalers like Amazon, Microsoft and Google that are not covered. The open question is whether lawmakers accept the plan as enough to end chip diversion.",
+  "sources": [
+   {
+    "title": "TrendForce: Nvidia eyes shift to AI hardware rentals for regional clouds",
+    "url": "https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green"
+   },
+   {
+    "title": "SCMP: Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+    "url": "https://scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Nvidia chief executive Jensen Huang proposed to lawmakers that the company keep ownership of the AI systems it supplies to regional cloud providers and rent them out instead of selling them, starting with its next-generation Vera Rubin systems. Providers could sell computing time but not resell the machines, and would have to disclose their end users, obtain any needed Commerce Department licenses and accept periodic on-site inspections and software checks of chip locations. Large US technology companies would not be covered, and Nvidia has not said which providers count as regional or how leases would be priced. The plan follows disclosures of US probes into AI chips diverted to China.",
+  "tags": []
+ },
+ "2026-12-13-07": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "Trump signs a stopgap that funds most of the US government through March 19, averting a holiday shutdown",
+  "numbers": [
+   "Senate vote: 82-14",
+   "Funding through: March 19, 2027",
+   "Full-year funding: VA, military construction, legislative branch"
+  ],
+  "order": 7,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Stopgap funding keeps paychecks and contracts flowing but freezes spending at last year's levels, so agencies generally cannot start new programs or sign many long-term contracts until a full budget passes. Government contractors and grant recipients face three more months of uncertainty about their pipelines. The open question is whether a Democratic Congress and a Republican White House can agree full-year budgets by March 19 or face a shutdown then.",
+  "sources": [
+   {
+    "title": "TIME: Trump signs stopgap funding bill to fund government through March",
+    "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march"
+   },
+   {
+    "title": "Courthouse News: Senate passes stopgap funding, narrowly staving off latest government shutdown",
+    "url": "https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown/"
+   }
+  ],
+  "subindustry": "public-sector",
+  "summary": "President Trump signed a three-month stopgap spending bill on Saturday after the Senate passed it 82-14 late on Friday, hours before funding was due to run out; the House had approved it on Wednesday. The bill funds most federal agencies through March 19, 2027, and gives a full year of funding to the Department of Veterans Affairs, military construction and the legislative branch. Senate Republican leader John Thune had dropped a broader year-end package that would have included the defense policy bill and the farm bill. By March, Democrats will control both the House and the Senate, setting up another funding fight.",
+  "tags": []
+ },
+ "2026-12-13-08": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "The ECB is set to raise rates to 2.75% on Thursday as central banks keep tightening against an energy shock",
+  "numbers": [
+   "Expected deposit rate: 2.75% (+0.25pt)",
+   "Economists expecting a hike: 73 of 73",
+   "Market-implied odds: ~94%",
+   "Eurozone inflation (Nov): 3.7%"
+  ],
+  "order": 8,
+  "sector": "macro",
+  "soWhat": "Higher rates make borrowing dearer for companies and households, which hits property, construction and heavily indebted firms first, while banks earn more on their loans. With the Fed, the ECB and the Bank of Japan all tightening at once, money is getting more expensive worldwide just as growth slows in economies like the UK and Japan. The open question is whether central banks stop once energy prices fall, as oil already has this month.",
+  "sources": [
+   {
+    "title": "Global Banking & Finance Review (Reuters poll): ECB to hike rates on December 17",
+    "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
+   },
+   {
+    "title": "MarketPulse: ECB set to raise rates in December as higher energy prices keep a March hike in play",
+    "url": "https://marketpulse.com/markets/ecb-set-to-raise-rates-in-december-as-higher-energy-prices-keep-a-march-hike-in-play"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "All 73 economists in a Reuters poll taken December 7-9 expect the European Central Bank to raise its deposit rate by a quarter point to 2.75% on December 17, and swaps price the move at about 94%. Eurozone inflation was 3.7% in November, far above the 2% target, as war-driven energy costs feed through to other prices. The Bank of Japan is also expected to raise rates at its meeting ending December 18, a week after the US Federal Reserve hiked to 4.00-4.25%. Economists are split on whether the ECB will raise rates again in March.",
+  "tags": []
+ },
+ "2026-12-13-09": {
+  "companies": [
+   "nasdaq",
+   "anthropic",
+   "general-motors",
+   "coreweave"
+  ],
+  "date": "2026-12-13",
+  "headline": "Nasdaq-100 adds Anthropic, GM, Hilton, Kimberly-Clark and Medline, and drops CoreWeave, in its annual reshuffle",
+  "numbers": [
+   "Companies added: 5",
+   "Companies removed: 5",
+   "Effective: before the open, Dec 21"
+  ],
+  "order": 9,
+  "sector": "financial-services",
+  "soWhat": "Index funds buy and sell by rule rather than by opinion, so joining a major index brings a wave of guaranteed demand and leaving it brings forced selling. That makes index providers powerful gatekeepers and makes inclusion valuable for newly listed companies like Anthropic, whose first large block of shares from early investors becomes sellable on December 15. The open question is how much of the expected index buying is already in share prices before December 21.",
+  "sources": [
+   {
+    "title": "RTTNews: Nasdaq revamps Nasdaq-100 index, adds Anthropic, GM, Hilton, Kimberly-Clark, Medline",
+    "url": "https://www.rttnews.com/3722782/nasdaq-revamps-nasdaq-100-index-adds-anthropic-gm-hilton-kimberly-clark-medline.aspx"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "Nasdaq said its annual review will add Anthropic, General Motors, Hilton, Kimberly-Clark and Medline to the Nasdaq-100 before the market opens on December 21. Alnylam Pharmaceuticals, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line will leave the index. Anthropic joins under the index's fast-entry provisions for large new listings. Funds that track the Nasdaq-100 will need to buy the new members and sell the departing ones around the change date.",
+  "tags": []
+ },
+ "2026-12-13-10": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "Europe's gas storage falls to about 60%, a record low for early December, even as LNG imports pull prices down",
+  "numbers": [
+   "EU storage: ~59-61% full",
+   "Germany storage: 47.4%",
+   "TTF: below €75/MWh (vs >€100 in Oct)",
+   "US LNG to Europe (Nov): 9.33 Mt (+35%)"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "Storage is Europe's winter buffer: gas injected in summer covers the cold months, so a low level means the region depends on LNG cargoes arriving week by week. That is good business for US exporters and traders, who can sell into Europe at a premium, but it leaves buyers exposed to any cold snap or shipping disruption. The open question is whether storage ends the winter so empty that Europe has to buy heavily next summer, which would keep prices high into 2027.",
+  "sources": [
+   {
+    "title": "GMK Center: European gas prices fall below €75/MWh in December",
+    "url": "https://gmk.center/en/news/european-gas-prices-fall-below-e75-mwh-in-december/"
+   },
+   {
+    "title": "Trading Economics: EU natural gas news",
+    "url": "https://tradingeconomics.com/commodity/eu-natural-gas/news/506333"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "EU gas storage was 60.9% full on December 7 and fell below 59% by December 10, the lowest for the time of year since records began in 2011; Germany's sites were only 47.4% full. Even so, Dutch TTF gas futures fell below €75 per megawatt hour on December 7 for the first time in two months, down from above €100 in late October. LNG imports to Europe reached their highest level since the Iran war began in November, with US shipments up 35% from October to 9.33 million tonnes. Prices briefly jumped to €78 on December 8 after a Qatari LNG tanker was struck near Hormuz.",
+  "tags": []
+ },
+ "2026-12-13-11": {
+  "companies": [
+   "reliance-industries",
+   "bp"
+  ],
+  "date": "2026-12-13",
+  "headline": "Reliance agrees to pay about $1.8 billion to end a decade-long dispute over gas taken from ONGC's fields",
+  "numbers": [
+   "Settlement: ₹163.71B (~$1.77B)",
+   "Reliance stake in block: 66.67%",
+   "2016 claim (all partners): $1.55B",
+   "Instalments: Dec 2026 and Apr 2027"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Gas reservoirs do not stop at licence boundaries, so when neighbouring blocks tap the same field the rules on who owns the gas decide who gets paid. Settling removes a long-running legal risk for Reliance and gives India's government cash, though interest pushed the bill above the original claim. The outcome sets a reference point for BP's talks and for other operators whose blocks sit next to state-company fields.",
+  "sources": [
+   {
+    "title": "Khaleej Times: Reliance to pay $1.8 billion to settle gas dispute with India",
+    "url": "https://www.khaleejtimes.com/asia/reliance-pay-nearly-2-billion-settle-gas-dispute-india"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Reliance Industries will pay 163.71 billion rupees (about $1.77 billion) to settle a decade-long dispute with India's government over gas that allegedly migrated from state-run ONGC's fields into the Krishna-Godavari basin block that Reliance operates, it said in a filing on December 11. The amount covers its 66.67% share of the claim plus interest and will be paid in two equal instalments, in December and April 2027, without admitting liability. The government had demanded $1.55 billion from Reliance and its partners in 2016, and the Supreme Court appointed a mediator in October. BP, which holds the remaining 33.33%, is negotiating its share separately.",
+  "tags": []
+ },
+ "2026-12-13-12": {
+  "companies": [
+   "orsted"
+  ],
+  "date": "2026-12-13",
+  "headline": "Ørsted's 924 MW Sunrise Wind sends first power to Long Island, with full operation due in late 2027",
+  "numbers": [
+   "Capacity: 924 MW",
+   "Turbines installed: 38 of 84",
+   "Homes served: ~600,000",
+   "Contract: 25-year fixed price",
+   "Full operation: H2 2027"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "Offshore wind costs a lot to build and little to run, so developers rely on long fixed-price contracts like this one to repay their debt, and every month before first power adds cost. First power marks the start of the switch from spending money to earning it. For New York, the farm adds large-scale supply close to its biggest demand center as power use rises; the open question is whether the remaining 46 turbines go in on schedule after years of setbacks for US offshore wind.",
+  "sources": [
+   {
+    "title": "Power Technology: Ørsted's Sunrise Wind produces first electricity",
+    "url": "https://www.power-technology.com/news/orsteds-sunrise-wind-produces-first-electricity/"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "Ørsted's Sunrise Wind farm, about 30 miles east of Montauk, New York, produced its first electricity while commissioning its high-voltage direct current link to shore, Power Technology reported on December 11. The 924 MW project will have 84 turbines, of which 38 are installed, and should power nearly 600,000 New York homes, roughly a fifth of Long Island's current electricity demand. It sells its output under a 25-year fixed-price contract with New York and expects full operation in the second half of 2027. Ørsted has also agreed nearly $170 million of host-community and tax-equivalent payments.",
+  "tags": []
+ },
+ "2026-12-13-13": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "The FDIC finalizes its rule letting banks issue stablecoins through subsidiaries, effective January 18",
+  "numbers": [
+   "Approved: Dec 10, 2026",
+   "Effective: Jan 18, 2027",
+   "Pass-through insurance for stablecoin holders: none"
+  ],
+  "order": 13,
+  "sector": "financial-services",
+  "soWhat": "Stablecoins are digital dollars backed by cash and short-term government debt, and so far they have mostly been issued by crypto firms that keep the interest earned on those reserves. A clear path for banks lets them compete for that income and keep customer money that might otherwise leave the banking system, while non-bank issuers face larger, regulated rivals. The difference between uninsured stablecoins and insured tokenized deposits will shape which kind of digital dollar businesses trust more.",
+  "sources": [
+   {
+    "title": "Duane Morris: FDIC finalizes GENIUS Act rule for bank-subsidiary stablecoin issuers",
+    "url": "https://blogs.duanemorris.com/bankinglaw/2026/12/10/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers/"
+   },
+   {
+    "title": "The Block: FDIC board approves final rule implementing GENIUS Act",
+    "url": "https://theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "The FDIC board approved its final rule implementing the GENIUS Act on December 10, setting out how banks it supervises can issue payment stablecoins through subsidiaries; the rule takes effect January 18, 2027. Issuing subsidiaries need FDIC approval and must meet standards on reserves, custody and redemption, and parent banks must leave them out when calculating their own regulatory capital. Reserves held at banks count as the issuer's corporate deposits, so individual token holders get no pass-through deposit insurance, while tokenized deposits that meet the legal definition of a deposit are insured like any other. The Federal Reserve has yet to finish its version of the rules.",
+  "tags": []
+ },
+ "2026-12-13-14": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "The House passes a five-year farm bill 376-43, allowing year-round E15 ethanol sales",
+  "numbers": [
+   "House vote: 376-43",
+   "Term: 5 years",
+   "E15 sales: year-round",
+   "SNAP cost shift delayed: 2 years"
+  ],
+  "order": 14,
+  "sector": "consumer-retail",
+  "soWhat": "Farm bills set the crop support, insurance and nutrition programs that underpin farm incomes for five years, so passage gives farmers and their lenders planning certainty. Year-round E15 lifts demand for corn-based ethanol, helping corn growers and ethanol plants while taking a little share from refiners' gasoline. Delaying the SNAP changes keeps more food-aid dollars flowing to grocery stores for now.",
+  "sources": [
+   {
+    "title": "OPB (AP): The House passes a 5-year farm bill with rare buy-in from both parties",
+    "url": "https://www.opb.org/article/2026/12/11/the-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties-senate-action-awaits/"
+   },
+   {
+    "title": "Farm Progress: US House passes farm bill by 376-43 margin",
+    "url": "https://www.farmprogress.com/farm-policy/u-s-house-passes-farm-bill-by-376-43-margin"
+   }
+  ],
+  "subindustry": "agriculture-food",
+  "summary": "The House passed a five-year farm bill on December 11 by 376 votes to 43, with every Democrat who voted backing it and all the opposition coming from Republicans. The bill allows year-round sales of E15, gasoline blended with 15% ethanol, and delays by two years the changes in last year's tax law that shift the cost of SNAP food aid onto states. Senate Majority Leader John Thune pledged to take it up next week.",
+  "tags": []
+ },
+ "2026-12-13-15": {
+  "companies": [],
+  "date": "2026-12-13",
+  "headline": "A federal ban on most hemp-derived THC drinks and gummies takes effect, threatening a $28 billion-plus industry",
+  "numbers": [
+   "Industry size: ~$28B–$40B",
+   "THC limit: 0.3% total, dry weight",
+   "Projected retail loss: $28.3B",
+   "Jobs at risk: ~225,000"
+  ],
+  "order": 15,
+  "sector": "consumer-retail",
+  "soWhat": "A loophole in the 2018 farm law let THC products be sold in convenience stores, bars and online outside state cannabis rules, creating a fast-growing category for small brands, drink makers and hemp farmers. Closing it pushes demand back toward licensed cannabis dispensaries, which gain, while hemp growers, processors and retailers lose a major product line. The open question is enforcement: if states keep allowing sales, the market may shrink less than the headline figures suggest.",
+  "sources": [
+   {
+    "title": "Axios: What to know about the new federal hemp and THC ban",
+    "url": "https://www.axios.com/2026/12/11/federal-thc-ban-drinks-gummies-hemp"
+   },
+   {
+    "title": "CBS News: Hemp ban on THC products takes effect",
+    "url": "https://cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "A federal ban on most hemp-derived THC products, such as drinks and gummies, took effect on December 11 after a 30-day delay, limiting hemp products to 0.3% total THC by dry weight, counting compounds like THCA and delta-8 THC. Estimates put the national market at $28 billion to nearly $40 billion, and a Whitney Economics study projected the ban could cut retail revenue by $28.3 billion and displace 225,000 jobs. A federal judge in Texas refused on Thursday to block it. How strictly federal agencies and states will enforce the ban is still unclear, according to the Congressional Research Service.",
+  "tags": []
+ },
+ "2026-12-13-16": {
+  "companies": [
+   "abbvie",
+   "genmab",
+   "johnson-johnson"
+  ],
+  "date": "2026-12-13",
+  "headline": "AbbVie-Genmab and J&J report late-stage blood cancer wins at the ASH meeting",
+  "numbers": [
+   "Epcoritamab combo risk reduction: up to 60%",
+   "Response rate: 69.4% vs 46.4%",
+   "Tec-Tal 12-month survival: 91.3%",
+   "Tec-Tal complete response or better: 65%"
+  ],
+  "order": 16,
+  "sector": "healthcare",
+  "soWhat": "Both drugs are bispecific antibodies, which latch onto a cancer cell and an immune cell at the same time, and they are moving from last-resort use into earlier treatment, where more patients are treated for longer. That is where sales grow, so the winners take share from older chemotherapy combinations and compete with costly one-time cell therapies such as CAR-T. The open question is how doctors weigh these ready-made drugs against cell therapies on side effects and cost.",
+  "sources": [
+   {
+    "title": "RTTNews: AbbVie epcoritamab-lenalidomide combo cuts risk of DLBCL progression by up to 60%",
+    "url": "https://www.rttnews.com/3722808/abbvie-epcoritamab-lenalidomide-combo-cuts-risk-of-dlbcl-progression-by-up-to-60-in-phase-3-trial.aspx"
+   },
+   {
+    "title": "RTTNews: J&J's Tec-Tal regimen shows PFS, survival benefit in Phase 3 multiple myeloma trial",
+    "url": "https://www.rttnews.com/3722809/j-j-s-tec-tal-regimen-shows-pfs-survival-benefit-in-phase-3-multiple-myeloma-trial.aspx"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "At the American Society of Hematology meeting, AbbVie and Genmab said epcoritamab plus lenalidomide cut the risk of disease progression or death by up to 60% versus standard chemotherapy in a Phase 3 trial in relapsed diffuse large B-cell lymphoma, with 69.4% of patients responding versus 46.4%. Johnson & Johnson said its Tec-Tal combination of Tecvayli and Talvey improved both progression-free and overall survival versus standard regimens in the Phase 3 MonumenTAL-6 trial in relapsed multiple myeloma, with 91.3% of patients alive at 12 months and 65% reaching a complete response or better. Pfizer, Gilead and Roche also presented blood cancer data over the weekend.",
+  "tags": []
+ },
+ "2026-12-13-17": {
+  "companies": [
+   "giorgio-armani",
+   "loreal",
+   "lvmh"
+  ],
+  "date": "2026-12-13",
+  "headline": "Armani nears the sale of a first 15% stake, with L'Oréal set to take about 10%",
+  "numbers": [
+   "Initial stake: 15%",
+   "Group valuation: €5B–€7B",
+   "Implied stake value: ~€1B",
+   "L'Oréal share: ~10%"
+  ],
+  "order": 17,
+  "sector": "consumer-retail",
+  "soWhat": "Fashion houses often license their names for products they do not make themselves, such as perfume, make-up and eyewear, and those licences can bring in a large share of a brand's sales. Taking equity protects L'Oréal's licence and gives it a voice in how the brand is run, without the cost of buying control. The open question is who buys the much larger stake that follows, which will decide whether Armani stays independent or joins a luxury group.",
+  "sources": [
+   {
+    "title": "Global Banking & Finance Review (Reuters): Armani could seal by year-end deal for initial 15% stake sale",
+    "url": "https://www.globalbankingandfinance.com/armani-seal-year-end-deal-initial-15-stake-sale-sources-say/"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Giorgio Armani's heirs could agree the sale of an initial 15% stake in the fashion group by year-end, possibly by Christmas, Reuters reported on December 13, citing sources. L'Oréal, which holds the Armani beauty licence until 2050, would take about 10%, EssilorLuxottica 2% to 3% and Armani family members 2% to 3%, while LVMH has chosen to stay out. Bankers value the group at €5 billion to €7 billion, implying about €1 billion for the stake. The founder's will, after his death in September 2025, requires a 15% sale within 12 to 18 months, followed by a further sale of 30% to 54.9% or a stock market listing.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-13-18": {
+  "companies": [
+   "maersk"
+  ],
+  "date": "2026-12-13",
+  "headline": "Container rates rise for a second week as carriers push Asia-Europe prices up before contract talks",
+  "numbers": [
+   "World Container Index: $4,358/FEU (+1% w/w, +123% y/y)",
+   "Shanghai–Rotterdam: $4,244 (+6%)",
+   "Shanghai–Los Angeles: $6,523 (-3%)",
+   "Capacity vs demand growth: +9.6% vs +2.3%"
+  ],
+  "order": 18,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Carriers push spot rates up in December because annual contracts with big shippers are negotiated against the prevailing market, so a strong finish locks in more revenue for 2027. The weak point is capacity: with fleets growing far faster than trade, rates are hard to hold once seasonal demand fades and ships returning to the shorter Suez route free up more vessels. Importers on Asia-Europe routes pay more now, while transpacific shippers have more bargaining power.",
+  "sources": [
+   {
+    "title": "ShipUniverse: Drewry World Container Index rises to $4,358 as December freight rate recovery continues",
+    "url": "https://shipuniverse.com/news/drewry-world-container-index-rises-to-4358-as-december-freight-rate-recovery-continues"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Drewry's World Container Index rose 1% to $4,358 per 40-foot container on December 10, a second straight weekly gain and 123% above a year earlier. Shanghai-Rotterdam rates rose 6% to $4,244 and Shanghai-Genoa 4% to $5,793, while Shanghai-Los Angeles fell 3% to $6,523. Maersk and CMA CGM announced peak-season surcharges on Asia-Europe routes from December 14 ahead of annual contract negotiations and Lunar New Year. Offered capacity this year is running 9.6% above 2025, against projected demand growth of 2.3%.",
+  "tags": []
+ },
+ "2026-12-13-19": {
+  "companies": [
+   "ryanair"
+  ],
+  "date": "2026-12-13",
+  "headline": "Ryanair says a breach at payment firm APEXX exposed the details of about 500,000 passengers",
+  "numbers": [
+   "Passengers affected: ~500,000",
+   "Breach date: ~Dec 3",
+   "Payment data exposed: none (per Ryanair)"
+  ],
+  "order": 19,
+  "sector": "consumer-retail",
+  "soWhat": "Airlines rely on outside firms for payments, booking and check-in, so a breach at a supplier exposes the airline's customers and brand even when its own systems are secure. Under European data rules, regulators can fine the companies responsible, and leaked booking references make passengers easy targets for phishing. The likely response across the industry is tighter vendor oversight and spreading payments across more than one processor to avoid a single point of failure.",
+  "sources": [
+   {
+    "title": "BleepingComputer: Ryanair data breach at payment provider impacts 500,000 passengers",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+   },
+   {
+    "title": "Irish Times: Personal details of half a million Ryanair passengers compromised",
+    "url": "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Ryanair said on December 11 that an unauthorized party accessed the database of its payment provider APEXX on or around December 3, exposing the names, contact details and booking references of about 500,000 passengers. The airline said no payment information was involved and its own IT systems were not affected. APEXX has stopped processing Ryanair payments while the incident is resolved, and Ryanair has notified data protection authorities.",
+  "tags": []
  }
 }
