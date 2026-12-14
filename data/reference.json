@@ -86,6 +86,23 @@
    "ticker": "NYSE: ANF",
    "updated": "2026-11-24"
   },
+  "absa-group": {
+   "businessModel": "Earns interest margins and fees from retail, business, corporate and investment banking in South Africa and a dozen other African countries.",
+   "competitors": [
+    "Standard Bank",
+    "FirstRand",
+    "Nedbank",
+    "Capitec",
+    "Equity Group"
+   ],
+   "hq": "Johannesburg, South Africa",
+   "name": "Absa Group",
+   "sector": "financial-services",
+   "size": "One of Africa's largest banks; ~R2 trillion in assets (approx., 2025)",
+   "subindustry": "banking",
+   "ticker": "JSE: ABG",
+   "updated": "2026-12-14"
+  },
   "accor": {
    "businessModel": "Franchises and manages hotels owned by others under brands from Ibis to Sofitel and lifestyle brands through Ennismore, earning fees tied to room revenue.",
    "competitors": [
@@ -925,6 +942,23 @@
    "ticker": "LSE: AZN (also US-listed)",
    "updated": "2026-11-01"
   },
+  "atlanticus": {
+   "businessModel": "Provides the technology, underwriting and funding behind credit cards and point-of-sale credit offered through bank, retail and healthcare partners, earning interest and fees.",
+   "competitors": [
+    "Synchrony",
+    "Bread Financial",
+    "Capital One",
+    "Mission Lane",
+    "Credit One Bank"
+   ],
+   "hq": "Atlanta, Georgia, US",
+   "name": "Atlanticus Holdings",
+   "sector": "financial-services",
+   "size": "Combined assets ~$8.5B expected after the Axiom deal (2026)",
+   "subindustry": "payments-fintech",
+   "ticker": "NASDAQ: ATLC",
+   "updated": "2026-12-14"
+  },
   "atlassian": {
    "businessModel": "Sells team-collaboration and developer software such as Jira and Confluence through cloud subscriptions and self-hosted Data Center licenses.",
    "competitors": [
@@ -1025,6 +1059,23 @@
    "ticker": "LSE: BME",
    "updated": "2026-11-12"
   },
+  "baker-hughes": {
+   "businessModel": "Sells oilfield services and equipment to oil and gas producers, plus gas turbines, compressors and LNG and power equipment through its industrial and energy technology arm.",
+   "competitors": [
+    "SLB",
+    "Halliburton",
+    "GE Vernova",
+    "Siemens Energy",
+    "TechnipFMC"
+   ],
+   "hq": "Houston, Texas, US",
+   "name": "Baker Hughes",
+   "sector": "energy-materials",
+   "size": "2026E adjusted EBITDA ~$5.3B (company guidance midpoint)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "NASDAQ: BKR",
+   "updated": "2026-12-14"
+  },
   "banco-bpm": {
    "businessModel": "Italian retail and commercial bank that earns net interest income from loans to households and small firms, plus fees from asset management and insurance partnerships.",
    "competitors": [
@@ -1072,6 +1123,23 @@
    "subindustry": "metals-mining",
    "ticker": "NYSE: B; TSX: ABX",
    "updated": "2026-11-11"
+  },
+  "bausch-health": {
+   "businessModel": "Sells branded and generic drugs in gastroenterology, dermatology and neurology, and owns a majority of eye-care company Bausch + Lomb.",
+   "competitors": [
+    "Teva",
+    "Viatris",
+    "Galderma",
+    "AbbVie",
+    "Sun Pharma"
+   ],
+   "hq": "Laval, Quebec, Canada",
+   "name": "Bausch Health",
+   "sector": "healthcare",
+   "size": "~$10B revenue (approx., 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NYSE: BHC",
+   "updated": "2026-12-14"
   },
   "bayer": {
    "businessModel": "Sells prescription drugs, consumer health products and crop science products (seeds and pesticides); profits depend on patented drugs and on seed and crop-protection pricing.",
@@ -1360,6 +1428,23 @@
    "subindustry": "metals-mining",
    "ticker": "ASX: BSL",
    "updated": "2026-10-26"
+  },
+  "bmw": {
+   "businessModel": "Builds and sells premium cars and motorcycles under BMW, Mini and Rolls-Royce, and earns financing and leasing income.",
+   "competitors": [
+    "Mercedes-Benz",
+    "Audi (Volkswagen)",
+    "Tesla",
+    "Lexus (Toyota)",
+    "Volvo Cars"
+   ],
+   "hq": "Munich, Germany",
+   "name": "BMW Group",
+   "sector": "advanced-industries",
+   "size": "~€140B revenue (approx., 2025)",
+   "subindustry": "automotive-mobility",
+   "ticker": "XETRA: BMW",
+   "updated": "2026-12-14"
   },
   "bnp-paribas": {
    "businessModel": "Universal bank earning net interest income from lending, plus fees from investment banking, asset management, insurance and payments.",
@@ -2082,6 +2167,23 @@
    "subindustry": "power-utilities",
    "ticker": "Nasdaq: CEG",
    "updated": "2026-11-10"
+  },
+  "continental": {
+   "businessModel": "Makes and sells tyres for new cars and the replacement market, plus industrial rubber products.",
+   "competitors": [
+    "Michelin",
+    "Bridgestone",
+    "Goodyear",
+    "Pirelli",
+    "Hankook"
+   ],
+   "hq": "Hanover, Germany",
+   "name": "Continental",
+   "sector": "advanced-industries",
+   "size": "~€20B revenue after spinning off auto parts (approx., 2025)",
+   "subindustry": "automotive-mobility",
+   "ticker": "XETRA: CON",
+   "updated": "2026-12-14"
   },
   "core-main": {
    "businessModel": "Distributes water, sewer and fire-protection pipes, valves, fittings and meters to contractors and cities from 370+ branches, earning a markup on products held in stock.",
@@ -2978,6 +3080,23 @@
    "subindustry": "travel-hospitality",
    "ticker": "NASDAQ: EXPE",
    "updated": "2026-11-26"
+  },
+  "expro": {
+   "businessModel": "Earns fees and equipment rentals for well construction, well testing, intervention and flow management services, mostly offshore.",
+   "competitors": [
+    "SLB",
+    "Halliburton",
+    "Baker Hughes",
+    "Weatherford",
+    "TechnipFMC"
+   ],
+   "hq": "Houston, Texas, US",
+   "name": "Expro Group",
+   "sector": "energy-materials",
+   "size": "Mid-cap oilfield services company; ~$1.5B revenue (approx., 2025)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "NYSE: XPRO",
+   "updated": "2026-12-14"
   },
   "exxonmobil": {
    "businessModel": "An integrated oil company that produces oil and gas, refines it into fuels and chemicals, and earns across the chain, with upstream profits tied to crude prices and refining profits to margins.",
@@ -4440,6 +4559,22 @@
    "ticker": "TSE: 285A",
    "updated": "2026-11-02"
   },
+  "kirkbi": {
+   "businessModel": "Holds the Lego founding family's stake in the LEGO Group and invests the dividends in attractions, renewable energy and listed and private companies.",
+   "competitors": [
+    "Exor",
+    "Investor AB",
+    "Cascade Investment",
+    "JAB Holding"
+   ],
+   "hq": "Billund, Denmark",
+   "name": "Kirkbi",
+   "sector": "consumer-retail",
+   "size": "Family investment company; controls the LEGO Group (approx.)",
+   "subindustry": "cpg",
+   "ticker": "Private (Kirk Kristiansen family)",
+   "updated": "2026-12-14"
+  },
   "kiwi-com": {
    "businessModel": "Online travel agency that combines flights from unrelated airlines into single itineraries (virtual interlining) and earns margins and protection fees on each booking.",
    "competitors": [
@@ -5098,6 +5233,23 @@
    "subindustry": "medtech",
    "ticker": "Nasdaq: MMSI",
    "updated": "2026-12-07"
+  },
+  "merlin-entertainments": {
+   "businessModel": "Earns ticket, hotel, food and merchandise revenue from Legoland resorts, Madame Tussauds, Sea Life, the London Eye and other attractions.",
+   "competitors": [
+    "Disney Parks",
+    "Universal (Comcast)",
+    "Six Flags",
+    "SeaWorld (United Parks)",
+    "Parques Reunidos"
+   ],
+   "hq": "Poole, UK",
+   "name": "Merlin Entertainments",
+   "sector": "consumer-retail",
+   "size": "2025 revenue £2.0B; underlying EBITDA £571M; 131 attractions in 22 countries",
+   "subindustry": "travel-hospitality",
+   "ticker": "Private (Kirkbi; Blackstone and CPP Investments until deal closes)",
+   "updated": "2026-12-14"
   },
   "meta": {
    "businessModel": "Sells advertising across Facebook, Instagram, WhatsApp and Messenger, and spends heavily on AI models, data centers and smart glasses.",
@@ -5844,6 +5996,23 @@
    "ticker": "Private (being acquired by Johnson & Johnson)",
    "updated": "2026-11-16"
   },
+  "oocl": {
+   "businessModel": "Earns freight rates for carrying containers on scheduled routes between Asia, Europe and the Americas, plus logistics services.",
+   "competitors": [
+    "MSC",
+    "Maersk",
+    "CMA CGM",
+    "Hapag-Lloyd",
+    "Evergreen"
+   ],
+   "hq": "Hong Kong",
+   "name": "OOCL (Orient Overseas Container Line)",
+   "sector": "infrastructure-logistics",
+   "size": "Fleet of ~1 million TEU capacity (approx., 2026); controlled by COSCO Shipping",
+   "subindustry": "transport-logistics",
+   "ticker": "HKEX: 0316 (parent OOIL)",
+   "updated": "2026-12-14"
+  },
   "openai": {
    "businessModel": "Develops AI models and sells access through ChatGPT subscriptions for consumers and businesses and through an API that developers pay for by usage.",
    "competitors": [
@@ -6302,6 +6471,23 @@
    "subindustry": "software-cloud",
    "ticker": "Private (Thoma Bravo)",
    "updated": "2026-10-19"
+  },
+  "puma": {
+   "businessModel": "Designs sports shoes, apparel and accessories and sells them through retailers, its own stores and online, plus royalties from licensing partners.",
+   "competitors": [
+    "Nike",
+    "Adidas",
+    "New Balance",
+    "Asics",
+    "On"
+   ],
+   "hq": "Herzogenaurach, Germany",
+   "name": "Puma",
+   "sector": "consumer-retail",
+   "size": "~€8B revenue (approx., 2025)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "XETRA: PUM",
+   "updated": "2026-12-14"
   },
   "pure-lithium": {
    "businessModel": "Develops lithium metal batteries that it says can be made without graphite, nickel or cobalt, aiming to license or manufacture them for vehicles and defense.",
@@ -6965,6 +7151,23 @@
    "ticker": "NASDAQ: STX",
    "updated": "2026-11-28"
   },
+  "seaspan": {
+   "businessModel": "Owns container ships and charters them to shipping lines on long fixed-rate contracts, earning steady daily hire.",
+   "competitors": [
+    "Danaos",
+    "Costamare",
+    "Global Ship Lease",
+    "Zodiac Maritime",
+    "Euroseas"
+   ],
+   "hq": "Hong Kong",
+   "name": "Seaspan",
+   "sector": "infrastructure-logistics",
+   "size": "One of the largest containership lessors; ~200 ships (approx., 2025)",
+   "subindustry": "transport-logistics",
+   "ticker": "Private (Atlas Corp, owned by Poseidon consortium)",
+   "updated": "2026-12-14"
+  },
   "sentinelone": {
    "businessModel": "Sells AI-based endpoint, cloud and identity security software as subscriptions, priced per device or workload.",
    "competitors": [
@@ -6981,6 +7184,23 @@
    "subindustry": "software-cloud",
    "ticker": "NYSE: S",
    "updated": "2026-12-04"
+  },
+  "serica-energy": {
+   "businessModel": "Produces and sells oil and gas from UK North Sea fields, often buying mature assets from larger companies and extending their lives.",
+   "competitors": [
+    "Harbour Energy",
+    "EnQuest",
+    "Ithaca Energy",
+    "TotalEnergies",
+    "Equinor"
+   ],
+   "hq": "London, UK",
+   "name": "Serica Energy",
+   "sector": "energy-materials",
+   "size": "Mid-sized UK North Sea producer; BP deal would roughly triple its scale (approx., 2026)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "LSE (AIM): SQZ",
+   "updated": "2026-12-14"
   },
   "servicenow": {
    "businessModel": "Sells subscription workflow software that automates IT, HR and customer service tasks for large companies, with multi-year contracts.",
@@ -8424,6 +8644,22 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NASDAQ: URBN",
    "updated": "2026-11-26"
+  },
+  "vanda-pharmaceuticals": {
+   "businessModel": "Sells a small portfolio of specialty drugs for sleep and psychiatric disorders and develops new candidates.",
+   "competitors": [
+    "Jazz Pharmaceuticals",
+    "Harmony Biosciences",
+    "Idorsia",
+    "Axsome Therapeutics"
+   ],
+   "hq": "Washington, DC, US",
+   "name": "Vanda Pharmaceuticals",
+   "sector": "healthcare",
+   "size": "Market cap ~$0.3B (approx., Dec 2026)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: VNDA",
+   "updated": "2026-12-14"
   },
   "var-energi": {
    "businessModel": "Explores for and produces oil and gas on the Norwegian Continental Shelf and sells it at market prices; majority-owned by Eni.",

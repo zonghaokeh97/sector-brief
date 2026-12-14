@@ -3529,5 +3529,252 @@
     "subindustry": "renewables-transition"
    }
   ]
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "extra": [
+   {
+    "answer": 3,
+    "explanation": "Royalties arrive with little cost or inventory, so they are high-margin. The flip side is counterparty risk: when United Legwear failed to pay, Puma took a €30 million impairment on top of a guided €80-130 million operating loss.",
+    "id": "2026-12-14:x01",
+    "kind": "today",
+    "options": [
+     "It is guaranteed by the government",
+     "It counts as revenue but never as profit",
+     "It lets the brand avoid paying any taxes",
+     "A partner makes and sells the goods and pays a royalty, so it costs the brand little"
+    ],
+    "prompt": "Puma's shares fell 12.5% after a licensing partner could not pay. Why is licensing income usually so valuable to a sports brand?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-14-11",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "The IEA still projects a surplus of about 2.5 million barrels a day in 2027, so traders look past current disruption. Iran's mine claims were not confirmed by US forces or shipowners, which is why prices barely reacted.",
+    "id": "2026-12-14:x02",
+    "kind": "today",
+    "options": [
+     "OPEC has raised prices for Asian buyers",
+     "High prices cut demand and non-Gulf supply keeps growing, so traders expect a 2027 glut",
+     "The Strait of Hormuz has been confirmed fully reopened",
+     "Refiners have stopped buying crude for winter"
+    ],
+    "prompt": "Gulf oil exports are about 28% below prewar levels, yet US crude is down about 26% since late October. What best explains the fall?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-14-06",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "£271 million of capex plus £336 million of interest is £607 million, more than the £571 million of EBITDA, so heavy debt left little for reinvestment. A patient family owner can carry that longer than funds that need an exit.",
+    "id": "2026-12-14:x03",
+    "kind": "today",
+    "options": [
+     "Capital spending of £271 million plus net interest of £336 million together exceeded it",
+     "Its theme parks were closed for most of the year",
+     "EBITDA already includes interest payments",
+     "It paid all its EBITDA out as dividends to Blackstone"
+    ],
+    "prompt": "Merlin had £571 million of underlying EBITDA in 2025. Why was that not enough?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-14-08",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 2,
+    "explanation": "Under a 15-year charter, the line pays daily hire instead of the purchase price, and lessors like Seaspan lock in steady income. OOCL is also buying 12 ships outright for about $1.69 billion.",
+    "id": "2026-12-14:x04",
+    "kind": "today",
+    "options": [
+     "Ownership of the ship after one year",
+     "Freedom from all fuel costs",
+     "Capacity without paying the full ship price upfront, while the lessor earns fixed hire",
+     "A guarantee that freight rates will rise"
+    ],
+    "prompt": "OOCL is chartering 15 of its 27 new ships from lessors rather than buying them. What does a long charter mainly give the shipping line?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-14-12",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 1,
+    "explanation": "The truce protects trade flows that depend on the other side: Chinese demand for US soybeans and ethane, and US access to Chinese rare earths for magnets and motors. It expires January 10 unless extended.",
+    "id": "2026-12-14:x05",
+    "kind": "today",
+    "options": [
+     "Domestic hotel chains",
+     "Soybean farmers, chemical exporters and manufacturers that need rare-earth magnets",
+     "Local utilities",
+     "Movie theaters"
+    ],
+    "prompt": "The US-China truce eased US export limits on ethane and Chinese limits on rare earths. Which US businesses gain most if it is extended?",
+    "sector": "macro",
+    "storyId": "2026-12-14-07",
+    "subindustry": "macro"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "BP said the assets no longer compete for capital against its larger projects, while for Serica they roughly triple its scale and can be run more intensively. The buyer also takes on about $1.3 billion of decommissioning liabilities, so it must keep the fields producing to earn back the price.",
+    "id": "2026-12-14:q01",
+    "kind": "today",
+    "options": [
+     "Specialists pay no tax on North Sea production",
+     "BP is required by law to sell to a UK-listed company",
+     "Mature fields no longer compete for capital at BP but are core for a focused operator",
+     "Serica plans to close the fields and keep the clean-up money"
+    ],
+    "prompt": "BP is selling its last UK North Sea fields, about 80,000 barrels a day, to the much smaller Serica. What best explains why a mid-sized specialist is the natural buyer?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-14-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Eliquis earned $14.44 billion in 2025, about 30% of revenue, and goes generic in 2028. That is why the stroke trial failure hurt the shares so much: it raises the stakes on the atrial fibrillation trial due in early 2027.",
+    "id": "2026-12-14:q02",
+    "kind": "today",
+    "options": [
+     "About 30%, with patent loss in 2028",
+     "About 10%, with patent loss in 2035",
+     "About 50%, with patent loss in 2026",
+     "About 5%, with patent loss in 2030"
+    ],
+    "prompt": "Milvexian was meant to replace Eliquis. Roughly what share of Bristol Myers' revenue did Eliquis provide in 2025, and when does it lose patent protection?",
+    "sector": "healthcare",
+    "storyId": "2026-12-14-02",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "The reading, the highest since 1991, backs an expected hike to 1.5% this week. Higher Japanese rates support the yen and can pull money back from overseas bonds, which affects borrowing costs elsewhere. Capex actually rose 11.4%, so the first option is wrong.",
+    "id": "2026-12-14:q03",
+    "kind": "today",
+    "options": [
+     "It forces Japanese firms to cut capital spending",
+     "It means the yen will be pegged to the dollar",
+     "It shows Japanese exporters have stopped selling AI chips",
+     "It supports further BOJ rate hikes, which can draw Japanese savings home from foreign bonds"
+    ],
+    "prompt": "Japan's Tankan index for large manufacturers rose to +27. Why does this matter beyond Japan?",
+    "sector": "macro",
+    "storyId": "2026-12-14-03",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "Airlines pay much of a jet's price on delivery, so each slip defers billions; one estimate puts $1 billion to $1.5 billion of Boeing's 2027 cash at risk. The program is already about seven years late with more than $15 billion of charges.",
+    "id": "2026-12-14:q04",
+    "kind": "today",
+    "options": [
+     "Boeing must refund all 777X orders immediately",
+     "A widebody jet brings in most of its cash at delivery, so slips push cash further out",
+     "Engine makers pay Boeing only after certification",
+     "Delays raise Boeing's tax rate"
+    ],
+    "prompt": "GE's fix for a 777X engine seal failed testing. Why does a delay like this hurt Boeing's cash flow so directly?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-14-04",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "Baker Hughes receives $1.925 billion in cash to cut debt and invest in faster-growing areas, plus shares worth $1.225 billion that rise if offshore work recovers. Expro management runs the combined company, so Baker Hughes does not control it.",
+    "id": "2026-12-14:q05",
+    "kind": "today",
+    "options": [
+     "It avoids any need for regulatory approval",
+     "It lets Baker Hughes book the full price as cash today",
+     "It keeps exposure to an offshore upturn while freeing cash and focus for gas and power equipment",
+     "It makes Expro a subsidiary that Baker Hughes fully controls"
+    ],
+    "prompt": "Baker Hughes is taking more than a third of the $3.5 billion price for its subsea unit in Expro shares, ending with about 47% of Expro. What does that structure achieve?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-14-05",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Atlanticus wants Axiom's charter so it can fund loans with deposits, usually the cheapest money a lender can get, instead of partner fees and wholesale funding. In return it becomes a bank holding company under Fed supervision and expects the deal to slightly dilute earnings at first.",
+    "id": "2026-12-14:q06",
+    "kind": "today",
+    "options": [
+     "Whether cheaper deposit funding outweighs the cost of tighter bank regulation",
+     "How many branches the small bank has",
+     "Whether the bank's logo is better known",
+     "How fast the fintech can close the bank's branches"
+    ],
+    "prompt": "A fintech that runs credit card programs through partner banks buys a small bank with about $716 million of assets. Which factor matters most for whether the deal pays off?",
+    "sector": "financial-services",
+    "storyId": "2026-12-14-10",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 1,
+    "explanation": "The Americas, still its largest market, fell 16% with comparable sales down 19%, while international revenue rose 8% and mainland China 12%. Growth abroad is not yet big enough to offset the US slump, which is why profit fell 39%.",
+    "id": "2026-12-09:q04",
+    "kind": "review",
+    "options": [
+     "Both fell by about 9%",
+     "Americas revenue fell 16% while international revenue rose 8%",
+     "Americas grew 8% while China fell 16%",
+     "International fell 19% while Americas was flat"
+    ],
+    "prompt": "Lululemon's quarterly revenue fell 9%. How did its two main regions compare?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-09-04",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 1,
+    "explanation": "Carriers buy fiber because customers who take both broadband and mobile cancel less and pay more in total. Verizon is paying $6.5 billion for Fidium, about double the $3.1 billion paid in 2024, so the deal depends on selling bundles across those 2 million fiber locations.",
+    "id": "2026-12-07:q06",
+    "kind": "review",
+    "options": [
+     "How many retail stores the regional operator owns",
+     "How many of the carrier's mobile customers also take its fiber, reducing cancellations",
+     "Whether the fiber network keeps its old brand name",
+     "Whether the carrier's share price rose earlier this year"
+    ],
+    "prompt": "A national carrier pays about twice what private owners paid two years earlier for a regional fiber network covering about 2 million fiber locations. Which factor matters most for whether the price pays off?",
+    "sector": "tmt",
+    "storyId": "2026-12-07-04",
+    "subindustry": "telecom"
+   },
+   {
+    "answer": 3,
+    "explanation": "Albemarle spent more than three years cutting costs at Kemerton and still could not make it viable, and a Canaccord analyst pointed to structural power, labour and logistics costs rather than prices alone. Albemarle already owns stakes in nearby mines, so mine ownership did not save the refinery.",
+    "id": "2026-12-08:q06",
+    "kind": "review",
+    "options": [
+     "Owning the lithium mine that supplies it",
+     "Having a plant near a port for shipping",
+     "Securing a high lithium price for one year",
+     "Running costs for power, labour and logistics versus Chinese converters"
+    ],
+    "prompt": "A Western company plans a plant to turn mined lithium concentrate into battery chemicals. Based on Albemarle's Kemerton closure, which factor matters most for whether it pays?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-08-08",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 2,
+    "explanation": "Once a well is drilled, lifting another barrel costs far less than Brent, so production earnings jump when prices rise. Exploration is high-risk with many dry holes, and producers are price takers when they sell, so the transport step is not where they earn most.",
+    "id": "2026-12-14:q10",
+    "kind": "profile",
+    "options": [
+     "Exploration, because each discovery is sold for cash right away",
+     "Development, because rig contractors are paid upfront",
+     "Production, because each extra barrel from a drilled well costs far less than the market price",
+     "Transport to market, because producers set their own prices"
+    ],
+    "prompt": "In the upstream oil and gas chain, which step is usually the largest profit pool, and why?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "oil-gas-upstream"
+   }
+  ]
  }
 }

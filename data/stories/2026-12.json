@@ -5685,5 +5685,456 @@
   "subindustry": "travel-hospitality",
   "summary": "Ryanair said on December 11 that an unauthorized party accessed the database of its payment provider APEXX on or around December 3, exposing the names, contact details and booking references of about 500,000 passengers. The airline said no payment information was involved and its own IT systems were not affected. APEXX has stopped processing Ryanair payments while the incident is resolved, and Ryanair has notified data protection authorities.",
   "tags": []
+ },
+ "2026-12-14-01": {
+  "companies": [
+   "bp",
+   "serica-energy"
+  ],
+  "date": "2026-12-14",
+  "headline": "BP agrees to sell its UK North Sea business to Serica for up to $3.6 billion, ending more than 60 years of production there",
+  "numbers": [
+   "Maximum value: $3.6B ($2.45B upfront)",
+   "Production: ~80,000 boe/d (BP share, 2026)",
+   "Decommissioning taken on: ~$1.3B",
+   "Staff transferring: ~1,000"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Mature basins like the UK North Sea tend to move from the majors to smaller specialists: for BP the fields no longer compete for capital against its larger projects, while a focused operator can squeeze more from ageing infrastructure. The price also shifts the long tail of clean-up costs, which is a large hidden liability in old basins, although about 75% of the transferred liabilities do not fall due until after 2040. The open question is whether UK tax and licensing policy lets the buyer earn enough to justify the contingent payments.",
+  "sources": [
+   {
+    "title": "CNBC: BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+    "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
+   },
+   {
+    "title": "Investing.com via Yahoo Finance: BP to sell North Sea business to Serica Energy for up to $3.6 bln",
+    "url": "https://finance.yahoo.com/energy/articles/bp-sell-north-sea-business-001336028.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "BP will sell its four remaining producing UK North Sea assets (ETAP in the Central North Sea and Glen Lyon, Clair and Clair Ridge west of Shetland) to London-listed Serica Energy. Serica pays $2.45 billion at completion plus up to $1.15 billion tied to future production and project milestones. The assets produce about 80,000 barrels of oil equivalent a day of BP's share, and Serica takes on about $1.3 billion of decommissioning liabilities, while BP keeps $2.8 billion of provisions for fields outside the sale. About 1,000 staff move to Serica, and the deal is expected to close by the end of 2027, the day before BP's strategy update.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-14-02": {
+  "companies": [
+   "bristol-myers-squibb",
+   "johnson-johnson",
+   "bayer"
+  ],
+  "date": "2026-12-14",
+  "headline": "Bristol Myers' blood thinner milvexian fails a late-stage stroke trial, and its shares drop about 8-10% before the open",
+  "numbers": [
+   "Eliquis 2025 sales: $14.44B (~30% of revenue)",
+   "Eliquis patent expiry: 2028",
+   "BMS premarket move: about -8% to -10%",
+   "AF trial readout: Q1 2027"
+  ],
+  "order": 2,
+  "sector": "healthcare",
+  "soWhat": "Big drugmakers live with patent cliffs: when a blockbuster goes generic, its sales can fall by most of their value within a few years, so a replacement product is worth a great deal. This failure makes Bristol more dependent on the atrial fibrillation trial, a market analysts say is about ten times the size of stroke, and raises pressure to buy growth through acquisitions. The winner for now is Bayer, whose approved drug in the same class faces one less competitor.",
+  "sources": [
+   {
+    "title": "CNBC: Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
+    "url": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html"
+   },
+   {
+    "title": "Quartz: Bristol Myers, J&J blood thinner milvexian fails stroke trial",
+    "url": "https://qz.com/bristol-myers-jj-milvexian-stroke-trial-fails-121426"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The Phase 3 LIBREXIA Stroke trial, run with Johnson & Johnson, found that milvexian added to standard care cut repeat strokes numerically but did not prove better than placebo. Bristol Myers shares fell roughly 7-10% in premarket trading and J&J about 1%, while Bayer, which won US approval last month for a rival drug in the same factor XIa class, rose more than 6%. Bristol had positioned milvexian as the successor to Eliquis, which earned $14.44 billion in 2025, about 30% of its revenue, and loses patent protection in 2028. A larger trial in atrial fibrillation reports in the first quarter of 2027.",
+  "tags": []
+ },
+ "2026-12-14-03": {
+  "companies": [],
+  "date": "2026-12-14",
+  "headline": "Japan's big manufacturers are their most upbeat since 1991, clearing the way for a Bank of Japan rate hike this week",
+  "numbers": [
+   "Large manufacturers index: +27 (from +24)",
+   "Highest since: May 1991",
+   "Large manufacturers' capex: +11.4%",
+   "Expected BOJ rate: 1.5% (from 1.25%)"
+  ],
+  "order": 3,
+  "sector": "macro",
+  "soWhat": "The Tankan is the clearest read on Japanese corporate health, and a strong reading lets the central bank keep raising rates after decades near zero. Higher Japanese rates support the yen, which trades near 161 per dollar, and can pull Japanese savings home from foreign bonds, which matters for global borrowing costs. The open question is the forecast drop to +23: profits are leaning heavily on one theme, AI hardware, and on price increases that could start to hurt domestic demand.",
+  "sources": [
+   {
+    "title": "Investing.com: Japan business sentiment hits 35-year high in December quarter",
+    "url": "https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
+   },
+   {
+    "title": "Stock Analysis: Japan Tankan large manufacturers' index rises from 24 to 27",
+    "url": "https://stockanalysis.com/news/japan-tankan-large-manufacturers-december-2026/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Bank of Japan's quarterly Tankan survey showed large manufacturers' sentiment rising to +27 from +24, the seventh straight improvement, the highest since May 1991 and above the +26 forecast. Large non-manufacturers rose to +36 from +35, and big manufacturers raised capital spending 11.4%. The BOJ credited demand for AI and chip-related goods and firms' ability to pass higher costs on to customers. Companies expect conditions to weaken to +23 by March, citing costs and uncertainty about AI demand, and markets price a rise in the policy rate to 1.5% from 1.25% at the December 17-18 meeting.",
+  "tags": []
+ },
+ "2026-12-14-04": {
+  "companies": [
+   "boeing",
+   "ge-aerospace"
+  ],
+  "date": "2026-12-14",
+  "headline": "GE's fix for a 777X engine seal fails testing, and Boeing and GE shares fall about 4% and 2-3%",
+  "numbers": [
+   "777X delay: ~7 years vs original plan",
+   "Program charges to date: >$15B",
+   "2027 cash at risk (analyst): $1B-1.5B",
+   "Boeing premarket move: about -4%"
+  ],
+  "order": 4,
+  "sector": "advanced-industries",
+  "soWhat": "A widebody jet earns its maker most of its cash at delivery, so each slip pushes money further out: one analyst estimate puts $1 billion to $1.5 billion of Boeing's 2027 cash at risk from 777X timing. Airlines waiting for the jet must keep older planes flying longer, which tightens the market for widebody capacity and helps lessors and Airbus. The open question is whether GE's second design can be validated quickly enough to hold the 2027 date.",
+  "sources": [
+   {
+    "title": "Investing.com: Boeing, GE Aerospace fall as 777X engine fix fails testing",
+    "url": "https://www.investing.com/news/stock-market-news/boeing-ge-aerospace-fall-as-777x-engine-fix-fails-testing-5085150"
+   },
+   {
+    "title": "Blockonomi: Failed engine fix puts $1.5B of 777X cash at risk",
+    "url": "https://blockonomi.com/boeing-ba-stock-failed-engine-fix-puts-1-5b-of-777x-cash-at-risk/"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "Boeing said on Sunday that GE Aerospace's redesigned mid-seal for the GE9X engine, the part that joins the front and rear sections of the engine, failed validation testing. GE first disclosed the durability problem in February and is now switching to an alternative design it developed in parallel, and it has told Boeing and the FAA. Boeing still expects the 777X to enter service in 2027, about seven years late, after more than $15 billion of program charges, and certification flight tests continue with extra engine inspections. Boeing shares fell about 4% before the open and GE Aerospace about 2-3%.",
+  "tags": []
+ },
+ "2026-12-14-05": {
+  "companies": [
+   "baker-hughes",
+   "expro"
+  ],
+  "date": "2026-12-14",
+  "headline": "Baker Hughes sells its subsea and pressure systems unit to Expro for $3.5 billion and will own 47% of the combined company",
+  "numbers": [
+   "Deal value: $3.5B (~7x 2026E EBITDA)",
+   "Cash to Baker Hughes: $1.925B",
+   "Baker Hughes stake in Expro: ~47%",
+   "Cost savings target: ~$150M a year"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "Oilfield equipment makers are reshaping their portfolios: offshore hardware is lumpy, contract-driven work, while gas turbines and power equipment for LNG and data centers grow faster and earn steadier margins. By taking much of the price in Expro stock, Baker Hughes keeps exposure to an offshore upturn without running the business itself. For Expro, adding subsea hardware to its well-testing and intervention services creates a larger offshore specialist that can bid for more of each project.",
+  "sources": [
+   {
+    "title": "Baker Hughes press release (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-1.htm"
+   },
+   {
+    "title": "Investing.com: Premarket movers",
+    "url": "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Baker Hughes agreed to sell its Subsea & Surface Pressure Systems business, which makes subsea production systems and flexible pipe, to oilfield services firm Expro for $3.5 billion, about 7 times the unit's expected 2026 EBITDA. Baker Hughes gets $1.925 billion in cash, $350 million of Expro preferred shares paying 9.5% a year and about 98.9 million new Expro shares worth $1.225 billion, leaving it with about 47% of the enlarged Expro. Expro expects about $150 million of annual cost savings, and the deal should close in the second half of 2027. Baker Hughes will use the cash to cut debt and invest in higher-growth areas such as power and gas technology.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-14-06": {
+  "companies": [],
+  "date": "2026-12-14",
+  "headline": "Oil edges up from a four-month low after a 25% slide since October, as Iran's tanker mine claims go unconfirmed",
+  "numbers": [
+   "Brent Friday settle: $84.77 (lowest since August)",
+   "US crude fall since Oct 30: ~26%",
+   "November world supply: 103.1M b/d (-2.3M)",
+   "IEA 2027 surplus: ~2.5M b/d"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Prices are falling even with Gulf exports well below normal because high prices have cut demand and supply from outside the Gulf keeps growing, so traders now look past the war to a glut next year. Lower crude helps airlines, chemical makers and consumers, and squeezes higher-cost producers and the windfall that oil majors have used for buybacks. The open question is whether new attacks are confirmed: a verified hit on a tanker would quickly bring back the risk premium.",
+  "sources": [
+   {
+    "title": "24/7 Wall St.: Oil prices are now in a bear market, down 25% since October",
+    "url": "https://247wallst.com/investing/2026/12/14/oil-prices-are-now-in-a-bear-market-down-25-since-october/"
+   },
+   {
+    "title": "BNN Bloomberg (AP): World shares mostly gain",
+    "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street"
+   },
+   {
+    "title": "The Tech Pencil: World Report, December 13, 2026 (citing IEA)",
+    "url": "https://thetechpencil.com/article/world-report-2026-12-13"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent rose about 1.3% to near $86 a barrel on Monday after settling at $84.77 on Friday, its lowest since August, and US crude was near $78. US crude has fallen about 26% since its October 30 close of $104.12, putting oil in a bear market. Iran's Revolutionary Guards said five tankers hit mines in the Strait of Hormuz, but US Central Command said the main shipping lanes remain clear and no owner or insurer has named a damaged ship. The IEA estimates world supply fell 2.3 million barrels a day in November to 103.1 million, with Gulf exports 28% below prewar levels, yet it still projects a surplus of about 2.5 million barrels a day in 2027.",
+  "tags": []
+ },
+ "2026-12-14-07": {
+  "companies": [],
+  "date": "2026-12-14",
+  "headline": "The G20 opens in Miami as Trump and Xi prepare to extend a US-China trade truce that expires January 10",
+  "numbers": [
+   "Truce expiry: January 10, 2027",
+   "Peak US tariff on China (2025): up to 145%",
+   "Proposed new tariffs: 15%-35%",
+   "Imports they could cover: ~3/5 of US total"
+  ],
+  "order": 7,
+  "sector": "macro",
+  "soWhat": "The truce matters most to businesses that depend on the other side's inputs: US farmers selling soybeans, chemical makers exporting ethane, and manufacturers that need Chinese rare earths for magnets and motors. An extension keeps supply chains stable but does not remove the risk, because chip export rules and the proposed broad tariffs could still trigger retaliation. Officials have played down hopes of major announcements, so the open question is whether the extension comes with firm purchase commitments or only a new deadline.",
+  "sources": [
+   {
+    "title": "AP via WHEC: Trump says US and China will extend a trade truce",
+    "url": "https://www.whec.com/ap-top-news/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+   },
+   {
+    "title": "Farm Progress: Trump says U.S. will extend its trade truce with China",
+    "url": "https://www.farmprogress.com/farm-policy/trump-says-u-s-will-extend-its-trade-truce-with-china"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Leaders meet on Monday and Tuesday at Trump National Doral, with trade, AI and energy on the agenda, and Trump hosts Xi Jinping for dinner on Tuesday, their fourth meeting this year. Trump said last week the truce would be extended, without saying for how long, and Beijing has not confirmed it. Under the truce, in place since June 2025, both sides scaled back tariffs that had peaked at up to 145%, the US eased export limits on chip technology and ethane, and China eased access to rare earths. Separately, the administration has proposed new tariffs of 15% to 35% on imports from China, the EU and a dozen other economies that could cover about three-fifths of US imports.",
+  "tags": []
+ },
+ "2026-12-14-08": {
+  "companies": [
+   "kirkbi",
+   "merlin-entertainments",
+   "blackstone",
+   "cpp-investments"
+  ],
+  "date": "2026-12-14",
+  "headline": "The Lego family's holding company buys out Blackstone and CPP to take full control of Legoland operator Merlin",
+  "numbers": [
+   "Stake bought: 52.5%",
+   "2025 revenue: £2.0B",
+   "2025 underlying EBITDA: £571M",
+   "Net debt (end-2025): £3.85B"
+  ],
+  "order": 8,
+  "sector": "consumer-retail",
+  "soWhat": "Theme parks have high fixed costs, so profits depend on keeping visitor numbers up while reinvesting in rides and hotels; with heavy debt, interest payments ate the cash that should fund that reinvestment. A patient family owner with cash from booming toy sales can carry the business longer than private equity funds that need an exit, and Legoland strengthens the Lego brand. The open question is whether Kirkbi will pay down Merlin's debt, which would free cash for the turnaround.",
+  "sources": [
+   {
+    "title": "Skift: Lego's owners buy Merlin, taking full control of a struggling theme park empire",
+    "url": "https://skift.com/2026/12/11/legos-owners-buy-merlin-taking-full-control-of-a-struggling-theme-park-empire/"
+   },
+   {
+    "title": "License Global: LEGO Holding to acquire full ownership of Merlin Entertainments",
+    "url": "https://www.licenseglobal.com/entertainment/lego-holding-to-acquire-full-ownership-of-merlin-entertainments-from-blackstone-and-cpp-investments"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Kirkbi, the Kirk Kristiansen family's investment company, agreed through LEGO Holding to buy the 52.5% of Merlin Entertainments it does not own from Blackstone (32%) and CPP Investments (15.5%). The price was not disclosed, and the deal should close in the first half of 2027. Merlin runs 131 attractions in 22 countries, including 11 Legoland resorts, Madame Tussauds, Sea Life and the London Eye. In 2025 it had £2 billion of revenue and £571 million of underlying EBITDA, but capital spending of £271 million and net interest of £336 million together exceeded that EBITDA, and it ended the year with £3.85 billion of net debt.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-14-09": {
+  "companies": [
+   "openai",
+   "softbank-group",
+   "anthropic"
+  ],
+  "date": "2026-12-14",
+  "headline": "SoftBank jumps almost 6% on a report that OpenAI wants to be ready for a stock listing in the first half of 2027",
+  "numbers": [
+   "OpenAI last valuation: $1.25T (Nov 2026)",
+   "OpenAI annualized revenue: ~$50B",
+   "SoftBank move: +5.85%",
+   "Anthropic shares unlocking Dec 15: ~303M"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "A listing would give early backers such as SoftBank a market price and a path to sell, which matters because SoftBank borrowed heavily to fund its OpenAI commitments. Public markets also force more disclosure on how fast AI revenue grows relative to the huge spending on chips and data centers. The open question is whether OpenAI can justify a valuation above $1.25 trillion if its revenue growth has slowed.",
+  "sources": [
+   {
+    "title": "Stock Analysis: OpenAI targets 1H 2027 listing",
+    "url": "https://stockanalysis.com/news/openai-aims-ipo-first-half-2027"
+   },
+   {
+    "title": "Swingfolio: US morning brief, December 14, 2026",
+    "url": "https://swingfolio.com/daily/us/2026-12-14/morning"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Business Insider reported that OpenAI privately aims to be ready to go public in the first half of 2027, possibly as early as the start of the year, though the size and valuation are undecided. OpenAI was valued at $1.25 trillion in its November funding round, and its annualized revenue reportedly stalled at about $50 billion in November, nearly 20% below its internal plan. Anthropic, valued at about $1.5 trillion on its first trading day, is the benchmark: its shares closed Friday about 47% above the $83 IPO price but fell about 3.5% on Monday ahead of a lockup expiry on December 15. SoftBank, one of OpenAI's largest backers, rose 5.85% in Tokyo.",
+  "tags": []
+ },
+ "2026-12-14-10": {
+  "companies": [
+   "atlanticus"
+  ],
+  "date": "2026-12-14",
+  "headline": "Credit card fintech Atlanticus buys Axiom Bank for about $87 million to get its own bank charter and deposits",
+  "numbers": [
+   "Price: $87.2M (1.0x book value)",
+   "Axiom Bank assets: ~$716M",
+   "Combined assets: ~$8.5B",
+   "Approvals needed: OCC and Federal Reserve"
+  ],
+  "order": 10,
+  "sector": "financial-services",
+  "soWhat": "Fintech lenders that rely on partner banks pay those banks fees and depend on more expensive wholesale funding; owning a charter lets them gather deposits, which are usually the cheapest source of money for lending. The trade-off is heavier regulation, capital rules and supervision. Buying a small existing bank is often faster than applying for a new charter, which is why more fintechs are taking this route.",
+  "sources": [
+   {
+    "title": "Atlanticus announces agreement to acquire Axiom Bank (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/atlanticus-announces-agreement-acquire-axiom-133000408.html"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Atlanticus, which runs credit card programs through partner banks and retailers, agreed to buy Axiom Bancshares, parent of Orlando-based Axiom Bank, in an all-stock deal priced at Axiom's book value, $87.2 million as of September 30. Axiom has about $716 million of assets, and the combined group would have about $8.5 billion. The charter lets Atlanticus fund loans with deposits and launch its own national card program, and it will become a bank holding company supervised by the Federal Reserve. The deal needs OCC, Fed and shareholder approvals, and Atlanticus expects it to slightly reduce earnings at first.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-14-11": {
+  "companies": [
+   "puma"
+  ],
+  "date": "2026-12-14",
+  "headline": "Puma shares slide 12.5% after a US licensing partner fails to pay, widening its 2026 loss",
+  "numbers": [
+   "Impairment: €30M",
+   "Prior 2026 guidance: operating loss of €80M-130M",
+   "2025 royalty and commission income: €92.4M",
+   "Share move Monday: -12.5%"
+  ],
+  "order": 11,
+  "sector": "consumer-retail",
+  "soWhat": "Licensing is normally the easy money in a sports brand: a partner makes and sells products under the brand and pays a royalty, so income arrives with little cost or inventory. The flip side is counterparty risk, because when a licensee fails the brand loses that high-margin income at once. For a company already in a turnaround with losses, even a modest hit weakens confidence that the plan is working.",
+  "sources": [
+   {
+    "title": "Reuters via Euronext: Puma warns of bigger operating loss on US licensing partner impairment",
+    "url": "https://live.euronext.com/en/financial-news/puma-warns-bigger-operating-loss-us-licensing-partner-impairment"
+   },
+   {
+    "title": "Reuters via MIX FM: European shares open higher; Puma falls",
+    "url": "https://mymixfm.com/2026/12/14/european-shares-open-higher-on-strength-in-banks-autos-puma-falls/"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Puma said late last week that United Legwear, which holds a licence for the US and Canada, cannot meet its payment obligations, forcing a €30 million impairment that widens a 2026 operating loss it had guided at €80 million to €130 million. The partner was a significant contributor to Puma's royalty and commission income, which totaled €92.4 million in 2025. Puma said 2027 will also be affected but that it is too early to put a number on it. The shares fell 12.5% to a near eight-month low on Monday.",
+  "tags": []
+ },
+ "2026-12-14-12": {
+  "companies": [
+   "oocl",
+   "seaspan"
+  ],
+  "date": "2026-12-14",
+  "headline": "OOCL lines up 27 new container ships, about 240,600 TEU, for delivery from 2028 to 2030",
+  "numbers": [
+   "Ships added: 27 (12 ordered, 15 chartered)",
+   "Total capacity: ~240,600 TEU",
+   "Newbuild order: ~$1.69B for 12 ships",
+   "Deliveries: 2028-2030"
+  ],
+  "order": 12,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Container lines are still ordering heavily on the back of strong earnings from rerouted and disrupted trades, even though a growing fleet usually pushes freight rates down when disruption fades. Chartering ships from owners like Seaspan lets a carrier add capacity without paying the full price upfront, while lessors lock in 15 years of fixed income. Chinese yards win most of these orders, which keeps Chinese shipbuilding dominant despite US moves to curb it.",
+  "sources": [
+   {
+    "title": "gCaptain: OOCL lines up 27 new ships in major fleet expansion",
+    "url": "https://gcaptain.com/oocl-lines-up-27-new-ships-in-major-fleet-expansion/"
+   },
+   {
+    "title": "Seatrade Maritime: OOCL commits over $4bn to 27 container ships",
+    "url": "https://seatrade-maritime.com/containers/oocl-commits-over-4bn-to-27-container-ships"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Hong Kong carrier OOCL, part of COSCO, ordered 12 ships of 11,900 TEU from Chinese shipbuilder Hudong-Zhonghua, reported at about $1.69 billion. It will also charter eleven 7,800 TEU ships from Seaspan for 15 years, worth up to about $2 billion, and four 3,000 TEU ships from a COSCO-linked lessor for up to $478.8 million. The ships deliver between 2028 and 2030. OOCL will also fit exhaust scrubbers to 14 ships of 18,500 TEU it ordered in 2025.",
+  "tags": []
+ },
+ "2026-12-14-13": {
+  "companies": [
+   "absa-group"
+  ],
+  "date": "2026-12-14",
+  "headline": "Absa folds its Tanzanian bank into NBC, creating the country's third-largest lender",
+  "numbers": [
+   "Combined assets: ~$3.5B",
+   "Branches after merger: 89",
+   "Absa stake in NBC: 55%",
+   "Expected close: H2 2027"
+  ],
+  "order": 13,
+  "sector": "financial-services",
+  "soWhat": "In smaller African markets, running two banks under one group duplicates branches, systems and capital, so merging them cuts costs and creates a lender big enough to compete for large corporate and government business. It fits Absa's push for scale in East Africa, where it has raised its Kenya stake and bought Standard Chartered's Ugandan retail business. The main risk is execution: merging systems and staff often costs customers in the short term.",
+  "sources": [
+   {
+    "title": "BusinessDay: Absa to merge Tanzania banks in East Africa push",
+    "url": "https://www.businessday.co.za/companies/insights/2026-12-11-absa-to-merge-tanzania-banks-in-east-africa-push/"
+   },
+   {
+    "title": "The Citizen: BoT okays proposed Absa-NBC merger",
+    "url": "https://thecitizen.co.tz/tanzania/business/bot-okays-proposed-absa-nbc-merger-sets-key-conditions-5538396"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "South Africa's Absa Group agreed that National Bank of Commerce (NBC), which it owns 55% of, will take over the business of its wholly owned Absa Bank Tanzania, including staff, loans, deposits, branches and ATMs. The combined bank will have about $3.5 billion of assets and 89 branches, ranking third in Tanzania behind CRDB and NMB. The Tanzanian government owns 30% of NBC and the IFC 15%. The deal needs regulatory approval and is expected to close in the second half of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-14-14": {
+  "companies": [
+   "bmw",
+   "volkswagen",
+   "continental"
+  ],
+  "date": "2026-12-14",
+  "headline": "European car stocks rebound after Barclays upgrades the sector, which is down 19.5% this year",
+  "numbers": [
+   "Sector move Monday: ~+1%",
+   "Sector 2026 performance: -19.5%",
+   "Volkswagen: +3.7%; BMW: +3.4%",
+   "STOXX 600: +0.23%"
+  ],
+  "order": 14,
+  "sector": "advanced-industries",
+  "soWhat": "European carmakers face US tariffs, price competition from Chinese brands and costly shifts to electric vehicles, which has pushed their valuations low. Upgrades after a long slide often reflect a view that bad news is already in the price rather than that profits are recovering. Tyre makers appeal because replacement tyres sell whatever happens to new-car volumes, giving steadier earnings than vehicle makers.",
+  "sources": [
+   {
+    "title": "Reuters via MIX FM: European shares open higher on strength in banks, autos",
+    "url": "https://mymixfm.com/2026/12/14/european-shares-open-higher-on-strength-in-banks-autos-puma-falls/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "European auto shares rose about 1% on Monday after Barclays upgraded the sector to neutral, with BMW up 3.4%, Volkswagen 3.7% and Continental 2.5%. Jefferies separately named tyre makers its top auto pick for 2027. Even after the bounce, autos are the worst-performing sector in the STOXX 600 this year, down 19.5%. The wider index rose 0.23% as investors waited for an expected ECB rate rise on Thursday.",
+  "tags": []
+ },
+ "2026-12-14-15": {
+  "companies": [
+   "vanda-pharmaceuticals",
+   "bausch-health"
+  ],
+  "date": "2026-12-14",
+  "headline": "Vanda falls about 10% after an FDA rejection and after rebuffing Bausch Health's $7-a-share bid",
+  "numbers": [
+   "Bausch offer: $7 a share (~$455M)",
+   "Premium to Nov 30 close: ~66%",
+   "Rights plan trigger: 10%",
+   "Premarket move: about -10%"
+  ],
+  "order": 15,
+  "sector": "healthcare",
+  "soWhat": "Small drugmakers depend on a few products, so a regulatory delay hits their value hard and can make them takeover targets. A manufacturing rejection is usually easier to fix than a failed trial, which is why the board argues the bid is too low, while the rights plan forces Bausch to negotiate rather than buy shares in the market. The open question is whether the FDA delay weakens Vanda enough that shareholders press it to engage.",
+  "sources": [
+   {
+    "title": "Investing.com: Premarket movers",
+    "url": "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097"
+   },
+   {
+    "title": "Vanda Pharmaceuticals press release (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001347178/000119312526493922/d194220dex991.htm"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The FDA issued a complete response letter for Vanda's lead candidate Quimilza on December 11, citing manufacturing problems at a third-party plant rather than safety or efficacy, and set no new target date. Vanda's board also unanimously rejected an unsolicited $7-a-share cash proposal from Bausch Health, about a 66% premium to its November 30 close of $4.21, and adopted a rights plan triggered at 10% ownership. Bausch valued its offer at about $455 million and said due diligence could let it offer more. Vanda shares fell about 10% before Monday's open.",
+  "tags": [
+   "deal"
+  ]
  }
 }
