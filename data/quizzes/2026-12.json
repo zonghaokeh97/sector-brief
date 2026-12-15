@@ -3776,5 +3776,252 @@
     "subindustry": "oil-gas-upstream"
    }
   ]
+ },
+ "2026-12-15": {
+  "date": "2026-12-15",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "With households and property weak but factories busy, China pushes more goods abroad, pressuring manufacturers in other countries. Fixed-asset investment fell 8.9% and property investment 22.1%, so domestic demand is not absorbing output.",
+    "id": "2026-12-15:x01",
+    "kind": "today",
+    "options": [
+     "Less competition, because Chinese factories are shutting down",
+     "More competition from cheap Chinese goods, because factories keep producing while home demand is weak",
+     "Higher prices for Chinese imports, because consumers are buying more",
+     "No effect, because Chinese exports go only to Asia"
+    ],
+    "prompt": "China's November data showed retail sales up 0.5% but exports up 18.1% in the first 11 months. What does this split most likely mean for manufacturers elsewhere?",
+    "sector": "macro",
+    "storyId": "2026-12-15-06",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "After attacks on Qatar's plants and tankers, buyers value supply outside the Gulf. Rovuma LNG (about $30 billion, 18.6 Mt/yr) and Papua LNG (about $14.5 billion, 5.6 Mt/yr) start around 2030-2031, so quick start-up is not the appeal.",
+    "id": "2026-12-15:x02",
+    "kind": "today",
+    "options": [
+     "They are closer to European buyers than US plants",
+     "They pay no royalties to host governments",
+     "Their cargoes do not have to pass through the Strait of Hormuz",
+     "They can start exporting within a year"
+    ],
+    "prompt": "Why is the location of Exxon's planned Mozambique and Papua New Guinea LNG projects a selling point today?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-15-08",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "Agents spend much of their time on general tasks such as running code and calling web services, which run on CPUs. $7.9 billion of the contract is for CPU capacity, and Cloudflare will spend about $2.3 billion to build it.",
+    "id": "2026-12-15:x03",
+    "kind": "today",
+    "options": [
+     "CPUs are better than GPUs for training large models",
+     "AI agents that browse, call tools and run code need large amounts of general-purpose computing",
+     "US export rules ban GPUs inside the US",
+     "CPUs need no data centers"
+    ],
+    "prompt": "Cloudflare's $8.6 billion AI deal is mostly for CPU computing. Why are AI companies buying ordinary processors, not only GPUs?",
+    "sector": "tmt",
+    "storyId": "2026-12-15-09",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Regulated utility assets offer stable cash flows that suit long-term infrastructure funds. The stake excludes nuclear, and the government keeps a veto over strategic decisions, so control and guaranteed exits are not on offer.",
+    "id": "2026-12-15:x04",
+    "kind": "today",
+    "options": [
+     "Regulated grids and power fleets tend to earn steady, predictable returns",
+     "Japanese power prices are set freely by the market each hour with no regulator",
+     "The stake comes with control over Japan's nuclear reactors",
+     "The government has promised to buy them out at a premium"
+    ],
+    "prompt": "Why would infrastructure investors like KKR or Blackstone want a stake in TEPCO's non-nuclear grid and generation business?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-15-11",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "Central banks bought 675 tonnes through Q3 2026, so a known seller hints that this support can weaken. Gold is already about 14% lower than a year ago at just over $3,700, which squeezes miner profits.",
+    "id": "2026-12-15:x05",
+    "kind": "today",
+    "options": [
+     "Central bank buying has been a main support for gold, so a notable seller signals weaker demand from that source",
+     "It forces miners to sell their output to the central bank",
+     "It raises the gold price because supply falls",
+     "It has no link to the gold price"
+    ],
+    "prompt": "Australia's central bank sold about 36 tonnes of gold, nearly half its holdings. Why does this matter for gold miners?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-15-13",
+    "subindustry": "metals-mining"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Oracle said prepayments, equipment supplied by customers and supplier financing cut its upfront cash needs by about $110 billion, and it guided second-half free cash flow to about minus $5 billion. The backlog actually fell to $638 billion from $664 billion, and debt is about $135 billion.",
+    "id": "2026-12-15:q01",
+    "kind": "today",
+    "options": [
+     "Its backlog of signed contracts rose to a record $664 billion",
+     "Customer prepayments, customer-supplied equipment and supplier financing cut its upfront cash needs by about $110 billion",
+     "It stopped building new data centers to protect cash",
+     "Its debt fell below $100 billion after selling cloud assets"
+    ],
+    "prompt": "Oracle burned $24.4 billion of free cash in a quarter, yet its shares rose about 6%. What mainly reassured investors?",
+    "sector": "tmt",
+    "storyId": "2026-12-15-01",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "Without Nvidia's compliant chips, ByteDance, Alibaba and Tencent, which had ordered over $35 billion of them, must rely more on Chinese suppliers. Top US chips remain barred from China, so they are not an alternative.",
+    "id": "2026-12-15:q02",
+    "kind": "today",
+    "options": [
+     "Chinese AI firms switch to Nvidia's top US chips instead",
+     "US cloud providers lose their largest customers",
+     "Chinese cloud and AI companies lean harder on local chipmakers, speeding domestic substitution",
+     "Chip prices in China fall because supply rises"
+    ],
+    "prompt": "Nvidia halted China shipments of chips designed to meet US export rules. What is the most likely industry effect?",
+    "sector": "tmt",
+    "storyId": "2026-12-15-02",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "US officials put India's purchase commitment at about $500 billion over five years, covering energy, aircraft and data center equipment such as GPUs. India says the figure is not a binding obligation, which is why analysts treat it with caution.",
+    "id": "2026-12-15:q03",
+    "kind": "today",
+    "options": [
+     "About $500 billion over five years",
+     "About $50 billion over five years",
+     "About $500 billion in one year",
+     "About $5 trillion over ten years"
+    ],
+    "prompt": "Under the new US-India interim deal, roughly how much does the US say India will buy from the US, and over what period?",
+    "sector": "macro",
+    "storyId": "2026-12-15-03",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Qatar cited plant damage, two of 14 trains offline, to cut deliveries under force majeure, and Petronet passed the cut to its Indian offtakers. Buyers must then cover the gap with costlier spot cargoes, so the contract did not guarantee supply.",
+    "id": "2026-12-15:q04",
+    "kind": "today",
+    "options": [
+     "They let buyers cancel at any time without cost",
+     "They fix volumes so firmly that sellers must deliver even when plants are destroyed",
+     "They are settled only in cash, never in cargoes",
+     "Force majeure lets a damaged seller cut volumes, and the loss flows down to the importer's own customers"
+    ],
+    "prompt": "QatarEnergy is cutting Petronet's 2027 LNG volumes by a third, and Petronet passes the shortfall to GAIL, Indian Oil and BPCL. What does this show about long-term LNG contracts?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-15-04",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "AstraZeneca pays $128 in cash (about $10.1 billion) plus a CVR worth up to $14 a share (about $1.1 billion) payable only if a regulatory milestone is reached. The buyer pays more only if the value it doubts actually arrives; the deal is all cash, not shares.",
+    "id": "2026-12-15:q05",
+    "kind": "today",
+    "options": [
+     "By paying entirely in its own shares",
+     "By paying $128 a share upfront plus a contingent value right worth up to $14 a share if a regulatory milestone is met",
+     "By buying only a minority stake first",
+     "By paying a lower price and guaranteeing a special dividend"
+    ],
+    "prompt": "A large drugmaker and a rare-disease biotech disagree on how much future regulatory approvals are worth. How did AstraZeneca bridge this gap in its Rhythm deal?",
+    "sector": "healthcare",
+    "storyId": "2026-12-15-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "Pfizer says losing exclusivity on older drugs such as Eliquis outside the US, Ibrance and Xtandi will cost about $5 billion in 2027, rising to about $7.5 billion in 2028. That is why its 2027 revenue guide of $58-61 billion is below 2026.",
+    "id": "2026-12-15:q06",
+    "kind": "today",
+    "options": [
+     "About $500 million",
+     "About $2 billion",
+     "About $5 billion",
+     "About $15 billion"
+    ],
+    "prompt": "About how much revenue does Pfizer expect to lose to patent expiries in 2027?",
+    "sector": "healthcare",
+    "storyId": "2026-12-15-07",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "Large AI buyers such as Google, Meta, OpenAI and Anthropic are co-designing custom chips (XPUs) with Broadcom instead of buying only off-the-shelf GPUs. That shifts some profit to design partners. Demand is clearly not falling: Broadcom raised its 2027 AI revenue forecast to $125 billion.",
+    "id": "2026-12-10:q02",
+    "kind": "review",
+    "options": [
+     "Demand for AI computing has started to fall",
+     "Chip factories are losing pricing power to designers",
+     "Memory makers are capturing most AI profits",
+     "Big buyers are designing their own chips with partners"
+    ],
+    "prompt": "Broadcom's AI chip sales rose 245% to $22.3 billion, led by custom chips it designs for cloud and AI companies. What does this trend mainly show about the AI chip industry?",
+    "sector": "tmt",
+    "storyId": "2026-12-10-03",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "The IEA expects demand to shrink by 2.7 mb/d in 2026 as high, war-driven prices cut use. The 2.2 mb/d figure is the rebound it expects in 2027, not this year's change.",
+    "id": "2026-12-11:q02",
+    "kind": "review",
+    "options": [
+     "Rise by about 1 million barrels a day",
+     "Fall by about 0.5 million barrels a day",
+     "Fall by about 2.7 million barrels a day",
+     "Rise by about 2.2 million barrels a day"
+    ],
+    "prompt": "Roughly how much does the IEA expect global oil demand to change in 2026?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-11-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Principal administers $625.3 billion across more than 42,000 employer plans for small fees per account, so losing employers at renewal is the main risk. Its insurance coverage stays in force and core asset management continued, so the damage is to trust and contracts.",
+    "id": "2026-12-12:q06",
+    "kind": "review",
+    "options": [
+     "Its business rests on employers trusting savers can always reach their money",
+     "Record-keepers earn most revenue from fees charged during outages",
+     "Regulators force it to sell its asset management arm",
+     "Its insurance policies lapse automatically during outages"
+    ],
+    "prompt": "Principal's outage kept savers out of their 401(k) accounts for 10 days. Why is this especially damaging for a retirement record-keeper?",
+    "sector": "financial-services",
+    "storyId": "2026-12-12-04",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 1,
+    "explanation": "AWS holds about 28% of cloud infrastructure spending and made $17.8 billion of operating income on $46 billion of sales in Q3 2026. Google Cloud grows fastest, but fast growth is not the same as the largest profit pool.",
+    "id": "2026-12-15:q10",
+    "kind": "profile",
+    "options": [
+     "Specialist AI clouds, because they charge the highest prices per chip",
+     "Amazon Web Services, because as the largest provider (~28% share) it earns most of Amazon's operating profit",
+     "Google Cloud, because it is the fastest-growing provider",
+     "Regional clouds, because they face no competition at home"
+    ],
+    "prompt": "In cloud infrastructure, which segment is the largest profit pool, and why?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "software-cloud"
+   }
+  ]
  }
 }

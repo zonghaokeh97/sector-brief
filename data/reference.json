@@ -1598,6 +1598,22 @@
    "ticker": "NYSE: BMY",
    "updated": "2026-10-31"
   },
+  "britoil-offshore": {
+   "businessModel": "Owns and operates anchor-handling and offshore support vessels for complex offshore energy projects, earning charter day rates.",
+   "competitors": [
+    "Tidewater",
+    "SEACOR Marine",
+    "Bourbon",
+    "POSH"
+   ],
+   "hq": "Singapore",
+   "name": "Britoil Offshore Services",
+   "sector": "energy-materials",
+   "size": "Not disclosed",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "Private (HICO, Hartnoll family office)",
+   "updated": "2026-12-15"
+  },
   "broadcom": {
    "businessModel": "Designs networking and custom AI chips (ASICs) for large cloud companies and sells infrastructure software, mainly VMware, on subscriptions.",
    "competitors": [
@@ -1663,6 +1679,23 @@
    "subindustry": "automotive-mobility",
    "ticker": "HKEX: 1211",
    "updated": "2026-11-27"
+  },
+  "bytedance": {
+   "businessModel": "Runs TikTok, Douyin and other apps and earns most of its money from advertising and e-commerce on them; it is also a large buyer of AI chips.",
+   "competitors": [
+    "Tencent",
+    "Alibaba",
+    "Meta",
+    "Alphabet",
+    "Kuaishou"
+   ],
+   "hq": "Beijing, China",
+   "name": "ByteDance",
+   "sector": "tmt",
+   "size": "Revenue approx. $155B (2024, reported)",
+   "subindustry": "internet-platforms",
+   "ticker": "Private",
+   "updated": "2026-12-15"
   },
   "cadence-design-systems": {
    "businessModel": "Sells electronic design automation software, chip design IP and emulation hardware under multi-year licences that chip and system designers need to design and verify chips.",
@@ -3603,6 +3636,22 @@
    "ticker": "NYSE: GPK",
    "updated": "2026-11-04"
   },
+  "great-american-outdoors-group": {
+   "businessModel": "Parent of Bass Pro Shops and Cabela's: runs large destination outdoor stores, catalog and online sales, boat manufacturing and nature resorts.",
+   "competitors": [
+    "Academy Sports",
+    "Dick's Sporting Goods",
+    "Sportsman's Warehouse",
+    "Walmart"
+   ],
+   "hq": "Springfield, Missouri, US",
+   "name": "Great American Outdoors Group",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. $10B (estimate)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "Private (Johnny Morris)",
+   "updated": "2026-12-15"
+  },
   "greenfire-resources": {
    "businessModel": "Produces bitumen from Alberta oil sands using steam-assisted wells and sells it at benchmark-linked prices less a heavy-oil discount.",
    "competitors": [
@@ -4291,6 +4340,22 @@
    "ticker": "NASDAQ: ISRG",
    "updated": "2026-10-21"
   },
+  "itochu": {
+   "businessModel": "A Japanese trading house that earns trading margins and investment income from stakes in businesses across textiles, food, energy, metals, machinery and retail.",
+   "competitors": [
+    "Mitsubishi Corporation",
+    "Mitsui & Co.",
+    "Sumitomo Corporation",
+    "Marubeni"
+   ],
+   "hq": "Tokyo, Japan",
+   "name": "Itochu",
+   "sector": "advanced-industries",
+   "size": "Revenue approx. ¥14T (FY2024)",
+   "subindustry": "industrial-machinery",
+   "ticker": "TYO: 8001",
+   "updated": "2026-12-15"
+  },
   "iveco": {
    "businessModel": "Builds trucks, buses and engines sold through dealers, then earns recurring revenue from parts, servicing and customer financing. Sold its defence unit to Leonardo in 2026.",
    "competitors": [
@@ -4590,6 +4655,23 @@
    "subindustry": "travel-hospitality",
    "ticker": "Private (General Atlantic majority)",
    "updated": "2026-11-26"
+  },
+  "kkr": {
+   "businessModel": "A global investment firm that raises private equity, infrastructure, credit and real estate funds and earns management fees plus a share of investment gains; it also owns insurer Global Atlantic.",
+   "competitors": [
+    "Blackstone",
+    "Apollo",
+    "Carlyle",
+    "Brookfield",
+    "EQT"
+   ],
+   "hq": "New York, US",
+   "name": "KKR",
+   "sector": "financial-services",
+   "size": "Assets under management approx. $640B (2025)",
+   "subindustry": "asset-wealth",
+   "ticker": "NYSE: KKR",
+   "updated": "2026-12-15"
   },
   "klarna": {
    "businessModel": "Lets shoppers split purchases into installments and earns mainly merchant fees, plus interest on longer loans, card and advertising revenue.",
@@ -5403,6 +5485,22 @@
    "ticker": "HKEX-listed",
    "updated": "2026-12-09"
   },
+  "mitsubishi-corporation": {
+   "businessModel": "Japan's largest trading house: it invests in and trades energy, metals, food, machinery and infrastructure, earning from dividends, equity income and trading margins.",
+   "competitors": [
+    "Itochu",
+    "Mitsui & Co.",
+    "Sumitomo Corporation",
+    "Marubeni"
+   ],
+   "hq": "Tokyo, Japan",
+   "name": "Mitsubishi Corporation",
+   "sector": "advanced-industries",
+   "size": "Revenue approx. ¥19T (FY2024)",
+   "subindustry": "industrial-machinery",
+   "ticker": "TYO: 8058",
+   "updated": "2026-12-15"
+  },
   "moderna": {
    "businessModel": "Develops mRNA medicines, selling respiratory vaccines and partnering with Merck on a personalized cancer vaccine.",
    "competitors": [
@@ -5502,6 +5600,22 @@
    "subindustry": "insurance",
    "ticker": "XETRA: MUV2",
    "updated": "2026-11-12"
+  },
+  "nakilat": {
+   "businessModel": "Owns and operates one of the world's largest LNG carrier fleets, mostly chartering ships long term to Qatar's LNG exporters for steady fees.",
+   "competitors": [
+    "MISC",
+    "Mitsui O.S.K. Lines",
+    "Flex LNG",
+    "GasLog"
+   ],
+   "hq": "Doha, Qatar",
+   "name": "Nakilat (Qatar Gas Transport Company)",
+   "sector": "infrastructure-logistics",
+   "size": "Revenue approx. QAR 3.8B (2024)",
+   "subindustry": "transport-logistics",
+   "ticker": "QSE: QGTS",
+   "updated": "2026-12-15"
   },
   "nasdaq": {
    "businessModel": "Runs stock and options exchanges and earns trading, listing and market data fees, plus subscription revenue from financial software for banks, regulators and compliance teams.",
@@ -6335,6 +6449,22 @@
    "ticker": "SSE: 601857 / HKEX: 0857",
    "updated": "2026-11-30"
   },
+  "petronet-lng": {
+   "businessModel": "India's largest LNG importer: it buys LNG under long-term contracts, regasifies it at its Dahej and Kochi terminals and sells the gas to state-run gas and oil companies, earning regasification fees.",
+   "competitors": [
+    "GAIL",
+    "Indian Oil",
+    "Adani Total Gas",
+    "Shell India"
+   ],
+   "hq": "New Delhi, India",
+   "name": "Petronet LNG",
+   "sector": "energy-materials",
+   "size": "Revenue approx. ₹500B (FY2025)",
+   "subindustry": "midstream-lng",
+   "ticker": "NSE: PETRONET",
+   "updated": "2026-12-15"
+  },
   "pfizer": {
    "businessModel": "Develops and sells prescription medicines and vaccines, earning most of its profit from patent-protected products in oncology, cardiology and vaccines.",
    "competitors": [
@@ -7083,6 +7213,22 @@
    "ticker": "Euronext Paris: SAN; Nasdaq: SNY",
    "updated": "2026-11-21"
   },
+  "santos": {
+   "businessModel": "Produces natural gas and oil in Australia and Papua New Guinea and sells much of it as LNG under long-term contracts to Asian buyers.",
+   "competitors": [
+    "Woodside",
+    "Inpex",
+    "Beach Energy",
+    "Origin Energy"
+   ],
+   "hq": "Adelaide, Australia",
+   "name": "Santos",
+   "sector": "energy-materials",
+   "size": "Revenue approx. $5.4B (2024)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "ASX: STO",
+   "updated": "2026-12-15"
+  },
   "sap": {
    "businessModel": "Sells enterprise resource planning (ERP) software that runs companies' finance, supply chain and HR, increasingly as cloud subscriptions, plus maintenance fees from older on-premise licenses.",
    "competitors": [
@@ -7133,6 +7279,22 @@
    "subindustry": "internet-platforms",
    "ticker": "NYSE: SE",
    "updated": "2026-11-11"
+  },
+  "seacor-marine": {
+   "businessModel": "Owns and charters offshore support vessels, including supply boats, fast crew boats and liftboats, to oil, gas and offshore wind operators for day rates.",
+   "competitors": [
+    "Tidewater",
+    "Britoil Offshore Services",
+    "Hornbeck Offshore",
+    "Harvey Gulf"
+   ],
+   "hq": "Houma, Louisiana, US",
+   "name": "SEACOR Marine",
+   "sector": "energy-materials",
+   "size": "Revenue approx. $270M (2024)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "NYSE: SMHI",
+   "updated": "2026-12-15"
   },
   "seagate": {
    "businessModel": "Designs and makes hard disk drives and storage systems, selling mostly high-capacity drives to cloud and data center operators.",
@@ -7641,6 +7803,22 @@
    "ticker": "BSE: 500285",
    "updated": "2026-12-05"
   },
+  "sportsmans-warehouse": {
+   "businessModel": "Sells hunting, fishing and camping gear, including firearms and ammunition, through no-frills stores in the western US and online.",
+   "competitors": [
+    "Bass Pro Shops",
+    "Academy Sports",
+    "Dick's Sporting Goods",
+    "Walmart"
+   ],
+   "hq": "West Jordan, Utah, US",
+   "name": "Sportsman's Warehouse",
+   "sector": "consumer-retail",
+   "size": "Revenue approx. $1.2B (2024)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NASDAQ: SPWH",
+   "updated": "2026-12-15"
+  },
   "sqm": {
    "businessModel": "Pumps lithium-rich brine from Chile's Atacama desert and sells lithium carbonate and hydroxide to battery makers, plus iodine and specialty fertilizers; profit swings with lithium prices.",
    "competitors": [
@@ -8037,6 +8215,22 @@
    "subindustry": "internet-platforms",
    "ticker": "HKEX: 0700",
    "updated": "2026-11-19"
+  },
+  "tepco": {
+   "businessModel": "Japan's largest utility: it generates power, runs the Tokyo-area grid and sells electricity to homes and businesses, while carrying the cleanup costs of the Fukushima nuclear disaster.",
+   "competitors": [
+    "Kansai Electric",
+    "Chubu Electric",
+    "JERA",
+    "Tokyo Gas"
+   ],
+   "hq": "Tokyo, Japan",
+   "name": "Tokyo Electric Power (TEPCO)",
+   "sector": "energy-materials",
+   "size": "Revenue approx. ¥6.8T (FY2024)",
+   "subindustry": "power-utilities",
+   "ticker": "TYO: 9501",
+   "updated": "2026-12-15"
   },
   "teradyne": {
    "businessModel": "Makes automated test equipment for semiconductors and electronics, plus industrial robots, and earns from machine sales and service.",

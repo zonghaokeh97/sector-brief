@@ -6136,5 +6136,514 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-15-01": {
+  "companies": [
+   "oracle",
+   "meta",
+   "alphabet"
+  ],
+  "date": "2026-12-15",
+  "headline": "Oracle's cloud revenue jumps 80% and its shares rise, even as free cash flow hits minus $24 billion",
+  "numbers": [
+   "Revenue: $22.1B (+38%)",
+   "Cloud infrastructure revenue: ~$10.0B (+146%)",
+   "Free cash flow: -$24.4B in the quarter",
+   "Backlog (RPO): $638B, down from $664B",
+   "Debt: ~$135B"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "Oracle has become a test case for whether building AI data centers on borrowed money can pay off. The quarter shows demand is real, but the backlog shrinking while new contracts were signed suggests some older commitments were cut or delivered, and the cash burn is far larger than the profits. Shifting costs onto customers and suppliers lowers Oracle's risk but also gives big buyers more leverage over terms. The open question is whether contracted revenue turns into cash before the debt bill comes due.",
+  "sources": [
+   {
+    "title": "SiliconANGLE: Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat",
+    "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
+   },
+   {
+    "title": "TMT Breakout: Morning Wrap, December 15, 2026",
+    "url": "https://www.tmtbreakout.com/p/tmtb-morning-wrap-739"
+   },
+   {
+    "title": "Oninvest: U.S. stock market overview for December 15",
+    "url": "https://en.oninvest.com/article/morning-in-new-york-indices-seek-equilibrium-17670"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Oracle's revenue rose 38% to $22.1 billion in its fiscal second quarter, ahead of the roughly $21.3 billion analysts expected, and adjusted earnings per share were $2.04 against $1.89 forecast. Cloud revenue grew 80% to $14.3 billion, led by cloud infrastructure, which rose 146% to about $10 billion. Free cash flow was minus $24.4 billion and debt is about $135 billion, while remaining performance obligations (signed but undelivered contracts) fell to $638 billion from $664 billion despite $42 billion of new deals with Google, Meta and others. Oracle said customer prepayments, customer-supplied equipment and supplier financing cut its upfront cash needs by about $110 billion, and it now expects second-half free cash flow of about minus $5 billion. The shares rose about 6% on Tuesday morning.",
+  "tags": []
+ },
+ "2026-12-15-02": {
+  "companies": [
+   "nvidia",
+   "bytedance",
+   "alibaba",
+   "tencent"
+  ],
+  "date": "2026-12-15",
+  "headline": "Nvidia halts China shipments of four AI chips built to meet US export rules, putting $35 billion of orders in doubt",
+  "numbers": [
+   "China orders at risk: >3M cards, >$35B at list prices",
+   "Chips halted: 4 export-compliant models",
+   "Nvidia shares: -3.1% on Monday, lowest close since May 2025"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "China was the market Nvidia worked hardest to keep, designing cut-down chips to stay inside US rules, so walking away from compliant sales is a major reversal. Chinese cloud and AI companies must now lean harder on local chipmakers, which accelerates the very domestic substitution US policy was meant to slow, while Nvidia gives up a large revenue stream to reduce legal and political risk at home. The open question is whether the halt is temporary while investigations run or a lasting exit.",
+  "sources": [
+   {
+    "title": "The Decoder: Nvidia halts shipments of four US-compliant AI chips to China",
+    "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+   },
+   {
+    "title": "TMT Breakout: Morning Wrap, December 15, 2026",
+    "url": "https://www.tmtbreakout.com/p/tmtb-morning-wrap-739"
+   },
+   {
+    "title": "CNBC: Stock market today, live updates",
+    "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Nvidia has told Chinese customers it is suspending shipments of four AI chips designed to comply with US export limits, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to Reuters sources. It also cancelled planned December deliveries of the new RTX Pro 5500 and dropped plans for rack systems of 256 cards whose combined power would have exceeded US limits. ByteDance, Alibaba and Tencent had ordered more than 3 million of these cards, worth over $35 billion at list prices. No reason or duration was given, and the move comes amid US investigations into chips diverted to China. Nvidia shares closed down 3.1% on Monday at their lowest since May 2025.",
+  "tags": []
+ },
+ "2026-12-15-03": {
+  "companies": [],
+  "date": "2026-12-15",
+  "headline": "The US and India sign an interim trade deal in which India commits to about $500 billion of US purchases over five years",
+  "numbers": [
+   "Purchase commitment: ~$500B over 5 years (US figure)",
+   "US tariff on Indian goods: 18%, down from 50%",
+   "India's farm workforce: nearly half of 1.4B people depend on farming"
+  ],
+  "order": 3,
+  "sector": "macro",
+  "soWhat": "For US exporters of energy, aircraft and AI hardware, India becomes one of the largest promised buyers. For India, a predictable tariff rate helps labor-heavy exporters that lost ground when duties hit 50%, and the deal follows India's new agreement with Canada. The open question is whether a $500 billion commitment, large relative to India's budget, is a firm order book or an aspiration, and how US penalties on buyers of Russian oil will apply to India.",
+  "sources": [
+   {
+    "title": "Al Jazeera: US and India announce trade deal at G20 summit",
+    "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+   },
+   {
+    "title": "Oninvest: U.S. stock market overview for December 15",
+    "url": "https://en.oninvest.com/article/morning-in-new-york-indices-seek-equilibrium-17670"
+   },
+   {
+    "title": "CNBC: Trump at G20 on tariffs and India and Canada trade",
+    "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The US and India signed an interim trade agreement on the sidelines of the G20 summit in Florida on Monday after months of talks. US officials say India will buy about $500 billion of US goods over five years, including energy, aircraft and engines, and GPUs and other data center equipment, although New Delhi says the figure is not a binding purchase obligation. US tariffs on most Indian goods were already cut to 18% from 50% under a February framework, and the deal adds easier access for Indian toys, leather, diamonds and jewelry while protecting India's farm and dairy sectors. It takes effect only after the final text is signed and India completes domestic legal steps.",
+  "tags": []
+ },
+ "2026-12-15-04": {
+  "companies": [
+   "qatarenergy",
+   "petronet-lng"
+  ],
+  "date": "2026-12-15",
+  "headline": "QatarEnergy cuts India's biggest LNG contract by a third for 2027 as war damage keeps two of its 14 trains offline",
+  "numbers": [
+   "Contract volume: 7.5 Mt/yr, cut by one third for 2027",
+   "Share of India's LNG imports: ~35% (2024)",
+   "Qatar capacity offline: 12.8 Mt/yr, back in 2029",
+   "Qatar exports Jan-Oct: 22.5 Mt vs 68.2 Mt a year earlier"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "Long-term LNG contracts are supposed to guarantee supply, but force majeure lets a seller cut volumes when plants are damaged, and the loss flows down the chain to the importer's own customers. Buyers in India and Europe must now buy replacement cargoes on the spot market at higher prices or burn other fuels, which helps US and other non-Gulf exporters. QatarEnergy's new North Field East trains from 2027 should ease the gap, but the open question is how long buyers will keep relying on a supplier whose output depends on shipping through Hormuz.",
+  "sources": [
+   {
+    "title": "Oilprice.com: QatarEnergy cuts India's biggest LNG contract by a third for 2027",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Petronet LNG, India's largest gas importer, said QatarEnergy will deliver a third less than contracted in 2027 under its 7.5 million tonnes a year deal, citing damage to Qatar's production plants. The contract made up about 35% of India's LNG imports in 2024, and Petronet was already nearly 75 cargoes short by early November, a shortfall it passed on to GAIL, Indian Oil and Bharat Petroleum. Iranian strikes in March knocked out two of Qatar's 14 liquefaction trains, about 12.8 million tonnes a year, which QatarEnergy expects back only in 2029, and Qatar exported 22.5 million tonnes in January to October against 68.2 million a year earlier. Italy's Edison also expects about two thirds of its contracted cargoes in 2027.",
+  "tags": []
+ },
+ "2026-12-15-05": {
+  "companies": [
+   "astrazeneca",
+   "rhythm-pharmaceuticals"
+  ],
+  "date": "2026-12-15",
+  "headline": "AstraZeneca agrees to buy rare-obesity drugmaker Rhythm for $10.1 billion plus up to $1.1 billion in milestone payments",
+  "numbers": [
+   "Upfront equity value: ~$10.1B ($128/share)",
+   "Contingent payment: up to $14/share (~$1.1B)",
+   "Premium: 48% to the undisturbed price",
+   "Earnings dilution: low-to-mid single digits through 2029"
+  ],
+  "order": 5,
+  "sector": "healthcare",
+  "soWhat": "Big drugmakers want a piece of obesity treatment but face Lilly and Novo in mainstream weight loss, so AstraZeneca is buying a niche where Rhythm has the only approved drug and patients have few options. Rare-disease drugs command high prices and fit AstraZeneca's Alexion unit. The contingent payment shows how buyers bridge valuation gaps: Rhythm holders get more only if regulators approve new uses. The open question is how quickly the rare-obesity market grows into the multi-billion-dollar opportunity AstraZeneca describes.",
+  "sources": [
+   {
+    "title": "AstraZeneca Form 6-K (SEC): AstraZeneca to acquire Rhythm Pharmaceuticals",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm"
+   },
+   {
+    "title": "InsideArbitrage: Event Driven Monitor, December 15, 2026",
+    "url": "https://www.insidearbitrage.com/2026/12/insidearbitrage-event-driven-monitor-december-15-2026/"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "AstraZeneca will pay $128 a share in cash for Rhythm Pharmaceuticals, an equity value of about $10.1 billion, plus a contingent value right worth up to $14 a share, about $1.1 billion, if a regulatory milestone is reached. The upfront price is a 48% premium to Rhythm's share price before the first media report of talks in early November. Rhythm's drug Imcivree (setmelanotide) is the only approved treatment for certain rare genetic forms of obesity, and its pipeline includes an oral version. AstraZeneca will fund the deal with new debt, expects it to cut core earnings per share by a low-to-mid single-digit percentage through 2029, and expects closing in the first half of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-15-06": {
+  "companies": [],
+  "date": "2026-12-15",
+  "headline": "China's November data miss across the board as investment shrinks 8.9%, the most since April 2020",
+  "numbers": [
+   "Retail sales: +0.5% y/y (0.7% expected)",
+   "Industrial output: +4.6% y/y (5% expected)",
+   "Fixed-asset investment: -8.9% Jan-Nov",
+   "Property investment: -22.1% Jan-Nov"
+  ],
+  "order": 6,
+  "sector": "macro",
+  "soWhat": "China's economy is running on two engines at very different speeds: factories and exporters are busy while households and property developers retreat. That pattern pushes cheap Chinese goods onto world markets, pressuring manufacturers elsewhere, while weak home demand keeps commodity and luxury sellers cautious. The open question is whether Beijing adds stimulus for consumers, which analysts expect only if exports slow.",
+  "sources": [
+   {
+    "title": "CNBC: China's economy shows continued weakness in November",
+    "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's retail sales rose just 0.5% from a year earlier in November, below the 0.7% expected, and industrial output grew 4.6% against a 5% forecast. Fixed-asset investment fell 8.9% in the first 11 months of the year, the sharpest contraction since April 2020, and real estate investment dropped 22.1%. Urban unemployment held at 5.1%, and new and resale home prices kept falling in most cities. Exports remain the strong spot, with goods exports up 18.1% in the first 11 months.",
+  "tags": []
+ },
+ "2026-12-15-07": {
+  "companies": [
+   "pfizer"
+  ],
+  "date": "2026-12-15",
+  "headline": "Pfizer guides 2027 sales and profit below forecasts as patent losses cost about $5 billion",
+  "numbers": [
+   "2027 revenue guide: $58-61B",
+   "2027 adjusted EPS guide: $2.70-2.90",
+   "Patent-loss hit: ~$5B (2027), ~$7.5B (2028)",
+   "Newer products growth: ~20%"
+  ],
+  "order": 7,
+  "sector": "healthcare",
+  "soWhat": "This is the patent cliff in action: when a blockbuster loses protection, generics take most of its sales within months, and new launches rarely replace them at once. Pfizer is cutting sales and administrative costs while keeping research spending slightly higher, and says it can return to growth toward the end of the decade. The open question is whether its recent deals and launches grow fast enough to close a $7.5 billion hole by 2028.",
+  "sources": [
+   {
+    "title": "StockAnalysis: Pfizer forecasts 2027 revenue of $58B-$61B, below estimates",
+    "url": "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Pfizer expects 2027 revenue of $58 billion to $61 billion and adjusted earnings of $2.70 to $2.90 a share, both below analyst forecasts of about $60.8 billion and $2.94. The midpoints imply drops of about 5.6% in sales and 6.7% in earnings from 2026, when it expects $62 billion to $64 billion and $2.95 to $3.05. Losing exclusivity on older drugs will cost about $5 billion in 2027 and about $7.5 billion in 2028, including Eliquis outside the US and Ibrance and Xtandi in the US from late 2027. Newer products such as Padcev and Nurtec should grow about 20%, and the plan assumes no share buybacks.",
+  "tags": []
+ },
+ "2026-12-15-08": {
+  "companies": [
+   "exxonmobil",
+   "eni",
+   "totalenergies",
+   "santos",
+   "xrg"
+  ],
+  "date": "2026-12-15",
+  "headline": "ExxonMobil expects to approve $45 billion of LNG projects in Mozambique and Papua New Guinea within weeks",
+  "numbers": [
+   "Total investment: ~$45B",
+   "Rovuma LNG: ~$30B, 18.6 Mt/yr, ~2031",
+   "Papua LNG: ~$14.5B, 5.6 Mt/yr, ~2030",
+   "Golden Pass LNG: ~18 Mt/yr at full output"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "Both projects sit outside the Gulf, so they offer buyers LNG that does not have to pass through Hormuz, a selling point after this year's attacks on Qatar. LNG plants cost tens of billions upfront and pay back over 20 years or more, so deciding now means betting on demand in the 2030s, just as other forecasts show a supply wave arriving in 2027. The open question is whether long-term buyers will sign contracts at prices that cover today's higher construction costs.",
+  "sources": [
+   {
+    "title": "Oilprice.com: ExxonMobil eyes $45 billion expansion in bid to become a global LNG giant",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Eyes-45-Billion-Expansion-in-Bid-to-Become-a-Global-LNG-Giant.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "ExxonMobil expects final investment decisions within weeks on two LNG projects worth $45 billion, its LNG chief told the Financial Times. Rovuma LNG in Mozambique would cost about $30 billion and produce 18.6 million tonnes a year from around 2031, with partners Eni, ENH, CNPC, KOGAS and XRG. Papua LNG would cost about $14.5 billion, produce 5.6 million tonnes a year around 2030, and is shared with TotalEnergies and Santos. Exxon and QatarEnergy started exports from Golden Pass LNG in Texas this year, which is expected to ship about 18 million tonnes a year when fully running.",
+  "tags": []
+ },
+ "2026-12-15-09": {
+  "companies": [
+   "cloudflare"
+  ],
+  "date": "2026-12-15",
+  "headline": "Cloudflare signs a seven-year, $8.6 billion computing deal with an unnamed US AI company, and its shares rise about 6%",
+  "numbers": [
+   "Contract value: >$8.6B over 7 years",
+   "Average annual value: >$1.2B",
+   "Extra capex: ~$2.3B",
+   "Cloudflare 2026 revenue guide: ~$3.0B"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "AI agents that browse, call tools and run code need lots of ordinary processors, not only the graphics chips used to train models, and that opens the market to networks like Cloudflare's. For Cloudflare, one contract adds roughly 40% to annual revenue but ties a big slice of the business to a single customer. The open question is whether more AI companies spread their spending beyond the big three clouds, which would make this the first of many such deals.",
+  "sources": [
+   {
+    "title": "Cloudflare Form 8-K exhibit 99.1 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+   },
+   {
+    "title": "TMT Breakout: Morning Wrap, December 15, 2026",
+    "url": "https://www.tmtbreakout.com/p/tmtb-morning-wrap-739"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Cloudflare agreed a seven-year contract worth more than $8.6 billion with a leading US AI company it did not name, averaging over $1.2 billion a year. Most of it, $7.9 billion, is for CPU computing capacity, plus a commitment of more than $750 million in other cloud services. Cloudflare will spend about $2.3 billion of extra capital to build the capacity, funded from the $5.1 billion of cash and securities it held at the end of September, with about 45% of the capacity due by mid-2027. The deal is large next to Cloudflare's expected 2026 revenue of about $3 billion, and its shares rose about 6%.",
+  "tags": []
+ },
+ "2026-12-15-10": {
+  "companies": [],
+  "date": "2026-12-15",
+  "headline": "Oil slips back toward $84 as traders bet on a supply glut and shrug off Gulf attacks",
+  "numbers": [
+   "Brent: ~$84/bbl",
+   "WTI: ~$77/bbl",
+   "Reported Saudi output hit in November: ~10%"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "For most of 2026 prices carried a war premium; now the market is pricing the surplus that higher prices encouraged, as demand fell and supply outside the Gulf grew. Lower crude helps airlines, refiners' customers and inflation-weary central banks, while high-cost producers and oil-dependent budgets lose. The open question is whether the surplus arrives as forecast or whether a single serious supply loss pushes prices back up.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Oil prices slide as traders bet on a supply glut despite Middle East attacks",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Traders-Bet-on-a-Supply-Glut-Despite-Middle-East-Attacks.html"
+   },
+   {
+    "title": "CPA: UK business news today, 15 December 2026",
+    "url": "https://cpa.co.uk/uk-business-news-today-15-december-2026-economy-markets-insolvencies"
+   },
+   {
+    "title": "Oilprice.com: Second Qatari LNG tanker attacked in a week",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude fell about 1% to around $84 a barrel on Tuesday and West Texas Intermediate to about $77, extending a slide driven by forecasts of oversupply from banks and the IEA. Traders largely ignored reports that Houthi attacks cut Saudi output by about 10% in November and fresh attacks on tankers near Hormuz, including a second Qatari LNG carrier hit in a week. Analysts said the market no longer pays for geopolitical risk unless barrels are actually lost, though ANZ noted that refilling inventories drained earlier in the war could absorb part of the glut.",
+  "tags": []
+ },
+ "2026-12-15-11": {
+  "companies": [
+   "tepco",
+   "itochu",
+   "mitsubishi-corporation",
+   "kkr",
+   "blackstone"
+  ],
+  "date": "2026-12-15",
+  "headline": "Japanese trading houses Itochu and Mitsubishi weigh bids for a stake in TEPCO's non-nuclear power business, a deal worth over $6 billion",
+  "numbers": [
+   "Possible deal value: >¥1 trillion (~$6.2B)",
+   "Japan reactors restarted since 2015: 15 of 33",
+   "Nuclear share of Japan's power before 2011: ~30%"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Selling part of a regulated grid and power fleet is a way for a cash-strapped utility to raise money without giving up control, and infrastructure investors like these assets for their steady, regulated returns. Opening Japan's power grid to foreign private equity is new, which is why the government keeps a veto. The open question is how much buyers will pay for a business whose returns depend on regulators and on TEPCO's ongoing Fukushima liabilities.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Mitsubishi and Itochu consider TEPCO power deal",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Mitsubishi-and-Itochu-Consider-TEPCO-Power-Deal.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Itochu and Mitsubishi are considering joining consortia bidding for a stake in Tokyo Electric Power's non-nuclear generation and transmission business, Reuters reported. The deal could be worth more than ¥1 trillion, about $6.2 billion, and KKR and Blackstone are seen as front-runners, with Japan Industrial Partners and SoftBank also possible bidders. A government-backed fund will join the winning group and the state keeps a veto over strategic decisions. TEPCO has carried huge costs since the 2011 Fukushima disaster, and Japan has restarted 15 of its 33 reactors since 2015.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-15-12": {
+  "companies": [],
+  "date": "2026-12-15",
+  "headline": "UK unemployment rises to 4.7% and real pay stalls, clouding a Bank of England rate rise this week",
+  "numbers": [
+   "Unemployment: 4.7%",
+   "Regular pay growth: 3.4% (flat in real terms)",
+   "Payrolled employees: -57,000 on the year",
+   "Vacancies: ~704,000"
+  ],
+  "order": 12,
+  "sector": "macro",
+  "soWhat": "Central banks are raising rates to fight an energy-driven inflation shock even as their economies weaken, which is the classic stagflation dilemma. A cooling jobs market makes it less likely that high prices feed into a wage spiral, which argues for the Bank to hold off, while inflation near 3.6% argues for a hike. For UK businesses the outcome sets borrowing costs into 2027; the open question is whether Thursday's decision is a hike or a pause.",
+  "sources": [
+   {
+    "title": "ONS: Labour market overview, UK: December 2026",
+    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/Latest"
+   },
+   {
+    "title": "CPA: UK business news today, 15 December 2026",
+    "url": "https://cpa.co.uk/uk-business-news-today-15-december-2026-economy-markets-insolvencies"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "UK unemployment rose to 4.7% in the three months to October, the number of payrolled employees was 57,000 lower than a year earlier, and vacancies fell to about 704,000. Regular pay grew 3.4%, which left pay flat or slightly down after inflation for the first time since mid-2023. Inflation was 3.6% in October and the economy did not grow that month. Many economists still expect the Bank of England to raise its rate from 4% to 4.25% on Thursday, but the weak jobs data pushed the pound lower as traders trimmed those bets.",
+  "tags": []
+ },
+ "2026-12-15-13": {
+  "companies": [],
+  "date": "2026-12-15",
+  "headline": "Australia's central bank sells nearly half its gold, its first sale since 1997, to free cash to defend the currency",
+  "numbers": [
+   "Gold sold: ~36 tonnes (A$7.2B / ~$4.65B)",
+   "Average sale price: $4,140/oz",
+   "Gold price now: ~$3,700/oz, ~14% lower y/y",
+   "Central bank net buying 2026: 675 t through Q3"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "Central bank buying has been one of the main supports for gold in recent years, so a well-known seller is a warning sign for miners whose profits move with the gold price. The sale also shows why reserve managers hold gold: it is a store of value but harder to use quickly than cash in a currency crisis. The open question is whether other central banks facing weak currencies follow, or whether the RBA stays an exception.",
+  "sources": [
+   {
+    "title": "CNBC: Australia's central bank sells nearly half its gold",
+    "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "The Reserve Bank of Australia sold about 36 tonnes of gold, nearly half its holdings, for A$7.2 billion (about $4.65 billion), its first gold sale since 1997. It sold from late September at an average of $4,140 an ounce, before prices fell, and will hold the proceeds in foreign currency it can use to support the Australian dollar, which is down almost 10% against the US dollar in three months. Gold now trades just over $3,700, about 14% lower than a year ago, as rising US rates and a stronger dollar weigh on it. Central banks overall remained net buyers in 2026, adding 675 tonnes through the third quarter, according to the World Gold Council.",
+  "tags": []
+ },
+ "2026-12-15-14": {
+  "companies": [
+   "nakilat",
+   "qatarenergy"
+  ],
+  "date": "2026-12-15",
+  "headline": "A second Qatari LNG tanker is hit in a week near Hormuz, even as Gulf LNG loadings climb back to two a day",
+  "numbers": [
+   "Qatari loadings: ~2 cargoes/day, ~66% of pre-war",
+   "Gulf LNG exports in December: ~57% of 2025 average (Goldman)",
+   "LNG carriers hit in a week: 2"
+  ],
+  "order": 14,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Shipping risk shows up in freight rates, war-risk insurance and the price buyers pay for cargoes from the Gulf, so each attack makes Gulf LNG a bit more expensive to move. Shipowners and insurers can earn more, but buyers start to favor suppliers that do not depend on one narrow strait. The open question is whether attacks keep rising as traffic recovers, which would stall Qatar's return to full exports.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Second Qatari LNG tanker attacked in a week as Gulf shipping risks mount",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "The Al Kharsaah, an LNG carrier operated by Qatar's Nakilat, was damaged by an unidentified object while crossing the Strait of Hormuz on Monday, with no crew hurt. Another Nakilat carrier, the Umm Slal, was hit and caught fire on December 7. Despite the attacks, QatarEnergy has loaded about two cargoes a day since the start of December, the most since the war began and about 66% of pre-war rates. Goldman Sachs expects Gulf LNG exports to stay at about 57% of the 2025 average in December, and trader Vitol says supply risk is now priced into LNG for the first time.",
+  "tags": []
+ },
+ "2026-12-15-15": {
+  "companies": [],
+  "date": "2026-12-15",
+  "headline": "Russia bans LPG exports by traders until April as drone strikes on refineries deepen its fuel shortage",
+  "numbers": [
+   "LPG export ban: until April 30, 2027",
+   "Gasoline and diesel export bans: until at least January 31, 2027"
+  ],
+  "order": 15,
+  "sector": "energy-materials",
+  "soWhat": "Refineries turn crude into higher-value fuels, so when they are damaged a big oil producer can end up short of gasoline and forced to keep fuels at home. Export bans protect Russian drivers but remove supply from markets in Asia, Africa and Turkey that bought Russian products, helping refiners elsewhere earn wider margins. The open question is how fast Russia can repair plants while attacks continue.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Russia bans LPG exports as fuel crisis deepens",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Russia will ban exports of liquefied petroleum gas used as motor fuel by companies that do not produce it, until April 30, 2027, with exemptions for intergovernmental deals and transit cargoes. It already bans gasoline and diesel exports until at least January 31, 2027. Ukrainian drone attacks on refineries have cut domestic fuel supply for most of 2026, and Tatneft has joined Rosneft and Gazprom Neft in capping fuel sales at home.",
+  "tags": []
+ },
+ "2026-12-15-16": {
+  "companies": [
+   "volkswagen"
+  ],
+  "date": "2026-12-15",
+  "headline": "Volkswagen loses its court challenge to India's $1.2 billion import tax demand, the country's largest retrospective claim",
+  "numbers": [
+   "Tax claim: ~$1.2B",
+   "Duty paid on parts: 5-15%",
+   "Duty on complete kits: 30-35%",
+   "Period covered: 12 years to 2024"
+  ],
+  "order": 16,
+  "sector": "advanced-industries",
+  "soWhat": "Carmakers selling into high-tariff markets like India often import kits and assemble locally, and the duty rate depends on how finished the parts are. A ruling that treats separate shipments as complete kits raises costs for any foreign brand using that model and adds risk to India's pitch for manufacturing investment. The open question is whether a higher court overturns the ruling.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Volkswagen loses $1.2-billion tax bill challenge in India",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Volkswagen-Loses-12-Billion-Tax-Bill-Challenge-in-India.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "The Bombay High Court rejected Volkswagen's challenge to a $1.2 billion customs claim, which Indian authorities say covers duties underpaid over 12 years to 2024. India alleges the company shipped Audi, Skoda and VW cars as separate parts paying 5% to 15% duty, then assembled them locally, avoiding the 30% to 35% duty on complete kits. Volkswagen denies wrongdoing, says it followed government guidance until customs changed its view in 2024, and has six weeks to respond and may appeal to a higher court.",
+  "tags": []
+ },
+ "2026-12-15-17": {
+  "companies": [
+   "seacor-marine",
+   "britoil-offshore"
+  ],
+  "date": "2026-12-15",
+  "headline": "Singapore's Britoil agrees to buy offshore vessel operator SEACOR Marine for about $502 million including debt",
+  "numbers": [
+   "Price: $9.50/share in cash",
+   "Equity value: ~$261M",
+   "Enterprise value: ~$502M",
+   "Premium: ~23% to the pre-review price"
+  ],
+  "order": 17,
+  "sector": "energy-materials",
+  "soWhat": "Offshore support vessels are a fragmented, cyclical business where scale lets owners move boats between regions and keep them busy. Consolidation reduces the number of owners bidding for each charter, which supports day rates. The open question is whether offshore drilling stays strong enough with oil near $84 to keep the larger fleet working.",
+  "sources": [
+   {
+    "title": "SEACOR Marine Form 8-K exhibit 99.1 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001690334/000119312526496167/d184405dex991.htm"
+   },
+   {
+    "title": "Investrade: Morning Preview, December 15, 2026",
+    "url": "https://investrade.com/morning-preview-december-15-2026/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Privately owned Britoil Offshore Services will pay $9.50 a share in cash for NYSE-listed SEACOR Marine, an equity value of about $261 million and an enterprise value of about $502 million including debt. The price is a 23% premium to the share price before SEACOR began a strategic review in July. SEACOR runs platform supply vessels, fast support boats and liftboats that serve offshore energy projects. Britoil, majority-owned by the Hartnoll family office, bought Vroon's offshore fleet in 2023, and the deal is expected to close in the first half of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-15-18": {
+  "companies": [
+   "sportsmans-warehouse",
+   "great-american-outdoors-group"
+  ],
+  "date": "2026-12-15",
+  "headline": "Bass Pro's parent agrees to buy Sportsman's Warehouse at $3.05 a share, more than double its price, five years after a failed first attempt",
+  "numbers": [
+   "Price: $3.05/share in cash",
+   "Premium: ~118% to the Dec 11 close",
+   "Earlier 2020 offer: $18/share (abandoned 2021)"
+  ],
+  "order": 18,
+  "sector": "consumer-retail",
+  "soWhat": "Specialty retailers with weak sales and debt can end up selling to their biggest rival at a fraction of their old value. A combined owner can cut overlapping costs and buy better from suppliers, while shoppers in some towns lose a choice. The open question is whether regulators, who blocked the earlier deal, take a softer view now that Sportsman's is much weaker.",
+  "sources": [
+   {
+    "title": "Sportsman's Warehouse Form 8-K exhibit 99.1 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001132105/000119312526496229/d181705dex991.htm"
+   },
+   {
+    "title": "Retail Dive: Bass Pro parent to acquire Sportsman's Warehouse (2020)",
+    "url": "https://www.retaildive.com/news/bass-pro-parent-to-acquire-sportsmans-warehouse/592628"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Great American Outdoors Group, owner of Bass Pro Shops and Cabela's, will buy outdoor retailer Sportsman's Warehouse for $3.05 a share in cash through a tender offer. The price is about 118% above the December 11 close, a sign of how far the shares had fallen. The board unanimously backed the deal after a strategic review, and closing is expected in early 2027 with no financing condition. The same buyer agreed to pay $18 a share in 2020, but that deal was dropped in 2021 after competition regulators signaled they would not clear it.",
+  "tags": [
+   "deal"
+  ]
  }
 }
