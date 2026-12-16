@@ -4023,5 +4023,252 @@
     "subindustry": "software-cloud"
    }
   ]
+ },
+ "2026-12-16": {
+  "date": "2026-12-16",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "Software subscriptions recur year after year, so buyers value the roughly $520 million of recurring revenue on about $545 million of total sales. That stability supports a high price even when freight volumes are down.",
+    "id": "2026-12-16:x01",
+    "kind": "today",
+    "options": [
+     "It owns a large fleet of trucks",
+     "About $520 million of recurring subscription revenue that customers rarely cancel",
+     "It is guaranteed government contracts",
+     "It has no competitors in Europe"
+    ],
+    "prompt": "Buyout firms are paying about 15.8 times EBITDA for Trimble's freight software unit even though freight markets are weak. What makes the unit worth that multiple?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-16-08",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 2,
+    "explanation": "When many plants generate at midday, power prices at those hours collapse, so each new plant earns less. Grid congestion and curtailment add to the problem, making projects harder to finance.",
+    "id": "2026-12-16:x02",
+    "kind": "today",
+    "options": [
+     "Spain banned new solar farms",
+     "Panel prices tripled",
+     "Solar farms produce at the same hours, pushing down the prices they earn",
+     "Spanish households stopped using electricity at midday"
+    ],
+    "prompt": "SolarPower Europe expects EU solar installs to fall 12% in 2027. Why does Spain's market cool even though solar is cheap to build?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-16-11",
+    "subindustry": "renewables-transition"
+   },
+   {
+    "answer": 0,
+    "explanation": "HEICO sells FAA-approved alternative parts below original-maker prices, saving airlines money while earning HEICO high margins. Airlines flying older planes longer because new jets are delayed adds to demand.",
+    "id": "2026-12-16:x03",
+    "kind": "today",
+    "options": [
+     "They are approved alternatives that cost less than the original maker's parts",
+     "They are required by law on all new jets",
+     "They come free with engine leases",
+     "They are only sold to military customers"
+    ],
+    "prompt": "HEICO's sales rose 21% to $5.43 billion in fiscal 2026. Why do airlines buy its replacement parts?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-16-17",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "Newcastle coal settled at $160.65, up almost 50% this year, as China's cold snap, tight Chinese output and lost Middle East LNG supply pushed Asian buyers toward coal.",
+    "id": "2026-12-16:x04",
+    "kind": "today",
+    "options": [
+     "About 5%",
+     "About 15%",
+     "About 50%",
+     "About 200%"
+    ],
+    "prompt": "Asia's Newcastle coal benchmark topped $160 a ton. Roughly how much has it risen this year?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-16-13",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 1,
+    "explanation": "AppLovin grew on ads inside mobile games; Criteo serves about 17,000 advertisers and many retailers that sell ads using shopper data. Buying it is a shortcut into retail media and into the EU.",
+    "id": "2026-12-16:x05",
+    "kind": "today",
+    "options": [
+     "Criteo's mobile games",
+     "A quick route into retail media and consumer-brand advertising, including in Europe",
+     "Criteo's data centers",
+     "Criteo's payment processing licence"
+    ],
+    "prompt": "AppLovin offered about $1.5 billion for Criteo. What is the main strategic attraction?",
+    "sector": "tmt",
+    "storyId": "2026-12-16-09",
+    "subindustry": "internet-platforms"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "The warrants, for up to 13.6 million shares at about $40.80, vest as Amazon pays for lasers, so the bigger the orders, the more upside Amazon earns. ST still gets paid for the lasers; the warrants are a sweetener that helps lock in a large, scarce-part customer.",
+    "id": "2026-12-16:q01",
+    "kind": "today",
+    "options": [
+     "It lets Amazon take control of ST's board right away",
+     "It ties Amazon's equity upside to buying lasers, rewarding ST's customer as orders grow",
+     "It forces ST to sell lasers below cost for seven years",
+     "It replaces the cash Amazon would otherwise pay for the lasers"
+    ],
+    "prompt": "Amazon gets warrants for about 1.5% of STMicroelectronics as part of a multibillion-dollar laser supply deal. What does the warrant structure mainly do?",
+    "sector": "tmt",
+    "storyId": "2026-12-16-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "Cheaper gasoline cut gas station receipts 5.3% and dragged the headline to zero. Stripping out autos and gas removes those swings and shows a 0.7% gain, with nine of 13 categories up.",
+    "id": "2026-12-16:q02",
+    "kind": "today",
+    "options": [
+     "Gas station sales fell 5.3%",
+     "Sales were up 6.2% from a year earlier",
+     "Sales excluding autos and gas rose 0.7% on the month",
+     "October sales were revised to a 0.3% rise"
+    ],
+    "prompt": "US retail sales were flat in November at $748.7 billion. Which figure best shows that underlying spending held up?",
+    "sector": "macro",
+    "storyId": "2026-12-16-02",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "The headline drop came mostly from a 15.6% fall in gasoline, which can reverse. Core prices exclude food and energy, so a 0.4% rise, with trade margins and circuit board prices up, points to broader pressure and lifted bets on a January Fed hike.",
+    "id": "2026-12-16:q03",
+    "kind": "today",
+    "options": [
+     "It suggests inflation is spreading beyond energy, which argues for more Fed hikes",
+     "It shows gasoline prices are about to rebound sharply",
+     "It means retailers are cutting their margins",
+     "It proves AI demand has stopped raising chip prices"
+    ],
+    "prompt": "US headline producer prices fell 0.1% in November, but core prices rose 0.4% against a 0.2% forecast. Why did markets focus on the core number?",
+    "sector": "macro",
+    "storyId": "2026-12-16-03",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "When near-term barrels trade well above later ones, the market is short of oil now. A shrinking gap means that tightness is easing as Gulf exports recover, and it lowers the roll return for investors, which can add selling pressure.",
+    "id": "2026-12-16:q04",
+    "kind": "today",
+    "options": [
+     "Refiners are paying more for crude delivered today",
+     "OPEC has agreed to cut output next month",
+     "The market sees less near-term shortage, reducing the reward for holding futures",
+     "Japan's demand for crude has collapsed"
+    ],
+    "prompt": "Brent fell to about $83.50 and the gap between the first two Brent futures contracts narrowed to about $1.42, the tightest since August. What does the narrowing gap signal?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-16-04",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "Until Medicare coverage starts on January 1, 2029, GRAIL depends on cash-pay buyers, which is why it cut the price from $949 to $799. It also lowered its 2026 growth outlook, showing that approval alone does not guarantee volume.",
+    "id": "2026-12-16:q05",
+    "kind": "today",
+    "options": [
+     "Whether the FDA approves a second version of the test",
+     "How many self-paying patients and employers buy the test at its new $799 price",
+     "Whether hospitals stop doing colonoscopies",
+     "How fast the company can build new laboratories in Europe"
+    ],
+    "prompt": "A diagnostics company wins FDA approval for a multi-cancer blood test, but Medicare will not pay for such tests until 2029. Which factor matters most for its sales over the next two years?",
+    "sector": "healthcare",
+    "storyId": "2026-12-16-05",
+    "subindustry": "medtech"
+   },
+   {
+    "answer": 3,
+    "explanation": "Parliament voted 363 to 189 for an 87.5% cut, softer than both the current 100% rule and the Commission's 90%. It is a negotiating position: member states favor 90%, so the final figure is still open.",
+    "id": "2026-12-16:q06",
+    "kind": "today",
+    "options": [
+     "100%, keeping the full combustion-engine ban",
+     "95%, with no offsets",
+     "90%, matching the Commission's proposal",
+     "87.5%, letting some petrol and diesel cars stay on sale"
+    ],
+    "prompt": "What 2035 CO2 cut for new cars, compared with 2021, did the European Parliament back in its vote?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-16-06",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Fees carry almost no cost, so they supply a large share of profit and allow Costco to keep prices low, which attracts more members. That is why member growth (4.0% to 84.6 million) and renewals (92.4%) matter more than one quarter's sales.",
+    "id": "2026-12-11:q04",
+    "kind": "review",
+    "options": [
+     "They are refunded if members shop less than planned",
+     "They cover the cost of gasoline sold at its stations",
+     "They are paid by suppliers rather than shoppers",
+     "They are nearly pure profit, letting Costco sell goods at very thin markups"
+    ],
+    "prompt": "Costco earned $1.41 billion in membership fees in a quarter when its net income was $2.51 billion. Why are these fees so central to its business model?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-11-07",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 3,
+    "explanation": "A bill combines wholesale energy and delivery. Con Edison's rate plan funds about $11.7 billion of grid investment through delivery charges, so bills rise even as cheaper gas pulls wholesale prices down to about $71/MWh.",
+    "id": "2026-12-12:q03",
+    "kind": "review",
+    "options": [
+     "Con Edison buys all its power on fixed 20-year contracts",
+     "Federal taxes on electricity doubled this year",
+     "Households use far more power in winter",
+     "Delivery charges fund grid investment and do not track wholesale prices"
+    ],
+    "prompt": "New York wholesale power is forecast 38% cheaper this winter, yet a typical Con Edison bill may rise about 7%. Why?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-12-08",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "Atlanticus wants Axiom's charter so it can fund loans with deposits, usually the cheapest money a lender can get, instead of partner fees and wholesale funding. In return it becomes a bank holding company under Fed supervision and expects the deal to slightly dilute earnings at first.",
+    "id": "2026-12-14:q06",
+    "kind": "review",
+    "options": [
+     "Whether cheaper deposit funding outweighs the cost of tighter bank regulation",
+     "How many branches the small bank has",
+     "Whether the bank's logo is better known",
+     "How fast the fintech can close the bank's branches"
+    ],
+    "prompt": "A fintech that runs credit card programs through partner banks buys a small bank with about $716 million of assets. Which factor matters most for whether the deal pays off?",
+    "sector": "financial-services",
+    "storyId": "2026-12-14-10",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 2,
+    "explanation": "Owners and operators earn steady revenue from long-term power contracts, though returns depend on cheap financing. Equipment makers have thin, cyclical margins because prices fall fast when supply exceeds demand.",
+    "id": "2026-12-16:q10",
+    "kind": "profile",
+    "options": [
+     "Equipment makers, because panel prices rise every year",
+     "Project developers, because permits are easy to win",
+     "Owners and operators, because they sell power under long-term contracts",
+     "Households, because rooftop solar is always subsidized"
+    ],
+    "prompt": "In the renewables value chain, which step is usually the largest and most stable profit pool, and why?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "renewables-transition"
+   }
+  ]
  }
 }

@@ -439,6 +439,23 @@
    "ticker": "XETRA: ALV",
    "updated": "2026-11-13"
   },
+  "allstate": {
+   "businessModel": "Sells car, home and other personal insurance mainly through exclusive agents and online, earning from premiums above claims and costs plus investment income on the float.",
+   "competitors": [
+    "State Farm",
+    "Progressive",
+    "GEICO",
+    "Liberty Mutual",
+    "USAA"
+   ],
+   "hq": "Northbrook, Illinois, US",
+   "name": "Allstate",
+   "sector": "financial-services",
+   "size": "Revenue approx. $65B (approx., 2025)",
+   "subindustry": "insurance",
+   "ticker": "NYSE: ALL",
+   "updated": "2026-12-16"
+  },
   "alphabet": {
    "businessModel": "Earns most revenue from advertising on Google Search and YouTube, and sells cloud computing, AI tools and subscriptions. Also funds long-term bets such as Waymo.",
    "competitors": [
@@ -2354,6 +2371,23 @@
    "ticker": "Euronext Paris: ACA",
    "updated": "2026-11-09"
   },
+  "criteo": {
+   "businessModel": "Runs an advertising platform that uses shopping data to place targeted ads for brands and retailers, and helps retailers sell ads on their own sites (retail media), earning a cut of ad spend.",
+   "competitors": [
+    "The Trade Desk",
+    "Amazon Ads",
+    "Google",
+    "AppLovin",
+    "PubMatic"
+   ],
+   "hq": "Paris, France",
+   "name": "Criteo",
+   "sector": "tmt",
+   "size": "Revenue approx. $1.9B (approx., 2025)",
+   "subindustry": "internet-platforms",
+   "ticker": "NASDAQ: CRTO",
+   "updated": "2026-12-16"
+  },
   "crowdstrike": {
    "businessModel": "Sells cybersecurity software by subscription, led by its cloud-based Falcon platform for protecting devices, cloud workloads and identities, and charges more as customers add modules.",
    "competitors": [
@@ -3619,6 +3653,22 @@
    "ticker": "NYSE: GFI",
    "updated": "2026-12-03"
   },
+  "grail": {
+   "businessModel": "Sells Galleri, a blood test that screens for many cancers at once, mainly to self-paying patients, employers and health systems, with Medicare coverage due from 2029.",
+   "competitors": [
+    "Exact Sciences",
+    "Guardant Health",
+    "Natera",
+    "Freenome"
+   ],
+   "hq": "Menlo Park, California, US",
+   "name": "GRAIL",
+   "sector": "healthcare",
+   "size": "Revenue approx. $0.15B (approx., 2025)",
+   "subindustry": "medtech",
+   "ticker": "NASDAQ: GRAL",
+   "updated": "2026-12-16"
+  },
   "graphic-packaging": {
    "businessModel": "Makes paperboard and folding cartons and other packaging that it sells to food, beverage and consumer brands, passing through some input-cost changes by contract.",
    "competitors": [
@@ -3885,6 +3935,23 @@
    "subindustry": "banking",
    "ticker": "NSE: HDFCBANK; NYSE: HDB",
    "updated": "2026-11-28"
+  },
+  "heico": {
+   "businessModel": "Sells FAA-approved replacement aircraft parts and repair services at lower prices than original makers, plus specialized electronics for defense, space and medical customers; grows through many small acquisitions.",
+   "competitors": [
+    "TransDigm",
+    "AAR",
+    "Safran",
+    "RTX (Collins Aerospace)",
+    "Honeywell Aerospace"
+   ],
+   "hq": "Hollywood, Florida, US",
+   "name": "HEICO",
+   "sector": "advanced-industries",
+   "size": "Revenue $5.43B (fiscal 2026)",
+   "subindustry": "aerospace-defense",
+   "ticker": "NYSE: HEI",
+   "updated": "2026-12-16"
   },
   "hershey": {
    "businessModel": "Makes and sells chocolate, candy and salty snacks such as Hershey's, Reese's and SkinnyPop through grocery, mass and convenience stores.",
@@ -4339,6 +4406,22 @@
    "subindustry": "medtech",
    "ticker": "NASDAQ: ISRG",
    "updated": "2026-10-21"
+  },
+  "iridium": {
+   "businessModel": "Operates a global low-orbit satellite network and earns recurring fees for voice, data and tracking services from consumers, businesses and the US government.",
+   "competitors": [
+    "SpaceX Starlink",
+    "Globalstar",
+    "Viasat (Inmarsat)",
+    "AST SpaceMobile"
+   ],
+   "hq": "McLean, Virginia, US",
+   "name": "Iridium Communications",
+   "sector": "tmt",
+   "size": "Revenue approx. $0.85B (approx., 2025)",
+   "subindustry": "telecom",
+   "ticker": "NASDAQ: IRDM (being acquired by Rocket Lab)",
+   "updated": "2026-12-16"
   },
   "itochu": {
    "businessModel": "A Japanese trading house that earns trading margins and investment income from stakes in businesses across textiles, food, energy, metals, machinery and retail.",
@@ -5854,6 +5937,23 @@
    "ticker": "NYSE: NOC",
    "updated": "2026-10-21"
   },
+  "novartis": {
+   "businessModel": "Develops and sells patented prescription medicines, mainly in heart disease, immunology, neuroscience and cancer, earning high margins until patents expire.",
+   "competitors": [
+    "Roche",
+    "Pfizer",
+    "AstraZeneca",
+    "Johnson & Johnson",
+    "Sanofi"
+   ],
+   "hq": "Basel, Switzerland",
+   "name": "Novartis",
+   "sector": "healthcare",
+   "size": "Market value approx. $273B (Dec 2026); revenue approx. $54B (approx., 2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NYSE: NVS; SIX: NOVN",
+   "updated": "2026-12-16"
+  },
   "novatek": {
    "businessModel": "Produces natural gas in Russia's Arctic and sells it as pipeline gas at home and as LNG abroad, mainly through Yamal LNG.",
    "competitors": [
@@ -6956,6 +7056,23 @@
    "ticker": "SIX: ROG",
    "updated": "2026-12-09"
   },
+  "rocket-lab": {
+   "businessModel": "Earns from small-rocket launches and from building spacecraft and parts for government and commercial customers, and is adding satellite services through the Iridium purchase.",
+   "competitors": [
+    "SpaceX",
+    "Firefly Aerospace",
+    "Blue Origin",
+    "Airbus Defence and Space",
+    "Maxar"
+   ],
+   "hq": "Long Beach, California, US",
+   "name": "Rocket Lab",
+   "sector": "advanced-industries",
+   "size": "Revenue approx. $0.6B (approx., 2025); buying Iridium for ~$8B",
+   "subindustry": "aerospace-defense",
+   "ticker": "NASDAQ: RKLB",
+   "updated": "2026-12-16"
+  },
   "rockwool": {
    "businessModel": "Makes stone wool insulation and building panels by melting rock in energy-intensive furnaces, selling to builders and renovators mainly in Europe and North America.",
    "competitors": [
@@ -7937,6 +8054,24 @@
    "ticker": "NYSE: STVN",
    "updated": "2026-11-04"
   },
+  "stmicroelectronics": {
+   "businessModel": "Designs and makes its own chips in its own factories, selling microcontrollers, power and analog chips, sensors and now photonics parts to carmakers, industrial firms, phone makers and cloud providers.",
+   "competitors": [
+    "Infineon",
+    "NXP Semiconductors",
+    "Texas Instruments",
+    "Renesas",
+    "onsemi",
+    "Coherent"
+   ],
+   "hq": "Geneva, Switzerland",
+   "name": "STMicroelectronics",
+   "sector": "tmt",
+   "size": "Revenue approx. $11.8B (approx., 2025)",
+   "subindustry": "semiconductors",
+   "ticker": "NYSE: STM; Euronext Paris: STMPA",
+   "updated": "2026-12-16"
+  },
   "strategy": {
    "businessModel": "Raises money by selling shares, preferred stock and debt and uses it to buy and hold bitcoin, alongside a small enterprise-software business.",
    "competitors": [
@@ -8554,6 +8689,23 @@
    "subindustry": "power-utilities",
    "ticker": "Private (owner not stated in sources)",
    "updated": "2026-10-29"
+  },
+  "trimble": {
+   "businessModel": "Sells software subscriptions and positioning hardware, mostly for construction, surveying and engineering, and is exiting its transportation software unit.",
+   "competitors": [
+    "Autodesk",
+    "Bentley Systems",
+    "Hexagon",
+    "Topcon",
+    "Procore"
+   ],
+   "hq": "Westminster, Colorado, US",
+   "name": "Trimble",
+   "sector": "tmt",
+   "size": "Revenue approx. $3.6B (approx., 2025)",
+   "subindustry": "software-cloud",
+   "ticker": "NASDAQ: TRMB",
+   "updated": "2026-12-16"
   },
   "trivium-packaging": {
    "businessModel": "Makes metal packaging such as food, seafood and pet food cans and aerosol containers for food, beauty and personal care brands in Europe and the Americas.",

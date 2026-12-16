@@ -6645,5 +6645,486 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-16-01": {
+  "companies": [
+   "stmicroelectronics",
+   "amazon"
+  ],
+  "date": "2026-12-16",
+  "headline": "STMicroelectronics wins a second multibillion-dollar Amazon deal, this time for AI data center lasers, and its shares jump",
+  "numbers": [
+   "Amazon warrants: up to 13.6M ST shares (~1.5%)",
+   "Exercise price: ~$40.80 a share (~$555M total)",
+   "Combined Amazon warrant stake: ~4.3%",
+   "Tours plant investment: >$250M",
+   "Share move: +5.6% to +7.6%"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "AI data centers are moving from copper to light to carry data between chips, and lasers are a bottleneck part made by few suppliers. The deal lets a European chipmaker that has struggled in autos and industrial markets tap AI spending, while Amazon locks in supply and gains upside through the warrants. Big cloud buyers taking equity stakes in suppliers is becoming a common way to secure scarce parts. The open question is whether ST can ramp a new laser line to volume quickly enough to meet the contract.",
+  "sources": [
+   {
+    "title": "StockAnalysis: STMicroelectronics lands second multibillion-dollar AWS deal",
+    "url": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/"
+   },
+   {
+    "title": "Reuters via 104.9 The Wolf: European shares at three-week low",
+    "url": "https://www.1049thewolf.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "STMicroelectronics signed a multiyear contract, valued only as multibillion-dollar, to supply Amazon Web Services with indium phosphide lasers used in optical links between AI chips. Amazon gets warrants for up to 13.6 million ST shares at about $40.80 each, roughly 1.5% of the company, which vest as it pays for lasers. Together with warrants from a February supply deal, Amazon could own about 4.3% of ST. ST is taking over laser technology and staff from French photonics firm Almae Technologies and plans to invest more than $250 million at its Tours plant in France. ST shares rose about 7.6% before the open and 5.6% in early European trading.",
+  "tags": []
+ },
+ "2026-12-16-02": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "US retail sales stall in November as cheaper gasoline hides steady spending elsewhere",
+  "numbers": [
+   "Retail sales: $748.7B, unchanged on the month",
+   "Year on year: +6.2%",
+   "Ex-autos and gas: +0.7% on the month",
+   "Gas stations: -5.3% on the month",
+   "Online retailers: +11.7% year on year"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "The report shows households are still spending on goods and dining despite the Fed raising rates to 4.00-4.25% this month. Lower gasoline prices act like a tax cut, freeing cash for other purchases, which helps apparel and electronics retailers going into the holidays. Steady spending also gives the Fed less reason to pause its rate hikes. The open question is how long spending holds up as borrowing costs keep rising.",
+  "sources": [
+   {
+    "title": "StockAnalysis: US retail sales unchanged in November",
+    "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
+   },
+   {
+    "title": "TMGM: US retail sales virtually unchanged at $748.7 billion",
+    "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "US retail sales were unchanged at $748.7 billion in November, after a revised 0.3% rise in October, and were up 6.2% from a year earlier. Gas station sales fell 5.3% as fuel prices dropped, pulling the headline down. Excluding autos and gas, sales rose 0.7%, and nine of 13 categories grew, led by sporting goods (+1.9%), clothing (+1.8%) and electronics (+1.1%). Online retailers rose 0.9% on the month and 11.7% on the year.",
+  "tags": []
+ },
+ "2026-12-16-03": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "US core producer prices rise 0.4%, twice the forecast, reviving bets on another Fed hike in January",
+  "numbers": [
+   "Headline PPI: -0.1% in November",
+   "Core PPI: +0.4% (forecast +0.2%)",
+   "Annual rates: 5.7% headline, 4.9% core",
+   "Gasoline index: -15.6%",
+   "Circuit assemblies and boards: +31.2%"
+  ],
+  "order": 3,
+  "sector": "macro",
+  "soWhat": "Producer prices often feed into consumer prices a few months later, so a hot core reading suggests inflation is spreading beyond energy. Businesses with pricing power, such as fuel retailers keeping margins high as wholesale costs fall, gain, while buyers of AI hardware face steeper component costs. For the Fed, the data argue against pausing after this month's hike. The open question is whether falling energy costs pull core inflation down in 2027 or whether higher margins stick.",
+  "sources": [
+   {
+    "title": "CNBC: Wholesale prices fell 0.1% in November, but core rose 0.4%",
+    "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+   },
+   {
+    "title": "StockMarketWatch: Nightly market digest, December 15, 2026",
+    "url": "https://stockmarketwatch.com/digest/2026-12-15"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "US producer prices fell 0.1% in November as gasoline dropped 15.6%, and the annual rate eased to 5.7%. But core prices, excluding food and energy, rose 0.4%, double the 0.2% economists expected, taking the core annual rate to 4.9%. Services prices rose 0.5%, driven by higher trade margins, with fuel retailers' margins up 27.4%. Prices for printed circuit assemblies and boards jumped 31.2%, which CNBC linked to AI data center demand. US stocks fell on Tuesday as traders raised the odds of a January rate hike.",
+  "tags": []
+ },
+ "2026-12-16-04": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "Oil sits near a four-month low as Gulf exports recover, even as Japan's import bill hits a record",
+  "numbers": [
+   "Brent: ~$83.50/bbl, lowest since early August",
+   "WTI: ~$76/bbl",
+   "Brent front spread: ~$1.42/bbl",
+   "Japan crude import price: ¥125,120/kl, +82% y/y"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "Upstream producers earn whatever the market pays, so a slide to the low $80s cuts cash flow for drillers that budgeted on higher prices. A narrowing gap between near and later contracts means the market sees less shortage ahead, which reduces the return for investors who roll futures and can add selling pressure. Importers do not feel all of the relief: Japan, which bought more than 90% of its crude from the Middle East before the war, still pays record prices in yen. The open question is whether attacks near Hormuz disrupt flows again or the expected glut arrives first.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Rebounding Gulf exports keep oil prices near 4-month low",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html"
+   },
+   {
+    "title": "Oilprice.com: Japan's crude oil import prices soar 82% to record high",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude traded around $83.50 a barrel and WTI around $76 on Wednesday, both the lowest since early August. Tankers that had idled after attacks near Fujairah resumed trips to loading points off Oman and the UAE, and ING said Gulf exports are recovering toward prewar levels. Forecasts of a 2027 surplus weigh on prices, and the gap between the front two Brent contracts narrowed to about $1.42, the tightest since August. Separately, Japan's average crude import price hit a record ¥125,120 per kilolitre in November, up 82% from a year earlier, as the yen weakened.",
+  "tags": []
+ },
+ "2026-12-16-05": {
+  "companies": [
+   "grail"
+  ],
+  "date": "2026-12-16",
+  "headline": "FDA approves GRAIL's Galleri as the first blood test for many cancers, but GRAIL cuts its price and outlook",
+  "numbers": [
+   "Self-pay price: $799, down from $949",
+   "Cancers detected in study: 35% within 12 months",
+   "Positive results confirmed as cancer: ~77%",
+   "2026 revenue growth guide: at least 15% (was 17-21%)",
+   "Medicare coverage: from Jan 1, 2029"
+  ],
+  "order": 5,
+  "sector": "healthcare",
+  "soWhat": "FDA approval moves multi-cancer screening from a niche cash-pay product toward mainstream medicine, which matters because Medicare and insurers usually pay only for approved tests. Until 2029, GRAIL must sell mainly to self-paying patients and employers, which is why it cut the price. A test that misses about two-thirds of cancers is meant to add to, not replace, standard screening, and doctors will weigh that. The open question is whether GRAIL can grow volume fast enough before Medicare payments begin.",
+  "sources": [
+   {
+    "title": "StockAnalysis: FDA approves Grail's Galleri as first multi-cancer blood test",
+    "url": "https://stockanalysis.com/news/fda-approves-grail-galleri-cancer-blood-test/"
+   },
+   {
+    "title": "GRAIL: FDA approves Galleri as the first and only approved multi-cancer detection test",
+    "url": "https://investors.grail.com/news-releases/news-release-details/fda-approves-grails-gallerir-first-and-only-approved-multi"
+   }
+  ],
+  "subindustry": "medtech",
+  "summary": "The FDA approved GRAIL's Galleri on December 15 as the first test cleared to screen for multiple cancers from one blood draw, for adults 50 and older who are not already being checked for cancer. In a 35,000-person study it caught 35% of cancers found within a year, about 77% of positive results were real cancers, and the false-positive rate was 0.15%. GRAIL cut the self-pay price from $949 to $799 and lowered 2026 screening revenue growth to at least 15%, from 17-21%. Its shares fell about 9%. Medicare coverage for approved tests starts on January 1, 2029.",
+  "tags": []
+ },
+ "2026-12-16-06": {
+  "companies": [
+   "tesla"
+  ],
+  "date": "2026-12-16",
+  "headline": "EU lawmakers vote to soften the 2035 combustion-engine ban to an 87.5% CO2 cut, while Tesla's driver assist gets EU backing",
+  "numbers": [
+   "Parliament vote: 363 for, 189 against, 102 abstentions",
+   "2035 CO2 target: 87.5% cut vs 2021 (was 100%)",
+   "Commission proposal: 90% cut",
+   "Tesla shares: +~2.5% on EU driver-assist backing"
+  ],
+  "order": 6,
+  "sector": "advanced-industries",
+  "soWhat": "Europe's carmakers have struggled to sell enough electric cars to meet strict targets, and the vote eases the risk of large fines while keeping combustion engines profitable for longer. Brands with strong hybrid and premium petrol lineups gain, while makers that bet heavily on EVs and battery suppliers face weaker guaranteed demand. Credits tied to European production and steel aim to keep factories and jobs inside the EU. The open question is where the final number lands, since member states favor 90% with no compensation rules.",
+  "sources": [
+   {
+    "title": "Euronews: MEPs vote to scrap EU's 2035 combustion-engine ban",
+    "url": "https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves, December 15, 2026",
+    "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "The European Parliament voted 363 to 189, with 102 abstentions, to cut new cars' 2035 CO2 target to 87.5% below 2021 levels, instead of the current 100% and the Commission's proposed 90%. That would let some petrol and diesel cars stay on sale after 2035. Carmakers would earn extra credits for building electric cars in Europe and using low-carbon European steel, and cars running only on renewable fuels get favorable treatment. Lawmakers must now agree final terms with member states. Separately, EU states backed rolling out Tesla's assisted-driving software across the bloc, and its shares rose about 2.5%.",
+  "tags": []
+ },
+ "2026-12-16-07": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "European gas falls below €70 for the first time since September as record US LNG cargoes arrive",
+  "numbers": [
+   "TTF: ~€69/MWh, -3.6%",
+   "December LNG imports: record ~13 Mt, +30% y/y",
+   "EU storage: 57% full (Dec 15)",
+   "Price a year ago: ~€30/MWh"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "LNG is a global market, and cargoes go wherever prices pay best, so weaker Asian buying has steered US supply to Europe. That helps European industry and utilities, while US exporters and traders who resell cargoes capture the price gap. Low storage is the risk: Europe enters the coldest months with its thinnest gas buffer in a decade, so a cold spell or another Gulf disruption could reverse the drop. The open question is whether record imports can keep refilling the gap through February.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Europe's gas price drops below €70 for first time since September",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "The Dutch TTF benchmark fell 3.6% early Wednesday to about €69 per megawatt-hour, its lowest in nearly three months. Europe is on track to import a record 13 million tons of LNG in December, up about 30% from a year earlier, according to Kpler data cited by Bloomberg. Mild weather after November's cold snaps and strong US cargo flows have slowed storage withdrawals. Prices are still more than double the roughly €30 of a year ago, and EU storage was only 57% full on December 15.",
+  "tags": []
+ },
+ "2026-12-16-08": {
+  "companies": [
+   "trimble"
+  ],
+  "date": "2026-12-16",
+  "headline": "Trimble sells its freight and logistics software unit for $2.2 billion to Advent, Generation and WCAS",
+  "numbers": [
+   "Total price: $2.2B cash",
+   "Valuation: ~15.8x trailing EBITDA of $139M",
+   "Unit revenue: ~$545M; recurring revenue ~$520M",
+   "New buyback: $1.7B",
+   "Expected close: first half of 2027"
+  ],
+  "order": 8,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Trimble is shedding software for truckers and shippers to focus on construction technology, where it sees stronger advantages. Private equity firms are paying a high multiple because freight software earns recurring subscription fees, about $520 million a year here, that are sticky even when freight volumes are weak. For logistics customers, ownership by buyout firms can mean more bolt-on deals but also price increases. The open question is whether a weak freight market lets the new owners grow the platforms enough to justify the price.",
+  "sources": [
+   {
+    "title": "Trimble press release (SEC 8-K): Trimble to divest Transportation & Logistics",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves, December 15, 2026",
+    "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Trimble agreed to sell its whole Transportation & Logistics segment in two deals for a combined $2.2 billion in cash. Advent International and Generation Investment Management will buy the Transporeon freight platform and the Enterprise and Forestry businesses, and Welsh, Carson, Anderson & Stowe will buy the Maps business. The price is about 15.8 times the unit's $139 million of trailing EBITDA, on about $545 million of revenue. Trimble also approved a $1.7 billion buyback and expects the sales to close in the first half of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-16-09": {
+  "companies": [
+   "applovin",
+   "criteo"
+  ],
+  "date": "2026-12-16",
+  "headline": "AppLovin makes a binding $1.5 billion cash offer for French ad-tech firm Criteo to push into retail advertising",
+  "numbers": [
+   "Offer: $27.50 a share in cash",
+   "Equity value: ~$1.5B (~$1.2B net of cash)",
+   "Premium: ~55% to pre-report average",
+   "Criteo advertisers: ~17,000",
+   "Expected close: mid-2027"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "AppLovin built its business on ads inside mobile games and wants to sell ads for consumer brands and online shops, where Criteo already serves about 17,000 advertisers and many retailers. Retail media, ads sold by retailers using their shopper data, is one of the fastest-growing parts of advertising, so buying Criteo is a shortcut into that market and into Europe. Rival ad-tech firms face a bigger competitor with strong AI targeting. The open question is whether regulators and Criteo's employees accept the deal without delays.",
+  "sources": [
+   {
+    "title": "AppLovin press release via Yahoo Finance: AppLovin submits binding offer to acquire Criteo",
+    "url": "https://finance.yahoo.com/media-advertising/articles/applovin-submits-binding-offer-acquire-130500242.html"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "AppLovin offered $27.50 a share in cash for Criteo, valuing its equity at about $1.5 billion, or about $1.2 billion net of Criteo's cash. The price is about 55% above Criteo's average share price in the 30 days before deal reports in July. Criteo can accept only after consulting its French works council and moving its legal home to the US, so no final agreement is assured yet. If signed, the deal would close in mid-2027 and would be paid from AppLovin's cash.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-16-10": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "Goldman Sachs expects a wave of pipeline and LNG investment as the Gulf builds routes around Hormuz",
+  "numbers": [
+   "Hormuz bypass pipeline additions: ~4 mb/d by end-2028",
+   "Bypass capacity: ~80% of prewar Gulf exports",
+   "Saudi East-West pipeline: ~7 to 10 mb/d planned",
+   "LNG supply growth: +60% by 2031"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "The war showed that a single chokepoint can strand a large share of world oil and LNG, so buyers will pay for routes and suppliers that avoid it. That favors pipeline builders, Red Sea and Gulf of Oman ports, and LNG exporters outside the Gulf such as the US. A 60% rise in LNG supply would likely push European and Asian gas prices down and US prices up as the markets converge. The open question is whether so much new supply turns today's shortage into a glut by the end of the decade.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Goldman Sachs predicts global energy investment boom after Hormuz crisis",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Goldman Sachs expects spending on oil and gas supply and infrastructure to rise as exporters and importers hedge against Strait of Hormuz disruptions. Pipelines that bypass the strait could add nearly 4 million barrels a day of capacity by the end of 2028, reaching about 80% of prewar Gulf export volumes within two years. Saudi Arabia plans to lift its East-West pipeline from about 7 to 10 million barrels a day, and the UAE plans to double export capacity through Fujairah. Goldman also sees LNG supply rising 60% by 2031.",
+  "tags": []
+ },
+ "2026-12-16-11": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "EU solar installations are set to fall 12% in 2027, the first drop after a decade of growth",
+  "numbers": [
+   "EU solar installs 2025: 69.1 GW",
+   "2026 forecast: 69.2 GW",
+   "2027 forecast: 60.7 GW (-12%)",
+   "Germany, France, Spain share of decline: 93%"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Solar's success is creating its own limit: when many plants produce at midday, power prices at those hours collapse, so each new plant earns less. That shifts value toward batteries and grid upgrades that move power to the evening, and away from panel installers and developers. Equipment makers, already squeezed by low prices, face a smaller European market. The open question is whether batteries and grid spending grow fast enough to restore returns for new solar.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Europe's solar boom stalls after a decade of growth",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Solar-Boom-Stalls-After-a-Decade-of-Growth.html"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "SolarPower Europe expects the EU to install 69.2 gigawatts of solar in 2026, barely above 2025's 69.1 GW, and then 60.7 GW in 2027, a 12% decline. Germany, France and Spain account for 93% of the expected drop. Home installs are weakening in Germany after a rush ahead of subsidy changes, and France has cut rooftop incentives and auctions. In Spain, solar farms generate at the same hours, pushing down the prices they earn, while grid congestion makes new projects harder to finance.",
+  "tags": []
+ },
+ "2026-12-16-12": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "Euro zone business growth slows to a six-month low before an expected third ECB rate hike",
+  "numbers": [
+   "Euro zone composite PMI: 51.3, six-month low",
+   "ECB hikes in 2026: third expected Thursday",
+   "Next hike priced: by June 2027"
+  ],
+  "order": 12,
+  "sector": "macro",
+  "soWhat": "Central banks are raising rates to fight energy-driven inflation even as growth slows, which squeezes rate-sensitive businesses such as housebuilders, retailers and highly indebted firms. Banks gain from wider lending margins but risk more bad loans if the slowdown deepens. France is the weak spot, which matters for its large public debt. The open question is whether the ECB pauses after Thursday if activity keeps fading.",
+  "sources": [
+   {
+    "title": "Reuters via 104.9 The Wolf: European shares at three-week low as business activity data, rate outlook weigh",
+    "url": "https://www.1049thewolf.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The euro zone flash composite PMI fell to 51.3 in December, still above the 50 line that separates growth from contraction but the slowest pace in six months. France's downturn deepened and Germany lost momentum. The ECB is widely expected to raise rates by a quarter point on Thursday, its third hike this year, and markets expect another by June 2027. Europe's STOXX 600 fell to a three-week low.",
+  "tags": []
+ },
+ "2026-12-16-13": {
+  "companies": [],
+  "date": "2026-12-16",
+  "headline": "Asian coal prices top $160 a ton for the first time since 2023 as China's cold snap meets tight supply",
+  "numbers": [
+   "Newcastle coal: $160.65/t",
+   "Year to date: up almost 50%",
+   "China coal output, November: -7.7% y/y"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "Coal is the fallback fuel when gas is scarce, so the LNG shock has handed miners in Australia and Indonesia higher prices and stronger profits. Power generators and steelmakers in Asia pay more, and higher coal burn slows emissions cuts. China's output controls show how safety policy in one country can move a global price. The open question is whether more LNG supply next year pulls Asian buyers back from coal.",
+  "sources": [
+   {
+    "title": "Oilprice.com: Asian coal prices hit three-year high as China's cold snap boosts demand",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Coal-Prices-Hit-Three-Year-High-as-Chinas-Cold-Snap-Boosts-Demand.html"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Newcastle coal, Asia's benchmark, settled at $160.65 a ton on Tuesday, the first close above $160 since September 2023, and is up almost 50% this year. A ten-day cold spell in China lifted power plant coal burn, while snow slowed truck and rail deliveries from mines to northern ports. China's coal output in November was 7.7% below a year earlier after safety checks that followed a major mining accident in May. Asian buyers have also burned more coal because Middle East disruptions cut LNG supply.",
+  "tags": []
+ },
+ "2026-12-16-14": {
+  "companies": [
+   "rocket-lab",
+   "iridium"
+  ],
+  "date": "2026-12-16",
+  "headline": "Rocket Lab wins FCC approval for its $8 billion Iridium takeover, with closing set for December 17",
+  "numbers": [
+   "Deal value: ~$8B",
+   "FCC approval: Dec 15, 2026",
+   "Expected close: ~Dec 17, 2026",
+   "Planned next-gen capacity: ~1,000x per satellite"
+  ],
+  "order": 14,
+  "sector": "tmt",
+  "soWhat": "The deal turns a rocket and spacecraft maker into the owner of a global satellite network with steady service revenue, the same vertical model SpaceX built with Starlink. Owning launch and manufacturing should lower the cost of replacing Iridium's satellites, while Iridium gives Rocket Lab recurring income to fund growth. Rivals such as Globalstar worry Rocket Lab could favor its own network over customers it builds satellites for. The open question is whether Rocket Lab can fund a new constellation without straining its balance sheet.",
+  "sources": [
+   {
+    "title": "Rocket Lab 8-K (SEC): FCC approval of Iridium acquisition",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002424/g086076_8k.htm"
+   },
+   {
+    "title": "SatNews: Rocket Lab seeks expedited FCC approval for $8 billion Iridium deal",
+    "url": "https://satnews.com/2026/12/14/rocket-lab-seeks-expedited-fcc-approval-for-8-billion-iridium-deal-outlines-1000x-capacity-next-gen-fleet/"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "The US Federal Communications Commission approved Rocket Lab's purchase of satellite operator Iridium, the last regulatory sign-off the deal needed. Rocket Lab expects to close the roughly $8 billion deal on or about December 17. Shareholders approved it in September. Rocket Lab plans to run the network through a new unit, RL Space, and has outlined a next-generation Iridium fleet with about 1,000 times the capacity per satellite, plus a data-relay service for other satellites.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-16-15": {
+  "companies": [
+   "allstate"
+  ],
+  "date": "2026-12-16",
+  "headline": "Allstate tells regulators its November outage was likely caused by AI-driven cyberattacks",
+  "numbers": [
+   "Suspicious activity detected: Nov 18, 2026",
+   "SEC filing: Dec 15, 2026",
+   "Reported agent reimbursement: ~$10M (unconfirmed)",
+   "Share move: ~-1%"
+  ],
+  "order": 15,
+  "sector": "financial-services",
+  "soWhat": "Insurers hold large amounts of personal data and depend on agents and apps to sell policies, so an outage hits new business directly. The case shows attackers using AI to probe systems faster, which raises cyber defense costs across financial services and strengthens demand for cybersecurity vendors. It may also lift prices for cyber insurance itself. The open question is whether any customer data was taken, which would bring notification costs, lawsuits and regulatory scrutiny.",
+  "sources": [
+   {
+    "title": "Insurance Journal: Allstate says it suffered AI-driven cyberattack in November",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm"
+   },
+   {
+    "title": "CNBC: Stocks making the biggest moves, December 15, 2026",
+    "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Allstate said in an SEC filing on December 15 that it believes AI-driven cyberattacks caused weeks of disruption that began when it spotted suspicious activity on November 18. The company took apps offline and suspended access to systems, which disrupted customer service, agent support and new policy sales. It said customers would not lose coverage or pay late fees and that the incident has not had a material financial impact. It has not said whether customer data was stolen. Its shares fell about 1%.",
+  "tags": []
+ },
+ "2026-12-16-16": {
+  "companies": [
+   "novartis"
+  ],
+  "date": "2026-12-16",
+  "headline": "FDA approves Novartis's Khondaya as the first targeted treatment for Sjögren's disease",
+  "numbers": [
+   "US Sjögren's patients: >500,000 diagnosed",
+   "Initial US target pool: up to ~125,000",
+   "Trial benefit: 2.8 points better than placebo on ESSDAI at week 48",
+   "Novartis value: ~$273B"
+  ],
+  "order": 16,
+  "sector": "healthcare",
+  "soWhat": "Diseases with no approved targeted drug let the first entrant set the price and the standard of care, which is why drugmakers chase them. For a company worth about $273 billion, one niche drug matters only with premium pricing and wider use, so the trials in other autoimmune diseases are where the larger value lies. Rivals developing Sjögren's drugs now face an established competitor. The open question is how much insurers will pay for modest benefits in a disease patients have lived with untreated.",
+  "sources": [
+   {
+    "title": "GuruFocus via TradingView: Novartis edges lower as FDA approves first targeted Sjögren's drug",
+    "url": "https://www.tradingview.com/news/gurufocus:fbf518cb7094b:0-novartis-stocks-edge-lower-as-fda-approves-first-targeted-sjogren-s-drug/"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The FDA approved Novartis's Khondaya (ianalumab) for adults with severe Sjögren's disease, an autoimmune condition that attacks the glands that make tears and saliva and can damage other organs. It is the first targeted treatment approved for the disease. More than 500,000 Americans are diagnosed with Sjögren's and up to a quarter have severe disease, giving an initial US pool of up to about 125,000 patients. Novartis has also filed in Europe, China and Japan, and is testing the drug in lupus and other conditions. Its shares were roughly flat.",
+  "tags": []
+ },
+ "2026-12-16-17": {
+  "companies": [
+   "heico"
+  ],
+  "date": "2026-12-16",
+  "headline": "HEICO posts record results as aircraft parts and defense electronics sales rise 21%",
+  "numbers": [
+   "Q4 sales: $1.46B (+21%)",
+   "Q4 net income: $250.4M (+33%)",
+   "FY2026 sales: $5.43B (+21%)",
+   "FY2026 operating margin: 24.7% (from 22.7%)"
+  ],
+  "order": 17,
+  "sector": "advanced-industries",
+  "soWhat": "Airlines are flying older planes longer because Boeing and Airbus cannot deliver new jets fast enough, which raises demand for spare parts and repairs. HEICO profits by selling FAA-approved alternative parts that cost less than the original maker's, so airlines save money while HEICO earns high margins. Rising defense budgets add a second growth engine. The open question is whether demand cools once new jet deliveries catch up.",
+  "sources": [
+   {
+    "title": "HEICO earnings release (SEC 8-K exhibit), December 15, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000046619/000004661926000023/a10312026ex991earningsrele.htm"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "HEICO's fiscal fourth-quarter sales rose 21% to $1.46 billion and net income rose 33% to a record $250.4 million. Its Flight Support Group, which makes replacement aircraft parts and runs repairs, grew sales 14% with 9% organic growth. Its Electronic Technologies Group, which supplies defense and space electronics, grew 35%, with 25% organic growth. For the full year, sales rose 21% to $5.43 billion and the operating margin widened to 24.7% from 22.7%. HEICO made seven acquisitions in the year.",
+  "tags": []
+ },
+ "2026-12-16-18": {
+  "companies": [
+   "ryanair"
+  ],
+  "date": "2026-12-16",
+  "headline": "Ryanair quits the Airlines for Europe lobby group as a fight over EU ownership rules heads to court",
+  "numbers": [
+   "Membership ended: 11 years",
+   "Court hearing: Dublin High Court, Dec 16"
+  ],
+  "order": 18,
+  "sector": "consumer-retail",
+  "soWhat": "EU ownership rules decide which investors can control European airlines, and Ryanair has many non-EU shareholders, so a ruling against it could force changes to its share register or voting rights. Splitting the main lobby group also weakens the industry's voice on fees, taxes and air traffic control, where airlines usually push together. Legacy carriers gain if the rules are enforced strictly against a low-cost rival. The open question is whether the court lets the challenge go ahead.",
+  "sources": [
+   {
+    "title": "Travel PR News: News recap, 15 December 2026",
+    "url": "https://travelprnews.com/article/news-recap-15-december-2026-ryanair-leaves-a4e-as-us-aviation-secures-funding-through-march/"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Ryanair left the industry group Airlines for Europe (A4E) on December 15, ending an 11-year membership. The European Network Airlines Association has brought proceedings against Ireland's aviation regulator over whether Ryanair meets EU rules requiring airlines to be majority owned and controlled by Europeans. A Dublin High Court hearing on December 16 will decide whether the case can proceed. Ryanair says it complies and accuses Lufthansa and Air France-KLM of undermining agreed reforms to the rules.",
+  "tags": []
  }
 }
