@@ -4270,5 +4270,252 @@
     "subindustry": "renewables-transition"
    }
   ]
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "Social apps sell ads, so engagement is the product. Ordering changes to infinite scroll and autoplay, on pain of daily fines up to 5% of global turnover, goes at the source of revenue for TikTok's about 189 million EU users.",
+    "id": "2026-12-17:x01",
+    "kind": "today",
+    "options": [
+     "It bans all advertising to adults in the EU",
+     "It forces TikTok to share its revenue with EU governments",
+     "Ad revenue depends on time spent, and the ruling targets the features that drive time spent",
+     "It applies only to TikTok's shopping business"
+    ],
+    "prompt": "Why does the EU's €1.91 billion fine over TikTok's addictive design threaten social apps' business model more than a typical fine?",
+    "sector": "tmt",
+    "storyId": "2026-12-17-10",
+    "subindustry": "internet-platforms"
+   },
+   {
+    "answer": 1,
+    "explanation": "The chips serve as collateral, so lenders' safety depends on how long the hardware keeps its value. That is why some lenders want Nvidia to guarantee more of each deal under its $500 billion financing platform.",
+    "id": "2026-12-17:x02",
+    "kind": "today",
+    "options": [
+     "That Nvidia stops making chips altogether",
+     "That AI chips lose value faster than the loans are repaid",
+     "That interest rates fall to zero",
+     "That Anthropic is forced to sell shares in Nvidia"
+    ],
+    "prompt": "Anthropic is seeking about $17 billion of debt to buy Nvidia chips through lending vehicles. What risk do the lenders mainly take on?",
+    "sector": "tmt",
+    "storyId": "2026-12-17-07",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Using the neighboring plant, pipelines and storage means less new building, which lowers cost and risk. The project still needs about $13.85 billion of gross investment and new wells, with financing closing in 2027.",
+    "id": "2026-12-17:x03",
+    "kind": "today",
+    "options": [
+     "Sharing existing infrastructure lowers cost and construction risk",
+     "It removes the need for any new wells",
+     "It lets the project sell LNG only to the local market",
+     "It means no financing is needed"
+    ],
+    "prompt": "Papua LNG will send 2 of its 6 million tonnes a year through the existing PNG LNG plant. Why does that help the project get approved?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-17-06",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "In a debt-for-equity swap, lenders give up claims in exchange for ownership. Creditors take 95.55% of the equity and existing shareholders keep 4.45%, while the company keeps operating.",
+    "id": "2026-12-17:x04",
+    "kind": "today",
+    "options": [
+     "Full repayment in cash within a year",
+     "Higher interest rates on the same debt",
+     "A guarantee from the US government",
+     "About 95.55% of the reorganized company's equity"
+    ],
+    "prompt": "In Optimum's prepackaged Chapter 11, debt falls from $25.3 billion to $7.4 billion. What do creditors get in return?",
+    "sector": "tmt",
+    "storyId": "2026-12-17-08",
+    "subindustry": "telecom"
+   },
+   {
+    "answer": 2,
+    "explanation": "Memory plants are expensive and demand is cyclical, so guaranteed purchases make expansion less risky. Micron is investing more than $1 billion to expand Manassas, taking its Virginia total above $3.5 billion.",
+    "id": "2026-12-17:x05",
+    "kind": "today",
+    "options": [
+     "A lower price than any other customer pays",
+     "Ownership of Apple's modem designs",
+     "The certainty to invest in new capacity, here more than $1 billion",
+     "An exemption from US export rules"
+    ],
+    "prompt": "Apple committed about $8.5 billion to buy memory from Micron's Virginia plant starting in 2028. What does a long purchase commitment mainly give Micron?",
+    "sector": "tmt",
+    "storyId": "2026-12-17-09",
+    "subindustry": "semiconductors"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "The Bank said energy prices had eased since its November hike and there was limited evidence of knock-on effects, so a back-to-back rise was not justified. Inflation was still 3.6%, well above 2%, which is why four members wanted a hike and February remains open.",
+    "id": "2026-12-17:q01",
+    "kind": "today",
+    "options": [
+     "UK unemployment had fallen to a record low",
+     "Energy prices had fallen since November with little knock-on effect on other prices",
+     "Inflation had already dropped back to its 2% target",
+     "The ECB had decided to cut rates the same day"
+    ],
+    "prompt": "The Bank of England held rates at 4% in a 5-4 vote even though markets expected a hike. What was the main reason it gave?",
+    "sector": "macro",
+    "storyId": "2026-12-17-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Oil and LNG are mostly priced in dollars, so when the euro falls from above $1.16 to about $1.07, Europe pays more for the same energy. That keeps inflation, at 3.7% in November, sticky even as dollar oil prices fall.",
+    "id": "2026-12-17:q02",
+    "kind": "today",
+    "options": [
+     "A weaker euro lowers the cost of imported energy",
+     "It means the ECB must follow every Fed move exactly",
+     "It shows inflation in the euro area has already peaked",
+     "Energy is priced in dollars, so a weak euro keeps imported energy expensive"
+    ],
+    "prompt": "The ECB raised its deposit rate to 2.75% even though oil has fallen from its peak. Why does the euro's slide to about $1.07 matter for that decision?",
+    "sector": "macro",
+    "storyId": "2026-12-17-02",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "Traders weighed the attacks against weak demand and an IEA-forecast surplus of about 2.5 million barrels a day in 2027. US crude stocks actually fell 2.1 million barrels, which supported prices rather than capping them.",
+    "id": "2026-12-17:q03",
+    "kind": "today",
+    "options": [
+     "Forecasts of a large surplus next year, about 2.5 million barrels a day per the IEA",
+     "A new OPEC+ decision to raise output immediately",
+     "A sharp rise in US crude inventories",
+     "A ceasefire that ended all Gulf shipping attacks"
+    ],
+    "prompt": "Brent jumped 3.6% to $86 on Gulf tanker attacks and a US stock draw. What mainly kept the rally from going further?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-17-03",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 2,
+    "explanation": "Samsung lifted its US plan to as much as $133 billion from about $37 billion. Roughly $75 billion of that is for three new 2-nanometer-class fabs in Taylor, Texas, which is the tempting wrong answer.",
+    "id": "2026-12-17:q04",
+    "kind": "today",
+    "options": [
+     "About $37 billion",
+     "About $75 billion",
+     "Up to about $133 billion",
+     "About $250 billion"
+    ],
+    "prompt": "Samsung raised its planned US chipmaking investment to roughly how much?",
+    "sector": "tmt",
+    "storyId": "2026-12-17-04",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Japan Tobacco would take the US business and Altria the rest, so each absorbs operations where it already has factories, distribution and brands. Bigger savings support paying £38 a share, a 25.4% premium, though shareholders want more than £40.",
+    "id": "2026-12-17:q05",
+    "kind": "today",
+    "options": [
+     "Each bidder takes the region where it already has scale, so cost savings are larger",
+     "It lets them avoid paying any cash to Imperial's shareholders",
+     "It guarantees cigarette volumes will start growing again",
+     "It removes the need for any regulatory approval"
+    ],
+    "prompt": "Altria and Japan Tobacco plan to split Imperial Brands by region if their bid succeeds. Why does a carve-up help justify a premium?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-17-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 3,
+    "explanation": "Incentives protect volume but come straight out of profit per home. Lennar's home gross margin fell to 12.2% from 17.0% a year earlier, and it guides to about 11% next quarter, even as orders still fell 20%.",
+    "id": "2026-12-17:q06",
+    "kind": "today",
+    "options": [
+     "Margins rise because more homes are sold",
+     "Revenue jumps while margins stay flat",
+     "Land costs fall immediately, offsetting the price cuts",
+     "Sales hold up better than they otherwise would, but gross margin falls sharply"
+    ],
+    "prompt": "A large US homebuilder faces rising mortgage rates and falling orders, so it raises buyer incentives and cuts prices to keep homes selling. What is the most likely effect on its results?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-17-11",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 2,
+    "explanation": "The plan sets a record ¥66.3 trillion military budget over five years, about 50% more than now, reaching around 3% of GDP in fiscal 2031. The current plan targets 2%, so 2% is the old goal, not the new one.",
+    "id": "2026-12-13:q06",
+    "kind": "review",
+    "options": [
+     "About 1%",
+     "About 2%",
+     "About 3%",
+     "About 5%"
+    ],
+    "prompt": "Japan's new five-year defense plan aims for annual spending of roughly what share of GDP by fiscal 2031?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-13-05",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "Baker Hughes receives $1.925 billion in cash to cut debt and invest in faster-growing areas, plus shares worth $1.225 billion that rise if offshore work recovers. Expro management runs the combined company, so Baker Hughes does not control it.",
+    "id": "2026-12-14:q05",
+    "kind": "review",
+    "options": [
+     "It avoids any need for regulatory approval",
+     "It lets Baker Hughes book the full price as cash today",
+     "It keeps exposure to an offshore upturn while freeing cash and focus for gas and power equipment",
+     "It makes Expro a subsidiary that Baker Hughes fully controls"
+    ],
+    "prompt": "Baker Hughes is taking more than a third of the $3.5 billion price for its subsea unit in Expro shares, ending with about 47% of Expro. What does that structure achieve?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-14-05",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "US officials put India's purchase commitment at about $500 billion over five years, covering energy, aircraft and data center equipment such as GPUs. India says the figure is not a binding obligation, which is why analysts treat it with caution.",
+    "id": "2026-12-15:q03",
+    "kind": "review",
+    "options": [
+     "About $500 billion over five years",
+     "About $50 billion over five years",
+     "About $500 billion in one year",
+     "About $5 trillion over ten years"
+    ],
+    "prompt": "Under the new US-India interim deal, roughly how much does the US say India will buy from the US, and over what period?",
+    "sector": "macro",
+    "storyId": "2026-12-15-03",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "Networks are mostly a fixed cost: spectrum, towers, fiber and equipment must be paid for before the first customer signs up. After that, each added subscriber brings monthly fees at little extra cost, which is why Jio reaches a 54.1% EBITDA margin and why losing subscribers, as Optimum has, hurts so much.",
+    "id": "2026-12-17:q10",
+    "kind": "profile",
+    "options": [
+     "Spectrum is free, so only marketing costs matter",
+     "Once the network is built, each extra subscriber adds revenue at low extra cost",
+     "Operators earn most of their money from one-off equipment sales",
+     "Governments set operator margins directly"
+    ],
+    "prompt": "In the telecom value chain, why do network operators' margins depend so heavily on scale?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "telecom"
+   }
+  ]
  }
 }

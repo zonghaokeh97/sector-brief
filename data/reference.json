@@ -103,6 +103,24 @@
    "ticker": "JSE: ABG",
    "updated": "2026-12-14"
   },
+  "accenture": {
+   "businessModel": "Sells technology services, from strategy and system building to running outsourced IT and operations, billed mostly by staff time and multi-year contracts.",
+   "competitors": [
+    "IBM",
+    "Capgemini",
+    "Tata Consultancy Services",
+    "Infosys",
+    "Cognizant",
+    "Deloitte"
+   ],
+   "hq": "Dublin, Ireland",
+   "name": "Accenture",
+   "sector": "tmt",
+   "size": "Revenue about $70B (FY2025, approx.)",
+   "subindustry": "software-cloud",
+   "ticker": "NYSE: ACN",
+   "updated": "2026-12-17"
+  },
   "accor": {
    "businessModel": "Franchises and manages hotels owned by others under brands from Ibis to Sofitel and lifestyle brands through Ennismore, earning fees tied to room revenue.",
    "competitors": [
@@ -1123,6 +1141,23 @@
    "subindustry": "banking",
    "ticker": "NYSE: BAC",
    "updated": "2026-10-19"
+  },
+  "barclays": {
+   "businessModel": "Earns interest margin on UK mortgages, deposits and business lending, fees from Barclaycard and payments, and fees and trading income from its global investment bank.",
+   "competitors": [
+    "HSBC",
+    "Lloyds Banking Group",
+    "NatWest",
+    "JPMorgan Chase",
+    "Deutsche Bank"
+   ],
+   "hq": "London, UK",
+   "name": "Barclays",
+   "sector": "financial-services",
+   "size": "Total assets about £1.5T (2025, approx.)",
+   "subindustry": "banking",
+   "ticker": "LSE: BARC",
+   "updated": "2026-12-17"
   },
   "barrick": {
    "businessModel": "Mines and sells gold and copper from large operations in North America, Africa, Latin America and Asia; profit is the gap between the gold price and its cost per ounce.",
@@ -2405,6 +2440,23 @@
    "ticker": "Nasdaq: CRWD",
    "updated": "2026-11-22"
   },
+  "currys": {
+   "businessModel": "Sells consumer electronics and appliances in stores and online in the UK, Ireland and the Nordics, and earns growing profit from repairs, credit, mobile plans and business sales.",
+   "competitors": [
+    "Amazon",
+    "Argos",
+    "John Lewis",
+    "AO World",
+    "Power (Nordics)"
+   ],
+   "hq": "London, UK",
+   "name": "Currys",
+   "sector": "consumer-retail",
+   "size": "Revenue about £8.7B a year (FY2026, approx.)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "LSE: CURY",
+   "updated": "2026-12-17"
+  },
   "cvs-health": {
    "businessModel": "Combines Aetna health insurance, the Caremark pharmacy benefit manager and about 9,000 retail pharmacies. It earns premiums from insurance, fees and drug spread from managing drug benefits, and dispensing margins in stores.",
    "competitors": [
@@ -2963,6 +3015,23 @@
    "ticker": "NYSE/TSX: ENB",
    "updated": "2026-11-13"
   },
+  "endeavour-silver": {
+   "businessModel": "Runs underground silver and gold mines in Mexico and Peru and sells the metal at market prices; being acquired by First Majestic.",
+   "competitors": [
+    "First Majestic Silver",
+    "Pan American Silver",
+    "Fortuna Mining",
+    "Hecla Mining",
+    "Fresnillo"
+   ],
+   "hq": "Vancouver, Canada",
+   "name": "Endeavour Silver",
+   "sector": "energy-materials",
+   "size": "Equity value about $2.6B (Dec 2026 takeover price)",
+   "subindustry": "metals-mining",
+   "ticker": "NYSE: EXK / TSX: EDR",
+   "updated": "2026-12-17"
+  },
   "enel": {
    "businessModel": "Generates and distributes electricity and sells power and gas to homes and businesses, mainly in Italy, Spain and Latin America; regulated grids provide steady returns.",
    "competitors": [
@@ -3298,6 +3367,23 @@
    "ticker": "Nasdaq: FLY",
    "updated": "2026-11-09"
   },
+  "first-majestic": {
+   "businessModel": "Mines silver and gold in Mexico and Nevada and sells the metal at market prices, so profit swings with silver prices and mining costs.",
+   "competitors": [
+    "Pan American Silver",
+    "Fresnillo",
+    "Hecla Mining",
+    "Coeur Mining",
+    "Endeavour Silver"
+   ],
+   "hq": "Vancouver, Canada",
+   "name": "First Majestic Silver",
+   "sector": "energy-materials",
+   "size": "Combined market value about $8.5B after the Endeavour deal (Dec 2026)",
+   "subindustry": "metals-mining",
+   "ticker": "NYSE: AG / TSX: AG",
+   "updated": "2026-12-17"
+  },
   "fiserv": {
    "businessModel": "Earns fees from processing card payments for merchants (including the Clover point-of-sale platform) and from running core banking software for banks and credit unions.",
    "competitors": [
@@ -3583,6 +3669,24 @@
    "subindustry": "aerospace-defense",
    "ticker": "NYSE: GD",
    "updated": "2026-10-31"
+  },
+  "general-mills": {
+   "businessModel": "Makes and sells branded packaged foods such as cereals, snacks, baking mixes and pet food through grocery retailers and foodservice, earning a margin on brand strength and scale.",
+   "competitors": [
+    "Kellanova",
+    "Post Holdings",
+    "Conagra Brands",
+    "Kraft Heinz",
+    "Nestlé",
+    "PepsiCo"
+   ],
+   "hq": "Minneapolis, MN",
+   "name": "General Mills",
+   "sector": "consumer-retail",
+   "size": "Revenue about $19B (FY2026, approx.)",
+   "subindustry": "cpg",
+   "ticker": "NYSE: GIS",
+   "updated": "2026-12-17"
   },
   "general-motors": {
    "businessModel": "Designs, builds and sells cars, trucks and SUVs (Chevrolet, GMC, Buick, Cadillac), with most profit from full-size pickups and SUVs in North America. GM Financial earns interest on auto loans and leases.",
@@ -4407,6 +4511,23 @@
    "ticker": "NASDAQ: ISRG",
    "updated": "2026-10-21"
   },
+  "investec": {
+   "businessModel": "A specialist bank and wealth manager in the UK and South Africa that earns interest on loans to mid-sized businesses and wealthy individuals, plus advisory and wealth management fees.",
+   "competitors": [
+    "Close Brothers",
+    "Standard Bank",
+    "Nedbank",
+    "Rathbones",
+    "Barclays"
+   ],
+   "hq": "London, UK and Johannesburg, South Africa",
+   "name": "Investec",
+   "sector": "financial-services",
+   "size": "Market value about £5B (2025, approx.)",
+   "subindustry": "banking",
+   "ticker": "LSE: INVP / JSE: INL",
+   "updated": "2026-12-17"
+  },
   "iridium": {
    "businessModel": "Operates a global low-orbit satellite network and earns recurring fees for voice, data and tracking services from consumers, businesses and the US government.",
    "competitors": [
@@ -4872,6 +4993,23 @@
    "subindustry": "transport-logistics",
    "ticker": "NASDAQ: LSTR",
    "updated": "2026-10-29"
+  },
+  "lennar": {
+   "businessModel": "Buys land, builds and sells new single-family homes across the US, and earns extra income from mortgage and title services for its buyers.",
+   "competitors": [
+    "D.R. Horton",
+    "PulteGroup",
+    "NVR",
+    "Toll Brothers",
+    "Taylor Morrison"
+   ],
+   "hq": "Miami, FL",
+   "name": "Lennar",
+   "sector": "infrastructure-logistics",
+   "size": "Revenue about $34B (FY2025, approx.); 77,670 homes delivered in FY2026",
+   "subindustry": "real-estate-construction",
+   "ticker": "NYSE: LEN",
+   "updated": "2026-12-17"
   },
   "letterboxd": {
    "businessModel": "Free social app for logging and reviewing films, earning money from paid membership tiers and advertising.",
@@ -6260,6 +6398,23 @@
    "subindustry": "software-cloud",
    "ticker": "NASDAQ: OTEX",
    "updated": "2026-12-08"
+  },
+  "optimum-communications": {
+   "businessModel": "Sells broadband, pay TV and mobile plans by monthly subscription, mainly in the New York area and parts of the South; formerly Altice USA.",
+   "competitors": [
+    "Verizon",
+    "Comcast",
+    "Charter Communications",
+    "T-Mobile",
+    "AT&T"
+   ],
+   "hq": "Long Island City, NY",
+   "name": "Optimum Communications",
+   "sector": "tmt",
+   "size": "Revenue about $8.6B (2025, approx.); funded debt $25.3B before restructuring",
+   "subindustry": "telecom",
+   "ticker": "NYSE: OPTU",
+   "updated": "2026-12-17"
   },
   "oracle": {
    "businessModel": "Sells database and business software through subscriptions and licenses, and rents out cloud computing capacity (Oracle Cloud Infrastructure), including large AI contracts.",
@@ -8638,6 +8793,23 @@
    "subindustry": "payments-fintech",
    "ticker": "NASDAQ: TW",
    "updated": "2026-10-25"
+  },
+  "trainline": {
+   "businessModel": "Sells rail and coach tickets online in the UK and Europe and earns a commission or booking fee on each ticket, plus fees from rail operators that use its technology.",
+   "competitors": [
+    "Train operators' own apps",
+    "SNCF Connect",
+    "Omio",
+    "Trainpal",
+    "Great British Railways"
+   ],
+   "hq": "London, UK",
+   "name": "Trainline",
+   "sector": "tmt",
+   "size": "Net ticket sales about £6B a year (FY2026, approx.)",
+   "subindustry": "internet-platforms",
+   "ticker": "LSE: TRN",
+   "updated": "2026-12-17"
   },
   "trans-mountain": {
    "businessModel": "Operates the pipeline that carries crude oil and fuels from Alberta to British Columbia and Washington state, earning tolls on contracted shipping capacity.",

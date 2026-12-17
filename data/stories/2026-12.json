@@ -7126,5 +7126,543 @@
   "subindustry": "travel-hospitality",
   "summary": "Ryanair left the industry group Airlines for Europe (A4E) on December 15, ending an 11-year membership. The European Network Airlines Association has brought proceedings against Ireland's aviation regulator over whether Ryanair meets EU rules requiring airlines to be majority owned and controlled by Europeans. A Dublin High Court hearing on December 16 will decide whether the case can proceed. Ryanair says it complies and accuses Lufthansa and Air France-KLM of undermining agreed reforms to the rules.",
   "tags": []
+ },
+ "2026-12-17-01": {
+  "companies": [],
+  "date": "2026-12-17",
+  "headline": "The Bank of England surprises markets by holding rates at 4% in a 5-4 vote, a day after UK inflation stayed at 3.6%",
+  "numbers": [
+   "Bank Rate: 4.00% (held)",
+   "Vote: 5-4, four for 4.25%",
+   "UK CPI, November: 3.6% (forecast 3.7%)",
+   "Projected inflation peak: ~4% by mid-2027",
+   "Next decision: February 4, 2027"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "A hold stops mortgage and business borrowing costs from rising again for now, which matters for an economy that stalled in October and where unemployment has climbed to 4.7%. The split vote shows the Bank weighing an energy-driven price spike against weak growth: if the shock fades without feeding into wages and services prices, another hike would hurt growth for little gain. Homebuyers and indebted firms get breathing room, while savers and banks lose a little of the boost from higher rates. The open question is whether services inflation, still 3.7%, stays high enough to force the February hike the Bank has kept on the table.",
+  "sources": [
+   {
+    "title": "StockAnalysis: Bank of England holds rates at 4% as four members vote for an increase",
+    "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+   },
+   {
+    "title": "ONS: Consumer price inflation, UK, November 2026",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Bank of England kept Bank Rate at 4.00% on December 17, with five members voting to hold and four, including Megan Greene and Huw Pill, voting for a rise to 4.25%. Markets had priced a high chance of a second straight hike after November's increase from 3.75%. A day earlier the ONS said CPI inflation held at 3.6% in November, below the 3.7% forecast, with core inflation at 2.8%. The Bank said energy prices had fallen since November with limited knock-on effects, lowered its projected inflation peak to about 4% by mid-2027, and said a further rise as soon as February is possible.",
+  "tags": []
+ },
+ "2026-12-17-02": {
+  "companies": [],
+  "date": "2026-12-17",
+  "headline": "The ECB raises its deposit rate to 2.75% as the energy shock from the Iran war proves stickier than expected",
+  "numbers": [
+   "Deposit rate: 2.75% (from 2.50%)",
+   "Euro zone inflation, November: 3.7%",
+   "Euro: ~$1.07, from >$1.16 in January",
+   "Lagarde's final meeting: February 4, 2027"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "Higher rates raise borrowing costs for European companies and governments just as growth slows, so the ECB is trading some output for inflation control. A weaker euro makes dollar-priced energy imports more expensive, which is one reason the ECB is still hiking even though oil has fallen from its peak. Exporters gain from the cheap currency, while importers and heavily indebted firms lose. The open question is whether the ECB can pause here: falling energy prices argue for a stop, but a renewed Gulf disruption would push it to tighten again.",
+  "sources": [
+   {
+    "title": "Investment Executive (AP): ECB raises rates by a quarter point to contain inflation intensified by Iran war",
+    "url": "https://www.investmentexecutive.com/news/economy/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The European Central Bank raised its deposit rate by a quarter point to 2.75% on December 17, after a September hike to 2.50%. Euro zone inflation was 3.7% in November, well above the 2% goal, and Christine Lagarde said the energy shock had proved more persistent in recent months. Business surveys show activity slowing across the 21-country euro area at year end, and analysts say this may be the last increase of the cycle. The euro traded near $1.07, down from above $1.16 at the start of the year, as the Fed has tightened faster.",
+  "tags": []
+ },
+ "2026-12-17-03": {
+  "companies": [],
+  "date": "2026-12-17",
+  "headline": "Brent jumps 3.6% to $86 as US crude stocks fall and tankers are hit across the Gulf",
+  "numbers": [
+   "Brent: $86.18 (+3.6%)",
+   "WTI: $78.34 (+3.0%)",
+   "US crude stocks: −2.1M bbl to 422.5M",
+   "IEA 2027 surplus forecast: ~2.5M b/d"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "The market is balancing two forces: attacks on Gulf shipping that can cut supply overnight, and a demand slump that leaves the world with more oil than it needs. While surplus forecasts dominate, each attack brings only a short price spike, so producers cannot count on a war premium to lift revenue for long. Fuel-heavy users still feel the jump quickly, and airline shares fell on the day. The open question is whether the attacks start cutting actual Gulf export volumes, which would overwhelm the surplus story.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (Reuters): Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html"
+   },
+   {
+    "title": "Yahoo Finance (AP): How major US stock indexes fared Wednesday 12/16/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent settled at $86.18 a barrel on December 16, up $3.01 and its biggest one-day gain since November 5, while WTI rose 3% to $78.34. US crude inventories fell 2.1 million barrels to 422.5 million in the week to December 11, when analysts had expected a small rise. Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz, drones hit two tankers loading near Iraq's Basra port, and another tanker was struck off Saudi Arabia. Gains were capped by weak demand: the IEA still expects a surplus of about 2.5 million barrels a day next year.",
+  "tags": []
+ },
+ "2026-12-17-04": {
+  "companies": [
+   "samsung-electronics",
+   "tsmc"
+  ],
+  "date": "2026-12-17",
+  "headline": "Samsung raises its planned US chip investment to as much as $133 billion, adding three advanced fabs in Texas",
+  "numbers": [
+   "Planned US investment: up to $133B (from ~$37B)",
+   "Three new Taylor fabs: ~$75B",
+   "Process: 2-nanometer class",
+   "First Taylor fab: mass production in 2027",
+   "Samsung shares: +2.4%"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "Leading-edge chip factories cost tens of billions of dollars each, and only large, steady orders from customers such as AI chip designers can fill them. Samsung is far behind TSMC in making chips for other companies, so it is betting that US customers will pay for capacity on American soil to cut supply risk and meet political pressure. The plan is good news for chip equipment makers and US supply security, but it adds heavy fixed costs for Samsung. The open question is whether Samsung can sign enough large contract customers to fill the new fabs.",
+  "sources": [
+   {
+    "title": "TechXplore (AFP): Samsung hikes investment in US chipmaking to $133 billion",
+    "url": "https://techxplore.com/news/2026-12-samsung-hikes-investment-chipmaking-billion.html"
+   },
+   {
+    "title": "KED Global: Samsung Electronics triples US chip investment to $133 bn with three new Texas fabs",
+    "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612170001"
+   },
+   {
+    "title": "ZeroHedge: Futures surge on AI deal blitz; BOE surprises with hold",
+    "url": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Samsung Electronics said it will invest up to $133 billion in US chipmaking, up from a prior commitment of about $37 billion. About $75 billion is set aside for three new 2-nanometer-class factories in Taylor, Texas, with the rest going to existing US sites, including upgrades in Austin, and to advanced memory and packaging work. Samsung's first Taylor fab is preparing for mass production in 2027 and a second is under construction. The plan came days after TSMC announced a more than $22 billion chip plant in Texas, and Samsung shares rose 2.4% in Seoul.",
+  "tags": []
+ },
+ "2026-12-17-05": {
+  "companies": [
+   "imperial-brands",
+   "altria",
+   "japan-tobacco"
+  ],
+  "date": "2026-12-17",
+  "headline": "Imperial Brands rejects a third Altria and Japan Tobacco bid, worth £28.8 billion at £38 a share",
+  "numbers": [
+   "Offer: £38 a share, ~£28.8B ($36.7B)",
+   "Premium: 25.4% to the Nov 25 price",
+   "Imperial close, Dec 16: £36.02",
+   "Level analysts expect: ~£40-41 a share"
+  ],
+  "order": 5,
+  "sector": "consumer-retail",
+  "soWhat": "Cigarette volumes are falling in most rich markets, so tobacco companies grow by raising prices and by buying rivals to spread fixed costs over more sales. A carve-up lets each bidder take the region where it already has scale, which makes the cost savings bigger than in a normal merger and helps justify a premium. Imperial's shareholders hold the stronger hand because the share price already sits close to the offer. The open question is whether the bidders will go above £40, the level investors have signaled they expect.",
+  "sources": [
+   {
+    "title": "Investing.com (Reuters): Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+    "url": "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796"
+   },
+   {
+    "title": "RTÉ: Imperial Brands rejects Altria, Japan Tobacco offer",
+    "url": "https://www.rte.ie/news/business/2026/1217/1603199-imperial-brands-rejects-altria-japan-tobacco-offer/"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Imperial Brands' board unanimously rejected a £38-a-share cash proposal from Altria and Japan Tobacco, which valued the UK tobacco company at about £28.8 billion ($36.7 billion). The offer was a 25.4% premium to Imperial's price on November 25, before Altria confirmed its interest, and it was the third proposal after two earlier rejections. The bidders plan to split the company, with Japan Tobacco taking the US business and Altria the rest. Imperial closed at £36.02 the day before, and Jefferies said a bid near £40-41 a share would likely be taken seriously.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-17-06": {
+  "companies": [
+   "exxonmobil",
+   "santos",
+   "totalenergies"
+  ],
+  "date": "2026-12-17",
+  "headline": "ExxonMobil and partners approve the $13.85 billion Papua LNG project, with first gas due in 2031",
+  "numbers": [
+   "Capacity: 6 Mtpa (4 new + 2 via PNG LNG)",
+   "Gross investment: ~$13.85B",
+   "First gas: 2031",
+   "Stakes: ExxonMobil 34.1%, PNG 22.5%, Santos 21%, TotalEnergies 20%"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Sharing pipelines, storage and a processing plant with an existing project cuts cost and risk, which is why expansions next to working LNG sites keep winning approval while many standalone projects stall. First cargoes in 2031 will arrive after the 2027 supply wave that analysts expect to weaken prices, when buyers may again need new volumes. Being close to Japan, Korea and China also gives it a shipping cost edge over US Gulf Coast supply. The open question is whether Asian demand in the 2030s is strong enough to absorb this project and the many US and Qatari expansions due by then.",
+  "sources": [
+   {
+    "title": "Rigzone: Papua LNG reaches FID",
+    "url": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "ExxonMobil and its partners took a final investment decision on December 17 on Papua LNG, a 6 million tonne-a-year export project in Papua New Guinea. Gross investment is about $13.85 billion, according to partner Santos, and project financing is due to close in the first half of 2027. Three electric-powered trains will make 4 million tonnes a year, and another 2 million tonnes will be processed through the existing PNG LNG plant next door, also run by ExxonMobil. After the deal ExxonMobil will hold 34.1%, the PNG state 22.5%, Santos 21%, TotalEnergies 20% and ENEOS 2.4%.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-17-07": {
+  "companies": [
+   "anthropic",
+   "nvidia",
+   "apollo-global-management",
+   "blackstone"
+  ],
+  "date": "2026-12-17",
+  "headline": "Anthropic is in talks to borrow about $17 billion to buy Nvidia chips, the first deal for Nvidia's $500 billion financing platform",
+  "numbers": [
+   "Debt sought: ~$17B",
+   "Nvidia financing platform: $500B",
+   "Earlier Google-chip debt deal: $35B",
+   "Purchase commitments in IPO filing: $895.4B"
+  ],
+  "order": 7,
+  "sector": "tmt",
+  "soWhat": "AI developers need far more computing power than their cash flow can fund, so chips are increasingly bought by special vehicles that borrow against the hardware and lease it to the user. That spreads the cost to private credit investors and keeps chipmakers selling, but it ties lenders' returns to how long AI chips keep their value. Chipmakers win sales and lenders earn yield, while the AI company takes on large fixed payments. The open question is how much of each loan Nvidia will have to guarantee to make lenders comfortable.",
+  "sources": [
+   {
+    "title": "The Next Web: Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+    "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Anthropic is in early talks with lenders to raise about $17 billion of debt to buy Nvidia Grace Blackwell and Vera Rubin systems, Bloomberg reported, with Goldman Sachs, Apollo and Blackstone helping arrange it. It would be the first deal under the $500 billion chip financing partnership Nvidia set up in August with large investment firms, which had not lent any money as of November. Apollo and Blackstone earlier arranged a $35 billion debt deal for Google-designed chips leased to Anthropic, with Broadcom backing about 85% of it. Anthropic's IPO filing lists $895.4 billion of purchase commitments, almost all for computing power.",
+  "tags": []
+ },
+ "2026-12-17-08": {
+  "companies": [
+   "optimum-communications"
+  ],
+  "date": "2026-12-17",
+  "headline": "Optimum Communications files for Chapter 11 to cut $17.9 billion of debt, handing about 95% of the cable company to lenders",
+  "numbers": [
+   "Funded debt: $25.3B → $7.4B",
+   "Debt cut: $17.9B",
+   "Creditors' equity stake: 95.55%",
+   "Expected exit: mid-2027"
+  ],
+  "order": 8,
+  "sector": "tmt",
+  "soWhat": "Cable companies borrowed heavily while broadband subscriptions were growing, but fiber builders and fixed wireless from mobile carriers now take their customers, so cash flow shrinks while debt stays fixed. A prepackaged case lets lenders swap debt for ownership quickly without disrupting service. Lenders become owners and the founder's equity is nearly wiped out, while rivals may win customers if Optimum holds back on network spending. The open question is whether a much lighter balance sheet is enough to stop subscriber losses to fiber.",
+  "sources": [
+   {
+    "title": "Investing.com (Reuters): Drahi's Optimum Communications files for bankruptcy",
+    "url": "https://www.investing.com/news/stock-market-news/drahis-optimum-communications-files-for-bankruptcy-5091763"
+   },
+   {
+    "title": "MLQ: Optimum files prepackaged Chapter 11 to slash $17.9B of debt",
+    "url": "https://mlq.ai/news/optimum-files-prepackaged-chapter-11-to-slash-179b-of-debt/"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "Optimum Communications, the US cable and broadband provider controlled by Patrick Drahi and formerly called Altice USA, filed a prepackaged Chapter 11 case in the Southern District of Texas. The creditor-backed plan cuts total funded debt from $25.3 billion to $7.4 billion, with creditors taking 95.55% of the equity and existing shareholders 4.45%. The company keeps operating, expects the plan to be confirmed by late January and aims to emerge around mid-2027. It had skipped interest payments and been sued by lenders who accused it of moving assets out of their reach, claims it denied.",
+  "tags": []
+ },
+ "2026-12-17-09": {
+  "companies": [
+   "apple",
+   "micron"
+  ],
+  "date": "2026-12-17",
+  "headline": "Apple commits about $8.5 billion to buy US-made memory from Micron's Virginia plant for its in-house modems",
+  "numbers": [
+   "Apple commitment: ~$8.5B",
+   "Micron Virginia investment: >$3.5B in total",
+   "Production: 2028 to beyond 2030",
+   "Micron shares: +7.9% on Dec 16"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "Memory is scarce because AI servers absorb so much of it, and Apple said memory for consumer products remains constrained. Long purchase commitments give Micron the certainty to add capacity and give Apple guaranteed supply plus a US-made story under its $600 billion US spending pledge. Smaller device makers without such contracts may face tighter supply and higher prices. The open question is the pricing behind the deal, since the companies did not say what period the $8.5 billion covers.",
+  "sources": [
+   {
+    "title": "Apple Newsroom: Micron and Apple expand partnership with American-made memory",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+   },
+   {
+    "title": "Eurasia Business News: Stock market at close, December 16, 2026",
+    "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Apple and Micron said Apple will make about $8.5 billion of direct commitments to buy memory from Micron's Manassas, Virginia, plant for Apple's own 5G modems. It will be the first LPDDR5X memory made in the US, using Micron's 1-alpha process, with production starting in 2028 and running beyond 2030. Micron will invest more than $1 billion to expand the site, taking its total Virginia investment above $3.5 billion. Micron shares rose 7.9% on December 16, leading a chip rally that lifted the S&P 500 1.2%.",
+  "tags": []
+ },
+ "2026-12-17-10": {
+  "companies": [
+   "bytedance"
+  ],
+  "date": "2026-12-17",
+  "headline": "The EU fines TikTok a record €1.91 billion for addictive design and orders it to curb infinite scroll",
+  "numbers": [
+   "Fine: €1.91B (DSA record)",
+   "Split: €317M + €1.59B",
+   "TikTok EU users: ~189M",
+   "Action plan due: end of May 2027"
+  ],
+  "order": 10,
+  "sector": "tmt",
+  "soWhat": "Social apps earn money from advertising, so time spent on the app is their core product, and a rule that treats engagement features as a risk goes straight at the business model. If design changes cut viewing time, ad revenue falls, and other platforms using similar feeds face the same scrutiny in Europe. Rivals may gain if TikTok has to change first, but the precedent covers every large platform. The open question is whether EU courts accept that addictive design itself can breach the law.",
+  "sources": [
+   {
+    "title": "Euronews: EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+    "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "The European Commission fined TikTok €1.91 billion for breaching the Digital Services Act, more than triple any earlier penalty under the law. It found TikTok had not properly assessed the risk to users' wellbeing from features such as infinite scroll and autoplay (€317 million) and had not taken reasonable steps to reduce it (€1.59 billion). TikTok, which has about 189 million EU users, must submit an action plan by the end of May 2027 or face daily penalties of up to 5% of its average daily global turnover. TikTok said it strongly disagrees and will appeal.",
+  "tags": []
+ },
+ "2026-12-17-11": {
+  "companies": [
+   "lennar"
+  ],
+  "date": "2026-12-17",
+  "headline": "Lennar's orders fall 20% and its home margin drops to 12.2% as the US housing market keeps weakening",
+  "numbers": [
+   "Q4 new orders: 15,954 (−20%)",
+   "Home sales gross margin: 12.2% (17.0% a year ago)",
+   "Next-quarter margin guide: ~11%",
+   "2027 deliveries plan: ~70,000"
+  ],
+  "order": 11,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Big homebuilders protect sales volume by cutting prices and paying down buyers' mortgage rates, which keeps houses moving but drains margins. Lennar said the market deteriorated materially as rising mortgage rates and weak confidence hit both families and build-to-rent investors. Cheaper new homes also pressure people selling existing homes, while suppliers of lumber, appliances and building products face lower volumes. The open question is whether builders keep trading margin for volume or slow construction, which would tighten housing supply later.",
+  "sources": [
+   {
+    "title": "SEC: Lennar fourth quarter 2026 results (8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+   },
+   {
+    "title": "ZeroHedge: Futures surge on AI deal blitz; BOE surprises with hold",
+    "url": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Lennar reported fiscal fourth-quarter new orders of 15,954 homes, down 20% from a year earlier and well below its own guidance of about 19,500 to 20,500. Gross margin on home sales fell to 12.2%, or 14.4% before $163 million of inventory writedowns, from 17.0% a year earlier, and its average sales price slipped to $378,000. Net earnings were $14 million and the shares fell about 6% before the open. It guides to a gross margin of about 11% and an average price of about $350,000 next quarter, and plans for about 70,000 deliveries in 2027 against 77,670 in 2026.",
+  "tags": []
+ },
+ "2026-12-17-12": {
+  "companies": [
+   "first-majestic",
+   "endeavour-silver"
+  ],
+  "date": "2026-12-17",
+  "headline": "First Majestic agrees to buy Endeavour Silver for about $2.6 billion in shares, creating a bigger Americas silver miner",
+  "numbers": [
+   "Equity value: ~$2.6B ($8.85 a share)",
+   "Premium: 32%",
+   "Combined output: ~37M silver-equivalent oz a year",
+   "Endeavour holders' stake: ~31%"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "Silver miners are small next to gold and copper producers, and scale helps them attract investors, spread overhead and fund new mines. Paying in shares lets First Majestic buy growth without taking on debt, while Endeavour holders keep exposure to silver prices. The deal also adds production in Peru at a time when First Majestic's San Dimas mine in Mexico has been shut by a strike since September. The open question is whether the combined group reaches its output forecast while San Dimas stays offline.",
+  "sources": [
+   {
+    "title": "SEC: First Majestic and Endeavour Silver joint announcement (6-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001308648/000106299326006563/exhibit99-1.htm"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "First Majestic Silver will acquire Endeavour Silver in an all-share deal valuing Endeavour at about $2.6 billion, or $8.85 a share, a 32% premium to its December 15 close. Endeavour holders get 0.752 First Majestic shares each and will own about 31% of the combined company, which expects about 37 million silver-equivalent ounces a year and more than $1.5 billion of cash. Endeavour brings the Terronera and Guanaceví mines in Mexico, Kolpa in Peru and the Pitarrilla project. Closing is expected in the second quarter of 2027, with a $106 million break fee either way.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-17-13": {
+  "companies": [
+   "southern-company"
+  ],
+  "date": "2026-12-17",
+  "headline": "Georgia regulators make data centers pay more of the fuel costs they add to Georgia Power's system",
+  "numbers": [
+   "Vote: unanimous",
+   "New cost treatment starts: January 1, 2027",
+   "Georgia Power base rates frozen through: at least 2028"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "When a data center plugs in, the utility must buy more fuel and reserve more pipeline capacity, and if those costs sit in shared accounts, households end up paying part of them. Assigning costs to the customers who cause them protects residential bills as AI demand grows, and other states are watching such rules closely. Data center developers face somewhat higher power costs in Georgia, which could steer some projects to cheaper regions. The open question is who pays for the new power plants and transmission lines the extra demand requires, which this case did not settle.",
+  "sources": [
+   {
+    "title": "Utility Dive: Georgia PSC orders large load customers to cover additional fuel costs",
+    "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "The Georgia Public Service Commission voted unanimously on Tuesday to approve a settlement that makes Georgia Power's largest customers, such as data centers on real-time pricing rates, cover more of the fuel costs they cause. New natural gas pipeline transport and storage costs will be booked as fuel revenue based on projected large-customer demand, starting January 1. Base rates for these customers do not change, because Georgia Power's base rates are frozen through at least 2028. Consumer advocates called it a win but said a full rate case is still needed to settle how data center costs are shared.",
+  "tags": []
+ },
+ "2026-12-17-14": {
+  "companies": [
+   "moderna",
+   "merck-co"
+  ],
+  "date": "2026-12-17",
+  "headline": "Moderna jumps about 22% after its personalized cancer vaccine with Merck clears an interim bar in bladder cancer",
+  "numbers": [
+   "Patients randomized: 210",
+   "Moderna shares: ~+22% premarket",
+   "Merck shares: ~+4%",
+   "Earlier melanoma result: 42% lower risk of recurrence or death"
+  ],
+  "order": 14,
+  "sector": "healthcare",
+  "soWhat": "Personalized vaccines are built for each patient's tumor, so they are costly to make, but if they work in many cancers they could become a large new market paired with Keytruda. Bladder cancer has fewer mutations than melanoma, so a positive signal hints the approach may work more widely, which is why the market reacted so strongly. Moderna gains most, since its shares had already risen about 250% since the melanoma result on hopes for this platform. The open question is whether the full data, not yet public, show a clear benefit.",
+  "sources": [
+   {
+    "title": "BNN Bloomberg (Reuters): Moderna and Merck say mid-stage bladder cancer vaccine trial results encouraging",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/"
+   },
+   {
+    "title": "Quartz: Moderna stock soars on early bladder cancer results for mRNA vaccine",
+    "url": "https://qz.com/moderna-merck-mrna-cancer-vaccine-bladder-cancer-121726"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Moderna and Merck said a mid-stage trial of intismeran autogene, a personalized mRNA cancer vaccine, given with Merck's Keytruda met preset criteria to expand development in muscle-invasive bladder cancer after surgery. The trial randomized 210 patients to the combination or Keytruda alone, with disease-free survival as the main goal, but the companies released no data and the interim look used no formal statistical test. Moderna shares rose about 22% before the open and Merck about 4%. Earlier in 2026 the same combination cut the risk of melanoma returning or death by 42% in a large trial.",
+  "tags": []
+ },
+ "2026-12-17-15": {
+  "companies": [
+   "accenture"
+  ],
+  "date": "2026-12-17",
+  "headline": "Accenture beats forecasts with 5% local-currency growth and $21.5 billion of new bookings as AI demand builds",
+  "numbers": [
+   "Revenue: $19.4B (+5% local currency)",
+   "New bookings: $21.5B (book-to-bill 1.1)",
+   "Adjusted EPS: $4.06 vs $3.95 expected",
+   "FY2027 growth outlook: 3-6% local currency"
+  ],
+  "order": 15,
+  "sector": "tmt",
+  "soWhat": "IT services firms are paid largely for staff time, so AI that writes code faster threatens the hours they bill even as customers need help adopting it. Accenture says its outlook already passes AI productivity gains on to customers, so it is counting on new AI and cybersecurity work to make up the volume. Steady bookings suggest large companies are still funding big technology projects despite tight budgets. The open question is whether new AI work grows fast enough to offset fewer billable hours on traditional projects.",
+  "sources": [
+   {
+    "title": "Investing.com: Earnings call transcript, Accenture tops Q1 2027 estimates",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-accenture-tops-q1-2027-estimates-as-shares-rise-premarket-93CH-5092830"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Accenture's revenue rose 4% in dollars and 5% in local currency to $19.4 billion in the quarter to November 30, slightly above forecasts, and adjusted earnings per share of $4.06 beat the $3.95 consensus. New bookings were $21.5 billion, up 2%, for a book-to-bill ratio of 1.1. It kept its full-year growth outlook of 3% to 6% in local currency, about 2.5 points of it from acquisitions, and trimmed its earnings range only for currency moves. Management said demand is rising for enterprise AI work and that its 22 specialized AI agents have raised software development productivity by 50% to 60%.",
+  "tags": []
+ },
+ "2026-12-17-16": {
+  "companies": [
+   "general-mills"
+  ],
+  "date": "2026-12-17",
+  "headline": "General Mills' sales fall 4% and operating profit drops 15% as input costs bite, though it keeps its outlook",
+  "numbers": [
+   "Net sales: $4.7B (−4%)",
+   "Organic volume: −3 points",
+   "Adjusted operating profit: $726M (−15%)",
+   "Adjusted EPS: $1.06 vs ~$0.94 expected"
+  ],
+  "order": 16,
+  "sector": "consumer-retail",
+  "soWhat": "Packaged food makers raised prices sharply over several years, and shoppers now buy fewer units and switch to cheaper store brands, so new cost increases are hard to pass on. That squeezes margins from both sides: lower volume spreads factory costs over fewer boxes while ingredients cost more. Retailers with strong store brands gain, while branded food makers must spend more on promotions and product updates. The open question is whether new products and cost savings revive volume in the second half, as management expects.",
+  "sources": [
+   {
+    "title": "SEC: General Mills fiscal 2027 second-quarter results (8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm"
+   },
+   {
+    "title": "Yahoo Finance (Zacks): General Mills beats Q2 earnings estimates, misses net sales",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/general-mills-beats-q2-earnings-143622272.html"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "General Mills' net sales fell 4% to $4.7 billion in its fiscal second quarter, with organic sales down 2% as volume fell 3 points and price and mix added 1 point; the sale of its Brazil business took off another 2 points. Adjusted gross margin fell 1.5 points to 33.3% and adjusted operating profit fell 15% in constant currency to $726 million, mainly because of higher input costs. North America Retail profit dropped 19%, while foodservice profit rose 11%. Adjusted earnings per share of $1.06 beat forecasts, and the company kept its full-year outlook but expects profit at the lower end of the range.",
+  "tags": []
+ },
+ "2026-12-17-17": {
+  "companies": [
+   "barclays",
+   "investec"
+  ],
+  "date": "2026-12-17",
+  "headline": "Barclays buys Investec's UK corporate broking and equities arm to win more mid-sized listed companies",
+  "numbers": [
+   "CET1 impact: ~2-3 bps",
+   "UK research coverage after deal: >300 stocks",
+   "Completion: early 2027",
+   "Investec shares: ~+3%"
+  ],
+  "order": 17,
+  "sector": "financial-services",
+  "soWhat": "A corporate broker is a listed company's main link to investors, and that role leads to fee-paying work such as share sales and takeover defense. UK stock market activity has been thin for years, so mid-sized brokers struggle to cover the cost of research and trading teams, and consolidation lets the survivors spread those costs. Barclays adds share in a fee business that uses very little capital, while Investec narrows its focus to lending and private advisory. The open question is whether UK listings and share sales recover enough to make bigger broking franchises pay off.",
+  "sources": [
+   {
+    "title": "Investing.com: Investec to sell UK corporate broking, equities arm to Barclays",
+    "url": "https://www.investing.com/news/stock-market-news/investec-to-sell-uk-corporate-broking-equities-arm-to-barclays-shares-up-5091851"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Barclays agreed to buy Investec's UK corporate broking and equities business, which advises listed companies and covers equity capital markets, research and trading. Terms were not disclosed, and completion is expected in early 2027. Barclays said the deal adds FTSE 350 broking mandates, takes its UK equity research coverage above 300 stocks and will lower its CET1 capital ratio by only about 2 to 3 basis points. Investec keeps its private M&A advisory, lending and wider banking businesses; its shares rose nearly 3% and Barclays' 1.7%.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-17-18": {
+  "companies": [
+   "trainline"
+  ],
+  "date": "2026-12-17",
+  "headline": "Trainline shares fall about 17% as the UK plans to cap long-distance anytime rail fares at 60p a mile",
+  "numbers": [
+   "Fare cap: 60p per mile (long-distance anytime)",
+   "Journeys affected: ~5M a year",
+   "London–Bristol single: £139 → ~£70",
+   "Trainline shares: ~−17%"
+  ],
+  "order": 18,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Trainline earns commission on the tickets it sells, so lower fares mean less revenue per booking unless cheaper travel brings many more passengers. Investors also worry that government-led fare and ticketing changes could strengthen the state's own sales channels at Trainline's expense. Passengers gain, and train operators may carry more people at lower revenue per trip, leaving taxpayers to cover any gap. The open question is whether higher passenger numbers offset the lower average fare.",
+  "sources": [
+   {
+    "title": "Investing.com: Trainline shares sink on UK rail ticket price cap plan",
+    "url": "https://www.investing.com/news/stock-market-news/trainline-shares-sink-on-uk-rail-ticket-price-cap-plan-93CH-5091903"
+   },
+   {
+    "title": "Daily Digest: The winners and losers of a 60p-per-mile train fare cap",
+    "url": "https://dailydigest.com/story/the-winners-and-losers-of-andy-burnhams-60p-per-mile-train-fare-cap-1127255/"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "The UK government announced plans to cap long-distance anytime train fares at 60 pence per mile, a central part of Prime Minister Andy Burnham's 10-year plan. The cap is expected to lower the cost of about five million journeys a year, nearly halving a London to Bristol single from £139 to £70. Shares in online ticket seller Trainline fell about 17% after the announcement. Peel Hunt had already cut the stock to hold, lowering its price target to 220p from 254p.",
+  "tags": []
+ },
+ "2026-12-17-19": {
+  "companies": [
+   "currys"
+  ],
+  "date": "2026-12-17",
+  "headline": "Currys' half-year profit rises 55% but its shares drop 11% as sales slow on a games console shortage",
+  "numbers": [
+   "Revenue: £4.47B (+6%)",
+   "Adjusted pre-tax profit: £34M (+55%)",
+   "Analyst forecast: ~£37M",
+   "Shares: −11% to ~124p"
+  ],
+  "order": 19,
+  "sector": "consumer-retail",
+  "soWhat": "Electronics retail has thin product margins, so Currys earns a growing share of profit from services, credit, mobile plans and business sales; its mobile subscribers rose 15% to almost 2.8 million and business sales 20%. A shortage of popular products like consoles hurts store traffic in the Christmas season and can drag down sales of accessories and add-ons. Strong services income makes the retailer less exposed to product cycles than before. The open question is how squeezed household budgets affect big-ticket spending in early 2027.",
+  "sources": [
+   {
+    "title": "UK Investor Magazine: Currys shares fall as sales growth slows",
+    "url": "https://ukinvestormagazine.co.uk/currys-shares-fall-as-sales-growth-slows/"
+   },
+   {
+    "title": "City AM: Currys shares tumble despite pre-tax profit surge",
+    "url": "https://www.cityam.com/currys-shares-tumble-despite-pre-tax-profit-surge/"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Currys, the UK and Nordic electronics retailer, grew revenue 6% to £4.47 billion in the six months to October 31, with like-for-like sales up 5%, and adjusted pre-tax profit rose 55% to £34 million. Profit still missed analysts' forecasts of about £37 million, which RBC linked to higher lease interest on its new Newark warehouse. Sales growth slowed after October because of a global shortage of games consoles and weaker laptop demand, though Currys kept its full-year profit outlook. Shares fell 11% to about 124p.",
+  "tags": []
  }
 }
