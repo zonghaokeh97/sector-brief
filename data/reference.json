@@ -1011,6 +1011,23 @@
    "ticker": "Nasdaq: TEAM",
    "updated": "2026-11-06"
   },
+  "aubay": {
+   "businessModel": "Provides IT consulting and engineering staff to banks, insurers and industrial companies in Europe, billed mainly by time spent on projects.",
+   "competitors": [
+    "Sopra Steria",
+    "Alten",
+    "CGI",
+    "Capgemini",
+    "Devoteam"
+   ],
+   "hq": "Boulogne-Billancourt, France",
+   "name": "Aubay",
+   "sector": "tmt",
+   "size": "9,500+ employees; revenue about €600M (approx., 2025)",
+   "subindustry": "software-cloud",
+   "ticker": "Euronext Paris: AUB",
+   "updated": "2026-12-18"
+  },
   "aurora-cannabis": {
    "businessModel": "Produces cannabis for Canadian recreational and medical use and exports medical cannabis to Europe, Australia and other markets.",
    "competitors": [
@@ -1898,6 +1915,24 @@
    "subindustry": "semiconductors",
    "ticker": "Nasdaq: CBRS",
    "updated": "2026-11-14"
+  },
+  "cgi": {
+   "businessModel": "Sells IT consulting, systems integration and long-term managed IT and business process services, mostly under multi-year contracts with governments and large companies.",
+   "competitors": [
+    "Accenture",
+    "Capgemini",
+    "Sopra Steria",
+    "Atos",
+    "Tata Consultancy Services",
+    "IBM"
+   ],
+   "hq": "Montreal, Canada",
+   "name": "CGI",
+   "sector": "tmt",
+   "size": "Revenue about C$15B (FY2025, approx.)",
+   "subindustry": "software-cloud",
+   "ticker": "NYSE: GIB; TSX: GIB.A",
+   "updated": "2026-12-18"
   },
   "challenger": {
    "businessModel": "Sells annuities that pay guaranteed retirement income and invests the premiums in bonds and loans, earning the spread; it also runs an asset management arm for fees.",
@@ -2931,6 +2966,23 @@
    "ticker": "Private (Todd Boehly)",
    "updated": "2026-11-26"
   },
+  "electromobility-poland": {
+   "businessModel": "State-backed company developing a Polish electric car brand (formerly Izera), planning to build and sell EVs in Europe through its joint venture with Foxconn.",
+   "competitors": [
+    "Skoda",
+    "Dacia",
+    "BYD",
+    "Stellantis",
+    "Volkswagen"
+   ],
+   "hq": "Warsaw, Poland",
+   "name": "ElectroMobility Poland",
+   "sector": "advanced-industries",
+   "size": "Pre-revenue; plant planned for 2029",
+   "subindustry": "automotive-mobility",
+   "ticker": "Private (Polish state-owned)",
+   "updated": "2026-12-18"
+  },
   "elevance-health": {
    "businessModel": "Sells Blue Cross Blue Shield-branded health insurance to employers and individuals and runs Medicaid and Medicare plans, earning premiums minus claims, plus fees from its Carelon services unit.",
    "competitors": [
@@ -3334,6 +3386,23 @@
    "ticker": "NYSE and Milan: RACE",
    "updated": "2026-11-04"
   },
+  "fetch-pet-insurance": {
+   "businessModel": "Designs, prices and sells dog and cat insurance online as a managing general agent, earning commissions while partner insurers carry the risk.",
+   "competitors": [
+    "Trupanion",
+    "Nationwide Pet",
+    "Healthy Paws",
+    "Lemonade",
+    "Embrace"
+   ],
+   "hq": "New York, NY",
+   "name": "Fetch Pet Insurance",
+   "sector": "financial-services",
+   "size": "Purchase price about $1.2B (2026)",
+   "subindustry": "insurance",
+   "ticker": "Private (Warburg Pincus; being acquired by Progressive)",
+   "updated": "2026-12-18"
+  },
   "fidium": {
    "businessModel": "Formerly Consolidated Communications; sells fiber broadband and legacy phone and copper internet service to homes and businesses, mainly in smaller US markets.",
    "competitors": [
@@ -3568,6 +3637,23 @@
    "subindustry": "media-entertainment",
    "ticker": "Nasdaq: FOXA",
    "updated": "2026-11-09"
+  },
+  "foxconn": {
+   "businessModel": "The world's largest contract electronics maker, assembling phones, servers and AI racks for brands such as Apple and Nvidia on thin margins and huge volumes, and now offering EV contract manufacturing.",
+   "competitors": [
+    "Pegatron",
+    "Quanta Computer",
+    "Wistron",
+    "Jabil",
+    "Luxshare"
+   ],
+   "hq": "New Taipei, Taiwan",
+   "name": "Foxconn (Hon Hai Precision Industry)",
+   "sector": "tmt",
+   "size": "Revenue about $230B (2025, approx.)",
+   "subindustry": "semiconductors",
+   "ticker": "TWSE: 2317",
+   "updated": "2026-12-18"
   },
   "freedom-holding": {
    "businessModel": "A Kazakhstan-focused financial group that earns brokerage commissions, interest and fees from its bank, insurance premiums and payment services, serving about 9.3 million clients.",
@@ -5939,6 +6025,23 @@
    "ticker": "Euronext Paris: NEX",
    "updated": "2026-12-10"
   },
+  "nextdecade": {
+   "businessModel": "Develops and owns the Rio Grande LNG export terminal in Brownsville, Texas, earning long-term fees from buyers who contract liquefaction capacity for 20 years.",
+   "competitors": [
+    "Cheniere Energy",
+    "Venture Global",
+    "Glenfarne",
+    "Sempra Infrastructure",
+    "Woodside"
+   ],
+   "hq": "Houston, TX",
+   "name": "NextDecade",
+   "sector": "energy-materials",
+   "size": "Market cap about $2B (approx., 2025); Rio Grande LNG under construction",
+   "subindustry": "midstream-lng",
+   "ticker": "NASDAQ: NEXT",
+   "updated": "2026-12-18"
+  },
   "nextera-energy": {
    "businessModel": "Earns regulated returns from Florida Power & Light's grid and power plants, and sells wind, solar and storage output under long-term contracts through NextEra Energy Resources.",
    "competitors": [
@@ -5955,6 +6058,24 @@
    "subindustry": "power-utilities",
    "ticker": "NYSE: NEE",
    "updated": "2026-12-09"
+  },
+  "nike": {
+   "businessModel": "Designs and markets athletic footwear, apparel and equipment, made by contract factories and sold through wholesale partners and its own stores and apps.",
+   "competitors": [
+    "Adidas",
+    "Puma",
+    "On Holding",
+    "Deckers (Hoka)",
+    "Anta Sports",
+    "Lululemon"
+   ],
+   "hq": "Beaverton, OR",
+   "name": "Nike",
+   "sector": "consumer-retail",
+   "size": "Revenue about $46B (FY2025, approx.)",
+   "subindustry": "retail-ecommerce",
+   "ticker": "NYSE: NKE",
+   "updated": "2026-12-18"
   },
   "nio": {
    "businessModel": "Designs and sells premium electric cars under the Nio, Onvo and Firefly brands, plus battery-swap services and battery subscriptions.",
@@ -6841,6 +6962,23 @@
    "ticker": "Private (being acquired by Roche)",
    "updated": "2026-12-09"
   },
+  "progressive": {
+   "businessModel": "Sells car, home and commercial vehicle insurance directly online and through agents, earning underwriting profit from data-driven pricing plus investment income on premiums.",
+   "competitors": [
+    "GEICO",
+    "State Farm",
+    "Allstate",
+    "USAA",
+    "Liberty Mutual"
+   ],
+   "hq": "Mayfield Village, OH",
+   "name": "Progressive",
+   "sector": "financial-services",
+   "size": "Net premiums written about $80B (2025, approx.)",
+   "subindustry": "insurance",
+   "ticker": "NYSE: PGR",
+   "updated": "2026-12-18"
+  },
   "proofpoint": {
    "businessModel": "Subscription software that protects employees from email threats, phishing and data loss, sold to enterprise security teams. Grows by bolting on adjacent products.",
    "competitors": [
@@ -7007,6 +7145,23 @@
    "subindustry": "internet-platforms",
    "ticker": "TYO: 4755",
    "updated": "2026-11-19"
+  },
+  "ramp": {
+   "businessModel": "Issues corporate cards and offers free spend, bill-pay and accounting software, earning mainly interchange fees on card spending plus paid software and banking products.",
+   "competitors": [
+    "Brex",
+    "American Express",
+    "Navan",
+    "Bill Holdings",
+    "Mercury"
+   ],
+   "hq": "New York, NY",
+   "name": "Ramp",
+   "sector": "financial-services",
+   "size": "Valuation $78B; annualized revenue $2.5B+ (2026)",
+   "subindustry": "payments-fintech",
+   "ticker": "Private (venture-backed)",
+   "updated": "2026-12-18"
   },
   "range-resources": {
    "businessModel": "Produces natural gas, natural gas liquids and some oil from Marcellus shale acreage and sells them to utilities, industrial users and export markets.",

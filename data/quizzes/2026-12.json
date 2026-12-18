@@ -4517,5 +4517,252 @@
     "subindustry": "telecom"
    }
   ]
+ },
+ "2026-12-18": {
+  "date": "2026-12-18",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "Keeping ownership means Nvidia books the hardware on its own balance sheet, so it bears depreciation and earns less if machines sit idle. In return it would take roughly the first $5 per GPU-hour of rental revenue.",
+    "id": "2026-12-18:x01",
+    "kind": "today",
+    "options": [
+     "Exchange-rate risk on chip sales in dollars",
+     "The cost of depreciation and idle machines it still owns",
+     "Tariffs on imported servers",
+     "Lower demand from US hyperscalers"
+    ],
+    "prompt": "Under Nvidia's proposed rental model, what new risk would Nvidia carry that it avoids when it simply sells chips?",
+    "sector": "tmt",
+    "storyId": "2026-12-18-07",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "Domestic brands have taken share in China by matching Nike on style at lower prices. Revenue there fell to $1.01 billion, a sharper drop than in any other region.",
+    "id": "2026-12-18:x02",
+    "kind": "today",
+    "options": [
+     "Nike stopped selling in China entirely",
+     "Chinese tariffs on shoes doubled",
+     "Local Chinese brands compete on both price and style",
+     "Chinese consumers stopped buying sportswear"
+    ],
+    "prompt": "Nike's Greater China sales fell 29% while North America fell 8%. What is the main reason China is the harder market?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-18-08",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 0,
+    "explanation": "An MGA handles product, pricing and sales and earns commissions, while partner insurers hold the risk on their balance sheets. Progressive paid about $1.2 billion and can choose to keep more of that risk itself.",
+    "id": "2026-12-18:x03",
+    "kind": "today",
+    "options": [
+     "It designs, prices and sells policies while other insurers carry the risk",
+     "It only sells reinsurance to large carriers",
+     "It is a broker that never prices policies",
+     "It is a government-run pet insurance pool"
+    ],
+    "prompt": "Fetch operates as a managing general agent (MGA). What does that mean?",
+    "sector": "financial-services",
+    "storyId": "2026-12-18-10",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 3,
+    "explanation": "Ramp earns mainly from interchange on card spending, which grows with payment volume, now over $350 billion a year. Free software wins the customer, and paid tools are added on top.",
+    "id": "2026-12-18:x04",
+    "kind": "today",
+    "options": [
+     "Charging businesses high monthly software fees",
+     "Selling customer data to advertisers",
+     "Lending to consumers at high rates",
+     "Interchange fees paid by merchants when its cards are used"
+    ],
+    "prompt": "Ramp gives its spend software away to many customers. How does it mainly make money?",
+    "sector": "financial-services",
+    "storyId": "2026-12-18-11",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 1,
+    "explanation": "More spectrum lets each site carry more traffic, which is cheaper than adding sites. The FCC aims to auction the 7,125-7,400 MHz band in 2028.",
+    "id": "2026-12-18:x05",
+    "kind": "today",
+    "options": [
+     "They let carriers stop paying for towers altogether",
+     "They add capacity without building as many new towers, lowering cost per gigabyte",
+     "They are free to use with no license",
+     "They only matter for satellite TV"
+    ],
+    "prompt": "Why are wide blocks of mid-band spectrum, like the FCC's planned 275 MHz at 7 GHz, valuable to mobile carriers?",
+    "sector": "tmt",
+    "storyId": "2026-12-18-12",
+    "subindustry": "telecom"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Ueda said currency moves could feed into inflation, and the yen was near 161 per dollar while core inflation rose to 2.6%. A weak yen makes imported energy and food dearer, so higher rates aim to support the currency and hold inflation near 2%.",
+    "id": "2026-12-18:q01",
+    "kind": "today",
+    "options": [
+     "Japanese unemployment had jumped above 5%",
+     "A weak yen could push up import costs and feed inflation",
+     "The government asked the bank to cut its bond holdings to zero",
+     "US rates had just fallen to zero"
+    ],
+    "prompt": "The Bank of Japan raised rates to 1.5%, its third hike of 2026. What did Governor Ueda name as a key reason?",
+    "sector": "macro",
+    "storyId": "2026-12-18-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 2,
+    "explanation": "Only three firms make DRAM at scale, and AI accelerators need large amounts of high-bandwidth memory, which Micron says is sold out for 2027. Scarcity lets suppliers raise prices, so revenue rose to $63.6 billion from $13.6 billion while costs grew far less.",
+    "id": "2026-12-18:q02",
+    "kind": "today",
+    "options": [
+     "Memory chips became cheaper to make in every factory",
+     "Micron stopped selling to data centers",
+     "AI demand made memory, especially HBM, scarce, so prices rose far faster than costs",
+     "A one-time tax refund lifted gross profit"
+    ],
+    "prompt": "Micron's gross margin hit about 87%, up from 56% a year earlier. What mainly explains such a jump in a memory business?",
+    "sector": "tmt",
+    "storyId": "2026-12-18-02",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "A risk premium raises the oil price without cutting non-Gulf output, so producers elsewhere sell the same barrels for more; Brent rose toward $89.50, up about 5% in a week. Airlines and refiners are buyers of crude and fuel, so they pay more.",
+    "id": "2026-12-18:q03",
+    "kind": "today",
+    "options": [
+     "Oil producers outside the Gulf, such as US shale firms",
+     "Airlines that buy jet fuel",
+     "Refiners that buy Gulf crude",
+     "Shippers that must pay higher war-risk insurance"
+    ],
+    "prompt": "Iran hit at least eight tankers in one day, yet analysts said the attacks mostly add a risk premium. Who benefits most from that premium?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-18-03",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "Keeping Chinese brands out protects Detroit carmakers' home market from competitors exporting about 11.7 million vehicles a year. Buyers lose cheaper options, and carmakers with Chinese ownership above the 25% cap could face limits.",
+    "id": "2026-12-18:q04",
+    "kind": "today",
+    "options": [
+     "US buyers looking for cheaper EVs",
+     "US carmakers and their suppliers, protected from low-cost rivals at home",
+     "Chinese battery makers selling to US factories",
+     "European carmakers with large Chinese shareholders"
+    ],
+    "prompt": "The new US law bars Chinese-made connected cars until at least 2042. Which group gains most directly?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-18-04",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Patients lost 20.4% of body weight over 68 weeks, against 14.9% on semaglutide alone and 2.8% on placebo. Beating Wegovy matters because Novo has been losing share to Lilly's Zepbound.",
+    "id": "2026-12-18:q05",
+    "kind": "today",
+    "options": [
+     "About 5%",
+     "About 10%",
+     "About 30%",
+     "About 20%"
+    ],
+    "prompt": "In its main trial, roughly how much weight did patients lose on Novo Nordisk's new Glemway shot?",
+    "sector": "healthcare",
+    "storyId": "2026-12-18-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 0,
+    "explanation": "LNG trains cost billions, and lenders fund them against contracted, long-term fees. TotalEnergies taking 25% equity and about 1.5 Mtpa of offtake lowers risk ahead of a final decision targeted for the second half of 2027.",
+    "id": "2026-12-18:q06",
+    "kind": "today",
+    "options": [
+     "Long-term contracts and a strong partner let it borrow against secure cash flows",
+     "US law requires a foreign partner in every LNG plant",
+     "LNG plants are cheap, so the money is not needed",
+     "It lets NextDecade set LNG prices for Europe"
+    ],
+    "prompt": "Why does NextDecade want TotalEnergies as both an equity partner and a 20-year LNG buyer before deciding to build Train 6?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-18-06",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 0,
+    "explanation": "Rystad sees about 66 million tonnes of new supply, roughly 15% of 2025's ~437 Mt trade, outpacing demand. A surplus shifts power to importers, who can push for lower prices and more flexible contracts.",
+    "id": "2026-12-12:q02",
+    "kind": "review",
+    "options": [
+     "About 66 Mt; buyers gain leverage",
+     "About 6 Mt; sellers gain leverage",
+     "About 66 Mt; sellers gain leverage",
+     "About 200 Mt; exporters set prices"
+    ],
+    "prompt": "Rystad expects global LNG supply to rise by about how much in 2027, and who gains bargaining power?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-12-06",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "AstraZeneca pays $128 in cash (about $10.1 billion) plus a CVR worth up to $14 a share (about $1.1 billion) payable only if a regulatory milestone is reached. The buyer pays more only if the value it doubts actually arrives; the deal is all cash, not shares.",
+    "id": "2026-12-15:q05",
+    "kind": "review",
+    "options": [
+     "By paying entirely in its own shares",
+     "By paying $128 a share upfront plus a contingent value right worth up to $14 a share if a regulatory milestone is met",
+     "By buying only a minority stake first",
+     "By paying a lower price and guaranteeing a special dividend"
+    ],
+    "prompt": "A large drugmaker and a rare-disease biotech disagree on how much future regulatory approvals are worth. How did AstraZeneca bridge this gap in its Rhythm deal?",
+    "sector": "healthcare",
+    "storyId": "2026-12-15-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 1,
+    "explanation": "Until Medicare coverage starts on January 1, 2029, GRAIL depends on cash-pay buyers, which is why it cut the price from $949 to $799. It also lowered its 2026 growth outlook, showing that approval alone does not guarantee volume.",
+    "id": "2026-12-16:q05",
+    "kind": "review",
+    "options": [
+     "Whether the FDA approves a second version of the test",
+     "How many self-paying patients and employers buy the test at its new $799 price",
+     "Whether hospitals stop doing colonoscopies",
+     "How fast the company can build new laboratories in Europe"
+    ],
+    "prompt": "A diagnostics company wins FDA approval for a multi-cancer blood test, but Medicare will not pay for such tests until 2029. Which factor matters most for its sales over the next two years?",
+    "sector": "healthcare",
+    "storyId": "2026-12-16-05",
+    "subindustry": "medtech"
+   },
+   {
+    "answer": 1,
+    "explanation": "The combined ratio adds claims and expenses as a share of premiums, so below 100% means underwriting profit before any investment income. The US P&C industry ran about 92.9 in 2025, per AM Best.",
+    "id": "2026-12-18:q10",
+    "kind": "profile",
+    "options": [
+     "The insurer earned more investment income than premiums",
+     "The insurer made a profit on underwriting, since claims and expenses were less than premiums",
+     "The insurer sold more policies than last year",
+     "The insurer has no reinsurance"
+    ],
+    "prompt": "In property and casualty insurance, what does a combined ratio below 100% tell you?",
+    "sector": "financial-services",
+    "storyId": null,
+    "subindustry": "insurance"
+   }
+  ]
  }
 }
