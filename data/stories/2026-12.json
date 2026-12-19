@@ -8048,5 +8048,485 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-19-01": {
+  "companies": [
+   "anthropic"
+  ],
+  "date": "2026-12-19",
+  "headline": "Anthropic jumps 12% to close above a $2 trillion market value for the first time, a month after its record IPO",
+  "numbers": [
+   "Market value: >$2 trillion",
+   "Friday move: +12%, record close $155.07",
+   "IPO debut value (Nov 19): ~$1.8 trillion",
+   "Piper Sandler target: $170"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "Joining the Nasdaq-100 forces index funds that track it to buy the shares, which adds steady demand on top of renewed investor appetite for AI. A $2 trillion value puts a company that is less than six years old alongside the largest tech groups, and it gives Anthropic a costly but powerful currency for hiring, deals and raising money for chips. The rally also shows investors are paying for AI model makers that sell to businesses, not only for the chipmakers that supply them. The open question is whether revenue can grow fast enough to support a value that assumes, in Piper Sandler's words, that most of the money is still to come.",
+  "sources": [
+   {
+    "title": "CNBC: Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, Friday December 18",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Anthropic shares rose 12% on Friday to a record close of $155.07, lifting its market value above $2 trillion for the first time. The AI developer listed on the Nasdaq on November 19 at a debut value of about $1.8 trillion and had a rocky start before a six-day rally. The stock has had only two down days since November 25. It joins the Nasdaq-100 index when markets open on Monday, and Piper Sandler started coverage this week with an overweight rating and a $170 price target.",
+  "tags": []
+ },
+ "2026-12-19-02": {
+  "companies": [],
+  "date": "2026-12-19",
+  "headline": "The New York Fed's Williams says AI-driven demand will likely need somewhat higher US interest rates, and markets price an 85% chance of a January hike",
+  "numbers": [
+   "January hike odds: ~85% (CME FedWatch)",
+   "December move: +0.25 pt, second hike since September",
+   "Inflation above 2% target: nearly six years",
+   "US 10-year yield: ~4.97%"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "When the Fed's second-ranking official signals more hikes, borrowing costs for companies, homebuyers and governments tend to stay high for longer; the US 10-year Treasury yield ended Friday near 4.97%. The argument is new: instead of blaming energy or tariffs, Williams says the AI building boom itself is overheating demand for power, equipment and labor. That hurts rate-sensitive sectors such as housing and utilities and raises the cost of debt that funds data centers. The open question is whether inflation, which has sat above the 2% target for nearly six years, cools as supply shocks fade or forces the Fed to go further than markets expect.",
+  "sources": [
+   {
+    "title": "CNBC: Fed's Williams says AI-driven inflation likely will require higher rates",
+    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, Friday December 18",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "New York Fed President John Williams, vice chair of the rate-setting committee, said spending on AI investment is creating demand that pushes up consumer and business prices and will add inflation pressure over the next couple of years. He said the Fed will likely need somewhat higher rates but did not say how much. The Fed raised rates by 0.25 percentage point in early December, its second hike since September. CME FedWatch shows an 85% chance of another hike in January, while the White House's Kevin Hassett argued supply shocks justify cuts.",
+  "tags": []
+ },
+ "2026-12-19-03": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-19",
+  "headline": "The US blacklists 47 more companies over AI chip diversion, as Nvidia asks cloud providers to vet their customers' customers",
+  "numbers": [
+   "Companies added to Entity List: 47",
+   "Additions earlier in 2026: 7 (vs 494 in 2024, per a senator)",
+   "Small-cluster buying time: 8-12 months (was ~8)",
+   "New US remote-access curbs: November 19"
+  ],
+  "order": 3,
+  "sector": "tmt",
+  "soWhat": "Export controls only work if someone tracks where chips end up, and Washington is pushing that job down the supply chain to Nvidia and the cloud firms that rent out its chips. More know-your-customer checks mean slower sales: one Singapore reseller said buying a small cluster now takes 8 to 12 months, up from about 8. That favors large US data centers with clean customer lists and hurts smaller Asian resellers and neoclouds that serve mixed clients. The open question is whether tighter enforcement mainly delays legitimate overseas demand or actually stops chips leaking to China.",
+  "sources": [
+   {
+    "title": "CNBC: Commerce blacklists Megaspeed Indonesia, other entities after Lutnick hearing",
+    "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+   },
+   {
+    "title": "CNBC: Nvidia asks AI cloud providers to vet their customers' clients, documents show",
+    "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "The US Commerce Department added 47 companies to its Entity List on Friday, including Megaspeed International Indonesia and three firms with operations in Malaysia and Singapore suspected of helping divert advanced chips to China. Listed companies need a license for US exports and transfers. The move came a day after Commerce Secretary Howard Lutnick was questioned in the Senate about Nvidia chips allegedly reaching China; one senator said only seven companies had been added in all of 2026, against 494 in 2024. Separately, documents seen by CNBC show Nvidia asking AI cloud providers to report suspected export violations and to vet the clients of their direct customers.",
+  "tags": []
+ },
+ "2026-12-19-04": {
+  "companies": [
+   "nextera-energy"
+  ],
+  "date": "2026-12-19",
+  "headline": "South Korea approves another $7.6 billion for a $22.3 billion, 6.5 GW gas power plant in Texas built to feed a data center campus",
+  "numbers": [
+   "Total project cost: ~$22.3B",
+   "Second Korean tranche: $7.6B",
+   "Plant capacity: 6.47 GW (gas)",
+   "Adjacent data center campus: 5 GW"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "Data centers need huge amounts of round-the-clock power faster than grids can connect them, so developers are building dedicated gas plants beside them. A 6.5 GW plant is roughly the output of six large nuclear reactors, which shows how AI demand is reviving gas-fired generation and supporting US gas producers and turbine makers. Funding it through a trade-deal vehicle turns Korea's investment pledges into US energy assets and orders for Korean equipment makers. The open question is who carries the risk if data center demand falls short of plans, since the plant is sized for one campus.",
+  "sources": [
+   {
+    "title": "OilPrice.com: South Korea approves another $7.6 billion for massive Texas gas power plant",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "South Korea approved a second $7.6 billion tranche for Project Star in Encinal, Texas, a natural gas plant with 6.47 gigawatts of capacity and a total cost of about $22.3 billion. The money flows through the Korea-US Strategic Investment Corporation, which must transfer it by December 22 after a US request in October. NextEra Energy is among the developers, and Related Digital is building a privately funded 5 GW data center campus next door. NextEra says spare power will go to the grid, and some equipment such as transformers has been ordered from Korean suppliers.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-19-05": {
+  "companies": [
+   "saudi-aramco"
+  ],
+  "date": "2026-12-19",
+  "headline": "Houthis claim strikes on two Saudi refineries and power stations as Brent ends a week of tanker attacks up more than 5% at $90",
+  "numbers": [
+   "Brent close: $90.02, weekly gain >5%",
+   "Jazan refinery capacity: 400,000 b/d (shut since July)",
+   "East-West pipeline capacity: ~7 million b/d",
+   "Tankers hit in one day this week: at least 8"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "Refineries and power plants are now targets alongside tankers, which spreads war risk from crude supply to fuel and electricity supply in the Gulf. Each hit or outage at a big export refinery tightens diesel and jet fuel markets, which tends to widen refining margins for plants elsewhere, such as in the US and India, while raising costs for fuel buyers. Saudi Arabia relies on its 7 million barrel-a-day East-West pipeline to the Red Sea to bypass Hormuz, so attacks on that route matter most. The open question is whether the Houthis can actually damage export infrastructure or mainly add a risk premium to prices.",
+  "sources": [
+   {
+    "title": "OilPrice.com: Houthis claim attacks on two Saudi oil refineries",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
+   },
+   {
+    "title": "CNBC: Oil gains more than 5% this week as Iran escalates tanker attacks",
+    "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Yemen's Houthis claimed attacks on Friday on refineries and power stations in Riyadh and Jazan and on the Hawiyah gas plant. Saudi Arabia confirmed only a strike on a power distribution station in Jazan that cut electricity to some customers, and reported no damage to the refineries or the gas plant or disruption to oil output. The 400,000 barrel-a-day Jazan refinery has been shut since a July attack. Brent closed at $90.02 a barrel, up 36 cents, for a weekly gain of more than 5% after Iran hit at least eight tankers in one day.",
+  "tags": []
+ },
+ "2026-12-19-06": {
+  "companies": [],
+  "date": "2026-12-19",
+  "headline": "US stocks end the week with a third straight rally, the Nasdaq up about 5.5%, as consumer sentiment hits a 10-month high but leading indicators slide",
+  "numbers": [
+   "S&P 500: 7,301 (+1.5% day, ~+3.3% week)",
+   "Nasdaq: 24,888 (+1.9% day, ~+5.5% week)",
+   "Consumer sentiment (Dec, revised): 56.4",
+   "Leading economic index (Nov): -0.5%"
+  ],
+  "order": 6,
+  "sector": "macro",
+  "soWhat": "The data send mixed signals: households feel better as gasoline prices ease from the war peak, but the leading index, which bundles orders, jobs claims and credit conditions, points to slower growth ahead. Stocks bounced mainly on renewed faith in AI, which keeps the market dependent on a handful of tech names. With the Fed leaning toward more hikes, a stronger consumer mood also makes a January rate rise more likely. The open question is whether the rebound broadens beyond AI stocks or fades once the holiday season and options flows pass.",
+  "sources": [
+   {
+    "title": "RTTNews: U.S. stocks move sharply higher, post strong weekly gains",
+    "url": "https://www.rttnews.com/3724497/u-s-stocks-move-sharply-higher-post-strong-weekly-gains.aspx"
+   },
+   {
+    "title": "RTTNews: U.S. consumer sentiment improves more than previously estimated in December",
+    "url": "https://www.rttnews.com/3724460/u-s-consumer-sentiment-improves-more-than-previously-estimated-in-december.aspx"
+   },
+   {
+    "title": "RTTNews: U.S. leading economic index falls much more than expected in November",
+    "url": "https://www.rttnews.com/3724458/u-s-leading-economic-index-falls-much-more-than-expected-in-november.aspx"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, Friday December 18",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The S&P 500 rose 1.5% on Friday to 7,301 and the Nasdaq gained 1.9% to 24,888, capping a three-day rebound; for the week the Nasdaq rose about 5.5% and the S&P 500 about 3.3%. Gains came despite Micron falling about 6% on guidance and record options expiries. The University of Michigan's consumer sentiment index was revised up to 56.4 for December from 55.7, the highest since February. The Conference Board's leading economic index fell 0.5% in November, much more than the 0.1% drop expected.",
+  "tags": []
+ },
+ "2026-12-19-07": {
+  "companies": [
+   "saudi-aramco"
+  ],
+  "date": "2026-12-19",
+  "headline": "Chinese and Indian refiners demand escape clauses in 2027 Gulf oil contracts after a year of disrupted supply",
+  "numbers": [
+   "China's Middle East imports, 2026: <4 million b/d, lowest since 2018",
+   "India's Middle East purchases, Jan-Nov: -13.6%",
+   "Usual signing deadline: end of October",
+   "Time left to sign 2027 deals: ~2 weeks"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "Term contracts are the backbone of Gulf oil sales: they lock in volumes for a year at a formula price, giving producers steady outlets and buyers secure supply. If buyers win cancellation rights, the risk of a disruption shifts back to producers, and Asian refiners will keep more room to buy from the US, Brazil, Africa or Russia. That weakens the pricing power of Saudi Arabia and other Gulf exporters in their biggest market. The open question is whether producers accept looser terms to keep share or hold firm and push more buyers toward spot cargoes.",
+  "sources": [
+   {
+    "title": "OilPrice.com: China and India want escape clauses in 2027 Gulf oil contracts",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Refiners in China and India want 2027 term contracts with Middle East producers to include clauses letting them cancel deliveries without penalty if tensions escalate again, according to industry sources cited by Reuters. Many buyers have not yet signed, about two weeks before the new year, whereas deals are usually done by the end of October. Some producers want compensation for volumes delayed or undelivered this year. China's imports from the Middle East are expected to fall below 4 million barrels a day in 2026, the lowest since 2018, and India's purchases fell 13.6% in January to November.",
+  "tags": []
+ },
+ "2026-12-19-08": {
+  "companies": [
+   "rosneft"
+  ],
+  "date": "2026-12-19",
+  "headline": "Russia's subsidies to refiners more than double to a record $24.6 billion as drone strikes leave its plants at half capacity",
+  "numbers": [
+   "Damper payments, Jan-Nov 2026: ~$24.6B (2.04T rubles)",
+   "Vs full-year 2025: 2.3x",
+   "Refinery runs: ~50% of capacity",
+   "Major refineries stopped: ~10 of 35"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "The damper shows how governments keep pump prices down: they pay refiners the gap between export and domestic prices, so high world prices become a budget cost rather than a consumer cost. With Russian refineries damaged, the country exports less diesel and more crude, which tightens global fuel markets and helps refiners in India, the Gulf and the US. For Moscow, a bigger subsidy bill competes with military spending at a time of lower oil revenue. The open question is how long the budget can fund record payments if fuel prices stay high and repairs drag on.",
+  "sources": [
+   {
+    "title": "OilPrice.com: Russia's subsidies for fuel producers double to record high",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Russia paid its oil refiners about 2.04 trillion rubles, or $24.6 billion, in January to November 2026 under its fuel 'damper' scheme, 2.3 times the full-year 2025 total, according to Reuters calculations. The mechanism, in place since 2019, compensates refiners for selling fuel at home below export prices. Payments jumped because global diesel and gasoline prices hit records during the Iran war. Ukrainian drone attacks have cut refinery runs to about half of capacity, with roughly 10 of 35 major plants stopped, and Rosneft, Gazprom Neft and Tatneft are limiting purchases at filling stations.",
+  "tags": []
+ },
+ "2026-12-19-09": {
+  "companies": [],
+  "date": "2026-12-19",
+  "headline": "Goldman Sachs expects tanker rates to stay high until the Gulf war ends, with Middle East oil exports at about 80% of pre-war levels",
+  "numbers": [
+   "Middle East oil exports, Nov: ~80% of pre-war",
+   "Brent-WTI spread now: ~$8/bbl",
+   "Goldman 2027 spread forecast: ~$7/bbl"
+  ],
+  "order": 9,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Tanker rates rise when ships spend longer per voyage, wait in danger zones or are hit, because the same fleet can move fewer barrels. That is a windfall for tanker owners and a cost for refiners and importers, and it widens the gap between oil prices in the Gulf and in consuming regions. A wide Brent-WTI spread makes US crude more attractive to European and Asian buyers, supporting US exports. The open question is how fast new tanker deliveries arrive, since they set how quickly rates fall once the war ends.",
+  "sources": [
+   {
+    "title": "OilPrice.com: Goldman Sachs warns of prolonged pain for oil shippers",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Prolonged-Pain-for-Oil-Shippers.html"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Goldman Sachs said crude tanker freight costs will stay elevated while the Middle East conflict continues, because attacks and ship-to-ship transfers have effectively cut the supply of available tankers. It expects rates to partly normalize in 2027 as new ships join the fleet and the industry adapts. Middle East oil exports averaged about 80% of pre-war levels in November, down from October as Iranian attacks in the Strait of Hormuz intensified. The bank expects the Brent-WTI price gap, now about $8 a barrel, to average $7 in 2027.",
+  "tags": []
+ },
+ "2026-12-19-10": {
+  "companies": [],
+  "date": "2026-12-19",
+  "headline": "The IEA says costly LNG pushes coal use toward another record in 2026, with India's demand set to pass 1.6 billion tons by 2031",
+  "numbers": [
+   "India coal demand growth, 2026: ~7%",
+   "India demand by 2031: >1.6 billion tons (+246 Mt)",
+   "China demand change by 2031: -157 Mt"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "Coal and LNG compete to fuel power plants in Asia, so when gas prices spike, utilities switch to coal where they can, which lifts coal miners' sales and emissions at the same time. Over the decade the center of demand moves from China, which is adding renewables and nuclear, to India, which still needs coal for power and steelmaking. That supports exporters such as Indonesia and Australia that ship thermal and coking coal to India. The open question is whether the coal boost outlasts the gas shock or reverses quickly once LNG prices fall.",
+  "sources": [
+   {
+    "title": "OilPrice.com: IEA says India's coal demand to top 1.6 billion tons by 2031",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Indias-Coal-Demand-to-Top-16-Billion-Tons-by-2031.html"
+   },
+   {
+    "title": "RTTNews: Global coal demand up as Hormuz crisis raises natural gas prices, IEA",
+    "url": "https://www.rttnews.com/3724374/global-coal-demand-up-as-hormuz-crisis-raises-natural-gas-prices-iea.aspx"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "The International Energy Agency's annual coal report says soaring LNG prices from the Middle East conflict are pushing global coal demand toward another record in 2026 as some countries burn more coal for power. It expects demand to level off and then start falling slowly over the next five years. India's demand is rising about 7% this year, the largest volume growth of any major user, and is projected to top 1.6 billion tons by 2031, up 246 million tons. China's consumption is projected to fall by 157 million tons by 2031.",
+  "tags": []
+ },
+ "2026-12-19-11": {
+  "companies": [
+   "orlen"
+  ],
+  "date": "2026-12-19",
+  "headline": "A cyberattack disrupts Orlen's fuel sales in Poland, Czechia and Lithuania for hours, though its refineries keep running",
+  "numbers": [
+   "Countries affected: 3 (Poland, Czechia, Lithuania)",
+   "Lithuanian stations closed: all 30",
+   "Refinery and power plant output: unaffected"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Modern refiners depend on digital systems to schedule deliveries, price fuel and run trading desks, so an attack on office systems can stop sales even when the plants themselves are safe. Orlen is a state-controlled supplier for much of Central Europe, which makes it a target during a period of high energy tension. Utilities and fuel suppliers face rising costs for cyber defense and pressure from governments to separate plant controls from business networks. The open question is who carried out the attack and whether it marks a wider campaign against European energy companies.",
+  "sources": [
+   {
+    "title": "OilPrice.com: Cyber attack hits Orlen's operations in three European countries",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Polish oil and gas group Orlen was hit by a cyberattack that disrupted parts of its operations in Poland, Czechia and Lithuania for several hours. It suspended gas trading on the Polish Power Exchange, its stations had trouble processing wholesale fuel sales, and all 30 of its Lithuanian stations closed as a precaution. The government said power plants and refineries kept operating, and Orlen later resumed fuel shipments from its depots. Prime Minister Donald Tusk called an emergency meeting; Norway's Equinor reported a cyberattack on its IT systems in November.",
+  "tags": []
+ },
+ "2026-12-19-12": {
+  "companies": [
+   "amazon",
+   "zipline"
+  ],
+  "date": "2026-12-19",
+  "headline": "Amazon will use rival Zipline's drones for some fast deliveries next year, alongside its own Prime Air service",
+  "numbers": [
+   "Prime Air footprint: 13 states",
+   "Zipline deliveries to July: >2.5 million",
+   "Zipline valuation: $21.5B after $1.5B raise",
+   "Amazon Now promise: 30 minutes or less"
+  ],
+  "order": 12,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Drone delivery is costly to build because each operator needs aircraft, regulatory approvals and local hubs, so sharing a network spreads those fixed costs over more orders. Amazon buying capacity from a rival suggests speed of rollout now matters more to it than owning every piece, after years of delays at Prime Air. For Zipline, landing the largest online retailer adds volume across retail customers. The open question is whether drone delivery cost per package can fall below that of vans and couriers at scale.",
+  "sources": [
+   {
+    "title": "CNBC: Amazon signs deal with rival Zipline to boost drone deliveries",
+    "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Amazon signed a deal for Zipline to fly some orders for Amazon Now, its 30-minute delivery service, and same-day orders from some warehouses in select areas starting next year. Until now Amazon used only its own Prime Air drones, which operate in 13 states and were projected to make 1 million deliveries this year. Zipline delivers for Walmart, Chipotle and Uber in three states and had made more than 2.5 million commercial deliveries by July. It raised $1.5 billion last month at a $21.5 billion valuation.",
+  "tags": []
+ },
+ "2026-12-19-13": {
+  "companies": [
+   "darden-restaurants",
+   "uber"
+  ],
+  "date": "2026-12-19",
+  "headline": "Darden rises about 5% as Olive Garden sales beat forecasts and it signs an exclusive delivery deal with Uber Eats",
+  "numbers": [
+   "Quarterly revenue: $3.29B (+6%)",
+   "Olive Garden same-store sales: +3.7%",
+   "FY2027 EPS guide: $11.20-$11.35",
+   "Uber Eats launch: early 2027"
+  ],
+  "order": 13,
+  "sector": "consumer-retail",
+  "soWhat": "Large casual-dining chains have resisted third-party delivery because platforms take a commission of each order, which eats into already thin restaurant margins. Darden's move suggests the extra orders and reach are now worth the fees, and an exclusive deal likely gives it better terms than a standard listing. Uber gains a big national brand to drive orders on its app. The open question is whether delivery adds new sales or just moves existing diners from tables to couriers at a lower margin.",
+  "sources": [
+   {
+    "title": "CNBC: Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+    "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Darden Restaurants' sales rose 6% to $3.29 billion in its fiscal second quarter, slightly above forecasts, though adjusted earnings of $2.21 a share missed the $2.26 expected. Same-store sales rose 3%, led by Olive Garden at 3.7% as its Never Ending Pasta Bowl returned, while LongHorn Steakhouse lagged at 1.9%. Olive Garden will join Uber Eats in early 2027 under an exclusive partnership. Darden narrowed its full-year earnings outlook to $11.20-$11.35 a share and expects revenue of $13.75 billion, the top of its range.",
+  "tags": []
+ },
+ "2026-12-19-14": {
+  "companies": [
+   "delta-air-lines",
+   "united-airlines",
+   "american-airlines"
+  ],
+  "date": "2026-12-19",
+  "headline": "US airlines double down on premium cabins as Delta's premium share of passenger revenue rises to 44% and coach travel weakens",
+  "numbers": [
+   "Delta premium share of passenger revenue: 44% (37% in 2022)",
+   "United coach share of seats: ~74% (76.5% in 2022)",
+   "Average US fare, Q2: $445 (from $386)",
+   "IATA 2027 global profit forecast: $13.9B"
+  ],
+  "order": 14,
+  "sector": "consumer-retail",
+  "soWhat": "Wealthier travelers pay far more per square foot of cabin, so swapping economy rows for premium seats raises revenue per flight even if fewer people fly. That strategy depends on high-income households, whose net worth has risen sharply, while budget travelers face higher fares and fees; Spirit's collapse in May shows the strain at the low end. The shift favors big network carriers with loyalty programs and lounges over low-cost airlines. The open question is whether premium demand holds if stock and asset prices fall, since airlines are adding capacity late in the cycle.",
+  "sources": [
+   {
+    "title": "CNBC: Airlines bet on the rich like never before to fuel profits for years to come",
+    "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Premium tickets made up 44% of Delta's passenger revenue in the first nine months of 2026, up from 37% in 2022. United cut its coach share of cabin seats from about 76.5% in 2022 to close to 74%, and American says 30% of its seats generate half its revenue. Airlines are also building bigger lounges, such as United's 54,000-square-foot club in Houston. Meanwhile average US fares rose to $445 in the second quarter from $386, TSA screened 7.4 million fewer travelers through December 9 than a year earlier, and IATA expects global airline profit to fall to $13.9 billion in 2027.",
+  "tags": []
+ },
+ "2026-12-19-15": {
+  "companies": [
+   "alphabet",
+   "openai",
+   "anthropic"
+  ],
+  "date": "2026-12-19",
+  "headline": "Google launches Gemini Helium, a cheaper AI model it prices 25% below rival models from OpenAI and Anthropic",
+  "numbers": [
+   "Price vs comparable rival models: -25%",
+   "Coding cost savings (Google tests): 20-30%",
+   "Speed vs Gemini Hydrogen: up to 2x"
+  ],
+  "order": 15,
+  "sector": "tmt",
+  "soWhat": "As AI models are used for millions of routine tasks, the price per task matters as much as raw capability, so providers compete with cheap fast models alongside flagship ones. Google can price low because it owns its own chips and data centers and can spread costs across Search and Workspace. Undercutting rivals by 25% pressures the margins of OpenAI and Anthropic, which pay more for computing. The open question is whether business customers switch on price or stay with the models they already trust for coding.",
+  "sources": [
+   {
+    "title": "CNBC: Google launches Gemini Helium AI model that can cut coding costs",
+    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "Google released Gemini Helium, a lower-cost model for high-volume work such as fixing code and multistep office tasks. Google says internal tests show it cuts the cost of some coding tasks by 20% to 30% and works up to twice as fast as its Gemini Hydrogen model. It charges 25% less than OpenAI and Anthropic do for comparable models. The model is rolling out to developers, paying Gemini subscribers, Search and Workspace, and Google said it topped OpenRouter's daily AI spending list at the end of November for the first time this year.",
+  "tags": []
+ },
+ "2026-12-19-16": {
+  "companies": [
+   "charles-schwab"
+  ],
+  "date": "2026-12-19",
+  "headline": "Schwab restores its Thinkorswim trading platform in phases after a two-day outage linked to suspicious activity",
+  "numbers": [
+   "Outage length: ~2 days",
+   "S&P 500 during outage: >+4%",
+   "Robinhood shares Thursday: +12%",
+   "TD Ameritrade deal: ~$26B"
+  ],
+  "order": 16,
+  "sector": "financial-services",
+  "soWhat": "Active traders choose a broker mainly for its platform, so an outage during a sharp market rally pushes them to try rivals, as the jump in competitors' shares suggests. Thinkorswim came with Schwab's roughly $26 billion purchase of TD Ameritrade and is central to its appeal to frequent traders, who generate trading and margin-lending income. The outage adds to a run of failures at banks, airlines and 401(k) providers that is raising pressure on firms to invest in resilience. The open question is whether the cause was an attack, which would bring regulatory scrutiny.",
+  "sources": [
+   {
+    "title": "CNBC: Schwab begins restoring Thinkorswim access after two-day outage",
+    "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "Charles Schwab took the Thinkorswim desktop app offline on Wednesday after security monitoring found activity that needed review, and began restoring access in phases two days later without giving a timeline. It has not said whether the cause was a software, infrastructure or cybersecurity problem, and says client assets are safe. Clients could still trade through its web and mobile apps. While the platform was down, the S&P 500 rose more than 4% and the Nasdaq more than 5%; on Thursday Robinhood rose 12% and Interactive Brokers 5%.",
+  "tags": []
+ },
+ "2026-12-19-17": {
+  "companies": [
+   "walt-disney"
+  ],
+  "date": "2026-12-19",
+  "headline": "Marvel's Avengers: Doomsday takes a record $75 million in previews despite weak reviews, as it and Dune: Part Three open the same weekend",
+  "numbers": [
+   "Thursday previews: $75M (record)",
+   "Projected US opening: >$300M, up to ~$375M",
+   "Critics score: 42% (Marvel low)",
+   "Combined weekend forecast: ~$485M"
+  ],
+  "order": 17,
+  "sector": "tmt",
+  "soWhat": "Cinema owners and studios depend on a few blockbusters each year, so two huge films on one weekend can lift theater attendance, concessions and premium-screen sales at once. Strong previews show fans still turn out on opening night, but poor reviews matter more in later weeks, when big films usually lose 50% to 70% of their audience. For Disney, the film tests whether its Marvel brand can recover after uneven results. The open question is how steeply ticket sales fall in the second weekend.",
+  "sources": [
+   {
+    "title": "CNBC: Critics panned Avengers: Doomsday. The real test comes after opening weekend",
+    "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "Disney's Avengers: Doomsday took a record $75 million from Thursday previews in the US and had nearly $250 million secured abroad, even though only 42% of critics on Rotten Tomatoes rated it well, the lowest in Marvel's history. Forecasters expect a US opening above $300 million, possibly near $375 million, which would be the biggest ever. Warner Bros. and Legendary's Dune: Part Three, released the same day, took $20 million in previews, a franchise high. Morgan Stanley projects a combined record weekend of about $485 million.",
+  "tags": []
+ },
+ "2026-12-19-18": {
+  "companies": [
+   "rolls-royce",
+   "tva",
+   "ge-vernova"
+  ],
+  "date": "2026-12-19",
+  "headline": "Countries race to build small nuclear reactors but split over who pays, with the UK putting £2.5 billion of public money into Rolls-Royce's design",
+  "numbers": [
+   "UK public funding for Wylfa SMRs: £2.5B ($3.5B)",
+   "Wylfa final investment decision: 2029",
+   "Reactors under construction worldwide: 76 (~80 GW)",
+   "SGE proposed UK fleet: 14 BWRX-300 units"
+  ],
+  "order": 18,
+  "sector": "energy-materials",
+  "soWhat": "Large nuclear plants have a record of huge overruns, such as Hinkley Point C, more than a decade late, so SMRs aim to cut risk by building smaller units in series. The catch is that the first units are expensive, and someone, either taxpayers or private investors, must carry that early cost before factories scale. Utilities and data center owners want firm clean power, which supports demand, while suppliers such as Rolls-Royce and GE Vernova need firm orders to build factories. The open question is whether the first SMRs can deliver on cost and schedule well enough to unlock private money.",
+  "sources": [
+   {
+    "title": "CNBC: Countries are racing to build small nuclear reactors. They disagree on who should pay",
+    "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Governments are backing small modular reactors (SMRs), factory-built units meant to be cheaper and faster than large plants, but they disagree on funding. The UK has allocated £2.5 billion ($3.5 billion) to three Rolls-Royce SMR units at Wylfa in Wales, with a final investment decision due in 2029, while Poland's SGE proposes a privately financed fleet of 14 GE Vernova Hitachi BWRX-300 reactors. China's state-built Linglong One is testing behind schedule, and in the US a BWRX-300 at TVA's Clinch River site has a construction permit. The IEA counts 76 reactors under construction worldwide, about 80 GW.",
+  "tags": []
  }
 }

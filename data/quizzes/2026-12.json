@@ -4764,5 +4764,252 @@
     "subindustry": "insurance"
    }
   ]
+ },
+ "2026-12-19": {
+  "date": "2026-12-19",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Term contracts lock in buyers for a year; cancellation rights shift disruption risk back onto producers. China's Middle East imports are expected below 4 million b/d in 2026, a 2018 low, showing buyers already have alternatives.",
+    "id": "2026-12-19:x01",
+    "kind": "today",
+    "options": [
+     "Gulf producers, who could lose committed sales",
+     "Tanker owners",
+     "Asian governments' strategic reserves",
+     "US shale producers"
+    ],
+    "prompt": "Chinese and Indian refiners want penalty-free cancellation clauses in 2027 Gulf oil contracts. If they win them, who carries more of the risk of a future supply disruption?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-19-07",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "Goldman says the conflict has effectively cut the supply of available tankers. Middle East exports ran at about 80% of pre-war levels in November, and rates should partly normalize in 2027 as new ships arrive.",
+    "id": "2026-12-19:x02",
+    "kind": "today",
+    "options": [
+     "Shipyards stopped building tankers",
+     "Attacks, longer waits and ship-to-ship transfers mean the same fleet moves fewer barrels",
+     "Oil companies are storing all crude at sea",
+     "Ports charge higher fees in December"
+    ],
+    "prompt": "Why do tanker freight rates stay high during the Gulf war even though oil demand has not risen?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-19-09",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 2,
+    "explanation": "The IEA projects India's coal demand will top 1.6 billion tons by 2031, up 246 million tons, while China's falls by 157 million tons. That shifts the center of coal demand growth to India.",
+    "id": "2026-12-19:x03",
+    "kind": "today",
+    "options": [
+     "600 million tons",
+     "1 billion tons",
+     "1.6 billion tons",
+     "3 billion tons"
+    ],
+    "prompt": "According to the IEA, India's coal demand is set to exceed roughly how much by 2031?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-19-10",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 3,
+    "explanation": "Premium seats earn far more per square foot, so carriers like Delta, United and American gain by adding them. Budget airlines rely on price-sensitive travelers, who face average fares of $445; Spirit collapsed in May.",
+    "id": "2026-12-19:x04",
+    "kind": "today",
+    "options": [
+     "Low-cost carriers with all-economy cabins",
+     "Regional airlines flying small jets",
+     "Cargo-only airlines",
+     "Network carriers with loyalty programs, lounges and premium cabins"
+    ],
+    "prompt": "Delta's premium tickets rose to 44% of passenger revenue in 2026 from 37% in 2022. Which airlines does this trend favor most?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-19-14",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 2,
+    "explanation": "Drone delivery needs aircraft, approvals and local hubs, all fixed costs. Zipline already operates for Walmart, Chipotle and Uber and had made over 2.5 million deliveries by July, so Amazon gains speed after years of Prime Air delays.",
+    "id": "2026-12-19:x05",
+    "kind": "today",
+    "options": [
+     "Regulators ban Amazon from owning drones",
+     "Zipline's drones carry heavier packages than trucks",
+     "Sharing an existing network spreads high fixed costs and speeds rollout",
+     "Zipline pays Amazon for each delivery"
+    ],
+    "prompt": "Why might Amazon pay rival Zipline to fly some of its drone deliveries instead of only expanding Prime Air?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-19-12",
+    "subindustry": "transport-logistics"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "Index funds must hold every member in proportion to its size, so a new entrant gets automatic buying. Anthropic's inclusion follows a rally that took its value from about $1.8 trillion at its November 19 IPO to over $2 trillion; inclusion adds demand but does not change taxes or analyst views.",
+    "id": "2026-12-19:q01",
+    "kind": "today",
+    "options": [
+     "It lets the company issue new shares without approval",
+     "It lowers the company's corporate tax rate",
+     "Funds that track the index must buy the shares, adding steady demand",
+     "It guarantees analysts will raise their price targets"
+    ],
+    "prompt": "Anthropic joins the Nasdaq-100 on Monday after its shares rose 12% to a market value above $2 trillion. Why does index inclusion tend to support a stock?",
+    "sector": "tmt",
+    "storyId": "2026-12-19-01",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Williams says AI-related investment is creating demand that pushes up consumer and business prices, a new source of inflation beyond energy or tariffs. Markets price about an 85% chance of a January hike, and inflation has been above 2% for nearly six years, so the last option is wrong.",
+    "id": "2026-12-19:q02",
+    "kind": "today",
+    "options": [
+     "He blames the AI investment boom itself for overheating demand and prices",
+     "He says tariffs are the main cause of inflation",
+     "He argues the Fed should cut rates to support AI firms",
+     "He says inflation is already back at the 2% target"
+    ],
+    "prompt": "The New York Fed's John Williams says AI spending will likely require somewhat higher interest rates. What is new about his argument?",
+    "sector": "macro",
+    "storyId": "2026-12-19-02",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Tighter know-your-customer checks lengthen deals, with one Singapore reseller saying a small cluster now takes 8 to 12 months to buy, and some sellers are prioritizing US data centers. That hurts smaller overseas intermediaries the most, while large US buyers with clean customer lists gain.",
+    "id": "2026-12-19:q03",
+    "kind": "today",
+    "options": [
+     "Large US data centers with well-known customers",
+     "US utilities selling power to data centers",
+     "Memory chip makers such as Micron",
+     "Smaller Asian chip resellers and neoclouds serving mixed clients"
+    ],
+    "prompt": "Commerce blacklisted 47 companies and Nvidia now asks cloud providers to vet their customers' clients. Who is most likely to lose business as a result?",
+    "sector": "tmt",
+    "storyId": "2026-12-19-03",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "The plant has 6.47 GW of gas-fired capacity and a total cost of about $22.3 billion, with South Korea approving a second $7.6 billion tranche. The $22.3 billion figure is the cost, not the capacity, which is a common mix-up.",
+    "id": "2026-12-19:q04",
+    "kind": "today",
+    "options": [
+     "About 0.65 GW",
+     "About 6.5 GW",
+     "About 22 GW",
+     "About 65 GW"
+    ],
+    "prompt": "Project Star in Texas is a gas power plant with about how much capacity, built next to a 5 GW data center campus?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-19-04",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 2,
+    "explanation": "The damper pays refiners the gap between export prices and capped domestic prices, so record world fuel prices turn into a budget cost. Payments of 2.04 trillion rubles in January to November were 2.3 times the 2025 total, as refineries ran at about half capacity.",
+    "id": "2026-12-19:q05",
+    "kind": "today",
+    "options": [
+     "It taxes refiners when crude prices rise",
+     "It pays drone-damaged refineries for repairs",
+     "It compensates refiners for selling fuel at home below export prices",
+     "It buys surplus diesel for state stockpiles"
+    ],
+    "prompt": "Russia's fuel 'damper' payments to refiners more than doubled to about $24.6 billion. How does the damper work?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-19-08",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 3,
+    "explanation": "Delivery apps take a commission on each order, so the deal only adds profit if it brings incremental sales. Darden, whose Olive Garden joins Uber Eats in early 2027, is betting the reach outweighs the fees; an exclusive deal likely gives it better terms.",
+    "id": "2026-12-19:q06",
+    "kind": "today",
+    "options": [
+     "Whether the app's food photos look better than its own",
+     "Whether the chain can open more restaurants abroad",
+     "Whether the deal raises the chain's credit rating",
+     "Whether delivery brings new orders rather than shifting existing diners to a lower-margin channel"
+    ],
+    "prompt": "A casual-dining chain with thin margins signs an exclusive deal to list its biggest brand on a delivery app. Which factor matters most for whether the deal pays off?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-19-13",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 1,
+    "explanation": "Airlines pay much of a jet's price on delivery, so each slip defers billions; one estimate puts $1 billion to $1.5 billion of Boeing's 2027 cash at risk. The program is already about seven years late with more than $15 billion of charges.",
+    "id": "2026-12-14:q04",
+    "kind": "review",
+    "options": [
+     "Boeing must refund all 777X orders immediately",
+     "A widebody jet brings in most of its cash at delivery, so slips push cash further out",
+     "Engine makers pay Boeing only after certification",
+     "Delays raise Boeing's tax rate"
+    ],
+    "prompt": "GE's fix for a 777X engine seal failed testing. Why does a delay like this hurt Boeing's cash flow so directly?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-14-04",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 0,
+    "explanation": "Principal administers $625.3 billion across more than 42,000 employer plans for small fees per account, so losing employers at renewal is the main risk. Its insurance coverage stays in force and core asset management continued, so the damage is to trust and contracts.",
+    "id": "2026-12-12:q06",
+    "kind": "review",
+    "options": [
+     "Its business rests on employers trusting savers can always reach their money",
+     "Record-keepers earn most revenue from fees charged during outages",
+     "Regulators force it to sell its asset management arm",
+     "Its insurance policies lapse automatically during outages"
+    ],
+    "prompt": "Principal's outage kept savers out of their 401(k) accounts for 10 days. Why is this especially damaging for a retirement record-keeper?",
+    "sector": "financial-services",
+    "storyId": "2026-12-12-04",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 0,
+    "explanation": "Atlanticus wants Axiom's charter so it can fund loans with deposits, usually the cheapest money a lender can get, instead of partner fees and wholesale funding. In return it becomes a bank holding company under Fed supervision and expects the deal to slightly dilute earnings at first.",
+    "id": "2026-12-14:q06",
+    "kind": "review",
+    "options": [
+     "Whether cheaper deposit funding outweighs the cost of tighter bank regulation",
+     "How many branches the small bank has",
+     "Whether the bank's logo is better known",
+     "How fast the fintech can close the bank's branches"
+    ],
+    "prompt": "A fintech that runs credit card programs through partner banks buys a small bank with about $716 million of assets. Which factor matters most for whether the deal pays off?",
+    "sector": "financial-services",
+    "storyId": "2026-12-14-10",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 1,
+    "explanation": "Regulated grid companies earn an allowed return on their asset base, typically about 9-10% ROE for US utilities, so profits are steady. Independent generators sell at the market price minus fuel cost, so their earnings swing with power and gas prices.",
+    "id": "2026-12-19:q10",
+    "kind": "profile",
+    "options": [
+     "Transmission lines never need maintenance",
+     "Grid businesses are regulated and earn an allowed return, while generators earn the market price minus fuel cost",
+     "Generators are owned by governments and cannot make a profit",
+     "Distribution companies set their own prices without oversight"
+    ],
+    "prompt": "In the power industry, why are transmission and distribution earnings usually steadier than those of independent generators?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "power-utilities"
+   }
+  ]
  }
 }

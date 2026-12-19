@@ -1951,6 +1951,23 @@
    "ticker": "ASX: CGF",
    "updated": "2026-10-21"
   },
+  "charles-schwab": {
+   "businessModel": "Runs a brokerage, bank and wealth platform for individuals and advisers, earning most of its income from interest on client cash and loans, plus asset management and trading fees.",
+   "competitors": [
+    "Fidelity Investments",
+    "Vanguard",
+    "Interactive Brokers",
+    "Robinhood",
+    "Morgan Stanley (E*Trade)"
+   ],
+   "hq": "Westlake, Texas, US",
+   "name": "Charles Schwab",
+   "sector": "financial-services",
+   "size": "Revenue ~$19.6B (2024, approx.); client assets ~$10T (approx., 2025)",
+   "subindustry": "asset-wealth",
+   "ticker": "NYSE: SCHW",
+   "updated": "2026-12-19"
+  },
   "cheniere-energy": {
    "businessModel": "Runs the Sabine Pass and Corpus Christi LNG export plants and sells most output under 15-20 year contracts that pay a fixed liquefaction fee plus a gas-linked price.",
    "competitors": [
@@ -2560,6 +2577,23 @@
    "subindustry": "refining-chemicals",
    "ticker": "NGX (listing December 2026)",
    "updated": "2026-11-30"
+  },
+  "darden-restaurants": {
+   "businessModel": "Owns and operates full-service restaurant chains including Olive Garden, LongHorn Steakhouse, The Capital Grille and Ruth's Chris, earning money from dine-in, takeout and delivery sales.",
+   "competitors": [
+    "Brinker International",
+    "Texas Roadhouse",
+    "Bloomin' Brands",
+    "Cheesecake Factory",
+    "Dine Brands"
+   ],
+   "hq": "Orlando, Florida, US",
+   "name": "Darden Restaurants",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$13.75B (FY2027 guidance)",
+   "subindustry": "travel-hospitality",
+   "ticker": "NYSE: DRI",
+   "updated": "2026-12-19"
   },
   "dassault-aviation": {
    "businessModel": "Builds Rafale fighter jets and Falcon business jets, earning from aircraft sales and long-term support contracts.",
