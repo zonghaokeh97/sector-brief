@@ -828,6 +828,23 @@
    "ticker": "NYSE: ARMK",
    "updated": "2026-11-16"
   },
+  "arca-climate": {
+   "businessModel": "Develops carbon mineralization projects at mine sites, speeding up the natural reaction that locks CO2 into mine tailings, and sells the resulting carbon removal credits to companies under long-term contracts.",
+   "competitors": [
+    "Climeworks",
+    "Heirloom",
+    "1PointFive",
+    "Planetary Technologies",
+    "Eion"
+   ],
+   "hq": "Vancouver, Canada",
+   "name": "Arca",
+   "sector": "energy-materials",
+   "size": "More than C$300M of signed offtake and prepurchase agreements (2026)",
+   "subindustry": "renewables-transition",
+   "ticker": "Private (venture-backed)",
+   "updated": "2026-12-20"
+  },
   "ares-capital": {
    "businessModel": "A business development company that lends to middle-market companies and pays most of its income to shareholders, managed externally by Ares.",
    "competitors": [
@@ -2153,6 +2170,23 @@
    "subindustry": "software-cloud",
    "ticker": "NYSE: NET",
    "updated": "2026-11-06"
+  },
+  "clutch-security": {
+   "businessModel": "Sells subscription software that finds and secures non-human identities, such as API keys, tokens and service accounts used by applications and AI agents.",
+   "competitors": [
+    "Astrix Security",
+    "Oasis Security",
+    "CyberArk",
+    "Entro Security",
+    "Aembit"
+   ],
+   "hq": "United States (founded in Israel)",
+   "name": "Clutch Security",
+   "sector": "tmt",
+   "size": "Startup, small (approx., 2026)",
+   "subindustry": "software-cloud",
+   "ticker": "Private (being acquired by Palo Alto Networks)",
+   "updated": "2026-12-20"
   },
   "coca-cola": {
    "businessModel": "Sells beverage concentrates and syrups to bottling partners, which package and distribute the drinks, so it earns high margins on brands and marketing with little capital tied up in plants.",
@@ -5908,6 +5942,24 @@
    "ticker": "Private (Aponte family)",
    "updated": "2026-11-15"
   },
+  "mtu-aero-engines": {
+   "businessModel": "Builds engine modules and parts as a risk-and-revenue-sharing partner on programs led by Pratt & Whitney, GE and Safran, and earns much of its profit from maintenance, repair and spare parts for commercial engines.",
+   "competitors": [
+    "Safran",
+    "GE Aerospace",
+    "Rolls-Royce",
+    "RTX (Pratt & Whitney)",
+    "Melrose Industries (GKN Aerospace)",
+    "Lufthansa Technik"
+   ],
+   "hq": "Munich, Germany",
+   "name": "MTU Aero Engines",
+   "sector": "advanced-industries",
+   "size": "Market value ~$19.2B (Dec 2026, LSEG); revenue ~€7.5B (2024, approx.)",
+   "subindustry": "aerospace-defense",
+   "ticker": "XETRA: MTX",
+   "updated": "2026-12-20"
+  },
   "mubadala": {
    "businessModel": "A sovereign investment fund that earns returns from stakes in companies, private equity, credit and real assets for the Abu Dhabi government.",
    "competitors": [
@@ -8727,6 +8779,23 @@
    "ticker": "NASDAQ: TER",
    "updated": "2026-10-29"
   },
+  "terawulf": {
+   "businessModel": "A former bitcoin miner that builds high-power data center campuses and leases capacity to AI and cloud companies on long-term contracts, while still mining some bitcoin.",
+   "competitors": [
+    "Cipher Digital",
+    "IREN",
+    "Core Scientific",
+    "Applied Digital",
+    "Hut 8"
+   ],
+   "hq": "Easton, Maryland, USA",
+   "name": "TeraWulf",
+   "sector": "infrastructure-logistics",
+   "size": "Revenue ~$140M (2024, approx.)",
+   "subindustry": "real-estate-construction",
+   "ticker": "NASDAQ: WULF",
+   "updated": "2026-12-20"
+  },
   "tesla": {
    "businessModel": "Sells electric cars and SUVs directly to buyers, plus battery energy storage, solar, charging, software subscriptions such as Full Self-Driving, and services. It is investing heavily in robotaxis and the Optimus humanoid robot.",
    "competitors": [
@@ -9965,43 +10034,43 @@
  "sectors": {
   "advanced-industries": {
    "overview": "Advanced industries covers engineering-heavy manufacturers: carmakers and their suppliers, aircraft and defense companies, and makers of industrial machinery and equipment. Products take years to design and depend on long, global supply chains, so these companies are shaped by how full their factories are, trade policy and the cost of materials like steel. A large share of their profit often comes from servicing and spare parts after the original sale.",
-   "recap": "Tesla and SpaceX ended merger talks and Tesla shares fell about 11%, while Rivian unveiled a robotaxi for Uber and Stellantis moved to buy back Marelli plants. In aerospace, Flydubai ordered 150 Airbus A321neos worth $24 billion, Advent and Bain proposed an £8.8 billion buyout of Melrose, and Lockheed won a $3.9 billion F-35 support award. Japan unveiled a record ¥66.3 trillion five-year defense plan. Nexans agreed to buy Viakable for €4.1 billion and Hanwha Ocean won a record $2.45 billion LNG carrier order.",
-   "recapUpdated": "2026-12-13"
+   "recap": "Congress passed a bill barring Chinese-made connected cars from the US until at least 2042, and EU lawmakers voted to soften the 2035 combustion-engine ban to an 87.5% CO2 cut. MTU Aero Engines said it may challenge Advent and Bain's £8.8 billion offer for GKN Aerospace owner Melrose. Foxconn took 32.6% of Poland's state-backed EV maker, and Volkswagen lost its court fight over India's $1.2 billion import tax demand. In aerospace, GE's fix for a 777X engine seal failed testing, while parts maker HEICO posted record results.",
+   "recapUpdated": "2026-12-20"
   },
   "consumer-retail": {
    "overview": "Consumer and retail covers the companies that make and sell what people buy day to day. That includes stores and online retailers, makers of food, drinks and household products, farm and food businesses, and travel and hospitality companies like airlines and hotels. Consumer spending is about two-thirds of the US economy, so these businesses rise and fall with how confident people feel and how much money they have left after essentials.",
-   "recap": "Retail results split: Costco's comparable sales rose 11% and AutoZone, Chewy and Ollie's grew, while Lululemon's sales fell 9% and RH slashed its outlook as housing froze. GameStop filed to sell up to 600 million shares to fund its rejected eBay bid, and PepsiCo dropped its plan to merge its US snack and drink delivery networks. Campbell's snack volumes fell 8%, Nu Skin agreed to go private and Armani neared a first stake sale to L'Oréal. A federal ban on most hemp THC products took effect, the House passed a five-year farm bill, and Ryanair said a payment partner's breach exposed 500,000 passengers.",
-   "recapUpdated": "2026-12-13"
+   "recap": "Results diverged: Nike's sales fell 11% as China dropped 29% and General Mills' operating profit fell 15%, while Darden rose on strong Olive Garden sales and an Uber Eats deal. Imperial Brands rejected a third Altria and Japan Tobacco bid worth £28.8 billion, and the Lego family took full control of Legoland owner Merlin. US airlines leaned further into premium cabins, with Delta's premium share of passenger revenue at 44%. UK shoppers were forecast to spend £3.56 billion on the final weekend before Christmas, up 4%, though PwC sees total festive spending almost flat.",
+   "recapUpdated": "2026-12-20"
   },
   "energy-materials": {
    "overview": "Energy and materials covers the companies that pull resources out of the ground and turn them into fuel, power and raw materials. That includes oil and gas producers, the pipelines, ships and terminals that move their output, refineries and chemical plants, electric utilities and renewable developers, and miners and steelmakers. These are capital-heavy businesses that live with commodity prices they don't control, so returns depend on keeping costs low and investing at the right point in the cycle.",
-   "recap": "Oil slid as traders bet the Iran war is winding down: Brent fell 6% on Friday to $84.77, its lowest since August, the IEA expects demand to shrink 2.7 million barrels a day in 2026, and Sinopec said China's oil demand peaked in 2025. Iran then said three tankers hit mines in Hormuz on Saturday. In gas, Rystad sees LNG supply jumping 66 million tonnes in 2027, US gas topped $4, and Europe's storage fell to a record low for early December. US power demand is heading for a third straight record, Texas data center developers sought 184 GW, and NextEra and Dominion offered South Carolina $499 million to clear their merger. Albemarle closed its Kemerton lithium refinery and Barrick suspended Reko Diq after a deadly attack.",
-   "recapUpdated": "2026-12-13"
+   "recap": "Iran hit at least eight tankers in a day and the Houthis claimed strikes on Saudi refineries, so Brent rose more than 6% for the week to about $90 after touching a four-month low, although US pump prices kept falling and US drillers added rigs. LNG investment sped up: ExxonMobil approved the $13.85 billion Papua LNG project and TotalEnergies took 25% of NextDecade's next three Texas trains, while QatarEnergy cut India's biggest contract by a third because war damage keeps two trains offline. BP agreed to sell its North Sea business to Serica for up to $3.6 billion, Russia's refiners ran at about half capacity under drone strikes, and the IEA said costly LNG is pushing coal use toward another record. Data centers kept reshaping power, from a $22.3 billion gas plant in Texas to Georgia making data centers pay more of the fuel costs they add.",
+   "recapUpdated": "2026-12-20"
   },
   "financial-services": {
    "overview": "Financial services is the business of managing, lending, investing and moving money. Banks take deposits and make loans, insurers collect premiums to cover risks, asset managers invest on behalf of savers and pension funds, and payments companies handle the flow of money between people and businesses. It is one of the most heavily regulated industries, so how much capital firms must hold and how well they control risk shapes how profitable they can be.",
-   "recap": "JPMorgan lifted 2027 spending to as much as $117 billion while Bank of America sees deal fees falling 10%, and KeyCorp raised its return target. Nu doubled its buyback to $2 billion, Strategy's bitcoin paper loss reached about $24 billion, and Wall Street AI startup Rogo raised $400 million at a $3.75 billion valuation. EU lawmakers agreed the digital euro rules and the FDIC finalized a path for banks to issue stablecoins. Brighthouse's $4.1 billion sale collapsed, a cyber outage locked Principal's retirement savers out of their accounts, and Anthropic will join the Nasdaq-100 on December 21.",
-   "recapUpdated": "2026-12-13"
+   "recap": "US companies sold a record $318 billion of new shares this year, much of it to fund AI spending, a windfall for underwriters. Deals reshaped insurance and payments: Progressive bought Fetch Pet Insurance for about $1.2 billion and Ramp raised $3 billion at a $78 billion valuation. Barclays bought Investec's UK broking arm, and card fintech Atlanticus bought a small bank to get its own charter. Outages at Allstate and Schwab, linked to AI-driven or suspicious cyber activity, highlighted rising operational risk.",
+   "recapUpdated": "2026-12-20"
   },
   "healthcare": {
    "overview": "Healthcare covers the companies that discover, make, pay for and deliver medical care. Drugmakers and biotech firms develop medicines, device makers build everything from surgical tools to heart implants, insurers pay for care, and hospitals and doctors provide it. In the US the system is large and complex, and prices are set through negotiation between manufacturers, insurers and the middlemen between them, so policy and regulation matter as much as science.",
-   "recap": "Obesity drugs led the week: Lilly's retatrutide beat Zepbound head to head, the FDA approved Lilly's Foundayo pill for diabetes, and AstraZeneca is reportedly in advanced talks to buy Rhythm for about $10 billion. J&J guided 2027 profit below forecasts but raised its long-term growth target, and Sanofi cut its pipeline by a fifth. Sun Pharma closed its $11.75 billion Organon takeover, Bristol Myers bought Halia, Roche bought Progentos and Merit Medical bought a Boston Scientific unit for $750 million. AbbVie, Genmab and J&J reported late-stage blood cancer wins at the ASH meeting.",
-   "recapUpdated": "2026-12-13"
+   "recap": "Congress sent the president a bipartisan health package that changes how pharmacy benefit managers are paid, writes price transparency into law and lets Medicare pay pharmacists to test and treat common infections from 2029. Obesity drugs stayed central: the FDA approved Novo Nordisk's Glemway, the first GLP-1 and amylin shot, and AstraZeneca agreed to buy Rhythm for $10.1 billion. Pfizer guided 2027 below forecasts on about $5 billion of patent losses and Bristol Myers' milvexian failed a stroke trial, while Moderna jumped about 22% on cancer vaccine data. The FDA also approved GRAIL's Galleri multi-cancer blood test.",
+   "recapUpdated": "2026-12-20"
   },
   "infrastructure-logistics": {
    "overview": "Infrastructure and logistics covers the physical networks the rest of the economy runs on. That includes the trucking, rail, shipping and air freight companies that move goods, the developers and builders behind homes, offices and data centers, and the public sector that funds and regulates much of it. These businesses are sensitive to fuel costs and interest rates, because moving goods burns diesel and most buildings are paid for with borrowed money.",
-   "recap": "Blue Owl shelved a $20-25 billion sale of Stack's Asia-Pacific data centers after buyers balked at the price. Air cargo demand growth slowed to 3% in November, while container rates rose for a second week to $4,358 per 40-foot box as carriers pushed Asia-Europe prices up before contract talks. Congress passed and the president signed a stopgap that funds most of the government through March 19, setting up another budget fight with a Democratic Congress.",
-   "recapUpdated": "2026-12-13"
+   "recap": "New York City passed the first US law regulating Amazon-style delivery networks, and Amazon said it will use rival Zipline's drones for some fast deliveries. Goldman Sachs expects tanker rates to stay high until the Gulf war ends, and OOCL lined up 27 new container ships. Lennar's orders fell 20% as US housing weakened, Trimble sold its freight software unit for $2.2 billion, and TeraWulf paid 10.25% to borrow $5.25 billion for an Anthropic-leased data center campus.",
+   "recapUpdated": "2026-12-20"
   },
   "macro": {
    "overview": "The macro picture covers the forces that move every industry at once: how fast economies are growing, how quickly prices are rising, where central banks set interest rates, and how goods and money flow between countries. When energy costs climb or borrowing gets more expensive, the effects show up in nearly every company's results, so this is the backdrop for reading the rest of the news.",
-   "recap": "The Fed raised rates a quarter point to 4.00-4.25% and signaled at least two more hikes in 2027, and US inflation held at 3.7%, leaving the S&P 500 and Dow with a second straight weekly loss of more than 3%. China's November exports rose 30% and imports 42%, putting a record trade surplus of about $1.2 trillion within reach. Japan's economy shrank at a 0.8% annualised pace in the third quarter, the UK stalled in October and the Swiss National Bank held at 0%. The ECB is expected to hike to 2.75% on December 17, and the Bank of Japan is also expected to raise rates.",
-   "recapUpdated": "2026-12-13"
+   "recap": "Central banks kept tightening against the energy shock: the Bank of Japan raised its rate to 1.5%, the highest since 1995, and the ECB lifted its deposit rate to 2.75%, while the Bank of England surprised by holding at 4% in a 5-4 vote. In the US, core producer prices rose twice as fast as forecast and the New York Fed's Williams said AI-driven demand may need higher rates, leaving markets pricing an 85% chance of a January hike. China's November data missed across the board, with investment down 8.9%, and the US and India signed an interim trade deal at the G20 in Miami. Even so, US stocks ended with a third straight rally and the Nasdaq rose about 5.5% for the week.",
+   "recapUpdated": "2026-12-20"
   },
   "tmt": {
    "overview": "Tech, media and telecom covers the companies behind computing and communication: chipmakers, software and cloud providers, internet platforms like search and social media, entertainment and streaming companies, and the telecom networks that connect everything. Many of these businesses become more profitable as they grow, because serving one more customer costs very little, which is why a handful of very large companies dominate. Much of the sector's investment today is going into the data centers and chips that power AI.",
-   "recap": "Nvidia's delayed filing disclosed SEC, DOJ and Commerce probes over chips diverted to China, and it now plans to lease, not sell, Vera Rubin systems to regional clouds. Broadcom's AI chip sales jumped 245% and TSMC's November sales rose 63.5%, while Synopsys beat forecasts and Adobe's weak guidance hit its shares. Verizon agreed to buy Fidium for $6.5 billion, Nscale dropped its Anyscale deal as cash ran short, and DeepSeek reportedly targets a $250 billion Shanghai IPO. In media, the New York Times bought Letterboxd, Tencent backed Ubisoft's refinancing and Netflix reportedly won US World Cup rights for up to $4 billion.",
-   "recapUpdated": "2026-12-13"
+   "recap": "Anthropic closed above a $2 trillion market value a month after its IPO, and Nvidia jumped 12% on a plan to rent rather than sell its next AI servers, even as it halted China shipments of four compliant chips and the US blacklisted 47 more companies over chip diversion. Micron posted record revenue of $63.6 billion and said AI memory is sold out for 2027, and Samsung raised its planned US chip investment to as much as $133 billion. AI funding stayed heavy: Databricks raised $4 billion at a $236 billion valuation, Anthropic is in talks to borrow about $17 billion for chips, and Palo Alto agreed to buy Clutch Security to protect AI agents' credentials. In entertainment, Avengers: Doomsday set an opening-day record of about $180 million.",
+   "recapUpdated": "2026-12-20"
   }
  },
  "subindustries": {

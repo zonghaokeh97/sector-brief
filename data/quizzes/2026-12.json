@@ -5011,5 +5011,412 @@
     "subindustry": "power-utilities"
    }
   ]
+ },
+ "2026-12-20": {
+  "date": "2026-12-20",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "BP said the assets no longer compete for capital against its larger projects, while for Serica they roughly triple its scale and can be run more intensively. The buyer also takes on about $1.3 billion of decommissioning liabilities, so it must keep the fields producing to earn back the price.",
+    "id": "2026-12-14:q01",
+    "kind": "today",
+    "options": [
+     "Specialists pay no tax on North Sea production",
+     "BP is required by law to sell to a UK-listed company",
+     "Mature fields no longer compete for capital at BP but are core for a focused operator",
+     "Serica plans to close the fields and keep the clean-up money"
+    ],
+    "prompt": "BP is selling its last UK North Sea fields, about 80,000 barrels a day, to the much smaller Serica. What best explains why a mid-sized specialist is the natural buyer?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-14-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "The reading, the highest since 1991, backs an expected hike to 1.5% this week. Higher Japanese rates support the yen and can pull money back from overseas bonds, which affects borrowing costs elsewhere. Capex actually rose 11.4%, so the first option is wrong.",
+    "id": "2026-12-14:q03",
+    "kind": "today",
+    "options": [
+     "It forces Japanese firms to cut capital spending",
+     "It means the yen will be pegged to the dollar",
+     "It shows Japanese exporters have stopped selling AI chips",
+     "It supports further BOJ rate hikes, which can draw Japanese savings home from foreign bonds"
+    ],
+    "prompt": "Japan's Tankan index for large manufacturers rose to +27. Why does this matter beyond Japan?",
+    "sector": "macro",
+    "storyId": "2026-12-14-03",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "Oracle said prepayments, equipment supplied by customers and supplier financing cut its upfront cash needs by about $110 billion, and it guided second-half free cash flow to about minus $5 billion. The backlog actually fell to $638 billion from $664 billion, and debt is about $135 billion.",
+    "id": "2026-12-15:q01",
+    "kind": "today",
+    "options": [
+     "Its backlog of signed contracts rose to a record $664 billion",
+     "Customer prepayments, customer-supplied equipment and supplier financing cut its upfront cash needs by about $110 billion",
+     "It stopped building new data centers to protect cash",
+     "Its debt fell below $100 billion after selling cloud assets"
+    ],
+    "prompt": "Oracle burned $24.4 billion of free cash in a quarter, yet its shares rose about 6%. What mainly reassured investors?",
+    "sector": "tmt",
+    "storyId": "2026-12-15-01",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "Pfizer says losing exclusivity on older drugs such as Eliquis outside the US, Ibrance and Xtandi will cost about $5 billion in 2027, rising to about $7.5 billion in 2028. That is why its 2027 revenue guide of $58-61 billion is below 2026.",
+    "id": "2026-12-15:q06",
+    "kind": "today",
+    "options": [
+     "About $500 million",
+     "About $2 billion",
+     "About $5 billion",
+     "About $15 billion"
+    ],
+    "prompt": "About how much revenue does Pfizer expect to lose to patent expiries in 2027?",
+    "sector": "healthcare",
+    "storyId": "2026-12-15-07",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 1,
+    "explanation": "The warrants, for up to 13.6 million shares at about $40.80, vest as Amazon pays for lasers, so the bigger the orders, the more upside Amazon earns. ST still gets paid for the lasers; the warrants are a sweetener that helps lock in a large, scarce-part customer.",
+    "id": "2026-12-16:q01",
+    "kind": "today",
+    "options": [
+     "It lets Amazon take control of ST's board right away",
+     "It ties Amazon's equity upside to buying lasers, rewarding ST's customer as orders grow",
+     "It forces ST to sell lasers below cost for seven years",
+     "It replaces the cash Amazon would otherwise pay for the lasers"
+    ],
+    "prompt": "Amazon gets warrants for about 1.5% of STMicroelectronics as part of a multibillion-dollar laser supply deal. What does the warrant structure mainly do?",
+    "sector": "tmt",
+    "storyId": "2026-12-16-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "Until Medicare coverage starts on January 1, 2029, GRAIL depends on cash-pay buyers, which is why it cut the price from $949 to $799. It also lowered its 2026 growth outlook, showing that approval alone does not guarantee volume.",
+    "id": "2026-12-16:q05",
+    "kind": "today",
+    "options": [
+     "Whether the FDA approves a second version of the test",
+     "How many self-paying patients and employers buy the test at its new $799 price",
+     "Whether hospitals stop doing colonoscopies",
+     "How fast the company can build new laboratories in Europe"
+    ],
+    "prompt": "A diagnostics company wins FDA approval for a multi-cancer blood test, but Medicare will not pay for such tests until 2029. Which factor matters most for its sales over the next two years?",
+    "sector": "healthcare",
+    "storyId": "2026-12-16-05",
+    "subindustry": "medtech"
+   },
+   {
+    "answer": 0,
+    "explanation": "HEICO sells FAA-approved alternative parts below original-maker prices, saving airlines money while earning HEICO high margins. Airlines flying older planes longer because new jets are delayed adds to demand.",
+    "id": "2026-12-16:x03",
+    "kind": "today",
+    "options": [
+     "They are approved alternatives that cost less than the original maker's parts",
+     "They are required by law on all new jets",
+     "They come free with engine leases",
+     "They are only sold to military customers"
+    ],
+    "prompt": "HEICO's sales rose 21% to $5.43 billion in fiscal 2026. Why do airlines buy its replacement parts?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-16-17",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 1,
+    "explanation": "The Bank said energy prices had eased since its November hike and there was limited evidence of knock-on effects, so a back-to-back rise was not justified. Inflation was still 3.6%, well above 2%, which is why four members wanted a hike and February remains open.",
+    "id": "2026-12-17:q01",
+    "kind": "today",
+    "options": [
+     "UK unemployment had fallen to a record low",
+     "Energy prices had fallen since November with little knock-on effect on other prices",
+     "Inflation had already dropped back to its 2% target",
+     "The ECB had decided to cut rates the same day"
+    ],
+    "prompt": "The Bank of England held rates at 4% in a 5-4 vote even though markets expected a hike. What was the main reason it gave?",
+    "sector": "macro",
+    "storyId": "2026-12-17-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Incentives protect volume but come straight out of profit per home. Lennar's home gross margin fell to 12.2% from 17.0% a year earlier, and it guides to about 11% next quarter, even as orders still fell 20%.",
+    "id": "2026-12-17:q06",
+    "kind": "today",
+    "options": [
+     "Margins rise because more homes are sold",
+     "Revenue jumps while margins stay flat",
+     "Land costs fall immediately, offsetting the price cuts",
+     "Sales hold up better than they otherwise would, but gross margin falls sharply"
+    ],
+    "prompt": "A large US homebuilder faces rising mortgage rates and falling orders, so it raises buyer incentives and cuts prices to keep homes selling. What is the most likely effect on its results?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-17-11",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 3,
+    "explanation": "In a debt-for-equity swap, lenders give up claims in exchange for ownership. Creditors take 95.55% of the equity and existing shareholders keep 4.45%, while the company keeps operating.",
+    "id": "2026-12-17:x04",
+    "kind": "today",
+    "options": [
+     "Full repayment in cash within a year",
+     "Higher interest rates on the same debt",
+     "A guarantee from the US government",
+     "About 95.55% of the reorganized company's equity"
+    ],
+    "prompt": "In Optimum's prepackaged Chapter 11, debt falls from $25.3 billion to $7.4 billion. What do creditors get in return?",
+    "sector": "tmt",
+    "storyId": "2026-12-17-08",
+    "subindustry": "telecom"
+   },
+   {
+    "answer": 2,
+    "explanation": "Only three firms make DRAM at scale, and AI accelerators need large amounts of high-bandwidth memory, which Micron says is sold out for 2027. Scarcity lets suppliers raise prices, so revenue rose to $63.6 billion from $13.6 billion while costs grew far less.",
+    "id": "2026-12-18:q02",
+    "kind": "today",
+    "options": [
+     "Memory chips became cheaper to make in every factory",
+     "Micron stopped selling to data centers",
+     "AI demand made memory, especially HBM, scarce, so prices rose far faster than costs",
+     "A one-time tax refund lifted gross profit"
+    ],
+    "prompt": "Micron's gross margin hit about 87%, up from 56% a year earlier. What mainly explains such a jump in a memory business?",
+    "sector": "tmt",
+    "storyId": "2026-12-18-02",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "LNG trains cost billions, and lenders fund them against contracted, long-term fees. TotalEnergies taking 25% equity and about 1.5 Mtpa of offtake lowers risk ahead of a final decision targeted for the second half of 2027.",
+    "id": "2026-12-18:q06",
+    "kind": "today",
+    "options": [
+     "Long-term contracts and a strong partner let it borrow against secure cash flows",
+     "US law requires a foreign partner in every LNG plant",
+     "LNG plants are cheap, so the money is not needed",
+     "It lets NextDecade set LNG prices for Europe"
+    ],
+    "prompt": "Why does NextDecade want TotalEnergies as both an equity partner and a 20-year LNG buyer before deciding to build Train 6?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-18-06",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "Ramp earns mainly from interchange on card spending, which grows with payment volume, now over $350 billion a year. Free software wins the customer, and paid tools are added on top.",
+    "id": "2026-12-18:x04",
+    "kind": "today",
+    "options": [
+     "Charging businesses high monthly software fees",
+     "Selling customer data to advertisers",
+     "Lending to consumers at high rates",
+     "Interchange fees paid by merchants when its cards are used"
+    ],
+    "prompt": "Ramp gives its spend software away to many customers. How does it mainly make money?",
+    "sector": "financial-services",
+    "storyId": "2026-12-18-11",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 2,
+    "explanation": "The damper pays refiners the gap between export prices and capped domestic prices, so record world fuel prices turn into a budget cost. Payments of 2.04 trillion rubles in January to November were 2.3 times the 2025 total, as refineries ran at about half capacity.",
+    "id": "2026-12-19:q05",
+    "kind": "today",
+    "options": [
+     "It taxes refiners when crude prices rise",
+     "It pays drone-damaged refineries for repairs",
+     "It compensates refiners for selling fuel at home below export prices",
+     "It buys surplus diesel for state stockpiles"
+    ],
+    "prompt": "Russia's fuel 'damper' payments to refiners more than doubled to about $24.6 billion. How does the damper work?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-19-08",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 3,
+    "explanation": "Premium seats earn far more per square foot, so carriers like Delta, United and American gain by adding them. Budget airlines rely on price-sensitive travelers, who face average fares of $445; Spirit collapsed in May.",
+    "id": "2026-12-19:x04",
+    "kind": "today",
+    "options": [
+     "Low-cost carriers with all-economy cabins",
+     "Regional airlines flying small jets",
+     "Cargo-only airlines",
+     "Network carriers with loyalty programs, lounges and premium cabins"
+    ],
+    "prompt": "Delta's premium tickets rose to 44% of passenger revenue in 2026 from 37% in 2022. Which airlines does this trend favor most?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-19-14",
+    "subindustry": "travel-hospitality"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 0,
+    "explanation": "Spread pricing is the difference between what the PBM pays the pharmacy and what it charges the plan, here state Medicaid programs. Pharmacist test-and-treat pay is a separate Medicare change that starts in January 2029, and the insurer's premium-minus-claims gap is a different part of the chain.",
+    "id": "2026-12-20:q01",
+    "kind": "today",
+    "options": [
+     "The gap a PBM keeps between what it pays a pharmacy for a drug and what it bills the state",
+     "The rebate a drugmaker pays a hospital for using its brand-name medicines",
+     "The fee Medicaid pays pharmacists to test and treat flu and strep throat",
+     "The premium a Medicare Advantage insurer keeps after paying its members' claims"
+    ],
+    "prompt": "The new health package ends 'spread pricing' by pharmacy benefit managers in Medicaid. What profit does that remove?",
+    "sector": "healthcare",
+    "storyId": "2026-12-20-01",
+    "subindustry": "payers-providers"
+   },
+   {
+    "answer": 2,
+    "explanation": "It grossed about $180 million on Friday, beating Spider-Man: Brand New Day's $169.8 million. The $75 million was only the Thursday previews included in that figure, and about $388 million is the projection for the whole weekend.",
+    "id": "2026-12-20:q02",
+    "kind": "today",
+    "options": [
+     "About $75 million",
+     "About $120 million",
+     "About $180 million",
+     "About $388 million"
+    ],
+    "prompt": "Avengers: Doomsday set a record for a single day at the US box office on its opening Friday. Roughly how much did it take?",
+    "sector": "tmt",
+    "storyId": "2026-12-20-02",
+    "subindustry": "media-entertainment"
+   },
+   {
+    "answer": 3,
+    "explanation": "Retail prices lag crude by several weeks because stations and refiners price off fuel bought earlier, so this week's pump prices still reflect Brent's slide to a four-month low. If the attacks begin removing physical barrels, that lag closes and pump prices would turn up.",
+    "id": "2026-12-20:q03",
+    "kind": "today",
+    "options": [
+     "US refiners stopped buying Gulf crude after the tanker attacks began",
+     "Federal fuel taxes were cut for the holiday travel season",
+     "Diesel demand collapsed, freeing refinery capacity for more gasoline output",
+     "Pump prices follow wholesale fuel bought weeks earlier, so they still reflect Brent's mid-December low"
+    ],
+    "prompt": "Brent rose about 6% in a week to $90, yet the US average gasoline price fell 8.5 cents to $3.35. What best explains the gap?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-20-03",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 1,
+    "explanation": "MTU is valued at about $19.2 billion, while the Advent-Bain proposal values Melrose at about $11.4 billion, so financing is a real constraint, and GKN's work on programs like the F-35 invites a national-security review. Melrose has already given MTU the same due diligence data, and its share price above 705.4p shows interest but does not decide the outcome.",
+    "id": "2026-12-20:q04",
+    "kind": "today",
+    "options": [
+     "Whether the target's shares trade above the private equity offer price",
+     "Whether it can fund a deal worth more than half its own value and pass a UK security review",
+     "Whether airlines order more new jets in the coming year",
+     "Whether the private equity firms agree to share their due diligence"
+    ],
+    "prompt": "A European engine maker worth about $19 billion considers outbidding private equity's £8.8 billion offer for a UK aerospace parts group with defense work. Which factor matters most for whether it can win?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-20-04",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "For years buybacks, mergers and take-privates shrank the US share count, which supported prices. Now companies such as Oracle, Meta and Alphabet are selling stock to fund AI spending, so investors must absorb more supply; AI firms are also still borrowing heavily, as TeraWulf's $5.25 billion notes show.",
+    "id": "2026-12-20:q05",
+    "kind": "today",
+    "options": [
+     "It means companies are paying higher dividends to attract buyers",
+     "It shows the Fed is buying shares to support the market",
+     "After two decades of buybacks shrinking supply, new demand must absorb the extra shares or prices could suffer",
+     "It proves AI companies no longer need to borrow money"
+    ],
+    "prompt": "US companies sold a record $318 billion of new shares in 2026, and the supply of US stock grew about 4.8%, the fastest since 1993. Why does this matter for stock investors?",
+    "sector": "financial-services",
+    "storyId": "2026-12-20-05",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 0,
+    "explanation": "Amazon's last-mile network uses small delivery firms that employ the drivers while Amazon sets routes and standards, which keeps labor costs flexible. The law forces it to hire directly, use carriers like UPS and FedEx, or give up that control; grocery, pharmacy and newspaper sites are actually exempt.",
+    "id": "2026-12-20:q06",
+    "kind": "today",
+    "options": [
+     "Amazon relies on contractor firms to employ drivers while it controls their routes, apps and standards",
+     "Amazon delivers most New York parcels by drone already",
+     "Amazon earns most of its profit from grocery and pharmacy deliveries",
+     "Amazon's drivers are all directly employed union members"
+    ],
+    "prompt": "New York's Delivery Protection Act bars warehouse operators from instructing or monitoring an outside carrier's drivers. Why does this hit Amazon's model hardest?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-20-06",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 0,
+    "explanation": "Japan Tobacco would take the US business and Altria the rest, so each absorbs operations where it already has factories, distribution and brands. Bigger savings support paying £38 a share, a 25.4% premium, though shareholders want more than £40.",
+    "id": "2026-12-17:q05",
+    "kind": "review",
+    "options": [
+     "Each bidder takes the region where it already has scale, so cost savings are larger",
+     "It lets them avoid paying any cash to Imperial's shareholders",
+     "It guarantees cigarette volumes will start growing again",
+     "It removes the need for any regulatory approval"
+    ],
+    "prompt": "Altria and Japan Tobacco plan to split Imperial Brands by region if their bid succeeds. Why does a carve-up help justify a premium?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-17-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 2,
+    "explanation": "Cheaper gasoline cut gas station receipts 5.3% and dragged the headline to zero. Stripping out autos and gas removes those swings and shows a 0.7% gain, with nine of 13 categories up.",
+    "id": "2026-12-16:q02",
+    "kind": "review",
+    "options": [
+     "Gas station sales fell 5.3%",
+     "Sales were up 6.2% from a year earlier",
+     "Sales excluding autos and gas rose 0.7% on the month",
+     "October sales were revised to a 0.3% rise"
+    ],
+    "prompt": "US retail sales were flat in November at $748.7 billion. Which figure best shows that underlying spending held up?",
+    "sector": "macro",
+    "storyId": "2026-12-16-02",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "Qatar cited plant damage, two of 14 trains offline, to cut deliveries under force majeure, and Petronet passed the cut to its Indian offtakers. Buyers must then cover the gap with costlier spot cargoes, so the contract did not guarantee supply.",
+    "id": "2026-12-15:q04",
+    "kind": "review",
+    "options": [
+     "They let buyers cancel at any time without cost",
+     "They fix volumes so firmly that sellers must deliver even when plants are destroyed",
+     "They are settled only in cash, never in cargoes",
+     "Force majeure lets a damaged seller cut volumes, and the loss flows down to the importer's own customers"
+    ],
+    "prompt": "QatarEnergy is cutting Petronet's 2027 LNG volumes by a third, and Petronet passes the shortfall to GAIL, Indian Oil and BPCL. What does this show about long-term LNG contracts?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-15-04",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "The payers-and-providers profile notes that claims are often 85% or more of premiums, so insurers keep only a small gap after claims and running costs. A three-point rise in that ratio can wipe out a large part of what is left, which is why rising medical usage cuts insurer profit quickly.",
+    "id": "2026-12-20:q10",
+    "kind": "profile",
+    "options": [
+     "Insurers earn most of their profit from investing reserves, which shrink when claims rise",
+     "Insurers keep only the thin gap between premiums and claims, so a few points of extra claims can erase much of the margin",
+     "Higher claims force insurers to cut payments to pharmacy benefit managers",
+     "The government caps premiums, so insurers must refund members when claims rise"
+    ],
+    "prompt": "A US health insurer's medical loss ratio, the share of premiums paid out as claims, rises from 85% to 88%. Why does that hurt profit so much?",
+    "sector": "healthcare",
+    "storyId": null,
+    "subindustry": "payers-providers"
+   }
+  ]
  }
 }

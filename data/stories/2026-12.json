@@ -8528,5 +8528,323 @@
   "subindustry": "power-utilities",
   "summary": "Governments are backing small modular reactors (SMRs), factory-built units meant to be cheaper and faster than large plants, but they disagree on funding. The UK has allocated £2.5 billion ($3.5 billion) to three Rolls-Royce SMR units at Wylfa in Wales, with a final investment decision due in 2029, while Poland's SGE proposes a privately financed fleet of 14 GE Vernova Hitachi BWRX-300 reactors. China's state-built Linglong One is testing behind schedule, and in the US a BWRX-300 at TVA's Clinch River site has a construction permit. The IEA counts 76 reactors under construction worldwide, about 80 GW.",
   "tags": []
+ },
+ "2026-12-20-01": {
+  "companies": [
+   "cvs-health"
+  ],
+  "date": "2026-12-20",
+  "headline": "The Senate passes a bipartisan health package that reforms drug middlemen and lets Medicare pay pharmacists, sending it to the president",
+  "numbers": [
+   "House vote: 358-6",
+   "Medicare Advantage members under new prior-authorization rules: 32.8 million",
+   "Medicaid hospital payment floor: $20 million per state",
+   "Medicare pay for pharmacist test-and-treat: from January 2029"
+  ],
+  "order": 1,
+  "sector": "healthcare",
+  "soWhat": "PBMs such as CVS Caremark, Express Scripts and Optum Rx earn part of their profit from rebates and price spreads, so payment rules that move them toward plain fees cut into one of their most profitable levers. Ending spread pricing in Medicaid removes the gap a PBM could keep between what it pays a pharmacy for a drug and what it bills the state. Pharmacies gain a new paid service at a time when dispensing margins are thin, while insurers must speed up prior approvals. The open question is how regulators write the detailed rules, which will decide how much PBM income actually moves.",
+  "sources": [
+   {
+    "title": "Yahoo News: Senate passes bipartisan health care package",
+    "url": "https://www.yahoo.com/news/politics/articles/senate-passes-bipartisan-health-care-081938822.html"
+   },
+   {
+    "title": "Sen. Cramer: Senate passes healthcare package to expand access to care",
+    "url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-healthcare-package-to-expand-access-to-care-support-rural-hospitals"
+   },
+   {
+    "title": "APhA via PR Newswire: Congress passes Medicare coverage for pharmacist-provided care",
+    "url": "https://prnewswire.com/news-releases/historic-victory-for-pharmacists-and-seniors-congress-passes-landmark-medicare-coverage-for-pharmacist-provided-care-302972324.html"
+   }
+  ],
+  "subindustry": "payers-providers",
+  "summary": "The Senate passed the Health Care Extenders and Improvement Act without objection early on Sunday, December 20, six days after the House approved it 358-6. The bill changes how pharmacy benefit managers (PBMs) are paid, ends PBM spread pricing in Medicaid, writes hospital and insurer price-transparency rules into law and sets electronic prior-authorization rules for Medicare Advantage, which covers 32.8 million people. It also raises Medicare pay for doctors through 2027, sets a $20 million per-state floor for Medicaid payments to hospitals that treat many low-income patients, and from January 2029 lets Medicare pay pharmacists to test and treat COVID-19, flu, RSV and strep throat. The bill now goes to President Trump, who is expected to sign it.",
+  "tags": []
+ },
+ "2026-12-20-02": {
+  "companies": [
+   "walt-disney"
+  ],
+  "date": "2026-12-20",
+  "headline": "Avengers: Doomsday takes a record $180 million on its first day and heads for the biggest US opening ever",
+  "numbers": [
+   "Opening day: ~$180M (record), incl. $75M previews",
+   "Projected US weekend: ~$388M vs record $360.1M",
+   "Worldwide through Friday: $533M",
+   "Top-10 weekend estimate: ~$488M (record)"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "Cinemas earn a large share of their yearly attendance from a handful of event films, and each extra visitor also buys high-margin snacks, so a record weekend matters well beyond the studio. Two big films on one weekend appear to have grown the total rather than split it, since the top ten should take far more than the $434.7 million of Brand New Day's opening weekend. Weak critic scores but strong audience grades suggest fans turned out regardless. The open question is the second weekend, because films whose sales are packed into the first days often drop sharply.",
+  "sources": [
+   {
+    "title": "The Numbers: Avengers: Doomsday sets an opening-day record on its way to $380 million-plus",
+    "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "Disney's Avengers: Doomsday grossed about $180 million in the US and Canada on Friday, including $75 million from Thursday previews, the biggest single day in box office history and ahead of Spider-Man: Brand New Day's $169.8 million in July. The Numbers projects about $388 million for the weekend, which would beat Brand New Day's record $360.1 million opening. Abroad it took $353 million from 52 markets through Friday, including $70.5 million in China, for $533 million worldwide. Dune: Part Three, released the same day, made $40 million on Friday and is tracking toward about $80 million, and the top ten films are set for a record weekend of about $488 million.",
+  "tags": []
+ },
+ "2026-12-20-03": {
+  "companies": [],
+  "date": "2026-12-20",
+  "headline": "Oil posts its biggest weekly gain in two months, but US gasoline and diesel prices keep falling",
+  "numbers": [
+   "Brent weekly gain: +6.2% to $90.02",
+   "US regular gasoline: $3.35/gal, down 8.5¢ on the week",
+   "US diesel: $5.08/gal, down 22.4¢ on the week",
+   "Diesel vs a year ago: +$1.46/gal"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Retail fuel prices follow crude with a lag of several weeks, because refiners and stations price off wholesale fuel bought earlier, so this week's pump prices still reflect Brent's slide to a four-month low in mid-December. Diesel remains far more expensive than a year ago because the war and drone strikes on Russian refineries have tightened the global supply of middle distillates, which matters for trucking, farming and freight costs. For refiners, crude rising while product prices fall squeezes margins in the short run. The open question is whether attacks start removing physical barrels on land, which would close the lag quickly and push pump prices up in January.",
+  "sources": [
+   {
+    "title": "Energy News Beat: Oil posts biggest weekly gain in two months, but US pump prices keep falling",
+    "url": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Brent crude settled at $90.02 a barrel on Friday, up 6.2% for the week from $84.77, and US WTI rose 5.3% to $81.25, as Iran's tanker attacks widened and the Houthis claimed strikes on Saudi energy sites. At the pump, AAA's national average for regular gasoline fell 8.5 cents in the week to $3.35 a gallon on December 19, and diesel fell 22.4 cents to $5.08. Both are still higher than a year ago, gasoline by about 47 cents and diesel by about $1.46. The EIA's next weekly retail price survey is due December 22.",
+  "tags": []
+ },
+ "2026-12-20-04": {
+  "companies": [
+   "mtu-aero-engines",
+   "melrose-industries"
+  ],
+  "date": "2026-12-20",
+  "headline": "MTU Aero Engines weighs a rival bid for GKN Aerospace owner Melrose, challenging an £8.8 billion private equity offer",
+  "numbers": [
+   "Advent-Bain proposal: up to 705.4p a share, ~£8.79B",
+   "Melrose record high: 715p",
+   "MTU market value: ~$19.2B",
+   "MTU deadline to bid or walk: January 15"
+  ],
+  "order": 4,
+  "sector": "advanced-industries",
+  "soWhat": "GKN makes and repairs engine parts for GE, Pratt & Whitney and Rolls-Royce and supplies wings and fuselages to Airbus and Boeing, so an engine maker can see cost savings and aftermarket revenue that a financial buyer cannot, which lets it justify a higher price. Engine parts and repairs earn steady income for decades after a jet is delivered, which is why trade buyers and private equity both want the business. The deal would be large for MTU, at more than half its own market value, so funding is a real constraint. The open question is whether MTU can finance a higher offer and pass a UK national-security review, since GKN works on defense programs such as the F-35.",
+  "sources": [
+   {
+    "title": "Reuters via Euronext: UK's Melrose receives preliminary takeover interest from Germany's MTU",
+    "url": "https://live.euronext.com/en/financial-news/uks-melrose-receives-preliminary-takeover-interest-germanys-mtu"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "German engine maker MTU Aero Engines said on Friday it had approached the board of Melrose Industries, owner of GKN Aerospace, about a possible takeover, but it named no price. Melrose's board has already said it would be minded to accept a conditional offer of up to 705.4 pence a share from Advent and Bain Capital, valuing the company at about £8.79 billion ($11.4 billion). Melrose shares rose to a record 715 pence on Friday, above the private equity price, a sign investors expect a higher bid. MTU, valued at about $19.2 billion, has until January 15 to make a firm offer or walk away, and Melrose has given it the same due diligence data as the consortium.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-20-05": {
+  "companies": [
+   "oracle",
+   "meta",
+   "alphabet"
+  ],
+  "date": "2026-12-20",
+  "headline": "US companies sell a record $318 billion of new shares in 2026, mostly to pay for AI, and the US share count grows at its fastest pace since 1993",
+  "numbers": [
+   "New US share sales in 2026: $318B (record)",
+   "Oracle ~$30B · Meta $25B · Alphabet ~$20B",
+   "Anthropic and SpaceX IPOs: ~$180B combined",
+   "Growth in US share supply: ~4.8%, fastest since 1993"
+  ],
+  "order": 5,
+  "sector": "financial-services",
+  "soWhat": "For investment banks this is a fee boom, since underwriting share sales is one of their most profitable lines. For investors it is a turning point: buybacks had been a steady buyer of US stocks for years, and now companies are net sellers, so new demand has to absorb the extra supply. The shift reflects how AI is funded: the largest cloud companies are expected to spend more than four times as much over the next three years as over the last three, more than their cash flow covers, so they are turning to outside money. The open question is whether demand keeps pace, especially if OpenAI lists in 2027 as expected.",
+  "sources": [
+   {
+    "title": "Finimize: US share sales have flooded the market this year",
+    "url": "https://finimize.com/content/us-stock-sales-have-flooded-the-market-with-shares"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "US-listed companies raised $318 billion by selling new shares this year, beating the previous record set in 2020, according to Bloomberg data reported by Finimize. Oracle raised almost $30 billion, Meta $25 billion in October in its first public share sale in more than a decade, and Alphabet about $20 billion in June in its first in over 20 years. The IPOs of Anthropic and SpaceX, the two largest ever, raised about $180 billion more. As a result the supply of US stock grew about 4.8% this year, the fastest since 1993, after two decades in which buybacks, mergers and take-privates steadily shrank it.",
+  "tags": []
+ },
+ "2026-12-20-06": {
+  "companies": [
+   "amazon",
+   "fedex"
+  ],
+  "date": "2026-12-20",
+  "headline": "New York City passes the first US law regulating Amazon-style delivery networks, and Amazon warns of higher prices",
+  "numbers": [
+   "Council vote: 41-8",
+   "Amazon's claimed added cost: up to $5 per order (disputed)",
+   "Mayor's window to sign or veto: 30 days"
+  ],
+  "order": 6,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Amazon's last-mile model relies on small contractor firms that employ the drivers while Amazon sets routes, provides the apps and enforces standards, which keeps labor costs flexible and off its own books. The law forces a choice between hiring drivers directly, handing parcels to carriers like UPS and FedEx, or giving up the control that makes its delivery network fast and dense. Other carriers that use contractors, including FedEx Ground, are also covered, so the rules could raise last-mile costs across the city. The open question is whether courts find the law overridden by federal transport rules, which Amazon is expected to argue.",
+  "sources": [
+   {
+    "title": "Supply Chain Dive: New York City passes bill tightening oversight on Amazon delivery model",
+    "url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "The New York City Council passed the Delivery Protection Act 41-8 on December 17. It requires last-mile warehouse operators serving the city to hold a license and to use their own employees, independent contractors or genuinely independent carriers; if they use an outside carrier, they may not instruct, monitor or collect data on its drivers. Facilities mainly for groceries, pharmacy and newspapers are exempt. Mayor Zohran Mamdani supports the bill and has 30 days to act, while Amazon says it may have to serve the city from outside, warns of up to $5 more per order, a figure the council disputes, and FedEx calls the bill unnecessary.",
+  "tags": []
+ },
+ "2026-12-20-07": {
+  "companies": [
+   "baker-hughes"
+  ],
+  "date": "2026-12-20",
+  "headline": "US drillers add four oil rigs as crude climbs, leaving the US rig count 70 higher than a year ago",
+  "numbers": [
+   "US rigs: 612 (+4 on the week, +70 on the year)",
+   "US oil rigs: 476",
+   "US gas rigs: 126 (flat)",
+   "Canada rigs: 223 (-21 on the week)"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "The rig count is the best early signal of future US shale supply: shale wells produce most of their oil in the first year and then decline steeply, so producers must keep drilling just to hold output steady. Seventy more rigs than a year ago shows producers responding to the higher prices since the Iran war began, and that new supply arrives months later. Flat gas drilling reflects softer US gas prices as mild weather cuts heating demand. The open question is whether drillers keep adding rigs if Brent slips back toward the four-month low it hit earlier this month on talk of a supply glut.",
+  "sources": [
+   {
+    "title": "SteelOrbis: US rig count increases, Canada decreases, week 51 2026",
+    "url": "https://www.steelorbis.com/steel-news/latest-news/us-rig-count-increases-canada-decreases-week-51-2026-1499232.htm"
+   },
+   {
+    "title": "Energy News Beat: Oil posts biggest weekly gain in two months",
+    "url": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Baker Hughes said the US rig count rose by four to 612 in the week to December 18, all from oil rigs, which reached 476, while gas rigs held at 126. The US total is 70 rigs higher than a year ago. Canada's count fell by 21 to 223, though it is still 38 rigs above last year. The data came as WTI crude rose 5.3% for the week to $81.25 and Brent ended at $90.02.",
+  "tags": []
+ },
+ "2026-12-20-08": {
+  "companies": [
+   "terawulf",
+   "anthropic"
+  ],
+  "date": "2026-12-20",
+  "headline": "TeraWulf pays 10.25% to borrow $5.25 billion for an Anthropic-leased data center campus, with Anthropic covering part of the interest",
+  "numbers": [
+   "Notes: $5.25B at 10.25%",
+   "Anthropic's share of the coupon: 1.6875 points (~$89M a year)",
+   "Cipher Digital's Google-backed notes (Nov 2025): 7.125%"
+  ],
+  "order": 8,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Data center developers, many of them former bitcoin miners, fund their buildings with high-yield debt secured on long leases to AI companies, so the tenant's strength largely sets the interest rate. A tenant agreeing to pay part of its landlord's interest is unusual, and it shows AI companies will pay extra to lock in power and space when capacity is scarce. The jump from about 7% to over 10% in a year shows bond investors now want more reward for AI infrastructure risk, which raises the cost of every new campus. The open question is whether lease income stays secure if AI demand or tenant finances weaken before the debt is repaid.",
+  "sources": [
+   {
+    "title": "TIKR: TeraWulf rises 3% on $5.25 billion Anthropic-backed bond pricing",
+    "url": "https://www.tikr.com/blog/terawulf-rises-3-on-5-25-billion-anthropic-backed-bond-pricing-significant-positive"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Data center developer TeraWulf priced $5.25 billion of senior secured notes with a 10.25% coupon to fund buildings leased to Anthropic at its campus in Hawesville, Kentucky. Under a side agreement, Anthropic will pay 1.6875 percentage points of the annual coupon, about $89 million a year, and TeraWulf the remaining 8.5625 points. TeraWulf shares rose 3% after the pricing. The rate compares with the 7.125% Cipher Digital paid in November 2025 on data center notes backed by a Google lease.",
+  "tags": []
+ },
+ "2026-12-20-09": {
+  "companies": [
+   "databricks",
+   "tpg"
+  ],
+  "date": "2026-12-20",
+  "headline": "Databricks raises $4 billion at a $236 billion valuation as its revenue run rate passes $8 billion",
+  "numbers": [
+   "New funding: $4B, led by TPG",
+   "Valuation: $236B (from $190B in August)",
+   "Revenue run rate: >$8B, growing >70%",
+   "Valuation / run rate: ~29x"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "Databricks charges companies by how much they use its platform to store, process and analyze data, so AI projects that crunch more data directly raise its revenue. A valuation near 29 times run-rate revenue shows investors still pay heavily for fast-growing AI software, while large private rounds let such companies delay listing on their own terms. It competes with Snowflake and with the cloud giants' own data tools, and the new cash helps it buy features rather than build them. The open question is whether public investors, now digesting Anthropic's listing and a record wave of share sales, will pay a similar price at an IPO.",
+  "sources": [
+   {
+    "title": "The Next Web: Databricks raises $4bn at a $236bn valuation as revenue passes $8bn",
+    "url": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Databricks raised $4 billion in a round led by TPG at a $236 billion valuation, up 24% from $190 billion in August, when it raised $5 billion. Clearlake, J.P. Morgan Asset Management and T. Rowe Price co-led, joined by more than 20 others including Andreessen Horowitz, BlackRock, GIC and Temasek. The data and AI platform said its annualized revenue run rate passed $8 billion, growing more than 70% a year in its third quarter, with less than 10% from reselling AI model tokens. CEO Ali Ghodsi said the company will go public, possibly next year, and it may buy startups in cybersecurity, healthcare and financial services.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-20-10": {
+  "companies": [],
+  "date": "2026-12-20",
+  "headline": "UK shoppers are forecast to spend £3.56 billion on the final weekend before Christmas, up 4%, mostly in stores",
+  "numbers": [
+   "Final-weekend spend forecast: £3.56bn (+4%)",
+   "Spent in stores: ~£2.58bn (about 73%)",
+   "Total festive spend forecast (PwC): £22.7bn",
+   "Black Friday weekend online spend: £4.12bn (+8.6%)"
+  ],
+  "order": 10,
+  "sector": "consumer-retail",
+  "soWhat": "The last weekend before Christmas is when physical stores win back share, because online delivery cut-offs push late shoppers to the high street. Total festive spending that is almost flat in cash terms, with UK inflation at 3.6%, means shoppers are buying less in volume. Much of the buying was pulled forward to Black Friday, when discounts squeeze margins, while store visits that weekend fell 9.6%. The open question is how much stock retailers are left with, since heavy January clearance would cut profit further.",
+  "sources": [
+   {
+    "title": "Retail Gazette: Shops set to take £2.58bn as Christmas Panic Weekend spending hits £3.56bn",
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/shops-set-to-take-2-58bn-as-christmas-panic-weekend-spending-hits-3-56bn"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "UK consumers are expected to spend £3.56 billion on December 19 and 20, about 4% more than the same weekend last year, according to a forecast in VoucherCodes' Shopping for Christmas report. About £2.58 billion, roughly three quarters, is expected in stores, with online spending of about £990 million falling from £540 million on Saturday to £450 million on Sunday as delivery deadlines pass. Some 18.9 million people are expected in stores on Saturday and 17.6 million on Sunday. PwC expects total festive spending of £22.7 billion, only about £100 million more than last year, after online spending over the Black Friday weekend hit a record £4.12 billion.",
+  "tags": []
+ },
+ "2026-12-20-11": {
+  "companies": [
+   "palo-alto-networks",
+   "clutch-security"
+  ],
+  "date": "2026-12-20",
+  "headline": "Palo Alto Networks agrees to buy Clutch Security to protect the keys and accounts that AI agents use",
+  "numbers": [
+   "Expected close: Palo Alto fiscal Q3 2027",
+   "Terms: not disclosed",
+   "Applied Compute deal (last month): $4.5B, all stock"
+  ],
+  "order": 11,
+  "sector": "tmt",
+  "soWhat": "As companies deploy AI agents, machine identities multiply far faster than human logins, and each one holds credentials an attacker can steal, so securing them is becoming a budget line of its own. Palo Alto's strategy is to buy specialist tools and fold them into a single platform it sells across networks, cloud, identity and AI, which raises spending per customer and makes switching harder. Small vendors in fast-growing niches are often bought before they can scale alone. The open question is how quickly Palo Alto can integrate a string of acquisitions without slowing its products.",
+  "sources": [
+   {
+    "title": "Verdict: Palo Alto Networks to buy Clutch Security",
+    "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Palo Alto Networks agreed to buy Clutch Security, an Israeli-founded, US-based startup that secures non-human identities, such as the API keys, tokens and service accounts that software and AI agents use to reach systems. Clutch's Identity Lineage Graph traces each such identity to where it came from, who owns it, where it is stored and which resources it can reach across cloud, software-as-a-service and endpoints. The technology will go into Palo Alto's Prisma AIRS AI security platform and its Idira identity platform. Terms were not disclosed, the deal should close in Palo Alto's fiscal third quarter of 2027, and it follows a $4.5 billion all-stock purchase of Applied Compute announced last month.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-20-12": {
+  "companies": [
+   "arca-climate"
+  ],
+  "date": "2026-12-20",
+  "headline": "Buyers led by Stripe, Shopify and Anthropic sign a record $84 million deal for Arca to lock CO2 into Quebec mine waste",
+  "numbers": [
+   "Deal value: ~$84M (C$121M)",
+   "Tonnes contracted: ~171,000, delivered 2031-2039",
+   "Implied price: ~$490 per tonne",
+   "Project capacity: ~24,000 tonnes of CO2 a year"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "The deal works out to roughly $490 a tonne, far above prices in compliance carbon markets, which shows durable removal is still a premium product bought by a few tech companies with climate targets. Long purchase contracts are what make such projects bankable, because years of guaranteed revenue let developers raise money to build. Mining companies gain a use for waste piles, and mineralization stores carbon for very long periods, which buyers value over cheaper forestry credits. The open question is whether costs fall fast enough for buyers beyond a handful of tech firms to join.",
+  "sources": [
+   {
+    "title": "BetaKit: Arca secures $84 million USD carbon removal deal for its first Quebec project",
+    "url": "https://betakit.com/arca-secures-84-million-usd-carbon-removal-deal-for-its-first-quebec-project/"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "Frontier, a carbon removal buying group, agreed to pay Arca about $84 million (C$121 million) for nearly 171,000 tonnes of permanent CO2 removal delivered from 2031 to 2039, its largest purchase from a single company. Frontier members Shopify, Stripe and Anthropic will buy the credits, and Google will provide upfront capital. The credits will come from Project AMI at the former Bell asbestos mine in Thetford Mines, Quebec, which is designed to remove about 24,000 tonnes of CO2 a year by binding it into mine tailings. Arca now has more than C$300 million of signed purchase agreements, including one with Microsoft for nearly 300,000 tonnes over ten years.",
+  "tags": []
  }
 }
