@@ -1028,6 +1028,22 @@
    "ticker": "Nasdaq: TEAM",
    "updated": "2026-11-06"
   },
+  "att": {
+   "businessModel": "Earns monthly subscription fees for mobile and fiber broadband service, plus equipment sales and business connectivity.",
+   "competitors": [
+    "Verizon",
+    "T-Mobile US",
+    "Comcast",
+    "Charter Communications"
+   ],
+   "hq": "Dallas, TX",
+   "name": "AT&T",
+   "sector": "tmt",
+   "size": "About $123B in annual revenue (approx., 2025).",
+   "subindustry": "telecom",
+   "ticker": "NYSE: T",
+   "updated": "2026-12-21"
+  },
   "aubay": {
    "businessModel": "Provides IT consulting and engineering staff to banks, insurers and industrial companies in Europe, billed mainly by time spent on projects.",
    "competitors": [
@@ -1515,6 +1531,23 @@
    "ticker": "ASX: BSL",
    "updated": "2026-10-26"
   },
+  "bmo": {
+   "businessModel": "Earns net interest income on loans funded by deposits in Canada and the US, plus fees from wealth management and capital markets.",
+   "competitors": [
+    "Royal Bank of Canada",
+    "TD Bank",
+    "Scotiabank",
+    "CIBC",
+    "PNC"
+   ],
+   "hq": "Toronto, Canada",
+   "name": "BMO Financial Group",
+   "sector": "financial-services",
+   "size": "Canada's third-largest bank, with roughly C$1.4T in assets (approx., 2025).",
+   "subindustry": "banking",
+   "ticker": "NYSE / TSX: BMO",
+   "updated": "2026-12-21"
+  },
   "bmw": {
    "businessModel": "Builds and sells premium cars and motorcycles under BMW, Mini and Rolls-Royce, and earns financing and leasing income.",
    "competitors": [
@@ -1866,6 +1899,23 @@
    "ticker": "NYSE/TSX: CNQ",
    "updated": "2026-11-16"
   },
+  "capital-one": {
+   "businessModel": "Earns interest on credit cards, auto loans and other consumer loans funded by deposits, plus card interchange and payment-network fees.",
+   "competitors": [
+    "JPMorgan Chase",
+    "Bank of America",
+    "Citigroup",
+    "American Express",
+    "Synchrony"
+   ],
+   "hq": "McLean, VA",
+   "name": "Capital One",
+   "sector": "financial-services",
+   "size": "One of the largest US banks and card issuers, with roughly $650B in assets after buying Discover (approx., 2025).",
+   "subindustry": "banking",
+   "ticker": "NYSE: COF",
+   "updated": "2026-12-21"
+  },
   "capital-power": {
    "businessModel": "Owns and runs gas, wind, solar and battery plants in Canada and the US, selling power under contracts and into wholesale markets.",
    "competitors": [
@@ -1882,6 +1932,22 @@
    "subindustry": "power-utilities",
    "ticker": "TSX: CPX (being taken private by Apollo and CPP Investments)",
    "updated": "2026-12-04"
+  },
+  "cars-com": {
+   "businessModel": "Charges car dealers subscription fees to list vehicles and reach 24M+ monthly shoppers, plus software and digital marketing services for dealers.",
+   "competitors": [
+    "CarGurus",
+    "Autotrader (Cox Automotive)",
+    "TrueCar",
+    "Carvana"
+   ],
+   "hq": "Chicago, IL",
+   "name": "Cars.com",
+   "sector": "tmt",
+   "size": "About $700M+ in annual revenue (approx., 2025); being acquired for ~$993M.",
+   "subindustry": "internet-platforms",
+   "ticker": "NYSE: CARS (being acquired by Capital One)",
+   "updated": "2026-12-21"
   },
   "caterpillar": {
    "businessModel": "Builds construction, mining and power equipment, then earns from parts, service and financing on the machines it has sold.",
@@ -3911,6 +3977,22 @@
    "ticker": "NYSE: GFI",
    "updated": "2026-12-03"
   },
+  "goldman-sachs": {
+   "businessModel": "Earns fees from advising on deals and underwriting stock and bond sales, trading income from markets clients, and asset and wealth management fees.",
+   "competitors": [
+    "Morgan Stanley",
+    "JPMorgan Chase",
+    "Bank of America",
+    "Citigroup"
+   ],
+   "hq": "New York, NY",
+   "name": "Goldman Sachs",
+   "sector": "financial-services",
+   "size": "About $55B in annual revenue (approx., 2025).",
+   "subindustry": "banking",
+   "ticker": "NYSE: GS",
+   "updated": "2026-12-21"
+  },
   "grail": {
    "businessModel": "Sells Galleri, a blood test that screens for many cancers at once, mainly to self-paying patients, employers and health systems, with Medicare coverage due from 2029.",
    "competitors": [
@@ -4547,6 +4629,22 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NASDAQ: CART",
    "updated": "2026-10-31"
+  },
+  "instinct": {
+   "businessModel": "Offers an AI shopping assistant app and text agent that recommends products; its Amazon partnership may show Amazon ads alongside recommendations.",
+   "competitors": [
+    "OpenAI (ChatGPT shopping)",
+    "Perplexity",
+    "Google",
+    "Meta"
+   ],
+   "hq": "San Francisco, CA",
+   "name": "Instinct",
+   "sector": "consumer-retail",
+   "size": "Invite-only AI shopping startup founded in 2025; size not disclosed.",
+   "subindustry": "retail-ecommerce",
+   "ticker": "Private (startup)",
+   "updated": "2026-12-21"
   },
   "intel": {
    "businessModel": "Designs PC and server processors and runs a foundry business that makes chips for itself and outside customers; most profit comes from data center and PC chips.",
@@ -5842,6 +5940,22 @@
    "subindustry": "metals-mining",
    "ticker": "NYSE: MTX",
    "updated": "2026-11-30"
+  },
+  "mineralys-therapeutics": {
+   "businessModel": "Plans to earn revenue from sales of lorundrostat (Lohypto), a pill that lowers aldosterone to treat hard-to-control high blood pressure.",
+   "competitors": [
+    "AstraZeneca",
+    "Boehringer Ingelheim",
+    "Bayer",
+    "Idorsia"
+   ],
+   "hq": "Radnor, PA",
+   "name": "Mineralys Therapeutics",
+   "sector": "healthcare",
+   "size": "Commercial-stage biotech with its first approved drug (Lohypto) launching January 2027; market value a few billion dollars (approx., 2026).",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: MLYS",
+   "updated": "2026-12-21"
   },
   "minimax": {
    "businessModel": "Develops large AI models and sells access to them through apps and APIs to consumers and businesses.",
@@ -7266,6 +7380,22 @@
    "ticker": "NYSE: RRC",
    "updated": "2026-10-26"
   },
+  "raynovent": {
+   "businessModel": "Develops new drugs such as obesity and diabetes treatments and earns upfront, milestone and royalty payments by licensing global rights to larger drugmakers.",
+   "competitors": [
+    "Innovent Biologics",
+    "Hengrui Medicine",
+    "Huadong Medicine",
+    "Sciwind Biosciences"
+   ],
+   "hq": "Guangdong, China",
+   "name": "Raynovent",
+   "sector": "healthcare",
+   "size": "Clinical-stage drug developer; size not disclosed (2026).",
+   "subindustry": "pharma-biotech",
+   "ticker": "Private (Guangdong Zhongsheng Pharmaceutical subsidiary)",
+   "updated": "2026-12-21"
+  },
   "reddit": {
    "businessModel": "Runs community discussion forums and earns money from advertising and from licensing its content to AI companies.",
    "competitors": [
@@ -8597,6 +8727,22 @@
    "subindustry": "semiconductors",
    "ticker": "NASDAQ: SNPS",
    "updated": "2026-12-09"
+  },
+  "t-mobile": {
+   "businessModel": "Earns monthly fees from mobile phone and home internet subscribers on its 5G network, plus device sales and financing.",
+   "competitors": [
+    "Verizon",
+    "AT&T",
+    "Comcast (Xfinity Mobile)",
+    "Charter (Spectrum Mobile)"
+   ],
+   "hq": "Bellevue, WA",
+   "name": "T-Mobile US",
+   "sector": "tmt",
+   "size": "About $85B in annual revenue (approx., 2025); majority owned by Deutsche Telekom.",
+   "subindustry": "telecom",
+   "ticker": "NASDAQ: TMUS",
+   "updated": "2026-12-21"
   },
   "take-two": {
    "businessModel": "Develops and publishes video games such as Grand Theft Auto and NBA 2K, earning from game sales and recurring in-game spending.",

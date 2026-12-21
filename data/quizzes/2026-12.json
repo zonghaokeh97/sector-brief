@@ -5418,5 +5418,252 @@
     "subindustry": "payers-providers"
    }
   ]
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "Covering the population is not the same as covering the land. Satellites that talk directly to existing phones, using the carriers' own spectrum, fill the remaining gaps without new towers; AST targets service in 2027.",
+    "id": "2026-12-21:x01",
+    "kind": "today",
+    "options": [
+     "To cover remote land areas such as highways, parks and open water where towers are too costly",
+     "To replace their ground networks entirely",
+     "To lower prices in big cities",
+     "To sell satellites to other countries"
+    ],
+    "prompt": "AT&T, T-Mobile and Verizon already cover more than 99% of the US population. Why partner with a satellite company like AST SpaceMobile?",
+    "sector": "tmt",
+    "storyId": "2026-12-21-10",
+    "subindustry": "telecom"
+   },
+   {
+    "answer": 3,
+    "explanation": "Delta expects more than $9 billion from Amex, and about one in 10 US households has a Delta Amex card. That loyalty income is part of why Berkshire now owns about 10.6% of the airline.",
+    "id": "2026-12-21:x02",
+    "kind": "today",
+    "options": [
+     "About $1 billion",
+     "About $3 billion",
+     "About $5.7 billion",
+     "More than $9 billion"
+    ],
+    "prompt": "Delta expects how much income this year from its American Express card partnership?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-21-12",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 1,
+    "explanation": "The war disrupted naphtha and LPG, the usual feedstocks. China bought about 9.2 Mt of US ethane in January to November, up 80%, and the US now supplies almost all of China's ethane imports.",
+    "id": "2026-12-21:x03",
+    "kind": "today",
+    "options": [
+     "China banned naphtha imports",
+     "60-70% of Asian naphtha passes through Hormuz, while US ethane is cheap and steady",
+     "Ethane makes no plastics, so it avoids tariffs",
+     "US ethane is shipped by pipeline to China"
+    ],
+    "prompt": "Why did Chinese petrochemical makers switch to US ethane during the Iran war?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-21-13",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 2,
+    "explanation": "BMO keeps the loans but pays investors to take a first-loss slice of about 6.5%. Less required capital for similar earnings lifts ROE, which was 13.3% in fiscal 2026.",
+    "id": "2026-12-21:x04",
+    "kind": "today",
+    "options": [
+     "It sells the loans and the customers to another bank",
+     "It raises interest rates on the loans",
+     "Investors absorb the first losses, so BMO holds less capital against the same loans",
+     "It removes the loans from the economy"
+    ],
+    "prompt": "How does a significant risk transfer help BMO toward its 15% return-on-equity target?",
+    "sector": "financial-services",
+    "storyId": "2026-12-21-17",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 1,
+    "explanation": "Blockbusters are judged against forecasts because budgets run to hundreds of millions of dollars. The combined weekend of about $460 million also missed the roughly $485 million expected.",
+    "id": "2026-12-21:x05",
+    "kind": "today",
+    "options": [
+     "It cost nothing to make",
+     "Forecasts were above $375 million, and weak reviews may hurt later weeks",
+     "It played in fewer than 100 cinemas",
+     "Ticket prices fell sharply"
+    ],
+    "prompt": "Avengers: Doomsday opened to a record $365 million in the US. Why did studios and analysts still see it as a miss?",
+    "sector": "tmt",
+    "storyId": "2026-12-21-09",
+    "subindustry": "media-entertainment"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "Brent has fallen about $30 since October on glut forecasts, and Goldman says it now trades below fair value. Ending the war takes two parties, and tanker and Houthi attacks continue, so the risk of further supply disruption is not priced in.",
+    "id": "2026-12-21:q01",
+    "kind": "today",
+    "options": [
+     "Because OPEC has agreed to cut output sharply next year",
+     "Because demand for oil is set to double in 2027",
+     "Because the market is pricing a quick end to the Iran war that needs both sides to agree, while attacks continue",
+     "Because US shale output has collapsed"
+    ],
+    "prompt": "Goldman Sachs expects a 2027 oil surplus of up to 2 million barrels a day, yet says the price risk is now tilted upward. Why?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-21-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "Advancing a bill past a filibuster takes 60 votes, so 56 was not enough. It is the first time the NDAA has failed in more than six decades, and the next version will be written after Democrats take control on January 3.",
+    "id": "2026-12-21:q02",
+    "kind": "today",
+    "options": [
+     "The House had already rejected it twice",
+     "It needed 60 votes to overcome a filibuster",
+     "The president vetoed it",
+     "It needed a two-thirds majority as a budget bill"
+    ],
+    "prompt": "The Senate voted 56-42 on the $1.1 trillion defense bill. Why did it fail even with a majority in favor?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-21-02",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 0,
+    "explanation": "In auto lending, the lender that reaches the buyer first often wins the loan. Owning the marketplace where shoppers start their search gives Capital One a cheaper way to originate loans plus steady dealer subscription fees.",
+    "id": "2026-12-21:q03",
+    "kind": "today",
+    "options": [
+     "To reach 24 million monthly car shoppers and 20,000 dealers before they choose a loan",
+     "To start manufacturing cars",
+     "To earn money mainly from selling used cars itself",
+     "To replace its credit card business"
+    ],
+    "prompt": "Why would a bank like Capital One pay about $993 million for Cars.com, a car-shopping website?",
+    "sector": "tmt",
+    "storyId": "2026-12-21-03",
+    "subindustry": "internet-platforms"
+   },
+   {
+    "answer": 3,
+    "explanation": "LNG cargoes go to the highest bidder, and Europe is pulling record volumes, up 30% from a year earlier. That supply eases prices for now, but thin storage leaves little buffer if a late cold spell hits.",
+    "id": "2026-12-21:q04",
+    "kind": "today",
+    "options": [
+     "Russia resumed full pipeline deliveries",
+     "European industry stopped using gas",
+     "A mild winter has already ended",
+     "Record LNG imports of about 13 Mt in December, mostly from the US"
+    ],
+    "prompt": "EU gas storage is only 55.7% full, the lowest in over a decade, yet the TTF price fell 5% to its lowest since August. What explains this?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-21-04",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "AbbVie pays $150 million upfront and up to $2.05 billion more in milestones and royalties. Paying most of the price only if the drug succeeds shifts risk to the seller, a common structure in licensing deals with Chinese biotechs.",
+    "id": "2026-12-21:q05",
+    "kind": "today",
+    "options": [
+     "About $2.2 billion",
+     "About $150 million",
+     "About $1 billion",
+     "Nothing until approval"
+    ],
+    "prompt": "AbbVie's obesity drug deal with Raynovent is worth up to $2.2 billion. Roughly how much does AbbVie pay upfront?",
+    "sector": "healthcare",
+    "storyId": "2026-12-21-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 2,
+    "explanation": "At Volkswagen, labor and Lower Saxony together can block large-scale closures, so restructuring relies on slower job cuts of about 100,000. With operating profit down to €71 million in nine months, every delay is costly.",
+    "id": "2026-12-21:q06",
+    "kind": "today",
+    "options": [
+     "Its plants are too new to close",
+     "Car demand in Europe is rising fast",
+     "Workers hold half the supervisory board and the regional government controls 20% of votes",
+     "It has no debt to repay"
+    ],
+    "prompt": "A European carmaker has about 500,000 vehicles of excess capacity, and its union is preparing strikes. Which factor most limits how fast it can close plants?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-21-07",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 0,
+    "explanation": "Japan Tobacco would take the US business and Altria the rest, so each absorbs operations where it already has factories, distribution and brands. Bigger savings support paying £38 a share, a 25.4% premium, though shareholders want more than £40.",
+    "id": "2026-12-17:q05",
+    "kind": "review",
+    "options": [
+     "Each bidder takes the region where it already has scale, so cost savings are larger",
+     "It lets them avoid paying any cash to Imperial's shareholders",
+     "It guarantees cigarette volumes will start growing again",
+     "It removes the need for any regulatory approval"
+    ],
+    "prompt": "Altria and Japan Tobacco plan to split Imperial Brands by region if their bid succeeds. Why does a carve-up help justify a premium?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-17-05",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 3,
+    "explanation": "Parliament voted 363 to 189 for an 87.5% cut, softer than both the current 100% rule and the Commission's 90%. It is a negotiating position: member states favor 90%, so the final figure is still open.",
+    "id": "2026-12-16:q06",
+    "kind": "review",
+    "options": [
+     "100%, keeping the full combustion-engine ban",
+     "95%, with no offsets",
+     "90%, matching the Commission's proposal",
+     "87.5%, letting some petrol and diesel cars stay on sale"
+    ],
+    "prompt": "What 2035 CO2 cut for new cars, compared with 2021, did the European Parliament back in its vote?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-16-06",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Qatar cited plant damage, two of 14 trains offline, to cut deliveries under force majeure, and Petronet passed the cut to its Indian offtakers. Buyers must then cover the gap with costlier spot cargoes, so the contract did not guarantee supply.",
+    "id": "2026-12-15:q04",
+    "kind": "review",
+    "options": [
+     "They let buyers cancel at any time without cost",
+     "They fix volumes so firmly that sellers must deliver even when plants are destroyed",
+     "They are settled only in cash, never in cargoes",
+     "Force majeure lets a damaged seller cut volumes, and the loss flows down to the importer's own customers"
+    ],
+    "prompt": "QatarEnergy is cutting Petronet's 2027 LNG volumes by a third, and Petronet passes the shortfall to GAIL, Indian Oil and BPCL. What does this show about long-term LNG contracts?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-15-04",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "Banks borrow cheaply through deposits and lend at higher rates; that spread is net interest income, the biggest profit line. Fees add steadier revenue, but returns are capped by the capital regulators require, which is why deals like BMO's risk transfer aim to free capital.",
+    "id": "2026-12-21:q10",
+    "kind": "profile",
+    "options": [
+     "Trading gains on stocks",
+     "Net interest income: the spread between what loans earn and what deposits cost",
+     "Fees for opening accounts",
+     "Selling branches"
+    ],
+    "prompt": "For most banks, which line is the largest source of profit?",
+    "sector": "financial-services",
+    "storyId": null,
+    "subindustry": "banking"
+   }
+  ]
  }
 }
