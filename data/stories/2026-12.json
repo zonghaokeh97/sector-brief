@@ -9352,5 +9352,557 @@
   "subindustry": "software-cloud",
   "summary": "Microsoft CEO Satya Nadella wrote on Sunday that AI is making cyberattacks faster and cheaper to launch, forcing companies to spend more just to stay as secure as before. He compared AI attacks to fires that are cheap to start and costly to fight. Requests to firms that clean up after breaches have nearly tripled in recent months. Nadella proposed giving security teams early access to the most powerful AI tools, pricing defensive AI near its running cost, and making systems easier to isolate and defend.",
   "tags": []
+ },
+ "2026-12-22-01": {
+  "companies": [
+   "nvidia",
+   "amd",
+   "asml",
+   "micron"
+  ],
+  "date": "2026-12-22",
+  "headline": "The House votes 331-0 to tighten chip export controls on China, and Nvidia, AMD and ASML shares fall",
+  "numbers": [
+   "House vote: 331-0",
+   "Time for allies to align tool controls: 150 days",
+   "Nvidia: down nearly 5% at Tuesday's open",
+   "ASML's planned 2027 rise in DUV immersion capacity: 30%"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "Until now most chip limits were executive rules that a president could loosen in trade talks; a law is much harder to reverse. The biggest new hit is to toolmakers, because the bill reaches less advanced machines and servicing that ASML and US peers still sell in China. Chinese toolmakers gain a protected home market, which ASML itself warns could speed up rival machines. The open question is whether the president signs, and whether China answers with limits of its own on materials or market access.",
+  "sources": [
+   {
+    "title": "CNBC: Chip stocks fall after House passes bill tightening AI export controls",
+    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+   },
+   {
+    "title": "Political.org: China warns of countermeasures if Trump signs AI chip export controls",
+    "url": "https://political.org/2026/12/22/china-warns-of-countermeasures-if-trump-signs-congress-ai-chip-export-controls/"
+   },
+   {
+    "title": "TheStreet Pro: Stock Market Today, Dec. 22",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "The House passed the export-control package 331-0 on Monday, a day after the Senate, sending it to President Trump, who has not said whether he will sign it. It would write existing AI chip bans into law, require location tracking in AI chips and give allies such as the Netherlands and Japan 150 days to match US limits on chipmaking tools. Early on Tuesday Nvidia fell nearly 5%, AMD about 7%, Micron 6% and ASML 5%, and the Nasdaq dropped more than 1%. China's Commerce Ministry said it could take countermeasures, and the head of the European Parliament's trade committee called the bill a breach of European sovereignty.",
+  "tags": []
+ },
+ "2026-12-22-02": {
+  "companies": [
+   "saudi-aramco"
+  ],
+  "date": "2026-12-22",
+  "headline": "Oil jumps more than 3% as tanker attacks spread beyond Hormuz, and RBC warns of $120 crude if the war escalates",
+  "numbers": [
+   "Brent: above $93 a barrel (Monday settle: $90.61)",
+   "Hormuz crude flows, early December: 8.6M barrels a day, ~60% of pre-war",
+   "RBC 2027 Brent: $88 middle case, $120 high case",
+   "Saudi crude exports, October: 6.27M barrels a day"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "Oil can be plentiful at the wellhead and still scarce at the refinery if ships cannot move it safely. Saudi exports hit an eight-month high of 6.27 million barrels a day in October, so the constraint is now transport: insurance, freight and the risk to crews. Producers outside the Gulf and tanker owners willing to sail gain from wider premiums, while Asian refiners and fuel users pay them. The disagreement between RBC and forecasters such as the IEA, which sees supply about 2.5 million barrels a day above demand in 2027, comes down to whether attacks keep cutting flows.",
+  "sources": [
+   {
+    "title": "OilPrice.com: RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html"
+   },
+   {
+    "title": "OilPrice.com: Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"
+   },
+   {
+    "title": "Rigzone/Bloomberg: Oil Extends Gains as Supply Risks Mount",
+    "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/"
+   },
+   {
+    "title": "The Company Chronicle: Oil erases an early dip as Gulf tanker attacks mount",
+    "url": "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026"
+   },
+   {
+    "title": "TheStreet Pro: Stock Market Today, Dec. 22",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent rose above $93 a barrel on Tuesday morning in New York, after settling at $90.61 on Monday, and US WTI climbed to about $84.90, its highest since December 2. Iran's Revolutionary Guards said two more tankers hit mines on routes it had not authorized, a type of claim the US military often disputes, while a projectile struck a tanker off Sohar, Oman, on Monday. Vortexa data show crude flows through the Strait of Hormuz averaged 8.6 million barrels a day in early December, about 60% of pre-war levels, down from about 85% in October. RBC Capital Markets doubts the widely forecast 2027 glut: its middle case is $88 Brent and its high case is $120.",
+  "tags": []
+ },
+ "2026-12-22-03": {
+  "companies": [
+   "trane-technologies",
+   "baltimore-aircoil"
+  ],
+  "date": "2026-12-22",
+  "headline": "Trane agrees to buy Baltimore Aircoil for $6.75 billion to add cooling towers for data centers",
+  "numbers": [
+   "Price: $6.75B ($6.23B net of tax benefits)",
+   "Net price: 16.3x estimated fiscal 2027 adjusted EBITDA",
+   "Data center share of BAC's projected fiscal 2027 revenue: ~61%",
+   "BAC revenue: ~$1.2B in fiscal 2026, ~$1.8B projected for 2027"
+  ],
+  "order": 3,
+  "sector": "advanced-industries",
+  "soWhat": "Cooling a data center takes two steps: chillers and liquid systems pull heat off the chips, then outdoor equipment releases it to the air. Trane is strong in the first and BAC in the second, so together they can sell a whole system tuned to a site's power and water limits. Rivals such as Carrier, Johnson Controls and Vertiv face a broader competitor. The risk is timing, because the price assumes about 50% growth next year and depends heavily on AI construction continuing.",
+  "sources": [
+   {
+    "title": "Trane Technologies press release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+   },
+   {
+    "title": "TMCnet: Trane Buys Baltimore Aircoil for Data Center Cooling",
+    "url": "https://insight.tmcnet.com/insight/data-center-cooling-drives-trane-s-6-75b-baltimore-aircoil-deal-mxxh3z8b"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "Trane Technologies will buy Baltimore Aircoil Company (BAC) from employee-owned Amsted Industries for $6.75 billion, or $6.23 billion after tax benefits. The net price is 16.3 times BAC's estimated adjusted EBITDA for its fiscal year ending September 2027. BAC makes cooling towers and dry, hybrid and fluid coolers, and has more than 3,500 employees. Data centers are expected to supply about 61% of its fiscal 2027 revenue, which is projected at about $1.8 billion, up from about $1.2 billion. The deal, paid with cash and debt, should close late in the second quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-22-04": {
+  "companies": [
+   "sap",
+   "pigment"
+  ],
+  "date": "2026-12-22",
+  "headline": "SAP enters exclusive talks to buy French AI planning startup Pigment, reportedly for about €3 billion",
+  "numbers": [
+   "Reported price: ~€3B (~$3.2B)",
+   "Pigment valuation in October: $2.3B",
+   "Pigment annual recurring revenue: more than $100M",
+   "Expected close: first half of 2027"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "SAP already holds the accounting and supply chain records of large companies, and planning tools sit on top of that data. Owning a popular one stops newer rivals from becoming the screen where decisions are made, while AI agents do more of the modelling. The reported price is about 30 times recurring revenue, a sign of how much established software firms will pay to add AI products quickly. Specialists such as Anaplan would face a rival bundled with SAP's core system. The deal is not signed, so terms could still change.",
+  "sources": [
+   {
+    "title": "The Next Web: SAP moves to buy French AI planning startup Pigment",
+    "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+   },
+   {
+    "title": "Bloomberg: SAP in Talks to Buy Pigment in Biggest Deal Under CEO Klein",
+    "url": "https://news.bgov.com/mergers-and-acquisitions/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "SAP said on Tuesday it is in exclusive talks to buy Pigment, a Paris company whose software joins budgets, forecasts, sales targets and hiring plans in one model. SAP gave no price; the Financial Times reported about €3 billion ($3.2 billion), against a $2.3 billion valuation in October. That would make it SAP's largest deal since it bought Qualtrics for $8 billion. Pigment, founded in 2019, said in October it had more than $100 million in annual recurring revenue. Closing is expected in the first half of 2027, after a works council consultation and regulatory approval.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-22-05": {
+  "companies": [
+   "byd",
+   "tesla",
+   "volkswagen"
+  ],
+  "date": "2026-12-22",
+  "headline": "Electric cars outsell petrol cars two to one in the EU in November, and BYD and Tesla more than double sales",
+  "numbers": [
+   "Battery-electric share of EU sales, November: ~32%",
+   "Petrol share: ~16%",
+   "BYD: 34,318 cars (+111%); Tesla: 29,183 (+141%)",
+   "Volkswagen Group share: 25.4%, from 28.5%"
+  ],
+  "order": 5,
+  "sector": "advanced-industries",
+  "soWhat": "War-driven fuel prices and state incentives in France and Germany are doing what regulation alone had not, making electric cars the cheaper choice to run for more buyers. New demand is going largely to BYD and Tesla, which built their cost base around batteries. Established European groups still sell the most cars but carry the cost of both engine types, and Volkswagen is losing share while it faces strike threats. The open question is how much demand lasts if incentives end or fuel prices fall: in Italy, electric sales dropped 39% in November.",
+  "sources": [
+   {
+    "title": "Aktiencheck: EU New Registrations, Electric Cars Boom, VW Group Loses 3.7%",
+    "url": "https://aktiencheck.de/en/artikel/eu-neuzulassungen-november-2026"
+   },
+   {
+    "title": "OilPrice.com: EVs Close In on 25% of Europe's New Car Market",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/EVs-Close-In-on-25-of-Europes-New-Car-Market.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Battery-electric registrations in the EU rose 61.9% in November to 305,625, about 32% of new cars, while petrol cars fell 25.1% to 153,584, or 16%, according to industry group ACEA. The whole market grew 7.8% to 956,606 cars. BYD's registrations more than doubled to 34,318, ahead of Tesla's 29,183, which also more than doubled. Volkswagen Group fell 3.7% and its share dropped from 28.5% to 25.4%. Over eleven months, electric cars took 24.2% of the market, up from 16.9% a year earlier.",
+  "tags": []
+ },
+ "2026-12-22-06": {
+  "companies": [
+   "bank-of-america",
+   "jpmorgan-chase"
+  ],
+  "date": "2026-12-22",
+  "headline": "The Fed freezes extra capital charges for the biggest US banks through 2027, sparing Bank of America a rise",
+  "numbers": [
+   "Freeze lasts until: December 31, 2027",
+   "Bank of America surcharge: stays at 3.0% instead of 3.5%",
+   "Capital spared: ~$9B (estimate)",
+   "New formula starts: January 1, 2028"
+  ],
+  "order": 6,
+  "sector": "financial-services",
+  "soWhat": "The surcharge makes banks whose failure would hurt the whole system hold more shareholder equity, which protects depositors but lowers returns. Freezing it lets Bank of America keep a cushion of about 0.9 points above its minimum instead of 0.4, leaving room for lending or share buybacks. Large banks gain relative to regional rivals that never paid the charge. Critics of looser rules, including the three governors who voted against December's wider overhaul, worry about thinner buffers when growth slows.",
+  "sources": [
+   {
+    "title": "ABA Banking Journal: Fed to maintain GSIB surcharge at current levels in 2027",
+    "url": "http://bankingjournal.aba.com/2026/12/fed-to-maintain-gsib-surcharge-at-current-levels-in-2027/"
+   },
+   {
+    "title": "The Company Chronicle: Fed freeze spares Bank of America a roughly $9 billion jump",
+    "url": "https://thecompanychronicle.com/story/fed-gsib-surcharge-freeze-2027-bank-of-america-december-21-2026"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "The Federal Reserve said on Monday it will hold the surcharge on the largest, most complex banks at 2026 levels until the end of 2027. A revised formula, finalized earlier in December, takes effect on January 1, 2028, and the Fed said the freeze will prevent unnecessary volatility. Bank of America had expected its surcharge to rise from 3.0% to 3.5% in January. On its $1.82 trillion of risk-weighted assets, that half point is worth about $9 billion of capital, by one published estimate.",
+  "tags": []
+ },
+ "2026-12-22-07": {
+  "companies": [
+   "chubb",
+   "grupo-assa"
+  ],
+  "date": "2026-12-22",
+  "headline": "Chubb agrees to buy Central America's largest private insurer from Grupo ASSA for about $1.2 billion",
+  "numbers": [
+   "Price: ~$1.2B in cash",
+   "ASSA Seguros gross premiums: ~$1B a year",
+   "Regional market share: 11.8%",
+   "Chubb Q3 net premiums written: $15.1B"
+  ],
+  "order": 7,
+  "sector": "financial-services",
+  "soWhat": "Commercial insurance prices are softening in the US and other large markets, so global insurers are looking for growth where fewer people and firms are covered. Buying a local leader brings licenses, bank partnerships and agents that would take years to build. Chubb can also add its own products and spread local catastrophe risk across a global balance sheet. Smaller regional insurers face a better-funded rival, while Grupo ASSA turns a mature business into cash and keeps its other investments.",
+  "sources": [
+   {
+    "title": "Chubb press release via StockTitan",
+    "url": "https://stocktitan.net/news/CB/chubb-to-acquire-assa-seguros-grupo-assa-s-insurance-business-and-2pr3mjeihdm0.html"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Chubb will pay about $1.2 billion in cash for ASSA Seguros, the insurance arm of Panama's Grupo ASSA. The business writes about $1 billion of gross premiums a year across six Central American countries and holds an 11.8% share of the regional market, including first place in Panama. It sells property, motor, health, life and surety cover through brokers, banks and agencies. The deal is expected to close in 2027 after regulatory approvals, and Chubb expects it to add to earnings per share immediately.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-22-08": {
+  "companies": [
+   "qatarenergy",
+   "kogas"
+  ],
+  "date": "2026-12-22",
+  "headline": "QatarEnergy will supply South Korea's KOGAS from its global trading portfolio, not only from Qatar",
+  "numbers": [
+   "KOGAS volume: up to 2M tonnes a year",
+   "Term: 3 years from 2028",
+   "Cheniere deals: up to 4M tonnes a year",
+   "Woodside Louisiana LNG deal: 3M tonnes a year"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "LNG sellers used to be tied to their own plants, so a blocked strait meant broken contracts. By buying US supply and reselling it, QatarEnergy can keep Asian customers even when Gulf cargoes cannot sail, a model Shell and TotalEnergies have long used. US developers gain a large, creditworthy buyer that helps finance new plants. The three-year term is short for this industry, which suggests KOGAS wants flexibility before a wave of new supply arrives later in the decade.",
+  "sources": [
+   {
+    "title": "OilPrice.com: QatarEnergy Signs LNG Supply Deal with South Korea's KOGAS",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "QatarEnergy agreed to sell KOGAS up to 2 million tonnes of LNG a year for three years from 2028. The cargoes will come from QatarEnergy Trading's worldwide portfolio. Qatar was the second-largest LNG exporter before the Iran war, but the closure of the Strait of Hormuz blocked its only sea route and missile strikes in March damaged its plants. It has since become the largest single buyer of US LNG, including deals with Cheniere for up to 4 million tonnes a year and with Woodside for 3 million tonnes a year from Louisiana.",
+  "tags": []
+ },
+ "2026-12-22-09": {
+  "companies": [
+   "visa"
+  ],
+  "date": "2026-12-22",
+  "headline": "US holiday spending rises 5%, twice last year's pace, with online sales growing three times as fast as stores",
+  "numbers": [
+   "Holiday retail growth: 5.0% (2025: 2.5%)",
+   "Online: +9.8%; in stores: +3.2%",
+   "Share spent in stores: 71.1%",
+   "Electronics and appliances: +5.5%"
+  ],
+  "order": 9,
+  "sector": "consumer-retail",
+  "soWhat": "November and December decide the year for many retailers, so faster growth lowers the risk of heavy January markdowns. Because the numbers include price rises, part of the gain is inflation, and 3.2% growth in stores may mean little increase in the number of items sold. Retailers with strong websites and delivery take a larger share, while store-heavy clothing chains lag. Falling petrol prices have helped, so the rebound in oil is a risk to spending in early 2027.",
+  "sources": [
+   {
+    "title": "Visa press release via StockTitan",
+    "url": "https://www.stocktitan.net/news/V/what-s-in-the-world-s-shopping-cart-visa-finds-u-s-holiday-spending-e056qt3a6kx9.html"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, December 22",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "US holiday retail spending grew 5% in the seven weeks from November 1, up from 2.5% growth a year earlier, according to Visa. Online spending rose 9.8% and in-store spending 3.2%, though shops still took 71.1% of the total. Electronics and appliances led with 5.5% growth, while clothing rose 3.4%. The figures estimate spending across all payment types, including cash, and are not adjusted for inflation.",
+  "tags": []
+ },
+ "2026-12-22-10": {
+  "companies": [],
+  "date": "2026-12-22",
+  "headline": "China's 10-year bond yield sinks to a record low near 1.5% as households save and firms avoid borrowing",
+  "numbers": [
+   "China 10-year yield: ~1.5% (US: ~5%)",
+   "Forecast low for 2027: 1.2%",
+   "Q3 GDP growth: 4.5%",
+   "November retail sales: +0.5%"
+  ],
+  "order": 10,
+  "sector": "macro",
+  "soWhat": "A very low long-term yield means investors expect weak growth and little inflation, not just easy policy. Beijing can borrow cheaply, but cheap credit does little when households and companies do not want loans. Chinese banks lose the most, because the gap between what they earn on loans and pay on deposits shrinks, and their large bond holdings would lose value if yields jumped. The wide gap with US rates also encourages exporters to keep dollars abroad, which puts pressure on the yuan.",
+  "sources": [
+   {
+    "title": "CNBC: China bond yields at record lows and the Japan comparison",
+    "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+   },
+   {
+    "title": "TheStreet Pro: Stock Market Today, Dec. 22",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's benchmark 10-year government bond yield has fallen to about 1.5%, a record low, and some forecasts see 1.2% in 2027. The US equivalent is about 5%. China's economy grew 4.5% in the third quarter, but retail sales rose only 0.5% in November from a year earlier. A long property slump has hurt confidence, and the central bank has cut its funding cost in market operations from 1.4% to 1.25% since early November. Analysts are split on whether the country is heading for Japan-style stagnation.",
+  "tags": []
+ },
+ "2026-12-22-11": {
+  "companies": [
+   "gazprom"
+  ],
+  "date": "2026-12-22",
+  "headline": "Gazprom starts up a giant Arctic gas field once meant for China and points it at Russian homes instead",
+  "numbers": [
+   "Reserves: 2 trillion cubic metres",
+   "Output: 17 bcm in 2027, 32 bcm in 2029",
+   "Planned Power of Siberia 2 length: 2,600 km",
+   "Russian gas exports expected in 2026: 155 bcm (+2%)"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Pipeline gas is worth only what the customer at the other end will pay, and Russia has lost most of its European customers without locking in a Chinese replacement. Gas sold at home usually earns much less than exports, so the field adds energy security more than profit. China holds the stronger hand in price talks because it can also buy LNG. If the pipeline is agreed later, Yamal gas would compete with LNG projects aimed at China, which is the main uncertainty for exporters elsewhere.",
+  "sources": [
+   {
+    "title": "The Moscow Times/Reuters: Putin Approves Gasfield Once Slated for China Exports",
+    "url": "https://www.themoscowtimes.com/2026/12/22/putin-approves-gasfield-once-slated-for-china-exports-a812592"
+   },
+   {
+    "title": "OilPrice.com: Russia Launches Production at Giant Arctic Gas Field",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Launches-Production-at-Giant-Arctic-Gas-Field.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Gazprom began production at the Kharasavey field on the Yamal Peninsula, which it says holds 2 trillion cubic metres of gas, almost half of a year's global consumption. The Kremlin expects output of 17 billion cubic metres in 2027 and 32 billion in 2029. The field had been expected to feed the planned 2,600 km Power of Siberia 2 pipeline to China, but Moscow and Beijing still have no agreement on price. Gazprom says the gas will now mainly serve the Russian heating season. The EU bans imports of Russian LNG from January 1, 2027.",
+  "tags": []
+ },
+ "2026-12-22-12": {
+  "companies": [
+   "nextdecade",
+   "baker-hughes"
+  ],
+  "date": "2026-12-22",
+  "headline": "NextDecade brings the first gas into its Rio Grande LNG plant in Texas, months before the first exports",
+  "numbers": [
+   "First LNG from Train 1: Q2 2027",
+   "Trains 1 and 2: 79.7% complete (September)",
+   "Authorized capacity, Trains 1-5: ~30M tonnes a year",
+   "Projected margin on uncontracted volumes: above $6 per MMBtu"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "First gas starts commissioning, when an LNG plant tests and cools its equipment before it can ship cargoes. Early cargoes are valuable because they can be sold at spot prices before the 20-year contracts begin; management projects margins above $6 per million British thermal units on uncontracted volumes. US producers gain a new outlet for their gas, and Europe and Asia gain supply that does not pass through Hormuz. The risk is that prices weaken by the time several new plants are running.",
+  "sources": [
+   {
+    "title": "LNG Prime: NextDecade's Rio Grande LNG gets first gas",
+    "url": "https://lngprime.com/americas/nextdecades-rio-grande-lng-gets-first-gas/201974/"
+   },
+   {
+    "title": "NextDecade Q3 2026 business update via StockTitan",
+    "url": "https://www.stocktitan.net/news/NEXT/next-decade-provides-third-quarter-2026-business-wnjz9h5frfa3.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "NextDecade has introduced natural gas into its Rio Grande LNG terminal in Brownsville, Texas, for the first time. The company's latest guidance is for first LNG from Train 1 in the second quarter of 2027 and substantial completion in the third, a quarter ahead of the contract schedule. Trains 1 and 2 were 79.7% complete in September. The first five trains are authorized to make about 30 million tonnes a year. Baker Hughes separately won a long-term contract to service the main liquefaction equipment on Trains 4 and 5.",
+  "tags": []
+ },
+ "2026-12-22-13": {
+  "companies": [
+   "gilead-sciences",
+   "johnson-johnson"
+  ],
+  "date": "2026-12-22",
+  "headline": "The FDA approves Gilead's Zenddmya, a $618,000 cell therapy that takes on J&J's Carvykti in blood cancer",
+  "numbers": [
+   "Zenddmya list price: $618,000",
+   "Carvykti list price: $571,970",
+   "Kite authorized treatment centers: ~200",
+   "Manufacturing first-pass success in trials: 98%"
+  ],
+  "order": 13,
+  "sector": "healthcare",
+  "soWhat": "CAR-T therapies are made from each patient's own immune cells, so the business depends on reliable manufacturing and hospital capacity as much as on the drug. Gilead is entering late but priced above the leader, betting on safety: it reports no cases so far of the parkinsonism and nerve palsies that doctors watch for with this class. Hospitals and insurers gain a second major option, which could ease waiting lists but does not lower prices yet. The open question is whether its benefit lasts as long as Carvykti's.",
+  "sources": [
+   {
+    "title": "STAT: FDA approves Gilead's multiple myeloma cell therapy Zenddmya",
+    "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/"
+   },
+   {
+    "title": "Gilead press release via StockTitan",
+    "url": "https://stocktitan.net/news/GILD/fda-approves-zenddmyatm-anitocabtagene-autoleucel-or-anito-cel-a-nfbo1jgrljcu.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "US regulators gave accelerated approval to Zenddmya (anito-cel), a one-time CAR-T treatment for adults with multiple myeloma who have already tried at least three other therapies. Its list price is $618,000, about 8% above the $571,970 for Carvykti, the rival from Johnson & Johnson and Legend Biotech that has been sold since 2022. Gilead's Kite unit will offer it through about 200 authorized treatment centers. The label carries a boxed warning on severe immune reactions, and continued approval may depend on a confirmatory trial.",
+  "tags": []
+ },
+ "2026-12-22-14": {
+  "companies": [],
+  "date": "2026-12-22",
+  "headline": "The US clears a possible $12 billion sale of missile-warning satellites to Saudi Arabia",
+  "numbers": [
+   "Possible value: $12B",
+   "Congress certified: December 18",
+   "Truce with the Houthis collapsed: July 2026"
+  ],
+  "order": 14,
+  "sector": "advanced-industries",
+  "soWhat": "Few countries own satellites that can spot a missile launch from space; most rely on the US for the alert. Selling the system opens a new export market for space companies that until now depended mainly on the Pentagon, and brings decades of ground support, software and training work. For Saudi Arabia, earlier warning helps protect the oil facilities that fund its budget. Approval is only permission to negotiate, so the final value and winner remain open.",
+  "sources": [
+   {
+    "title": "The Defense Post: US Approves $12 Billion Missile Warning Satellite Sale to Saudi Arabia",
+    "url": "https://thedefensepost.com/2026/12/22/missile-warning-satellite-saudi/"
+   },
+   {
+    "title": "Bloomberg: US Clears $12 Billion Sale of Defense Equipment to Saudis",
+    "url": "https://news.bgov.com/mergers-and-acquisitions/us-clears-12-billion-sale-of-missile-warning-systems-to-saudis"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "The State Department approved a possible $12 billion sale to Saudi Arabia of ballistic-missile warning satellites, ground control stations and secure communications equipment. The notice does not say how many satellites are included or when they would launch, and the main contractor will be chosen through a competitive US procurement. Saudi Arabia has faced months of Houthi attacks on energy sites, airports and ports since a truce collapsed in July. It also agreed weeks ago to buy Lockheed Martin F-35 jets.",
+  "tags": []
+ },
+ "2026-12-22-15": {
+  "companies": [],
+  "date": "2026-12-22",
+  "headline": "Freightos expects ocean freight rates to ease in 2027 as new ships arrive, while AI hardware keeps air rates firm",
+  "numbers": [
+   "US container imports, November: 2.41M TEU (+10.3%)",
+   "Ocean rates 2027: expected to fall",
+   "Air rates 2027: about the same as 2026",
+   "Possible new US Section 301 tariffs: February"
+  ],
+  "order": 15,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Sailing around Africa instead of through Suez uses up ships, so every vessel that returns to the shorter route adds to supply. That favors importers and hurts carriers, which can respond by scrapping old ships, sailing slower or canceling trips. Air freight works differently: AI servers are valuable and urgent, so buyers accept high rates. Possible new US tariffs in February could pull shipments forward and hide the weakness, so rates after Lunar New Year will be the first real test.",
+  "sources": [
+   {
+    "title": "FreightWaves: Freightos 2027 forecast",
+    "url": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Freight platform Freightos expects ocean container rates to fall in 2027, as new vessels and a return to the Red Sea and Suez route add capacity faster than demand. High fuel costs linked to the Hormuz closure could keep rates above 2025 levels. Air cargo rates should stay close to 2026 levels, because data center hardware has overtaken e-commerce as the main source of growth. US container imports hit a record in 2026, with November volumes of 2.41 million TEU, up 10.3% from a year earlier.",
+  "tags": []
+ },
+ "2026-12-22-16": {
+  "companies": [
+   "barrick"
+  ],
+  "date": "2026-12-22",
+  "headline": "Barrick declares force majeure at Pakistan's Reko Diq copper-gold project after the deadly December attack",
+  "numbers": [
+   "Barrick stake: 50%",
+   "Federal and provincial governments: 25% each",
+   "Notice dated: December 18",
+   "Barrick's confirmed deaths: 8"
+  ],
+  "order": 16,
+  "sector": "energy-materials",
+  "soWhat": "Large copper mines take a decade or more to build, so a stalled project removes supply the market was counting on for the 2030s. The legal notice protects Barrick from penalties without giving up its stake, but every month of delay raises costs and makes lenders more cautious. Pakistan loses the most, since the mine was meant to anchor foreign investment and export income. Miners with projects in safer regions gain bargaining power with buyers. No restart date or new budget has been given.",
+  "sources": [
+   {
+    "title": "The Express Tribune/Reuters: Barrick invokes force majeure at Pakistan mine after militant attack",
+    "url": "https://tribune.com.pk/story/2646737/barrick-invokes-force-majeure-at-pakistan-mine-after-militant-attack"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Barrick Mining has sent force majeure notices to its partners in the Reko Diq copper-gold project, freeing it from some contract duties because of events beyond its control. All work remains suspended after militants attacked the camp on the night of December 4-5; Barrick has confirmed the deaths of four employees and four contractors. Barrick owns 50% and runs the project, while Pakistan's federal government and Balochistan province each hold 25%. Production had not yet begun at the site, one of the world's largest undeveloped copper-gold deposits.",
+  "tags": []
+ },
+ "2026-12-22-17": {
+  "companies": [
+   "neoenergia"
+  ],
+  "date": "2026-12-22",
+  "headline": "Brazil's Neoenergia will spend $255 million on seven battery projects next to its wind and solar farms",
+  "numbers": [
+   "Investment: ~BRL 1.44B ($255M)",
+   "Total power: 250 MW, of which 210 MW is contracted",
+   "Fixed revenue: BRL 185.7M a year for 15 years",
+   "Brazil's first two battery auctions: 3 GW"
+  ],
+  "order": 17,
+  "sector": "energy-materials",
+  "soWhat": "Brazil's windy, sunny northeast often makes more power than the grid can carry, and batteries store the surplus for the evening peak. The auction pays for being available, not for energy sold, so income is steady enough to borrow against, much like a toll road. Building beside existing plants reuses land and grid links, which lowers cost. Battery makers gain a large new market, while gas plants that used to cover the evening peak face competition. The 40 MW without a contract carries market risk.",
+  "sources": [
+   {
+    "title": "ESS News/pv magazine: Neoenergia to deploy 250 MW of batteries at Brazilian wind and solar sites",
+    "url": "https://www.ess-news.com/2026/12/22/neoenergia-to-deploy-250-mw-of-batteries-at-brazilian-wind-and-solar-sites/"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "Brazilian utility Neoenergia plans seven battery projects with 250 MW of power beside its wind and solar sites in Piauí and Paraíba, for about BRL 1.44 billion ($255 million). It won contracts for 210 MW in Brazil's first two battery auctions, which awarded 3 GW in total. The contracts pay a fixed BRL 185.7 million a year for 15 years, starting in August 2028. The awards still need final approval from power regulator Aneel.",
+  "tags": []
+ },
+ "2026-12-22-18": {
+  "companies": [
+   "slate-auto"
+  ],
+  "date": "2026-12-22",
+  "headline": "Bezos-backed Slate Auto starts building its $24,950 electric pickup with no paint shop and only 800 parts",
+  "numbers": [
+   "Starting price: $24,950",
+   "Parts: ~800",
+   "Planned capacity: 150,000 a year by end-2027",
+   "Funding raised: ~$1.4B"
+  ],
+  "order": 18,
+  "sector": "advanced-industries",
+  "soWhat": "Paint shops and metal-stamping lines are among the most expensive parts of a car factory, so removing them cuts the volume needed to break even. Slate then hopes to earn more from wraps and accessories, which usually carry better margins than the vehicle. A price under $25,000 targets buyers whom established US carmakers have largely left behind. Many electric startups have failed between first production and steady volume, so the real test is whether quality and output hold up as the factory ramps.",
+  "sources": [
+   {
+    "title": "TechCrunch: Slate Auto starts production of its low-cost analog EV pickup truck",
+    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Slate Auto has started production of its basic two-seat electric truck in a converted printing plant in Warsaw, Indiana. The truck starts at $24,950, comes in unpainted gray without power windows or a central screen, and can be turned into a five-seat SUV from $29,950. It uses about 800 parts in a single configuration, compared with about 4,000 in some vehicles. Slate has raised about $1.4 billion and aims to reach a pace of 150,000 vehicles a year by the end of 2027. It has not said how many it is building now.",
+  "tags": []
+ },
+ "2026-12-22-19": {
+  "companies": [
+   "oatly"
+  ],
+  "date": "2026-12-22",
+  "headline": "Oatly sells its China business to local managers for about $30 million and switches to collecting royalties",
+  "numbers": [
+   "Price: ~$30M, including ~$15M of cash",
+   "Expected write-down: $55-65M",
+   "Shareholder approval needed: 90% of votes",
+   "Expected close: Q1 2027"
+  ],
+  "order": 19,
+  "sector": "consumer-retail",
+  "soWhat": "Selling to local partners and keeping a royalty has become a common way for Western food brands to stay in China without funding factories and price wars. Oatly gives up growth it might have earned but removes a unit that needed cash. The buyers take on the risk and gain freedom to adapt products and prices quickly. The low price, equal to about $15 million for the operations themselves, shows how far expectations for premium plant-based drinks have fallen.",
+  "sources": [
+   {
+    "title": "Oatly press release via StockTitan",
+    "url": "https://stocktitan.net/news/OTLY/oatly-concludes-strategic-review-with-agreement-to-sell-greater-t9792j9hi4wc.html"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Swedish oat-drink maker Oatly agreed to sell its Greater China business to a group led by the unit's president, David Zhang, for about $30 million, half of which is cash already in the business. Oatly will license its brand to the buyers in Greater China and other Asian markets in return for royalties. It expects a non-cash write-down of $55-65 million in the fourth quarter. Because the buyer is an employee, 90% of votes at a shareholder meeting must approve. Closing is expected in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
  }
 }

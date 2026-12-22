@@ -944,6 +944,21 @@
    "ticker": "TSE: 7936",
    "updated": "2026-11-14"
   },
+  "asml": {
+   "businessModel": "Sells lithography machines that print circuits onto chips, with a monopoly in extreme ultraviolet (EUV) systems, and earns recurring income from servicing and upgrades.",
+   "competitors": [
+    "Nikon",
+    "Canon",
+    "Shanghai Micro Electronics Equipment"
+   ],
+   "hq": "Veldhoven, Netherlands",
+   "name": "ASML",
+   "sector": "tmt",
+   "size": "Revenue ~€28B (2024, approx.); Europe's most valuable tech company",
+   "subindustry": "semiconductors",
+   "ticker": "NASDAQ: ASML; Euronext: ASML",
+   "updated": "2026-12-22"
+  },
   "asr-nederland": {
    "businessModel": "Sells life, pension, non-life and health insurance in the Netherlands, earning underwriting margins and investment income.",
    "competitors": [
@@ -1160,6 +1175,22 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NASDAQ: BKR",
    "updated": "2026-12-14"
+  },
+  "baltimore-aircoil": {
+   "businessModel": "Makes cooling towers, fluid coolers and condensers that release heat from data centers, buildings and factories, sold by project.",
+   "competitors": [
+    "SPX Technologies (Marley)",
+    "Evapco",
+    "Kelvion",
+    "Güntner"
+   ],
+   "hq": "Jessup, Maryland",
+   "name": "Baltimore Aircoil Company",
+   "sector": "advanced-industries",
+   "size": "Revenue ~$1.2B (fiscal 2026); 3,500+ employees",
+   "subindustry": "industrial-machinery",
+   "ticker": "Private (Amsted Industries; being acquired by Trane Technologies)",
+   "updated": "2026-12-22"
   },
   "banco-bpm": {
    "businessModel": "Italian retail and commercial bank that earns net interest income from loans to households and small firms, plus fees from asset management and insurance partnerships.",
@@ -2102,6 +2133,23 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NYSE: CHWY",
    "updated": "2026-12-09"
+  },
+  "chubb": {
+   "businessModel": "Earns underwriting profit on commercial, personal and specialty insurance in 54 countries and territories, plus income from investing premiums.",
+   "competitors": [
+    "AIG",
+    "Travelers",
+    "Zurich Insurance",
+    "Allianz",
+    "AXA"
+   ],
+   "hq": "Zurich, Switzerland",
+   "name": "Chubb",
+   "sector": "financial-services",
+   "size": "Market cap ~$136B (December 2026)",
+   "subindustry": "insurance",
+   "ticker": "NYSE: CB",
+   "updated": "2026-12-22"
   },
   "ciena": {
    "businessModel": "Sells optical networking equipment, routing gear and software that move data over fiber, to telecom carriers, cloud providers and data center operators.",
@@ -3840,6 +3888,22 @@
    "ticker": "NYSE: GME",
    "updated": "2026-12-12"
   },
+  "gazprom": {
+   "businessModel": "Produces natural gas and sells it through its own pipelines to Russian users at regulated prices and to export customers at higher prices.",
+   "competitors": [
+    "Novatek",
+    "Rosneft",
+    "Equinor",
+    "QatarEnergy"
+   ],
+   "hq": "St. Petersburg, Russia",
+   "name": "Gazprom",
+   "sector": "energy-materials",
+   "size": "Russia's largest gas producer; state-controlled",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "MOEX: GAZP",
+   "updated": "2026-12-22"
+  },
   "ge-aerospace": {
    "businessModel": "Sells jet engines (often at thin margins) and earns most of its profit over decades from spare parts, repairs and service contracts on the installed fleet.",
    "competitors": [
@@ -3942,6 +4006,23 @@
    "subindustry": "pharma-biotech",
    "ticker": "NASDAQ: GMAB / CPH: GMAB",
    "updated": "2026-12-13"
+  },
+  "gilead-sciences": {
+   "businessModel": "Sells patented medicines, led by HIV drugs, plus cancer treatments including CAR-T cell therapies from its Kite unit.",
+   "competitors": [
+    "GSK (ViiV Healthcare)",
+    "Merck & Co.",
+    "Bristol Myers Squibb",
+    "Johnson & Johnson",
+    "Novartis"
+   ],
+   "hq": "Foster City, California",
+   "name": "Gilead Sciences",
+   "sector": "healthcare",
+   "size": "Market cap ~$193B (December 2026)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: GILD",
+   "updated": "2026-12-22"
   },
   "giorgio-armani": {
    "businessModel": "Designs and sells luxury fashion through its own stores and wholesale partners, and earns royalties by licensing the Armani name for beauty (L'Oréal) and eyewear (EssilorLuxottica).",
@@ -4075,6 +4156,21 @@
    "subindustry": "insurance",
    "ticker": "Private (Mark Walter)",
    "updated": "2026-11-21"
+  },
+  "grupo-assa": {
+   "businessModel": "Panama-based financial group that earns income from insurance, which it is selling to Chubb, and from a portfolio of investments.",
+   "competitors": [
+    "MAPFRE",
+    "Pan-American Life",
+    "INS (Costa Rica)"
+   ],
+   "hq": "Panama City, Panama",
+   "name": "Grupo ASSA",
+   "sector": "financial-services",
+   "size": "Insurance arm writes ~$1B of gross premiums a year",
+   "subindustry": "insurance",
+   "ticker": "Latinex: ASSA",
+   "updated": "2026-12-22"
   },
   "gsk": {
    "businessModel": "Discovers and sells patented medicines and vaccines, with profit coming from high margins during patent life; it buys late-stage drugs to replace products losing exclusivity.",
@@ -5145,6 +5241,23 @@
    "ticker": "NYSE: KLAR",
    "updated": "2026-11-17"
   },
+  "kogas": {
+   "businessModel": "Imports LNG and sells it wholesale to South Korean city-gas companies and power plants, earning a regulated return on terminals and pipelines.",
+   "competitors": [
+    "JERA",
+    "CNOOC",
+    "Tokyo Gas",
+    "POSCO International",
+    "SK Innovation E&S"
+   ],
+   "hq": "Daegu, South Korea",
+   "name": "Korea Gas Corporation (KOGAS)",
+   "sector": "energy-materials",
+   "size": "One of the world's largest LNG buyers; majority state-linked ownership",
+   "subindustry": "midstream-lng",
+   "ticker": "KRX: 036460",
+   "updated": "2026-12-22"
+  },
   "kohls": {
    "businessModel": "Runs about 1,100 US department stores selling apparel, home goods and beauty, and earns extra income from its credit card program and in-store Sephora shops.",
    "competitors": [
@@ -6141,6 +6254,23 @@
    "ticker": "NASDAQ: NDAQ",
    "updated": "2026-12-06"
   },
+  "neoenergia": {
+   "businessModel": "Earns regulated returns from electricity distribution and transmission in Brazil, plus contracted sales from wind, solar, hydro and storage.",
+   "competitors": [
+    "CPFL Energia",
+    "Enel Brasil",
+    "Equatorial Energia",
+    "Energisa",
+    "Engie Brasil"
+   ],
+   "hq": "Rio de Janeiro, Brazil",
+   "name": "Neoenergia",
+   "sector": "energy-materials",
+   "size": "One of Brazil's largest power distributors",
+   "subindustry": "power-utilities",
+   "ticker": "Private (Iberdrola group)",
+   "updated": "2026-12-22"
+  },
   "neomille": {
    "businessModel": "Turns corn into ethanol at two plants in central Brazil and sells the fuel plus animal feed (DDG) and corn oil by-products.",
    "competitors": [
@@ -6564,6 +6694,23 @@
    "subindustry": "semiconductors",
    "ticker": "Nasdaq: NVDA",
    "updated": "2026-11-06"
+  },
+  "oatly": {
+   "businessModel": "Makes oat-based drinks and foods sold to shops and coffee chains in more than 60 countries, and will earn royalties from its licensed China business.",
+   "competitors": [
+    "Danone (Alpro)",
+    "Califia Farms",
+    "Chobani",
+    "Nestlé",
+    "Minor Figures"
+   ],
+   "hq": "Malmö, Sweden",
+   "name": "Oatly",
+   "sector": "consumer-retail",
+   "size": "Market cap ~$0.4B (December 2026)",
+   "subindustry": "cpg",
+   "ticker": "NASDAQ: OTLY",
+   "updated": "2026-12-22"
   },
   "occidental-petroleum": {
    "businessModel": "Produces oil and gas, mainly in the Permian Basin, Rockies, Gulf of America and the Middle East, and earns more from a midstream and marketing arm that moves and sells hydrocarbons.",
@@ -7058,6 +7205,23 @@
    "subindustry": "pharma-biotech",
    "ticker": "NYSE: PFE",
    "updated": "2026-11-03"
+  },
+  "pigment": {
+   "businessModel": "Sells subscriptions to business-planning software that joins budgets, forecasts, sales targets and hiring plans in one model.",
+   "competitors": [
+    "Anaplan",
+    "Workday",
+    "Oracle",
+    "IBM",
+    "Microsoft Excel"
+   ],
+   "hq": "Paris, France",
+   "name": "Pigment",
+   "sector": "tmt",
+   "size": "ARR more than $100M; valued at $2.3B (October 2026)",
+   "subindustry": "software-cloud",
+   "ticker": "Private (SAP in exclusive talks to acquire)",
+   "updated": "2026-12-22"
   },
   "polestar": {
    "businessModel": "Premium electric-car brand controlled by Geely, selling vehicles mainly in Europe and Asia through online and retail channels.",
@@ -8277,6 +8441,23 @@
    "ticker": "Nasdaq: SWKS",
    "updated": "2026-11-04"
   },
+  "slate-auto": {
+   "businessModel": "Makes a low-cost electric pickup with few options and aims to earn extra margin from wraps, accessories and conversion kits.",
+   "competitors": [
+    "Ford",
+    "General Motors",
+    "Toyota",
+    "Tesla",
+    "Rivian"
+   ],
+   "hq": "Troy, Michigan",
+   "name": "Slate Auto",
+   "sector": "advanced-industries",
+   "size": "~$1.4B raised; planned capacity of 150,000 vehicles a year",
+   "subindustry": "automotive-mobility",
+   "ticker": "Private (backers include Jeff Bezos and TWG Global)",
+   "updated": "2026-12-22"
+  },
   "sm-energy": {
    "businessModel": "Drills shale wells and sells oil, natural gas liquids and gas at market prices; after selling its South Texas assets it focuses on its remaining core basins.",
    "competitors": [
@@ -9214,6 +9395,23 @@
    "subindustry": "internet-platforms",
    "ticker": "LSE: TRN",
    "updated": "2026-12-17"
+  },
+  "trane-technologies": {
+   "businessModel": "Sells heating, cooling and refrigeration systems for buildings, data centers and transport, with steadier income from parts, controls and service.",
+   "competitors": [
+    "Carrier",
+    "Johnson Controls",
+    "Daikin",
+    "Lennox",
+    "Vertiv"
+   ],
+   "hq": "Swords, Ireland",
+   "name": "Trane Technologies",
+   "sector": "advanced-industries",
+   "size": "Revenue ~$20B (2024, approx.)",
+   "subindustry": "industrial-machinery",
+   "ticker": "NYSE: TT",
+   "updated": "2026-12-22"
   },
   "trans-mountain": {
    "businessModel": "Operates the pipeline that carries crude oil and fuels from Alberta to British Columbia and Washington state, earning tolls on contracted shipping capacity.",

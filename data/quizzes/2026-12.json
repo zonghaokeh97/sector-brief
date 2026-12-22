@@ -5665,5 +5665,252 @@
     "subindustry": "banking"
    }
   ]
+ },
+ "2026-12-22": {
+  "date": "2026-12-22",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "Visa's figure estimates spending across all payment types, including cash, but does not remove price increases. In-store growth of 3.2% may therefore reflect little rise in the number of items sold.",
+    "id": "2026-12-22:x01",
+    "kind": "today",
+    "options": [
+     "It counts only purchases made on Visa cards",
+     "It excludes everything sold online",
+     "It is not adjusted for inflation, so part of the gain is higher prices",
+     "It covers restaurants but not shops"
+    ],
+    "prompt": "US holiday spending rose 5% this season. Which caution matters most when reading that number?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-22-09",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 0,
+    "explanation": "Qatar's only sea route runs through Hormuz, which the war closed. Buying US LNG from Cheniere and Woodside gives it cargoes that sail from the US Gulf Coast, so it can keep its promises to Asian buyers.",
+    "id": "2026-12-22:x02",
+    "kind": "today",
+    "options": [
+     "It can deliver even if cargoes cannot leave through the Strait of Hormuz",
+     "It removes the need for ships",
+     "It lets Qatar set the price of all US gas",
+     "It means KOGAS no longer has to pay for gas"
+    ],
+    "prompt": "QatarEnergy will supply KOGAS from its global portfolio. What is the main advantage over selling only Qatari gas?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-22-08",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "Banks live on the gap between loan and deposit rates, and that gap narrows as rates fall. The government benefits from cheaper borrowing, although that helps growth little when households and firms do not want loans.",
+    "id": "2026-12-22:x03",
+    "kind": "today",
+    "options": [
+     "The Chinese government, which must pay more to borrow",
+     "US homebuyers with fixed mortgages",
+     "Foreign tourists visiting China",
+     "Chinese banks, whose lending margins shrink as rates fall"
+    ],
+    "prompt": "China's 10-year bond yield is at a record low near 1.5%. Who is squeezed most directly?",
+    "sector": "macro",
+    "storyId": "2026-12-22-10",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 1,
+    "explanation": "ASSA Seguros brings about $1 billion of premiums, an 11.8% regional share and ready distribution. The deal still needs regulatory approvals, and catastrophe risk remains, though it can be spread across Chubb's global portfolio.",
+    "id": "2026-12-22:x04",
+    "kind": "today",
+    "options": [
+     "Local law bans all new insurers",
+     "It gains licenses, agents and bank partnerships that take years to build",
+     "It avoids any need for regulatory approval",
+     "It removes catastrophe risk from the region"
+    ],
+    "prompt": "Why would a global insurer such as Chubb buy a market leader in Central America rather than start its own operation there?",
+    "sector": "financial-services",
+    "storyId": "2026-12-22-07",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 2,
+    "explanation": "The detour around Africa ties up vessels for longer, so ending it frees capacity just as new ships are delivered. Freightos expects this to lower rates in 2027, though high fuel costs limit the fall.",
+    "id": "2026-12-22:x05",
+    "kind": "today",
+    "options": [
+     "Suez charges ships nothing to pass",
+     "Shorter trips mean factories make fewer goods",
+     "The same fleet can complete more voyages, which adds capacity to the market",
+     "Ships using Suez burn no fuel"
+    ],
+    "prompt": "Why would container ships returning to the Suez route push ocean freight rates down?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-22-15",
+    "subindustry": "transport-logistics"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Executive rules can be eased by a president, while a law needs Congress to change it. The package also gives allies 150 days to match tool controls, which hits ASML's sales and servicing in China. It targets exports, not US buyers or prices.",
+    "id": "2026-12-22:q01",
+    "kind": "today",
+    "options": [
+     "It cancels every chip order worldwide at once",
+     "A law is harder to loosen in trade talks, and it extends pressure to chipmaking tools sold by allies",
+     "It bans US cloud companies from buying AI chips",
+     "It forces chipmakers to cut their prices at home"
+    ],
+    "prompt": "The US had already limited AI chip sales to China by executive rule. Why did chip and toolmaker shares still fall when Congress passed the limits as a bill?",
+    "sector": "tmt",
+    "storyId": "2026-12-22-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 3,
+    "explanation": "Battery-electric cars reached about 32% in November, twice petrol's share of about 16%. The tempting 24% is the average for the first eleven months, up from 16.9% a year earlier.",
+    "id": "2026-12-22:q02",
+    "kind": "today",
+    "options": [
+     "About 8%",
+     "About 16%",
+     "About 24%",
+     "About 32%"
+    ],
+    "prompt": "Roughly what share of new cars sold in the EU in November 2026 was battery-electric?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-22-05",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 0,
+    "explanation": "Chillers move heat out of the building and equipment like BAC's releases it to the air, so the two are sold to the same projects. Data centers are expected to supply about 61% of BAC's fiscal 2027 revenue, so the deal adds exposure to that market.",
+    "id": "2026-12-22:q03",
+    "kind": "today",
+    "options": [
+     "To offer data centers the full chain, from removing heat off the chips to releasing it outdoors",
+     "To leave the data center market and focus on homes",
+     "To gain a chain of retail stores for spare parts",
+     "To become a landlord that owns data centers"
+    ],
+    "prompt": "Why would Trane, a maker of chillers and air-conditioning systems, pay $6.75 billion for a cooling tower maker?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-22-03",
+    "subindustry": "industrial-machinery"
+   },
+   {
+    "answer": 2,
+    "explanation": "Its surcharge stays at 3.0% instead of rising to 3.5%. Half a point on $1.82 trillion of risk-weighted assets is about $9 billion. The bank still pays a surcharge, so its systemic status has not changed.",
+    "id": "2026-12-22:q04",
+    "kind": "today",
+    "options": [
+     "It must raise about $9 billion of new capital in January",
+     "Its deposits are no longer insured above a set limit",
+     "It avoids a half-point rise, leaving about $9 billion more room for lending or buybacks",
+     "It is no longer treated as a systemically important bank"
+    ],
+    "prompt": "The Fed froze the capital surcharge on the biggest US banks through 2027. What does this mean for Bank of America?",
+    "sector": "financial-services",
+    "storyId": "2026-12-22-06",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 1,
+    "explanation": "The limit is transport rather than production. Crude flows through Hormuz averaged 8.6 million barrels a day in early December, about 60% of pre-war levels, against about 85% in October.",
+    "id": "2026-12-22:q05",
+    "kind": "today",
+    "options": [
+     "Global oil demand has suddenly doubled",
+     "Attacks on tankers make moving the oil risky, so buyers pay a premium even when wells are pumping",
+     "Saudi Arabia has stopped selling to Asia",
+     "US refiners have banned imported crude"
+    ],
+    "prompt": "Saudi exports hit an eight-month high in October, yet oil prices are rising in December. What best explains this?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-22-02",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "This is Oatly's choice: it sells the unit for about $30 million and collects royalties on the brand. The local owners fund the operations and carry the risk. Closing outright would end both the cost and the income.",
+    "id": "2026-12-22:q06",
+    "kind": "today",
+    "options": [
+     "Building a second factory in China with new debt",
+     "Doubling advertising until the unit breaks even",
+     "Closing the unit and giving up the trademark",
+     "Selling the unit to local managers and licensing them the brand for royalties"
+    ],
+    "prompt": "A Western food brand has a loss-making China unit that needs cash, but its name is still well known there. Which structure cuts its risk while keeping some income?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-22-19",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 3,
+    "explanation": "Incentives protect volume but come straight out of profit per home. Lennar's home gross margin fell to 12.2% from 17.0% a year earlier, and it guides to about 11% next quarter, even as orders still fell 20%.",
+    "id": "2026-12-17:q06",
+    "kind": "review",
+    "options": [
+     "Margins rise because more homes are sold",
+     "Revenue jumps while margins stay flat",
+     "Land costs fall immediately, offsetting the price cuts",
+     "Sales hold up better than they otherwise would, but gross margin falls sharply"
+    ],
+    "prompt": "A large US homebuilder faces rising mortgage rates and falling orders, so it raises buyer incentives and cuts prices to keep homes selling. What is the most likely effect on its results?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-17-11",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 2,
+    "explanation": "The damper pays refiners the gap between export prices and capped domestic prices, so record world fuel prices turn into a budget cost. Payments of 2.04 trillion rubles in January to November were 2.3 times the 2025 total, as refineries ran at about half capacity.",
+    "id": "2026-12-19:q05",
+    "kind": "review",
+    "options": [
+     "It taxes refiners when crude prices rise",
+     "It pays drone-damaged refineries for repairs",
+     "It compensates refiners for selling fuel at home below export prices",
+     "It buys surplus diesel for state stockpiles"
+    ],
+    "prompt": "Russia's fuel 'damper' payments to refiners more than doubled to about $24.6 billion. How does the damper work?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-19-08",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 0,
+    "explanation": "Spread pricing is the difference between what the PBM pays the pharmacy and what it charges the plan, here state Medicaid programs. Pharmacist test-and-treat pay is a separate Medicare change that starts in January 2029, and the insurer's premium-minus-claims gap is a different part of the chain.",
+    "id": "2026-12-20:q01",
+    "kind": "review",
+    "options": [
+     "The gap a PBM keeps between what it pays a pharmacy for a drug and what it bills the state",
+     "The rebate a drugmaker pays a hospital for using its brand-name medicines",
+     "The fee Medicaid pays pharmacists to test and treat flu and strep throat",
+     "The premium a Medicare Advantage insurer keeps after paying its members' claims"
+    ],
+    "prompt": "The new health package ends 'spread pricing' by pharmacy benefit managers in Medicaid. What profit does that remove?",
+    "sector": "healthcare",
+    "storyId": "2026-12-20-01",
+    "subindustry": "payers-providers"
+   },
+   {
+    "answer": 1,
+    "explanation": "Parts and service revenue repeats over a machine's decades-long life and earns higher margins than the first sale. New equipment sales are larger in a boom but cyclical, because customers cut orders quickly when credit tightens.",
+    "id": "2026-12-22:q10",
+    "kind": "profile",
+    "options": [
+     "Buying steel and castings",
+     "Parts and service on machines already installed",
+     "Selling new machines at list price",
+     "Running dealer showrooms"
+    ],
+    "prompt": "In industrial machinery, which part of the value chain is usually the largest profit pool?",
+    "sector": "advanced-industries",
+    "storyId": null,
+    "subindustry": "industrial-machinery"
+   }
+  ]
  }
 }
