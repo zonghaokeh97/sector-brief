@@ -5912,5 +5912,252 @@
     "subindustry": "industrial-machinery"
    }
   ]
+ },
+ "2026-12-23": {
+  "date": "2026-12-23",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "Analysts said the attacks were unlikely to change the downward trend while Qatari supply recovers and Asian buyers resist high prices. Storage is actually a weak spot, at under 56% against a five-year average of 74%.",
+    "id": "2026-12-23:x01",
+    "kind": "today",
+    "options": [
+     "European storage is nearly full",
+     "Traders expect Qatari flows to keep recovering and Asian demand to stay restrained",
+     "Europe no longer imports LNG",
+     "Qatar can pipe its LNG around the strait"
+    ],
+    "prompt": "Two LNG tankers were attacked near Hormuz, yet European gas rose less than 3%. What best explains the small move?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-23-09",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "The margin is forecast to narrow to 1.7% from 4.4% in 2026. A calm hurricane season left insurers with plenty of capital, so they compete harder on price. Good years tend to push the next year's prices down.",
+    "id": "2026-12-23:x02",
+    "kind": "today",
+    "options": [
+     "About 12%, up from 4.4%",
+     "About 7%, unchanged",
+     "About 4.4%, up from 1.7%",
+     "About 1.7%, down from 4.4%"
+    ],
+    "prompt": "Swiss Re expects non-life insurers' global underwriting margin in 2027 to be roughly what?",
+    "sector": "financial-services",
+    "storyId": "2026-12-23-18",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 0,
+    "explanation": "The builder has already spent on land and construction, so it cuts prices or offers incentives to find a new buyer. KB Home's gross margin fell to 14.1% from 17%, and it guided lower still for the next quarter.",
+    "id": "2026-12-23:x03",
+    "kind": "today",
+    "options": [
+     "Homes already started must be resold, often with discounts or incentives",
+     "Canceled homes must be demolished",
+     "Builders must repay the buyer's mortgage",
+     "Lenders ban builders from reselling the home"
+    ],
+    "prompt": "KB Home's cancellation rate rose to 25% from 18%. Why does this squeeze a homebuilder's margin?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-23-14",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 2,
+    "explanation": "Contracts for 670 of the 714 megawatts turn the plants into a long, predictable income stream. Clean power that runs around the clock is scarce, and few new large dams are built, so data center owners will commit for decades.",
+    "id": "2026-12-23:x04",
+    "kind": "today",
+    "options": [
+     "The dams are newly built",
+     "Hydro plants need no maintenance",
+     "A cloud company has contracted most of the output for 20 years",
+     "The state government guarantees the purchase price"
+    ],
+    "prompt": "Investors valued old Pennsylvania hydro plants at about $4.8 million per megawatt. What mainly supports that price?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-23-11",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Some ships cross without broadcasting their position, and Saudi Arabia loads part of its crude on the Red Sea. That is why visible traffic understates supply and why attacks have added a risk premium more than a real shortage.",
+    "id": "2026-12-23:x05",
+    "kind": "today",
+    "options": [
+     "Oil is being sent by air",
+     "Some tankers switch off tracking signals, and some crude leaves by other routes",
+     "Iran has replaced all Saudi exports",
+     "Exports are counted before the oil is produced"
+    ],
+    "prompt": "Tanker tracking shows fewer ships crossing Hormuz, yet Goldman Sachs still sees Gulf exports near 22 million barrels a day. How can both be true?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-23-05",
+    "subindustry": "oil-gas-upstream"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "China made 91% of refined magnet rare earths and 94% of high-performance magnets in 2024, so ore mined elsewhere often still depends on Chinese processing. The market itself is small by value; its power comes from being essential in motors, weapons and chip tools.",
+    "id": "2026-12-23:q01",
+    "kind": "today",
+    "options": [
+     "Rare earths are the largest metals market by value",
+     "Other countries have banned rare earth mining",
+     "China dominates refining and magnet making, which take years to build elsewhere",
+     "Chinese rare earths are exported only to the US"
+    ],
+    "prompt": "China may answer the US chip bill with rare earth export limits. Why does this threat carry weight even though other countries also have rare earth deposits?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-23-01",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 0,
+    "explanation": "Core PCE inflation rose to 3.4%, the highest since November 2023. The tempting 3.8% is the headline rate, which includes energy and eased from 3.9% as energy prices fell.",
+    "id": "2026-12-23:q02",
+    "kind": "today",
+    "options": [
+     "3.4%, a three-year high",
+     "2.0%, right at the Fed's target",
+     "3.8%, unchanged from October",
+     "5.0%, in line with the 10-year yield"
+    ],
+    "prompt": "About how fast did US core PCE inflation, the Fed's preferred underlying gauge, run in November 2026?",
+    "sector": "macro",
+    "storyId": "2026-12-23-02",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "A final statement binds the bidders, so the choice moves to Imperial's board and shareholders. It does not force acceptance: the board rejected four earlier proposals, and the shares traded near £36.63, below £40, because the outcome is uncertain.",
+    "id": "2026-12-23:q03",
+    "kind": "today",
+    "options": [
+     "Imperial's board must now accept the offer",
+     "The bidders no longer need antitrust approval",
+     "Shareholders lose the right to decide on the offer",
+     "The bidders cannot raise the price except in narrow cases, such as a rival bid"
+    ],
+    "prompt": "Altria and Japan Tobacco called their £40-a-share proposal for Imperial Brands 'best and final'. What does that change under UK takeover rules?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-23-03",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 1,
+    "explanation": "S&P pointed to shortcomings in executive oversight and risk management after Nvidia disclosed control weaknesses. Its finances were not the complaint: it holds more cash than long-term debt.",
+    "id": "2026-12-23:q04",
+    "kind": "today",
+    "options": [
+     "Its cash had fallen below its long-term debt",
+     "Weak oversight and risk management, including flaws in internal controls",
+     "Demand for its AI chips had collapsed",
+     "It had missed payments on its bonds"
+    ],
+    "prompt": "Nvidia's quarterly revenue rose 103%, yet S&P cut its credit rating to AA-. What was the main reason?",
+    "sector": "tmt",
+    "storyId": "2026-12-23-06",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Long-term power contracts give predictable income, which fits funds seeking steady cash. Oil major shareholders compare those returns with oil and gas projects. Solar does need heavy upfront capital, which is why ownership matters.",
+    "id": "2026-12-23:q05",
+    "kind": "today",
+    "options": [
+     "They pay steady, modest returns that funds want but oil shareholders find low",
+     "They need no upfront capital to build",
+     "They earn more when oil prices rise",
+     "Oil companies are barred from owning them"
+    ],
+    "prompt": "Shell is selling its Silicon Ranch solar stake to Apollo funds for $1.46 billion. Why do contracted solar farms often suit investment funds better than oil majors?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-23-10",
+    "subindustry": "renewables-transition"
+   },
+   {
+    "answer": 2,
+    "explanation": "Powertrain development is a large fixed cost, so a company with shrinking sales struggles to recover it. This is the logic behind Toyota possibly supplying Nissan, as it already does Mazda. Supply does not guarantee sales, and the rival keeps competing.",
+    "id": "2026-12-23:q06",
+    "kind": "today",
+    "options": [
+     "It removes the need to design new car bodies",
+     "It guarantees the carmaker will regain its old market rank",
+     "It saves years of development cost that low volumes could not repay",
+     "It prevents the rival from selling its own hybrids"
+    ],
+    "prompt": "A mid-sized carmaker with falling sales has few hybrids just as buyers want them. A larger rival offers to supply its hybrid system. Which factor matters most in favor of accepting?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-23-04",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Patients lost 20.4% of body weight over 68 weeks, against 14.9% on semaglutide alone and 2.8% on placebo. Beating Wegovy matters because Novo has been losing share to Lilly's Zepbound.",
+    "id": "2026-12-18:q05",
+    "kind": "review",
+    "options": [
+     "About 5%",
+     "About 10%",
+     "About 30%",
+     "About 20%"
+    ],
+    "prompt": "In its main trial, roughly how much weight did patients lose on Novo Nordisk's new Glemway shot?",
+    "sector": "healthcare",
+    "storyId": "2026-12-18-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "Delivery apps take a commission on each order, so the deal only adds profit if it brings incremental sales. Darden, whose Olive Garden joins Uber Eats in early 2027, is betting the reach outweighs the fees; an exclusive deal likely gives it better terms.",
+    "id": "2026-12-19:q06",
+    "kind": "review",
+    "options": [
+     "Whether the app's food photos look better than its own",
+     "Whether the chain can open more restaurants abroad",
+     "Whether the deal raises the chain's credit rating",
+     "Whether delivery brings new orders rather than shifting existing diners to a lower-margin channel"
+    ],
+    "prompt": "A casual-dining chain with thin margins signs an exclusive deal to list its biggest brand on a delivery app. Which factor matters most for whether the deal pays off?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-19-13",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 1,
+    "explanation": "Advancing a bill past a filibuster takes 60 votes, so 56 was not enough. It is the first time the NDAA has failed in more than six decades, and the next version will be written after Democrats take control on January 3.",
+    "id": "2026-12-21:q02",
+    "kind": "review",
+    "options": [
+     "The House had already rejected it twice",
+     "It needed 60 votes to overcome a filibuster",
+     "The president vetoed it",
+     "It needed a two-thirds majority as a budget bill"
+    ],
+    "prompt": "The Senate voted 56-42 on the $1.1 trillion defense bill. Why did it fail even with a majority in favor?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-21-02",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 2,
+    "explanation": "Smelters are paid a fee to turn concentrate into metal, and that fee falls when many plants compete for too little concentrate. Low-cost mines are the largest profit pool because they sell at global prices and keep earning when prices fall. Energy is a major smelter cost, not a missing one.",
+    "id": "2026-12-23:q10",
+    "kind": "profile",
+    "options": [
+     "They own the ore but cannot sell it abroad",
+     "They pay no energy costs, so rivals enter easily",
+     "They earn a processing fee that gets squeezed when mined concentrate is scarce",
+     "They sell only to governments at fixed prices"
+    ],
+    "prompt": "In the metals chain, why do smelters and refiners usually earn thin margins compared with low-cost mines?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "metals-mining"
+   }
+  ]
  }
 }

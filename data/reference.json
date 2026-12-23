@@ -121,6 +121,21 @@
    "ticker": "NYSE: ACN",
    "updated": "2026-12-17"
   },
+  "access-industries": {
+   "businessModel": "Privately held investment group that owns long-term stakes in media, chemicals and technology, including Warner Music Group and DAZN.",
+   "competitors": [
+    "Berkshire Hathaway",
+    "Exor",
+    "Liberty Media"
+   ],
+   "hq": "New York, NY",
+   "name": "Access Industries",
+   "sector": "financial-services",
+   "size": "Owner's net worth about $35B (Forbes, 2026)",
+   "subindustry": "asset-wealth",
+   "ticker": "Private (Len Blavatnik)",
+   "updated": "2026-12-23"
+  },
   "accor": {
    "businessModel": "Franchises and manages hotels owned by others under brands from Ibis to Sofitel and lifestyle brands through Ennismore, earning fees tied to room revenue.",
    "competitors": [
@@ -794,6 +809,22 @@
    "ticker": "Nasdaq: AMAT",
    "updated": "2026-10-27"
   },
+  "applied-systems": {
+   "businessModel": "Sells subscription software that insurance agencies and brokers use to manage customers, policies and daily work.",
+   "competitors": [
+    "Vertafore",
+    "EZLynx",
+    "HawkSoft",
+    "Guidewire"
+   ],
+   "hq": "Chicago, IL",
+   "name": "Applied Systems",
+   "sector": "tmt",
+   "size": "EBITDA above $550M a year (2026)",
+   "subindustry": "software-cloud",
+   "ticker": "Private (GTCR buying majority from Hellman & Friedman)",
+   "updated": "2026-12-23"
+  },
   "applovin": {
    "businessModel": "Runs an advertising platform that uses software to match advertisers with mobile apps and games, earning a share of the ad spending it directs.",
    "competitors": [
@@ -844,6 +875,22 @@
    "subindustry": "renewables-transition",
    "ticker": "Private (venture-backed)",
    "updated": "2026-12-20"
+  },
+  "arclight": {
+   "businessModel": "Raises funds from institutions to buy power plants, transmission and gas infrastructure, earning management fees and a share of profits.",
+   "competitors": [
+    "Brookfield",
+    "LS Power",
+    "Energy Capital Partners",
+    "Global Infrastructure Partners"
+   ],
+   "hq": "Boston, MA",
+   "name": "ArcLight Capital Partners",
+   "sector": "financial-services",
+   "size": "Has owned, controlled or operated about 70 GW of power assets since 2001",
+   "subindustry": "asset-wealth",
+   "ticker": "Private (partner-owned)",
+   "updated": "2026-12-23"
   },
   "ares-capital": {
    "businessModel": "A business development company that lends to middle-market companies and pays most of its income to shareholders, managed externally by Ares.",
@@ -1781,6 +1828,23 @@
    "ticker": "Nasdaq: AVGO",
    "updated": "2026-11-21"
   },
+  "brookfield-renewable": {
+   "businessModel": "Owns and operates hydro, wind, solar and storage assets, sells the power mostly under long contracts, and sells stakes in mature assets to fund new ones.",
+   "competitors": [
+    "NextEra Energy",
+    "Iberdrola",
+    "Enel",
+    "AES",
+    "Orsted"
+   ],
+   "hq": "Hamilton, Bermuda",
+   "name": "Brookfield Renewable Partners",
+   "sector": "energy-materials",
+   "size": "Tens of gigawatts of operating capacity (approx., 2026)",
+   "subindustry": "renewables-transition",
+   "ticker": "NYSE: BEP",
+   "updated": "2026-12-23"
+  },
   "built-brands": {
    "businessModel": "Makes premium protein bars and puffs in its own plants and sells them through retailers and online.",
    "competitors": [
@@ -2387,12 +2451,12 @@
    "updated": "2026-10-23"
   },
   "commerzbank": {
-   "businessModel": "German bank that earns interest on loans to mid-sized companies and retail customers, plus fees from payments, trade finance and securities.",
+   "businessModel": "German bank that earns interest on loans to mid-sized companies and retail customers, plus fees from payments, trade finance and securities. UniCredit now holds around 50% of its shares and is taking control.",
    "competitors": [
     "Deutsche Bank",
     "DZ Bank",
     "Sparkassen group",
-    "UniCredit (HypoVereinsbank)"
+    "ING Germany"
    ],
    "hq": "Frankfurt, Germany",
    "name": "Commerzbank",
@@ -2400,7 +2464,7 @@
    "size": "Assets of roughly €550 billion (approx., 2025); Germany's second-largest listed bank",
    "subindustry": "banking",
    "ticker": "Xetra: CBK",
-   "updated": "2026-11-09"
+   "updated": "2026-12-23"
   },
   "con-edison": {
    "businessModel": "Delivers electricity, gas and steam in New York City and Westchester, earning a regulated return on the grid it builds and owns.",
@@ -4189,6 +4253,22 @@
    "ticker": "LSE: GSK",
    "updated": "2026-11-19"
   },
+  "gtcr": {
+   "businessModel": "Private equity firm that buys and builds companies in financial services, technology, healthcare and business services, earning management fees and a share of gains.",
+   "competitors": [
+    "Warburg Pincus",
+    "Hellman & Friedman",
+    "Advent International",
+    "Thoma Bravo"
+   ],
+   "hq": "Chicago, IL",
+   "name": "GTCR",
+   "sector": "financial-services",
+   "size": "Tens of billions of dollars under management (approx., 2026)",
+   "subindustry": "asset-wealth",
+   "ticker": "Private (partner-owned)",
+   "updated": "2026-12-23"
+  },
   "guardant-health": {
    "businessModel": "Sells blood-based cancer tests, charging per test to patients, insurers and drug companies, plus data services to biopharma.",
    "competitors": [
@@ -5075,6 +5155,23 @@
    "subindustry": "asset-wealth",
    "ticker": "SIX: BAER",
    "updated": "2026-11-23"
+  },
+  "kb-home": {
+   "businessModel": "Builds and sells mostly made-to-order homes for first-time and move-up buyers, and earns smaller fees from mortgages and insurance.",
+   "competitors": [
+    "D.R. Horton",
+    "Lennar",
+    "PulteGroup",
+    "Meritage Homes",
+    "Taylor Morrison"
+   ],
+   "hq": "Los Angeles, CA",
+   "name": "KB Home",
+   "sector": "infrastructure-logistics",
+   "size": "Revenue $5.03B; 10,737 homes delivered (fiscal 2026)",
+   "subindustry": "real-estate-construction",
+   "ticker": "NYSE: KBH",
+   "updated": "2026-12-23"
   },
   "kenmare-resources": {
    "businessModel": "Runs the Moma titanium minerals mine in Mozambique and sells ilmenite, zircon and rutile to pigment, ceramics and titanium producers.",
@@ -6152,6 +6249,22 @@
    "subindustry": "banking",
    "ticker": "BIT: BMPS",
    "updated": "2026-11-23"
+  },
+  "mp-materials": {
+   "businessModel": "Mines and refines rare earths at Mountain Pass, California, and is adding magnet production in Texas, selling materials and magnets to manufacturers.",
+   "competitors": [
+    "Lynas Rare Earths",
+    "China Northern Rare Earth",
+    "USA Rare Earth",
+    "Energy Fuels"
+   ],
+   "hq": "Las Vegas, NV",
+   "name": "MP Materials",
+   "sector": "energy-materials",
+   "size": "Revenue about $200M (2024, approx.)",
+   "subindustry": "metals-mining",
+   "ticker": "NYSE: MP",
+   "updated": "2026-12-23"
   },
   "msc": {
    "businessModel": "Earns freight rates for carrying containers on its global fleet, and also runs port terminals, logistics businesses and MSC Cruises.",
@@ -8355,6 +8468,22 @@
    "ticker": "NYSE: SLGN",
    "updated": "2026-10-20"
   },
+  "silicon-ranch": {
+   "businessModel": "Develops, owns and operates US solar farms and batteries and sells the power under long-term contracts.",
+   "competitors": [
+    "NextEra Energy Resources",
+    "Pine Gate Renewables",
+    "Lightsource bp",
+    "AES"
+   ],
+   "hq": "Nashville, TN",
+   "name": "Silicon Ranch",
+   "sector": "energy-materials",
+   "size": "More than 8.5 GW operating, under construction or contracted (2026)",
+   "subindustry": "renewables-transition",
+   "ticker": "Private (Apollo funds to become largest shareholder)",
+   "updated": "2026-12-23"
+  },
   "sinopec": {
    "businessModel": "China's largest refiner: earns the margin on turning crude into fuels and chemicals and sells fuel through one of the world's biggest filling-station networks, with a smaller oil and gas production business.",
    "competitors": [
@@ -9328,6 +9457,23 @@
    "ticker": "EPA: TTE",
    "updated": "2026-11-19"
   },
+  "toyota": {
+   "businessModel": "Designs, builds and sells cars and trucks worldwide, with a strong lead in hybrids, and earns interest from financing customers' purchases.",
+   "competitors": [
+    "Volkswagen Group",
+    "Hyundai-Kia",
+    "Honda",
+    "General Motors",
+    "BYD"
+   ],
+   "hq": "Toyota City, Japan",
+   "name": "Toyota Motor",
+   "sector": "advanced-industries",
+   "size": "Revenue ¥50.7T (fiscal year to March 2026)",
+   "subindustry": "automotive-mobility",
+   "ticker": "TSE: 7203",
+   "updated": "2026-12-23"
+  },
   "tpg": {
    "businessModel": "Alternative asset manager that earns management fees on capital it invests for pension funds and other investors, plus a share of profits (carried interest) from private equity, credit and real estate funds.",
    "competitors": [
@@ -9765,6 +9911,21 @@
    "ticker": "NASDAQ: URBN",
    "updated": "2026-11-26"
   },
+  "utm-offshore": {
+   "businessModel": "Nigerian energy company leading the country's first floating LNG plant, which will earn money by turning offshore gas into LNG and cooking gas for sale.",
+   "competitors": [
+    "Nigeria LNG",
+    "Golar LNG",
+    "Eni (Congo and Coral FLNG)"
+   ],
+   "hq": "Nigeria",
+   "name": "UTM Offshore",
+   "sector": "energy-materials",
+   "size": "Developing a $2.5B floating LNG plant of 1.5 Mt a year",
+   "subindustry": "midstream-lng",
+   "ticker": "Private",
+   "updated": "2026-12-23"
+  },
   "vanda-pharmaceuticals": {
    "businessModel": "Sells a small portfolio of specialty drugs for sleep and psychiatric disorders and develops new candidates.",
    "competitors": [
@@ -9847,6 +10008,22 @@
    "subindustry": "telecom",
    "ticker": "NYSE: VZ",
    "updated": "2026-10-26"
+  },
+  "versant": {
+   "businessModel": "Owns cable networks including CNBC and MS NOW, earning fees from TV distributors and advertising, plus growing digital platform businesses.",
+   "competitors": [
+    "Fox Corporation",
+    "Warner Bros. Discovery",
+    "Paramount Skydance",
+    "AMC Networks"
+   ],
+   "hq": "New York, NY",
+   "name": "Versant Media Group",
+   "sector": "tmt",
+   "size": "Revenue guidance $6.2B to $6.45B (2026)",
+   "subindustry": "media-entertainment",
+   "ticker": "Nasdaq: VSNT",
+   "updated": "2026-12-23"
   },
   "vertex-pharmaceuticals": {
    "businessModel": "Develops and sells medicines, earning most of its revenue from patented cystic fibrosis drugs, and is expanding into pain, kidney disease and gene-edited therapies.",

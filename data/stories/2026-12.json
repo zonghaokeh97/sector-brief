@@ -9904,5 +9904,575 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-23-01": {
+  "companies": [
+   "mp-materials",
+   "asml"
+  ],
+  "date": "2026-12-23",
+  "headline": "China weighs a rare earth export ban if the US chip bill becomes law, as Trump warns of a large-scale trade war",
+  "numbers": [
+   "China's share of refined magnet rare earths: 91% (2024, IEA)",
+   "China's share of high-performance permanent magnets: 94% (2024, IEA)",
+   "Elements already needing export licenses: 7 of 17",
+   "Current truce on wider curbs ends: January 10"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Rare earths are a small market by value, but the magnets made from them sit inside car motors, wind turbines, weapons and chipmaking tools, and few substitutes exist. China controls the refining step more than the mining step, which is why new mines alone do not remove the dependence. A ban would help producers outside China and hurt carmakers, defense firms and toolmakers such as ASML. The open question is timing: China's pause on its broad October 2025 rules ends on January 10, close to when the bill's fate should be known.",
+  "sources": [
+   {
+    "title": "Reuters via Yahoo Finance: China weighs broader rare earth export curbs",
+    "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+   },
+   {
+    "title": "CNBC: Trump warns AI chip export curbs risk trade war",
+    "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+   },
+   {
+    "title": "Yahoo Finance: Rare earth stocks jump",
+    "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-prospects-of-us-china-trade-tension-flare-up-143202666.html"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "China is considering broad new limits on rare earth exports, up to an outright ban, in answer to the chip export bill that Congress passed on Monday, Reuters reported, citing two people familiar with the matter. Another option would extend Chinese export rules to foreign chipmaking machines that contain Chinese rare earths. President Trump has not said whether he will sign the bill and told The Wall Street Journal it could cause a large-scale trade war. No decision has been announced in Beijing. Shares of US producer MP Materials rose about 6% and USA Rare Earth about 7% early on Wednesday.",
+  "tags": []
+ },
+ "2026-12-23-02": {
+  "companies": [],
+  "date": "2026-12-23",
+  "headline": "US core inflation reaches a three-year high of 3.4%, keeping a January rate hike likely",
+  "numbers": [
+   "Core PCE inflation: 3.4%",
+   "Headline PCE inflation: 3.8%",
+   "Third-quarter GDP growth: 4.3% annualized",
+   "10-year Treasury yield: about 5.02%"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "Falling energy prices are hiding firmer price pressure underneath, especially in services. That matters because the Fed sets rates on the underlying trend, and it already raised rates on December 9. Higher rates for longer hurt homebuilders, car lenders and indebted companies, while savers and cash-rich firms gain. One caution is that confidence is weakening: the Conference Board index fell 10.2 points in December to 92.2, so spending may not stay this strong.",
+  "sources": [
+   {
+    "title": "CNBC: Core inflation accelerated to a three-year high",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   },
+   {
+    "title": "TheStreet Pro: Stock Market Today, Dec. 23",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+   },
+   {
+    "title": "TheStreet Pro: Stock Market Today, Dec. 22",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The Fed's preferred core inflation gauge, which leaves out food and energy, rose 3.4% in November from a year earlier, above the 3.3% forecast and the highest since November 2023. Headline inflation eased to 3.8% from 3.9% as energy goods prices fell 7.9% in the month. Consumer spending rose 0.4%, and third-quarter economic growth was confirmed at a 4.3% annual rate. First-time jobless claims held at 181,000, the joint-lowest since 1969. Markets put the chance of another Fed hike in January at roughly 83% to 85%.",
+  "tags": []
+ },
+ "2026-12-23-03": {
+  "companies": [
+   "imperial-brands",
+   "altria",
+   "japan-tobacco"
+  ],
+  "date": "2026-12-23",
+  "headline": "Altria and Japan Tobacco make a final £40-a-share offer for Imperial Brands, one day before the deadline",
+  "numbers": [
+   "Cash price: £40.00 a share",
+   "Total value with dividends: about £31.3 billion ($40 billion)",
+   "Premium to the November 25 price: 37.6%",
+   "Earlier proposals rejected: 4"
+  ],
+  "order": 3,
+  "sector": "consumer-retail",
+  "soWhat": "Under UK rules a final price can be raised only in narrow cases, such as a rival bid, so the decision now sits with Imperial's board and shareholders. The logic of the deal is cost savings and market access: cigarette volumes are shrinking, so buying a rival is one of the few ways to grow profit. Japan Tobacco would take Imperial's US business. The gap between the share price and the offer shows that investors still see a real chance of failure, because the board has not engaged and antitrust reviews would be long.",
+  "sources": [
+   {
+    "title": "Investing.com/Reuters: Altria, Japan Tobacco lift Imperial Brands bid",
+    "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380"
+   },
+   {
+    "title": "Altria: Best and final offer for Imperial Brands",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-23-altria-announces-best-and-final-offer-for-imperial-brands-plc"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Altria and Japan Tobacco raised their proposal for Imperial Brands to £40 a share in cash and called it best and final. With up to £1.70 of permitted dividends, the package is worth about £31.3 billion ($40 billion), 37.6% above the share price before the interest became public. Imperial's board has rejected four earlier proposals as too low. Its shares rose about 7% to £36.63, still well under the offer. UK takeover rules give the bidders until 5 p.m. on December 24 to make a firm offer, walk away or get an extension.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-23-04": {
+  "companies": [
+   "toyota",
+   "nissan",
+   "honda"
+  ],
+  "date": "2026-12-23",
+  "headline": "Toyota is in early talks to take a stake in Nissan and supply it with hybrid systems, Nikkei reports",
+  "numbers": [
+   "Status: early-stage talks, no agreement",
+   "Nissan's new US plant spending: $1.4 billion",
+   "Existing Toyota hybrid customer: Mazda"
+  ],
+  "order": 4,
+  "sector": "advanced-industries",
+  "soWhat": "Buyers have moved toward hybrids, and Nissan has a thin range of them, while Toyota has decades of scale in the technology. Buying the system would save Nissan years of development cost, and Toyota would spread its own costs over more cars, as it already does by supplying Mazda. A Toyota stake would upset the expected split of Japan's industry into one group around Toyota and another around Honda and Nissan. The open question is whether competition regulators and Honda would accept it.",
+  "sources": [
+   {
+    "title": "Investing.com/Reuters: Toyota and Nissan in talks on tie-up, Nikkei says",
+    "url": "https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Toyota, the world's largest carmaker, is discussing a tie-up that would give it a stake in Nissan, the Nikkei newspaper reported on Wednesday. The two are also looking at Toyota supplying hybrid powertrains to Nissan. The talks are at an early stage, and Toyota said no specific decisions have been made. Nissan is also discussing closer ties with Honda, possibly including shareholdings, according to the report. Nissan lost its place as Japan's third-largest carmaker to Suzuki in 2025.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-23-05": {
+  "companies": [
+   "goldman-sachs"
+  ],
+  "date": "2026-12-23",
+  "headline": "Brent falls almost 3% to about $91 as Trump plays down new strikes on Iran, while Gulf exports hold near 22 million barrels a day",
+  "numbers": [
+   "Brent: about $91, down almost 3%",
+   "Gulf exports: about 22 million barrels a day",
+   "Vessels hit, December 14-20: at least 13",
+   "Brent's fall since October: about $30 a barrel"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "The market is pricing two forces at once: record attacks on ships, and exporters who keep finding ways to deliver. As long as barrels arrive, attacks add a risk premium rather than a true shortage, which is why one sentence from the president can move prices by dollars. Importers in Asia gain from the workarounds, while shipowners and insurers charge more for the danger. The weak point is that the detours are themselves under fire, since Houthi forces keep targeting Saudi energy sites.",
+  "sources": [
+   {
+    "title": "OilPrice: Middle East oil exports hold up despite Hormuz slowdown",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html"
+   },
+   {
+    "title": "OilPrice: Oil prices fall as Trump signals no immediate strikes",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+   },
+   {
+    "title": "CNBC: Stock market live updates",
+    "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Oil gave back most of Tuesday's jump after President Trump said the US and Israel were not planning anything immediate against Iran. Brent traded near $91 on Wednesday after settling at $93.90, and US crude fell about 3% to below $82. Goldman Sachs estimates Gulf exports at about 22 million barrels a day in mid-December, down from roughly 25 million earlier in the month. Some cargoes avoid detection by switching off tracking signals, and some Saudi crude leaves from the Red Sea instead. At least 13 vessels were hit in and around the Strait of Hormuz between December 14 and 20, a weekly record.",
+  "tags": []
+ },
+ "2026-12-23-06": {
+  "companies": [
+   "nvidia"
+  ],
+  "date": "2026-12-23",
+  "headline": "S&P cuts Nvidia's credit rating to AA- over weak oversight, even as its revenue doubles",
+  "numbers": [
+   "New S&P rating: AA-, from AA",
+   "Guarantees to partners: up to $118 billion",
+   "2026 investments: at least $70 billion",
+   "Quarterly revenue: $115.8 billion, up 103%"
+  ],
+  "order": 6,
+  "sector": "tmt",
+  "soWhat": "Ratings usually fall because a company earns less or borrows more; this one fell because of how the company is run. The direct cost is small, since Nvidia's bond spread widened by only 0.06 of a percentage point. The bigger issue is that Nvidia now acts as a financier to its own customers, so its guarantees only look safe while AI demand holds. If Nvidia becomes more careful in 2027, smaller AI cloud firms that rely on its money would feel it first.",
+  "sources": [
+   {
+    "title": "24/7 Wall St. via Yahoo Finance: S&P just cut Nvidia's credit rating",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/p-just-cut-nvidia-credit-131316672.html"
+   },
+   {
+    "title": "CNBC: Nvidia's 2026 investment spree",
+    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "S&P Global Ratings lowered Nvidia one notch to AA- on Tuesday and kept a negative outlook, pointing to shortcomings in executive oversight and risk management. Nvidia disclosed material weaknesses in its internal controls on December 4 and faces several investigations into export compliance, which have not established violations. Its finances remain strong, with quarterly revenue up 103% to $115.8 billion and more cash than long-term debt. It has also guaranteed up to $118 billion of partners' data center obligations, none of which it has had to pay. CNBC counts at least $70 billion of Nvidia investments in 2026, mostly in AI companies that often buy its chips.",
+  "tags": []
+ },
+ "2026-12-23-07": {
+  "companies": [
+   "spacex",
+   "nvidia",
+   "apollo-global-management"
+  ],
+  "date": "2026-12-23",
+  "headline": "SpaceX plans to buy about $250 billion of Nvidia chips in 2027, a third of Nvidia's projected sales, the New York Times reports",
+  "numbers": [
+   "Reported 2027 chip purchases: about $250 billion",
+   "Share of Nvidia's projected sales: about one-third",
+   "SpaceX's current fleet: about 2 million Nvidia chips"
+  ],
+  "order": 7,
+  "sector": "tmt",
+  "soWhat": "One buyer providing a third of sales is a strength in a boom and a serious risk in a slowdown, because Nvidia would have little to replace it. Leasing through a trust moves the upfront cost to lenders, who then depend on SpaceX's rent and on how well the chips hold their value. Smaller cloud firms lose out if the largest customer gets better prices and earlier delivery. It is unclear whether the $250 billion includes chips already covered by the lease.",
+  "sources": [
+   {
+    "title": "Oninvest: SpaceX plans to purchase $250 billion of Nvidia chips, NYT",
+    "url": "https://en.oninvest.com/article/spacex-plans-to-purchase-250-billion-worth-of-nvidia-chips-in-2027-nyt"
+   },
+   {
+    "title": "The Defiant: SpaceX on track for $250B in Nvidia chips",
+    "url": "https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "SpaceX is on track to buy about $250 billion of Nvidia chips next year, according to a New York Times report that neither company has confirmed. That would be roughly a third of Nvidia's projected $700 billion of sales and make SpaceX its largest customer. Sources told the newspaper that SpaceX gets unusually large discounts and faster delivery, while Nvidia says it sells at fixed prices and fills orders as they come. SpaceX rents computing power to rivals including Anthropic and Google, and AI is now its largest source of revenue. Part of its chip supply is bought by an Apollo-managed trust and leased to SpaceX for about five years.",
+  "tags": []
+ },
+ "2026-12-23-08": {
+  "companies": [
+   "commerzbank",
+   "unicredit"
+  ],
+  "date": "2026-12-23",
+  "headline": "Commerzbank's chief executive and three other top managers agree to leave as UniCredit takes control",
+  "numbers": [
+   "Takeover value: €35 billion",
+   "UniCredit's holding: around 50%",
+   "Top managers leaving: 4 of 7"
+  ],
+  "order": 8,
+  "sector": "financial-services",
+  "soWhat": "Large cross-border bank mergers are rare in Europe because governments, unions and separate national rules get in the way. UniCredit already owns HypoVereinsbank in Germany, so most of the gain would come from combining two overlapping German networks. That helps UniCredit's shareholders and puts branch and head-office jobs at risk. An agreed exit avoids a public fight, but keeping mid-sized German business customers through the change is the harder task.",
+  "sources": [
+   {
+    "title": "Euronews via Newswav: Commerzbank CEO to step down amid takeover by UniCredit",
+    "url": "https://newswav.com/article/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit-A2612_45HqBV"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Commerzbank chief executive Bettina Orlopp, her deputy, the finance chief and the head of human resources have offered to end their contracts, the German bank said late on Monday. They will stay until successors are named, and the agreements are due to be signed after a shareholder meeting planned for early February. In return, UniCredit dropped its request for a no-confidence vote against all seven management board members. The Italian bank now holds around 50% of Commerzbank after a long hostile campaign. The takeover values Commerzbank at €35 billion and has approval from the European Central Bank and the EU.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-23-09": {
+  "companies": [
+   "qatarenergy",
+   "nakilat"
+  ],
+  "date": "2026-12-23",
+  "headline": "Two LNG tankers are attacked near Hormuz, but European gas rises less than 3% despite record-low storage",
+  "numbers": [
+   "European gas high on Wednesday: €71.94 per MWh",
+   "EU storage: under 56% full",
+   "Five-year average for the date: 74%",
+   "December price change: down nearly 20%"
+  ],
+  "order": 9,
+  "sector": "energy-materials",
+  "soWhat": "LNG is harder to reroute than oil, because Qatar's plants have no pipeline around the strait. The muted price move shows that traders expect Qatari output to keep recovering and Asian buyers to resist high prices. The danger is the thin cushion: with storage this low, a cold spell or a longer stoppage would hit Europe quickly. Sellers with supply outside the Gulf, mainly in the US and Australia, gain bargaining power each time the route looks unsafe.",
+  "sources": [
+   {
+    "title": "Bloomberg via Insurance Journal: Two LNG tanker attacks near Hormuz jolt European gas market",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/23/896948.htm"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Two liquefied natural gas carriers were hit near the Strait of Hormuz on Tuesday. One caught fire near Khor Fakkan in the UAE and the blaze was put out; the other, Al Shamal, which is part-owned by Qatar's gas shipping company, was damaged in the Gulf with no injuries. European gas futures rose as much as 2.6% to €71.94 per megawatt-hour on Wednesday. Prices have still fallen nearly 20% in December, though they are double last winter's level. European storage is less than 56% full, the lowest on record for this time of year, against a five-year average of 74%.",
+  "tags": []
+ },
+ "2026-12-23-10": {
+  "companies": [
+   "shell",
+   "apollo-global-management",
+   "silicon-ranch"
+  ],
+  "date": "2026-12-23",
+  "headline": "Shell sells its last 31% of US solar developer Silicon Ranch to Apollo funds for $1.46 billion",
+  "numbers": [
+   "Sale price: $1.46 billion for 31%",
+   "Shell's expected net value: about $1.28 billion",
+   "Silicon Ranch portfolio: more than 8.5 GW"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "Solar farms with long contracts pay steady but modest returns, which suits investment funds better than an oil major whose shareholders compare them with oil and gas projects. Shell is keeping the parts of power where its trading skill counts, such as gas plants, batteries and electricity trading. BP and Equinor have also cut back, while TotalEnergies keeps buying. The result is that renewable assets are moving from oil companies to private capital, not that they have stopped attracting money.",
+  "sources": [
+   {
+    "title": "OilPrice: Shell ditches more renewable energy assets",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "Shell agreed to sell its remaining 31% stake in Silicon Ranch, a US solar and battery developer, to funds managed by Apollo for $1.46 billion. Shell expects about $1.28 billion after closing adjustments, with completion in the first half of 2027. Apollo's funds would become the largest shareholder. Silicon Ranch has more than 8.5 gigawatts operating, being built or under contract. Shell also sold its European onshore renewables business to TotalEnergies on December 1 and agreed in July to sell India's Sprng Energy for $1.8 billion.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-23-11": {
+  "companies": [
+   "arclight",
+   "brookfield-renewable"
+  ],
+  "date": "2026-12-23",
+  "headline": "ArcLight and North Carolina's state fund buy 65% of Brookfield hydro plants valued at $3.4 billion",
+  "numbers": [
+   "Portfolio value: about $3.4 billion",
+   "Capacity: 714 MW",
+   "Contracted to a cloud company: 670 MW for 20 years",
+   "Price per MW: about $4.8 million"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "The price works out at about $4.8 million per megawatt, a high figure for plants built many decades ago. What buyers are paying for is the contract: a cloud company needs clean power around the clock, and almost no new large dams are being built. For Brookfield, selling most of the ownership while keeping the operating role frees money for new projects. For a public fund, 20 years of contracted income looks more like a bond than a bet on power prices.",
+  "sources": [
+   {
+    "title": "ArcLight: Acquisition of 65% interest in US hydroelectric portfolio",
+    "url": "https://www.prnewswire.com/news-releases/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-us-hydroelectric-portfolio-302973896.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "ArcLight and the North Carolina Investment Authority acquired 65% of a Brookfield hydroelectric portfolio in Pennsylvania at a total value of about $3.4 billion. The three facilities, Safe Harbor, Holtwood and Wallenpaupack, can produce 714 megawatts and sell into PJM, the largest US power market. The state fund is putting in nearly $1 billion. Brookfield keeps 10% and will go on running the plants, while another institution takes the remaining 25%. A large cloud company has signed 20-year contracts for 670 megawatts from two of the sites.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-23-12": {
+  "companies": [
+   "applied-systems",
+   "gtcr"
+  ],
+  "date": "2026-12-23",
+  "headline": "GTCR agrees to buy a majority of insurance software maker Applied Systems from Hellman & Friedman",
+  "numbers": [
+   "Annual EBITDA: more than $550 million",
+   "Possible value reported in September: up to $10 billion",
+   "Value in 2014: about $1.8 billion"
+  ],
+  "order": 12,
+  "sector": "tmt",
+  "soWhat": "Software built for one industry is hard to replace, because an agency's daily work and client records live inside it. That gives steady renewals, which is what lets buyers fund such deals with debt. At $10 billion the price would be about 18 times EBITDA. GTCR is also buying CCC, which makes insurance claims software, so it is building a wide position in insurance technology. The main uncertainty is whether AI strengthens these systems of record or makes them easier to rebuild.",
+  "sources": [
+   {
+    "title": "Reuters via Insurance Journal: GTCR nears deal to acquire Applied Systems",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/23/896969.htm"
+   },
+   {
+    "title": "Applied Systems: Definitive agreement to be acquired by GTCR",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426765/27604/en/applied-systems-signs-definitive-agreement-to-be-acquired-by-gtcr.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Private equity firm GTCR signed an agreement to buy a majority stake in Applied Systems, whose software runs customer records and policies for insurance agencies and brokers. Hellman & Friedman, which bought the company in 2014 at a value of about $1.8 billion, will keep a minority stake. Terms were not disclosed, but Reuters reported in September that a sale could value Applied at up to $10 billion. The company earns more than $550 million a year in EBITDA. Closing is expected in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-23-13": {
+  "companies": [
+   "woodside"
+  ],
+  "date": "2026-12-23",
+  "headline": "Woodside ships the first LNG from its $12.5 billion Scarborough project, with the cargo bound for Japan",
+  "numbers": [
+   "Project cost: $12.5 billion",
+   "Capacity: 8 million tons a year",
+   "Woodside's stake: 74.9%",
+   "Cash flow target, 2027-2032: over $40 billion"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "The timing is good for Woodside, because Qatar's force majeure has been extended into 2027 and Asian buyers want supply that does not pass through Hormuz. The switch from building to selling also turns years of spending into cash. The advantage may not last: Canberra expects LNG earnings to drop next fiscal year as supply recovers and prices ease. Projects that start before the wave of new plants later in the decade have the best chance of recovering their costs early.",
+  "sources": [
+   {
+    "title": "OilPrice: Woodside ships first LNG from Scarborough",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Woodside Energy has started shipping liquefied natural gas from the Scarborough project in Western Australia. The $12.5 billion development can produce 8 million tons a year, and the first cargo is going to Japan. Woodside owns 74.9%, with JERA and LNG Japan among its partners. The company wants to raise its LNG export capacity by more than 30% by 2032 and expects over $40 billion of adjusted operating cash flow from 2027 to 2032. Australia's government expects LNG export earnings to rise by a third this fiscal year to the equivalent of $49 billion.",
+  "tags": []
+ },
+ "2026-12-23-14": {
+  "companies": [
+   "kb-home"
+  ],
+  "date": "2026-12-23",
+  "headline": "KB Home's orders drop 24% and it delays its 2027 forecast as US buyers cancel more contracts",
+  "numbers": [
+   "Net orders: 1,827, down 24%",
+   "Cancellation rate: 25%, up from 18%",
+   "Housing gross margin: 14.1%, down from 17.0%",
+   "Next-quarter margin guide: 11.2% to 12.8%"
+  ],
+  "order": 14,
+  "sector": "infrastructure-logistics",
+  "soWhat": "A builder commits to land and labor before a home sells, so when buyers walk away it must cut prices or offer cheaper mortgages to move the house. That shows up first in margins, then in fewer new projects. Lennar reported the same pattern last week, which points to a market problem rather than one company's mistake. Suppliers and subcontractors are likely to feel the slowdown next, while large builders with little debt can buy land cheaply.",
+  "sources": [
+   {
+    "title": "KB Home: Fourth quarter 2026 results",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, December 23",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "US homebuilder KB Home reported quarterly revenue of $1.54 billion, down 9%, and earnings of $1.07 a share, down from $1.55. Net orders fell 24% to 1,827 homes, and cancellations rose to 25% of gross orders from 18%. Its gross margin on homes narrowed to 14.1% from 17%. For the current quarter it expects a margin of only 11.2% to 12.8%, and it put off full-year guidance until its next report. The average 30-year mortgage rate is about 7.3%.",
+  "tags": []
+ },
+ "2026-12-23-15": {
+  "companies": [
+   "johnson-johnson",
+   "abbvie"
+  ],
+  "date": "2026-12-23",
+  "headline": "J&J leads the race for three-target myeloma drugs with ramantamig, which it says could top $15 billion in peak sales",
+  "numbers": [
+   "J&J's peak-year sales estimate: more than $15 billion",
+   "Complete response or better: 19 of 21 patients",
+   "Severe side effects: 16 of 21 patients",
+   "Phase 2 and 3 studies underway: 5"
+  ],
+  "order": 15,
+  "sector": "healthcare",
+  "soWhat": "J&J already sells several leading myeloma drugs, including Darzalex, Talvey and Carvykti, so ramantamig is partly a way to replace its own products before patents expire. An injection given every month or two is far simpler to deliver than cell therapy, which is made separately for each patient. That could widen use to community clinics and pressure cell therapy makers. The results are early and from few patients, so how long remissions last is still unknown.",
+  "sources": [
+   {
+    "title": "CNBC: New drugs could reshape treatment for a common blood cancer",
+    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Johnson & Johnson's ramantamig is the first antibody that binds three targets at once to reach late-stage testing in multiple myeloma, a blood cancer with about 36,000 new US cases expected this year. In an early study of 21 newly diagnosed patients treated with a combination that included the drug, 19 had a complete response or better. All 21 had no detectable cancer cells at a sensitivity of one in 100,000. Sixteen had at least one severe side effect, and J&J is dropping one drug from the mix in the next phase. AbbVie with Ichnos Glenmark, and China's Innovent, are developing rivals.",
+  "tags": []
+ },
+ "2026-12-23-16": {
+  "companies": [
+   "stripe"
+  ],
+  "date": "2026-12-23",
+  "headline": "Stripe's stablecoin unit Bridge wins final approval for a US national trust bank",
+  "numbers": [
+   "Reported price Stripe paid for Bridge: $1.1 billion (2024)",
+   "National bank charter applications in 2025: 18",
+   "Time from conditional to final approval: about 10 months"
+  ],
+  "order": 16,
+  "sector": "financial-services",
+  "soWhat": "A federal charter replaces a patchwork of state money-transmitter licenses with one national regulator, which makes it cheaper to launch and easier to win large business customers. Stripe can now control more of the payment chain, from the merchant's checkout to the digital dollar itself. Issuers typically earn interest on the reserves behind their coins, so scale is worth a lot. Banks worry that deposits, their cheapest funding, could drift into stablecoins.",
+  "sources": [
+   {
+    "title": "Banking Dive: Stripe's Bridge lands bank charter",
+    "url": "https://www.bankingdive.com/news/stripes-bridge-lands-bank-charter/886595/"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Bridge, the stablecoin company owned by Stripe, received final approval for a national trust bank from the US Office of the Comptroller of the Currency on Monday. The new bank will issue dollar-backed stablecoins and hold them for customers. Existing issuance will move there over the coming weeks. Coinbase, Circle and Ripple also won final charters this year. Consumer groups and bank trade associations objected, warning of lighter scrutiny and risks to the banking system.",
+  "tags": []
+ },
+ "2026-12-23-17": {
+  "companies": [
+   "utm-offshore",
+   "petrochina"
+  ],
+  "date": "2026-12-23",
+  "headline": "Nigeria approves a $2.5 billion floating LNG plant to export gas that is now burned off",
+  "numbers": [
+   "Cost: $2.5 billion",
+   "LNG output: 1.5 million tons a year",
+   "PetroChina's share of LNG: 80% for 15 years",
+   "First gas: second quarter of 2031"
+  ],
+  "order": 17,
+  "sector": "energy-materials",
+  "soWhat": "Gas that comes up with oil is often burned because building pipelines to shore costs too much. A floating plant brings the processing to the field, turning waste into export income with less construction on land. Chinese buyers gain supply that avoids the Gulf, and the project keeps its cooking gas output in Nigeria, which still imports some. The project has already slipped by years and shrunk from 1.8 million tons, so delivery on time is the main risk.",
+  "sources": [
+   {
+    "title": "OilPrice: Nigeria bets $2.5 billion on turning wasted gas into exports",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "State oil company NNPC, UTM and the Delta State government approved Nigeria's first floating LNG plant on Tuesday. It will cost $2.5 billion and produce 1.5 million tons of LNG and 300,000 tons of gas liquids a year from the offshore Yoho field. PetroChina has agreed to buy 80% of the LNG for 15 years, although a final sales contract is not yet signed. A group of 11 lenders led by the African Export-Import Bank is providing finance. First gas is expected in the second quarter of 2031.",
+  "tags": []
+ },
+ "2026-12-23-18": {
+  "companies": [
+   "swiss-re",
+   "allianz"
+  ],
+  "date": "2026-12-23",
+  "headline": "Insurers' underwriting margins are set to shrink to 1.7% in 2027 as a quiet disaster year pushes prices down",
+  "numbers": [
+   "Underwriting margin forecast: 1.7% in 2027, from 4.4%",
+   "Insured disaster losses in 2026: $90 billion",
+   "High-risk Hormuz war cover: up to 12.5% of ship value"
+  ],
+  "order": 18,
+  "sector": "financial-services",
+  "soWhat": "Insurance moves in cycles. Good years build up capital, that capital competes for business, and prices fall until large losses remove it again. Companies buying property cover gain now, while insurers must lean more on investment income, which higher interest rates support. War risk cover is lucrative but too small to offset falling property rates. A major typhoon or flood as El Niño develops could turn the cycle quickly.",
+  "sources": [
+   {
+    "title": "CNBC: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Swiss Re expects global non-life insurers' underwriting margin to fall to 1.7% in 2027 from 4.4% in 2026. Insured losses from natural disasters dropped to $90 billion this year from $112 billion, the first time in seven years below $100 billion, mainly because the Atlantic hurricane season was calm. Commercial insurance rates fell 1% to 10% across much of Asia in the third quarter, according to Aon. War cover is the exception: some high-risk ships near Hormuz were quoted 7.5% to 12.5% of their value, against 0.15% to 0.25% before the conflict.",
+  "tags": []
+ },
+ "2026-12-23-19": {
+  "companies": [
+   "versant",
+   "access-industries",
+   "comcast"
+  ],
+  "date": "2026-12-23",
+  "headline": "Len Blavatnik agrees to buy Brian Roberts' high-vote shares in CNBC owner Versant, gaining a third of the votes",
+  "numbers": [
+   "Voting power sold: 33.3%",
+   "Versant share move: up more than 5%",
+   "Versant quarterly revenue: $1.6 billion, down about 4%"
+  ],
+  "order": 19,
+  "sector": "tmt",
+  "soWhat": "Special share classes let a holder control far more votes than their money would normally buy, so selling them moves influence without a full takeover. Versant's cable channels still generate cash but lose subscribers each year; revenue fell about 4% last quarter. Blavatnik's group also owns Warner Music and has a stake in the DAZN sports service. The open question is whether he stays a passive holder or later uses the votes to push for deals.",
+  "sources": [
+   {
+    "title": "CNBC: Brian Roberts to sell Versant stake to Len Blavatnik",
+    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html"
+   },
+   {
+    "title": "Barrett Media: Versant third-quarter revenue",
+    "url": "https://barrettmedia.com/2026/11/03/versant-revenue-decline-3rd-quarter/"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "Comcast co-chief executive Brian Roberts will sell all his Class B shares in Versant to a company tied to Len Blavatnik's Access Industries, for an undisclosed price. The shares carry 33.3% of the voting power in Versant, which owns CNBC and MS NOW and was spun out of Comcast in January. Access will have no role in running the business. The deal should close in the first quarter of 2027, and Versant shares rose more than 5%. Roberts said the planned split of NBCUniversal from Comcast in mid-2027 made this the right moment.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-23-20": {
+  "companies": [
+   "amazon",
+   "uber",
+   "instacart"
+  ],
+  "date": "2026-12-23",
+  "headline": "A federal judge blocks New York City's limits on dropping delivery drivers, a win for Amazon, Uber and Instacart",
+  "numbers": [
+   "Planned start of the blocked law: January 17",
+   "Companies that sued: 3"
+  ],
+  "order": 20,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Delivery apps depend on being able to add and remove drivers quickly, because that keeps labor a variable cost. A just-cause rule would move drivers a step closer to employees, with more process and more cost. The city lost a similar case on ride-hailing in July and has appealed, so the legal limits on city rules are still being drawn. If the reasoning holds up, cities elsewhere will find it harder to protect app workers without state or federal law.",
+  "sources": [
+   {
+    "title": "Reuters via Insurance Journal: Judge blocks NY City delivery driver law",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/23/896888.htm"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "A federal judge in Manhattan blocked a New York City law that would have required delivery apps to show just cause before removing a driver, and in some cases to give notice. The law was due to start on January 17. The judge found that it would interfere with the companies' existing contracts with drivers, which the US Constitution protects. The block stays while the lawsuit by Amazon, Uber and Instacart continues. A separate city law on Amazon's use of subcontracted couriers, passed last week, is not affected.",
+  "tags": []
  }
 }
