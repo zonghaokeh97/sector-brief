@@ -909,6 +909,23 @@
    "ticker": "Nasdaq: ARCC",
    "updated": "2026-10-27"
   },
+  "ares-management": {
+   "businessModel": "Manages credit, real estate, private equity and infrastructure funds for investors, earning management fees on assets and a share of profits.",
+   "competitors": [
+    "Apollo Global Management",
+    "Blackstone",
+    "KKR",
+    "Blue Owl Capital",
+    "Brookfield Asset Management"
+   ],
+   "hq": "Los Angeles, California",
+   "name": "Ares Management",
+   "sector": "financial-services",
+   "size": "About $691B of assets under management (Sept 30, 2026)",
+   "subindustry": "asset-wealth",
+   "ticker": "NYSE: ARES",
+   "updated": "2026-12-24"
+  },
   "arm-holdings": {
    "businessModel": "Designs CPU architectures and chip blueprints and earns license fees plus a royalty on every chip shipped using its designs.",
    "competitors": [
@@ -1173,6 +1190,23 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NYSE: AZO",
    "updated": "2026-12-08"
+  },
+  "avic": {
+   "businessModel": "State-owned group that builds military and civil aircraft and parts. It sells mainly to the Chinese government and exports through its trading arm, CATIC.",
+   "competitors": [
+    "Lockheed Martin",
+    "Dassault Aviation",
+    "Boeing",
+    "Saab",
+    "United Aircraft Corporation"
+   ],
+   "hq": "Beijing, China",
+   "name": "Aviation Industry Corporation of China (AVIC)",
+   "sector": "advanced-industries",
+   "size": "Revenue of roughly $80B or more (approx., 2023)",
+   "subindustry": "aerospace-defense",
+   "ticker": "Private (Chinese state-owned)",
+   "updated": "2026-12-24"
   },
   "axon-enterprise": {
    "businessModel": "Sells Tasers, body cameras and drones to police, then earns recurring subscription revenue for cloud evidence storage and software.",
@@ -3481,6 +3515,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE/Oslo: EQNR",
    "updated": "2026-11-25"
+  },
+  "essilorluxottica": {
+   "businessModel": "Makes eyeglass lenses and frames, including Ray-Ban and Oakley, and sells them through opticians and its own stores. It also makes smart glasses with Meta.",
+   "competitors": [
+    "Hoya",
+    "Zeiss",
+    "Safilo",
+    "Kering Eyewear",
+    "Warby Parker"
+   ],
+   "hq": "Paris, France",
+   "name": "EssilorLuxottica",
+   "sector": "healthcare",
+   "size": "Revenue of about €26.5B (2024, approx.)",
+   "subindustry": "medtech",
+   "ticker": "Euronext Paris: EL",
+   "updated": "2026-12-24"
   },
   "evgo": {
    "businessModel": "Builds and runs public DC fast-charging stations and earns per-kilowatt-hour charging fees, subscriptions and partner payments.",
@@ -5895,6 +5946,23 @@
    "ticker": "NYSE: MMS",
    "updated": "2026-10-25"
   },
+  "mazda": {
+   "businessModel": "Designs, builds and sells cars and SUVs, with North America as its largest market, and buys hybrid systems from partner Toyota.",
+   "competitors": [
+    "Subaru",
+    "Honda",
+    "Nissan",
+    "Hyundai-Kia",
+    "Toyota"
+   ],
+   "hq": "Hiroshima, Japan",
+   "name": "Mazda Motor",
+   "sector": "advanced-industries",
+   "size": "About 1.3 million cars sold a year (approx., 2024)",
+   "subindustry": "automotive-mobility",
+   "ticker": "TSE: 7261",
+   "updated": "2026-12-24"
+  },
   "mediatek": {
    "businessModel": "Designs chips for smartphones, TVs and connected devices without owning factories, and increasingly co-designs custom AI chips for cloud companies.",
    "competitors": [
@@ -7336,6 +7404,23 @@
    "ticker": "Private (SAP in exclusive talks to acquire)",
    "updated": "2026-12-22"
   },
+  "pjm-interconnection": {
+   "businessModel": "Runs the high-voltage grid and the wholesale power and capacity markets in its region, covering its costs with fees on the companies that use them.",
+   "competitors": [
+    "MISO",
+    "ERCOT",
+    "New York ISO",
+    "ISO New England",
+    "Southwest Power Pool"
+   ],
+   "hq": "Audubon, Pennsylvania",
+   "name": "PJM Interconnection",
+   "sector": "energy-materials",
+   "size": "Serves about 65 million people in 13 states and Washington, D.C.",
+   "subindustry": "power-utilities",
+   "ticker": "Private (member-run nonprofit)",
+   "updated": "2026-12-24"
+  },
   "polestar": {
    "businessModel": "Premium electric-car brand controlled by Geely, selling vehicles mainly in Europe and Asia through online and retail channels.",
    "competitors": [
@@ -8518,6 +8603,22 @@
    "ticker": "KRX: 000660",
    "updated": "2026-10-30"
   },
+  "sk-square": {
+   "businessModel": "An investment holding company in the SK Group that gains from the value of and dividends from its holdings, mainly SK hynix, and from selling other businesses.",
+   "competitors": [
+    "Samsung C&T",
+    "LG Corp",
+    "SK Inc",
+    "SoftBank Group"
+   ],
+   "hq": "Seoul, South Korea",
+   "name": "SK Square",
+   "sector": "financial-services",
+   "size": "Largest shareholder of SK hynix, with a stake of about 20% (approx.)",
+   "subindustry": "asset-wealth",
+   "ticker": "KRX: 402340",
+   "updated": "2026-12-24"
+  },
   "skydance": {
    "businessModel": "Makes and licenses films and TV shows, sells streaming subscriptions, and earns advertising and carriage fees from TV networks including CBS and CNN.",
    "competitors": [
@@ -9439,6 +9540,22 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NYSE: TJX",
    "updated": "2026-11-19"
+  },
+  "tmap-mobility": {
+   "businessModel": "Runs South Korea's most-used navigation app and earns money from in-car software, mobility data, driving-linked insurance and other transport services.",
+   "competitors": [
+    "Kakao Mobility",
+    "Naver Map",
+    "Google Maps",
+    "Apple Maps"
+   ],
+   "hq": "Seoul, South Korea",
+   "name": "TMAP Mobility",
+   "sector": "tmt",
+   "size": "Valued at about KRW 730B (Dec 2026)",
+   "subindustry": "internet-platforms",
+   "ticker": "Private (Goldman Sachs buying 81.5%)",
+   "updated": "2026-12-24"
   },
   "totalenergies": {
    "businessModel": "An integrated energy company that earns most of its profit from producing oil and gas and selling LNG, plus refining, chemicals, fuel retail and a growing power business.",
@@ -10414,6 +10531,22 @@
    "subindustry": "travel-hospitality",
    "ticker": "Private (China Southern 55%)",
    "updated": "2026-11-25"
+  },
+  "xplr-infrastructure": {
+   "businessModel": "Owns contracted US wind, solar and battery projects operated by NextEra Energy and earns income from selling their power under long-term contracts.",
+   "competitors": [
+    "Clearway Energy",
+    "Brookfield Renewable",
+    "AES",
+    "Ormat Technologies"
+   ],
+   "hq": "Juno Beach, Florida",
+   "name": "XPLR Infrastructure",
+   "sector": "energy-materials",
+   "size": "About 10 GW net of contracted wind, solar and storage (Dec 2026)",
+   "subindustry": "renewables-transition",
+   "ticker": "NYSE: XIFR (being acquired by an Ares fund)",
+   "updated": "2026-12-24"
   },
   "xrg": {
    "businessModel": "Invests ADNOC's capital in gas, LNG and chemicals assets outside the UAE, earning returns from production and sales.",

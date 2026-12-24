@@ -10474,5 +10474,535 @@
   "subindustry": "transport-logistics",
   "summary": "A federal judge in Manhattan blocked a New York City law that would have required delivery apps to show just cause before removing a driver, and in some cases to give notice. The law was due to start on January 17. The judge found that it would interfere with the companies' existing contracts with drivers, which the US Constitution protects. The block stays while the lawsuit by Amazon, Uber and Instacart continues. A separate city law on Amazon's use of subcontracted couriers, passed last week, is not affected.",
   "tags": []
+ },
+ "2026-12-24-01": {
+  "companies": [
+   "mp-materials"
+  ],
+  "date": "2026-12-24",
+  "headline": "The US and China extend their trade truce by six months to July 10, and rare earth stocks fall",
+  "numbers": [
+   "New truce end date: July 10, 2027",
+   "Previous end date: January 10, 2027",
+   "Peak US tariffs on Chinese goods in the trade war: 145%",
+   "MP Materials before the open: down about 5%"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "The extension removes the most immediate risk for companies that rely on Chinese magnets or sell farm goods to China, but it is a pause and not a settlement. Carmakers, chip toolmakers and US farmers gain planning time. Rare earth producers outside China lose some of the scarcity premium in their shares, because their case is strongest when Chinese supply looks unsafe. The open question is the chip export bill that Congress has passed: President Trump has not said whether he will sign it, and China has threatened countermeasures.",
+  "sources": [
+   {
+    "title": "CNBC: US-China trade truce extended by six months",
+    "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+   },
+   {
+    "title": "Supply Chain Dive: US, China extend trade truce",
+    "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
+   },
+   {
+    "title": "Yahoo Finance: Rare earth stocks sink",
+    "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Washington and Beijing agreed on Wednesday to keep their trade truce in place until July 10, 2027. It had been due to end on January 10. The original October 2025 deal lowered some US tariffs, eased Chinese limits on rare earth exports and suspended US fees on China-linked ships. It is not yet clear what China agreed to do under the extension. MP Materials fell about 5% before the market opened on Thursday, and USA Rare Earth fell about 8%, a day after reports that Beijing was weighing an export ban had lifted them.",
+  "tags": []
+ },
+ "2026-12-24-02": {
+  "companies": [
+   "pjm-interconnection"
+  ],
+  "date": "2026-12-24",
+  "headline": "The largest US power grid falls 16 GW short of its reliability target, and its watchdog wants new data center hookups stopped",
+  "numbers": [
+   "Shortfall for 2029/30: 16.3 GW, up from 6.8 GW",
+   "Capacity price: $337.83 per MW-day, at the cap",
+   "Expected reserve margin: 8.0% against a 20.4% target",
+   "Data center effect on capacity costs, January-November 2026: $7.52 billion"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "A capacity auction pays power plants to be available years ahead, and high prices are meant to attract new ones. Here the price is capped, turbines and grid connections are slow to get, and data centers arrive faster than plants can be built. Owners of existing plants gain from top prices, while households share the cost of a shortage they did not cause. A pause on hookups would push data centers to bring their own generation or move elsewhere. The open question is whether regulators will accept slower data center growth to protect other customers.",
+  "sources": [
+   {
+    "title": "OilPrice: PJM watchdog wants data center hookups stopped",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html"
+   },
+   {
+    "title": "Ask the Grid: PJM's capacity shortfall more than doubles",
+    "url": "https://askthegrid.com/stories/pjm-december-capacity-auction"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "PJM, which runs the grid for about 65 million people in 13 states and Washington, D.C., bought 16.3 gigawatts less capacity than it needs for 2029/30. The gap was 6.8 gigawatts in July's auction. The price hit its cap for the fourth time in a row, at $337.83 per megawatt-day, yet newly built plants supplied only about 1 gigawatt. PJM's independent market monitor said the grid should immediately stop connecting large data centers it cannot serve reliably. PJM has warned that some areas could face controlled outages on peak days as early as summer 2027.",
+  "tags": []
+ },
+ "2026-12-24-03": {
+  "companies": [
+   "xplr-infrastructure",
+   "ares-management",
+   "nextera-energy"
+  ],
+  "date": "2026-12-24",
+  "headline": "Ares agrees to buy wind and solar owner XPLR Infrastructure for $11 a unit, double its last price",
+  "numbers": [
+   "Price: $11.00 a unit in cash, about a 100% premium",
+   "Portfolio: about 10 GW across 28 states",
+   "New Ares equity: about $1.5 billion",
+   "Convertible financing to be cleared: about $3.3 billion"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "XPLR was a yieldco, a listed company that buys finished power projects and pays out most of the cash. That model depends on cheap capital, and higher interest rates plus financing deals that were due to be bought out left little for unitholders. The assets themselves still earn steady contracted income, so a private owner with patient money can value them more highly than the stock market did. The deal follows Apollo's purchase of Shell's Silicon Ranch stake this week, another case of renewable assets moving to private capital. XPLR can look for a better offer for 45 days.",
+  "sources": [
+   {
+    "title": "XPLR Infrastructure: To be acquired by Ares",
+    "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "An Ares infrastructure fund will buy all publicly traded units of XPLR Infrastructure, formerly NextEra Energy Partners, for $11 each in cash. That is about 100% above Wednesday's close of $5.51. XPLR owns about 10 gigawatts of contracted US wind, solar and battery assets. Ares will also put in about $1.5 billion of new equity, and the business will borrow $1.9 billion, to clear about $3.3 billion of convertible financing. NextEra will keep about 30% of the operating company and go on running the assets, with closing expected in the second quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-24-04": {
+  "companies": [
+   "imperial-brands",
+   "altria",
+   "japan-tobacco"
+  ],
+  "date": "2026-12-24",
+  "headline": "Imperial Brands' board provisionally backs the £30.2 billion offer from Altria and Japan Tobacco",
+  "numbers": [
+   "Offer: £40 a share, or £30.2 billion ($38.5 billion)",
+   "Premium to the November 25 price: 32%",
+   "New deadline for a firm offer: January 15",
+   "Imperial shares: up 5% to £38.41"
+  ],
+  "order": 4,
+  "sector": "consumer-retail",
+  "soWhat": "Board support turns a hostile approach into a negotiated one, which usually means access to the books and a better chance of completion. Imperial's shares still trade about 4% below the offer, a small gap that suggests investors now expect a deal but see a long wait. Altria would gain a large business outside the US, while Japan Tobacco would take the American arm and make up for losing its Russian unit in November. The remaining hurdles are a firm offer, the shareholder vote and antitrust reviews in several countries.",
+  "sources": [
+   {
+    "title": "Reuters via WKZO: Imperial provisionally backs final offer",
+    "url": "https://wkzo.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer/"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Imperial Brands said it is minded to recommend the £40-a-share cash offer from Altria and Japan Tobacco after turning down four earlier bids. The price values the maker of Winston and Gauloises at £30.2 billion ($38.5 billion), 32% above its level before the interest became public. UK regulators moved the deadline for a firm offer from December 24 to January 15. Imperial's shares rose 5% to £38.41, their highest since 2017. One large shareholder has called for more than £50 a share.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-24-05": {
+  "companies": [],
+  "date": "2026-12-24",
+  "headline": "Oil slips again as Gulf exports hold up, but Brent is still on track for a gain of almost 50% in 2026",
+  "numbers": [
+   "Brent: about $90.60, up about 49% in 2026",
+   "US crude: about $81, up about 41% in 2026",
+   "US crude stocks: 423.3 million barrels, up 828,000"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "The price now depends on whether barrels arrive, not on how many ships are attacked. Gulf exports have nearly recovered to pre-war levels, so traders are removing part of the risk premium. Producers outside the Gulf have earned the most from this year's rise, because they received higher prices without the war's disruption. Refiners and airlines gain if the premium keeps shrinking. The main risk is that one successful strike on a large export terminal would do far more than many hits on single tankers.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Oil slips as Trump eases Iran fears",
+    "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
+   },
+   {
+    "title": "Investing.com: Oil extends losses as Hormuz flows hold",
+    "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent traded near $90.60 a barrel on Thursday after falling more than 3% on Wednesday, when it settled at $90.65. US crude was near $81. Prices eased because President Trump said there was no immediate plan for new action on Iran and because a US assessment found shipments through Hormuz remained robust. Attacks continued all the same: two tankers were hit off Oman on Thursday, one with multiple casualties. US crude stocks rose by 828,000 barrels last week, when analysts had expected a fall. Brent is up about 49% this year.",
+  "tags": []
+ },
+ "2026-12-24-06": {
+  "companies": [
+   "openai",
+   "oracle"
+  ],
+  "date": "2026-12-24",
+  "headline": "OpenAI faces a computing bill of at least $90 billion in 2027, about 86% of the revenue it expects",
+  "numbers": [
+   "Estimated 2027 computing bill: at least $90 billion",
+   "2027 revenue target: $105 billion",
+   "2026 cash burn: about $45 billion",
+   "Oracle's debt: about $188 billion"
+  ],
+  "order": 6,
+  "sector": "tmt",
+  "soWhat": "Computing contracts are fixed commitments, while subscription and usage revenue is a forecast, so a sales miss would show up directly as cash burn. That makes a stock listing more of a funding need than a choice. The risk spreads to suppliers. Oracle, where OpenAI was estimated in July to be about half of the order backlog, has roughly $188 billion of debt and its shares are down about 39% this year. Suppliers gain from guaranteed demand only if the customer can keep paying.",
+  "sources": [
+   {
+    "title": "24/7 Wall St. via Yahoo Finance: A $90 billion computing bill",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/90-billion-computing-bill-could-131318568.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "OpenAI will owe its computing suppliers at least $90 billion next year and $120 billion to $160 billion in 2028, according to an estimate by The Information. The company has told investors to expect $105 billion of revenue in 2027, up from a projected $35 billion this year. It had more than $130 billion on hand at the end of September and is on course to burn about $45 billion in 2026. A planned $30 billion funding round was cut to $20 billion at a $1.25 trillion valuation. OpenAI hopes to list its shares in the first half of 2027.",
+  "tags": []
+ },
+ "2026-12-24-07": {
+  "companies": [],
+  "date": "2026-12-24",
+  "headline": "Trump signs the first US farm bill since 2018, a $1.4 trillion package that opens year-round sales of E15 fuel",
+  "numbers": [
+   "Package size: about $1.4 trillion",
+   "Farm income in 2026: down nearly 15% after inflation",
+   "Tariff relief paid to farmers this year: $12 billion",
+   "Ethanol share allowed all year: 15%"
+  ],
+  "order": 7,
+  "sector": "consumer-retail",
+  "soWhat": "Farmers sell at world prices they cannot control and buy diesel and fertilizer whose costs rose with the Iran war, so public support now covers a large part of their income. Year-round E15 is the main new source of demand, because US ethanol is made mostly from corn. Corn growers and ethanol makers gain, while oil refiners could lose some gasoline volume to the higher blend. The effect will build slowly, since stations must decide to add E15 pumps.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Trump signs first US farm bill since 2018",
+    "url": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098"
+   }
+  ],
+  "subindustry": "agriculture-food",
+  "summary": "President Trump signed a five-year farm bill on Wednesday, the first full renewal since 2018. The roughly $1.4 trillion package updates crop subsidies, raises federal farm loan limits and extends the SNAP food aid program through fiscal 2031. It also allows gasoline with 15% ethanol, known as E15, to be sold all year; until now it was generally barred in summer. The US Agriculture Department expects farm income to fall nearly 15% in 2026 after inflation, with government payments making up more than a quarter of the total.",
+  "tags": []
+ },
+ "2026-12-24-08": {
+  "companies": [
+   "samsung-electronics",
+   "sk-hynix",
+   "micron"
+  ],
+  "date": "2026-12-24",
+  "headline": "Memory makers stretch supply contracts to as long as seven years as big tech locks in chips",
+  "numbers": [
+   "Longest reported contracts: 7 years, up from 5",
+   "Micron's take-or-pay agreements: 29, up from 19",
+   "Micron's contracted future revenue: $172 billion",
+   "Micron's gross margin last quarter: 87%"
+  ],
+  "order": 8,
+  "sector": "tmt",
+  "soWhat": "Memory has long been one of the most cyclical parts of the chip industry, because makers all add factories when prices are high and then flood the market. Take-or-pay contracts move some of that risk to customers, who must pay even if they need fewer chips. Suppliers gain steadier cash to fund new plants. Smaller buyers such as phone and PC makers could be left with less supply. The test will come in the next downturn, when customers have a reason to renegotiate; Micron's gross margin fell from 45% to under 3% in the last one.",
+  "sources": [
+   {
+    "title": "24/7 Wall St. via Yahoo Finance: Memory buyers reportedly signing 7-year deals",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/memory-buyers-reportedly-signing-7-140712262.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Samsung and SK hynix have extended memory supply deals with large technology customers to as long as seven years, from a maximum of five, Seoul Economic Daily reported, citing unnamed sources. Micron's filings point the same way. It now has 29 take-or-pay agreements, up from 19 three months earlier, and $172 billion of contracted future revenue. Customers paid it $13.8 billion in deposits last quarter. Micron's shares are still 36% below their June record on worries that the boom will fade.",
+  "tags": []
+ },
+ "2026-12-24-09": {
+  "companies": [
+   "meta",
+   "essilorluxottica"
+  ],
+  "date": "2026-12-24",
+  "headline": "A Dutch court orders Meta to stop selling its smart glasses in the Netherlands over covert filming",
+  "numbers": [
+   "Fine: €100,000 a day, up to €10 million",
+   "Fines start: January 18",
+   "Western Europe's share of Meta's smart glasses sales: about 18%"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "The fine is tiny for Meta, but the reasoning matters more than the money. The court held the maker responsible for weak safeguards and rejected the argument that misuse is the user's fault. If other European courts agree, Meta and rivals may have to redesign the devices with stronger recording signals or limits. Western Europe accounts for about 18% of Meta's smart glasses sales, according to Omdia. The ban on training data also touches the commercial reason for the product, which is to bring AI into daily life.",
+  "sources": [
+   {
+    "title": "CNBC: Meta ordered to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "The Amsterdam District Court ordered Meta on Thursday to halt sales of its smart glasses in the Netherlands immediately. It said the discreet design and an ineffective recording light make it too easy to film people without their knowledge. Meta also may not process recordings of people living in the country or use them to train AI. Fines of €100,000 a day, up to €10 million, start on January 18. The ruling is interim and Meta will appeal. Claims against EssilorLuxottica, which makes and distributes the glasses, were dismissed.",
+  "tags": []
+ },
+ "2026-12-24-10": {
+  "companies": [
+   "merck-co",
+   "moderna"
+  ],
+  "date": "2026-12-24",
+  "headline": "The FDA fast-tracks Merck and Moderna's personalized cancer vaccine, with a decision due by June 28",
+  "numbers": [
+   "FDA decision date: June 28, 2027",
+   "Risk of recurrence or death: 42% lower than Keytruda alone",
+   "Free of recurrence at two years: 82% against 70%",
+   "Trial size: 1,137 patients"
+  ],
+  "order": 10,
+  "sector": "healthcare",
+  "soWhat": "Each dose is built from the genetic changes in one patient's tumor, so this is closer to a custom service than a mass-produced drug. That makes manufacturing speed and cost as important as the science. For Moderna, it could prove that mRNA has a market beyond infections. For Merck, it would support Keytruda, its largest product, as patent protection nears its end. The open question is what price insurers will accept for a treatment made one patient at a time before a survival benefit is proven.",
+  "sources": [
+   {
+    "title": "OncLive: FDA grants priority review to intismeran",
+    "url": "https://www.onclive.com/view/fda-grants-priority-review-to-intismeran-pembrolizumab-in-melanoma"
+   },
+   {
+    "title": "Trend and Ticker: Moderna cancer vaccine gets FDA priority review with Merck",
+    "url": "https://trendandticker.com/news/markets/pharma/2026-12-23/merck-mrk-moderna-mrna-intismeran-fda-priority-review"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The US drug regulator accepted Merck and Moderna's application for intismeran, an mRNA treatment made separately for each patient, and gave it priority review. It would be used with Merck's Keytruda after surgery for high-risk melanoma. In a trial of 1,137 patients, the combination cut the risk of the cancer returning or death by 42% compared with Keytruda alone. After two years, 82% of patients were free of recurrence, against 70%. The data do not yet show that patients live longer overall.",
+  "tags": []
+ },
+ "2026-12-24-11": {
+  "companies": [],
+  "date": "2026-12-24",
+  "headline": "Japan plans about $235 billion of public spending over five years on AI, chips and economic security",
+  "numbers": [
+   "Public spending: about ¥38 trillion ($235 billion) over five years",
+   "Public and private total: ¥160 trillion ($990 billion)",
+   "First-year public spending: ¥13.2 trillion"
+  ],
+  "order": 11,
+  "sector": "infrastructure-logistics",
+  "soWhat": "The plan counts on each public yen drawing in about three private ones, which is how governments try to rebuild industries without paying the full cost. Chipmakers, equipment suppliers and power companies in Japan stand to gain. A multi-year commitment also helps firms plan factories that take years to pay back. The weak point is funding: the Bank of Japan raised its rate to 1.5% last week, so new borrowing costs more, and the value of the stock funds depends on the market.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Japan plans $235 billion spending blitz",
+    "url": "https://www.investing.com/news/economy-news/japan-plans-235-billion-fiveyear-spending-blitz-to-power-growth-5103718"
+   }
+  ],
+  "subindustry": "public-sector",
+  "summary": "Japan's government plans to spend about ¥38 trillion ($235 billion) over five years from April 2027 under Prime Minister Sanae Takaichi's growth strategy. Together with private money, investment in the targeted industries is expected to reach ¥160 trillion ($990 billion). The focus is on artificial intelligence, semiconductors and sectors seen as critical to economic security. A special account would supply about ¥20 trillion, partly financed by bridge bonds. Gains from selling the Bank of Japan's stock fund holdings are a main source of repayment.",
+  "tags": []
+ },
+ "2026-12-24-12": {
+  "companies": [
+   "rosneft",
+   "lukoil"
+  ],
+  "date": "2026-12-24",
+  "headline": "Russia's oil and gas revenue heads for a six-year low even though Brent is up about 50%",
+  "numbers": [
+   "Oil and gas revenue in 2026: 7.94 trillion rubles, down 6%",
+   "Fuel subsidies: 2.24 trillion rubles, up from 882 billion",
+   "Oil output: 494 million tons, down 3%",
+   "Tax price of Russian crude: $71.94 a barrel, up 29%"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "A rise in oil prices normally fills the budget of an oil exporter. Russia's fuel subsidy works against that, because it grows when export prices rise above the regulated home price. Lower volumes add to the problem. A cap would help the state budget but squeeze refiners such as Rosneft and Lukoil, which are already paying for repairs, or push up pump prices for drivers. It shows that volume and tax design can matter as much as the price of crude.",
+  "sources": [
+   {
+    "title": "OilPrice: Russia's oil revenue heads for six-year low",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Russia is set to collect about 7.94 trillion rubles ($96 billion) in oil and gas revenue this year, according to Reuters calculations. That is 6% less than in 2025 and the lowest since 2020. Payments to refiners to keep domestic fuel cheap more than doubled to a record 2.24 trillion rubles. Oil output is forecast to fall 3% to 494 million tons, a 17-year low, partly because Ukrainian drones have knocked out refineries. The finance ministry has proposed limiting the price gap used to work out the subsidy.",
+  "tags": []
+ },
+ "2026-12-24-13": {
+  "companies": [],
+  "date": "2026-12-24",
+  "headline": "Congress passes a bill to speed Medicare coverage of breakthrough medical devices",
+  "numbers": [
+   "New funding for reviews: $5 million a year through fiscal 2032",
+   "Application window for products in development: 60 days"
+  ],
+  "order": 13,
+  "sector": "healthcare",
+  "soWhat": "For a device maker, approval allows a sale but coverage decides whether hospitals will buy. The wait between the two can last years, which is hard for small companies that burn cash. A faster and more predictable route makes young device firms easier to fund and more attractive to large buyers such as Medtronic or Abbott. Medicare takes on more risk, since it may pay for products before long-term evidence is complete. The modest $5 million budget raises the question of how many reviews the agency can handle.",
+  "sources": [
+   {
+    "title": "RT Magazine: Congress passes breakthrough device bill",
+    "url": "https://respiratory-therapy.com/public-health/healthcare-policy/medicare-medicaid/congress-passes-breakthrough-products-act-medicare"
+   }
+  ],
+  "subindustry": "medtech",
+  "summary": "A bipartisan bill that would shorten the wait between approval of a breakthrough medical device and Medicare payment for it has passed both chambers and awaits the president's signature. It writes into law a pathway in which the drug and device regulator and the Medicare agency work with the maker at the same time. The aim is a national coverage decision soon after approval. Medicare's coverage office would get $5 million a year through fiscal 2032. Products already in development could apply during a single 60-day window.",
+  "tags": []
+ },
+ "2026-12-24-14": {
+  "companies": [
+   "apollo-global-management"
+  ],
+  "date": "2026-12-24",
+  "headline": "Private credit withdrawals ease at the end of 2026, but more borrowers stop paying full cash interest",
+  "numbers": [
+   "Apollo fund withdrawal requests: 13.3% of shares, against a 5% limit",
+   "Borrowers moved off full cash interest in the third quarter: 50",
+   "Fitch 12-month default rate: 5.8%",
+   "Average recovery on restructured loans: 51%"
+  ],
+  "order": 14,
+  "sector": "financial-services",
+  "soWhat": "These funds lend to mid-sized companies for years but let investors ask for money back each quarter, so a cap on withdrawals protects the fund from selling loans cheaply. When interest is paid with more debt, a fund still reports income but receives no cash, which can hide trouble for a time. Large managers with fresh money can buy loans at a discount. Listed lenders are under more pressure: 26 of 45 trade below 70% of their stated asset value, which points to mergers in 2027.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Private credit roundup",
+    "url": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "Investors asked to withdraw 13.3% of Apollo Debt Solutions in the fourth quarter, down from 14.7% in the third, and the fund will buy back its usual limit of 5%. TD Cowen estimates that new requests across four large managers fell 10%. Loan quality is moving the other way. Fifty borrowers with $2.93 billion of loans switched from full cash interest to adding at least part of it to their debt in the third quarter, up from 32 borrowers in the first, according to Octus. Fitch puts the 12-month US default rate at 5.8%, down from 6.2%.",
+  "tags": []
+ },
+ "2026-12-24-15": {
+  "companies": [],
+  "date": "2026-12-24",
+  "headline": "US drivers pay the highest pre-Christmas fuel prices in more than 25 years, with diesel above $5 since July",
+  "numbers": [
+   "Diesel, December 1-21: $5.33 a gallon",
+   "Gasoline, December 1-21: $3.43 a gallon",
+   "Diesel record: $6.53 in September",
+   "Diesel stocks: about 5% below the five-year average"
+  ],
+  "order": 15,
+  "sector": "energy-materials",
+  "soWhat": "Diesel is much tighter than gasoline because it moves goods, farms and factories worldwide, so US refiners can export it at a good price when other regions run short. That keeps refining margins high and leaves less fuel at home. Truckers, farmers and retailers pay the bill, and part of it reaches shoppers through freight costs. One analyst expects diesel to have more room to fall, while another sees gasoline back at $4 or higher next year.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: US drivers face highest pre-Christmas fuel prices",
+    "url": "https://www.investing.com/news/commodities-news/us-drivers-face-highest-prechristmas-fuel-prices-since-y2k-data-shows-5102859"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Regular gasoline in the US averaged $3.43 a gallon and diesel $5.33 from December 1 to 21, both the highest for the period in more than 25 years, before adjusting for inflation. Diesel stayed above $5 from July 16 to December 21, the longest stretch on record, after peaking at $6.53 in September. Stocks of diesel and similar fuels are about 5% below their five-year average. Exports are running at about 1.75 million barrels a day. US crude, by comparison, is 21% above its pre-war level.",
+  "tags": []
+ },
+ "2026-12-24-16": {
+  "companies": [
+   "ge-vernova",
+   "siemens-energy"
+  ],
+  "date": "2026-12-24",
+  "headline": "The US proposes powers to block foreign-made transformers, batteries and inverters from the power grid",
+  "numbers": [
+   "Length of the proposed rule: 105 pages",
+   "Applies to deals started after: August 26, 2026",
+   "Public comment period: 60 days"
+  ],
+  "order": 16,
+  "sector": "energy-materials",
+  "soWhat": "Inverters and batteries connect to the internet and control how power flows, so officials fear they could be used for sabotage. The difficulty is supply: the grid needs large amounts of new equipment just as data centers push demand up. Makers with factories in the US or allied countries, such as GE Vernova and Siemens Energy, could win orders. Solar and battery developers that rely on low-cost Chinese parts face higher costs and more uncertainty. Reviewing deals one by one may itself slow projects, because buyers cannot be sure in advance what will be blocked.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: US Energy Department proposes grid equipment rule",
+    "url": "https://www.investing.com/news/commodities-news/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid-5103082"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "The US Department of Energy proposed a 105-page rule that would let it block purchases and installation of foreign grid equipment it sees as a security risk. It covers transformers, generators, batteries, inverters and control software. The rule would apply to deals started after August 26, 2026, and would not force utilities to remove what is already installed. It does not name China or ban any product outright. A 60-day comment period follows its publication on December 29.",
+  "tags": []
+ },
+ "2026-12-24-17": {
+  "companies": [
+   "goldman-sachs",
+   "tmap-mobility",
+   "sk-square"
+  ],
+  "date": "2026-12-24",
+  "headline": "Goldman Sachs takes control of South Korea's top navigation app, TMAP, for about $449 million",
+  "numbers": [
+   "Price: about 600 billion won ($449 million) for 81.5%",
+   "Value of the whole company: about 730 billion won",
+   "SK Square's remaining stake: 10%"
+  ],
+  "order": 17,
+  "sector": "tmt",
+  "soWhat": "A free navigation app earns little directly. Its value lies in what it learns about how people drive, which can be sold to carmakers and insurers. Goldman is betting that carmakers outside Korea will pay for ready-made software instead of building their own or handing the dashboard to Google or Apple. For SK Square, which also owns a large stake in SK hynix, the sale narrows its focus to chips and AI. The hard part is that map data is local, so success in Korea does not carry over automatically.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Goldman Sachs to take control of TMAP Mobility",
+    "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710"
+   },
+   {
+    "title": "Seoul Economic Daily: Goldman Sachs to buy TMAP Mobility",
+    "url": "https://en.sedaily.com/business/2026/12/24/goldman-sachs-to-buy-tmap-mobility-for-600-billion-won"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "Goldman Sachs agreed to buy 81.5% of TMAP Mobility from SK Square for about 600 billion won ($449 million). The price values the whole company at about 730 billion won. SK Square will first buy out two financial investors, then keep 10% itself. TMAP runs South Korea's most-used navigation app and also sells in-car software and driving-safety insurance services. Goldman plans to take the in-car product to carmakers abroad.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-24-18": {
+  "companies": [
+   "honda",
+   "toyota",
+   "mazda"
+  ],
+  "date": "2026-12-24",
+  "headline": "Takata airbag risk returns as Honda, Toyota and Mazda recall 1.3 million cars and 30 million more face scrutiny",
+  "numbers": [
+   "Recalled so far: nearly 1.3 million vehicles",
+   "Vehicles with the newer inflators: about 30 million",
+   "Honda's share: more than 800,000",
+   "US deaths linked to the earlier type: 28"
+  ],
+  "order": 18,
+  "sector": "advanced-industries",
+  "soWhat": "Takata went bankrupt nearly a decade ago, so carmakers must carry the cost of any new recall themselves. Replacing parts on cars that are 10 to 20 years old earns nothing and uses up dealer time. Honda has the largest share of the current recall, with more than 800,000 vehicles. Rival inflator makers would gain replacement orders. The main uncertainty is whether the damage is limited to hot, humid regions, which would keep the number of cars far below 30 million.",
+  "sources": [
+   {
+    "title": "Insurance Journal: Exploding airbag risk returns",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/23/896892.htm"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Honda, Toyota and Mazda have recalled nearly 1.3 million older cars because airbag inflators made by Takata may break down with age. These are newer inflators with a drying agent that was meant to fix the original fault. About 30 million US vehicles from more than a dozen makers have them. The US safety regulator met 18 carmakers on December 7 to discuss possible further recalls. No such inflator has burst so far, but the earlier type is linked to 28 confirmed deaths in the US.",
+  "tags": []
+ },
+ "2026-12-24-19": {
+  "companies": [
+   "delta-air-lines",
+   "united-airlines"
+  ],
+  "date": "2026-12-24",
+  "headline": "Airlines lean on AI to set fares, and lawsuits test how far the software can go",
+  "numbers": [
+   "Average revenue gain with Fetcherr: 7% per unit of capacity",
+   "Companies asked for data by the FTC: 9",
+   "Delta's extra fuel cost in 2026: $6 billion"
+  ],
+  "order": 19,
+  "sector": "consumer-retail",
+  "soWhat": "An airline seat is worth nothing after departure, so small gains in pricing flow almost directly to profit. Delta alone expects $6 billion of extra fuel costs this year, which explains the interest. The legal line falls between two practices: changing fares with demand, which is long established, and changing them for each person. Airlines and software makers gain if regulators accept the first. Travelers with less time or fewer choices could pay more if the second spreads.",
+  "sources": [
+   {
+    "title": "Claims Journal: Airlines turning to AI to boost ticket revenue",
+    "url": "https://www.claimsjournal.com/news/national/2026/12/23/341919.htm"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Airlines are giving AI systems more freedom to set ticket prices as fuel costs rise. Nine carriers using software from Fetcherr earned an average of 7% more revenue for the capacity they flew. The US Federal Trade Commission has asked nine companies, including Delta, United and JetBlue, how they use personal data in pricing. Eight consumers sued in December, alleging that Delta shared customer profiles to set individual fares. Delta says it has never used or planned such pricing. Separate suits accuse six US airlines of sharing price data through an industry clearing house, which it denies.",
+  "tags": []
+ },
+ "2026-12-24-20": {
+  "companies": [
+   "avic"
+  ],
+  "date": "2026-12-24",
+  "headline": "Bangladesh signs a deal for Chinese J-10CE fighter jets, reported at 20 aircraft for about $2.3 billion",
+  "numbers": [
+   "Reported order: 20 J-10CE jets",
+   "Reported value: about $2.3 billion"
+  ],
+  "order": 20,
+  "sector": "advanced-industries",
+  "soWhat": "A fighter jet sale starts a relationship that lasts for decades, because the buyer needs parts, weapons, training and upgrades from the same supplier. That makes each new export customer worth much more than the first contract. Pakistan already flies the same jet, so China is building a regional base of users. Western makers such as Dassault and Lockheed Martin lose an opening in a market where price and political conditions count as much as performance. Payment terms have not been disclosed.",
+  "sources": [
+   {
+    "title": "Prothom Alo: Bangladesh Air Force and CATIC sign agreement",
+    "url": "https://en.prothomalo.com/bangladesh/6qomsw2gvq"
+   },
+   {
+    "title": "GlobeVerge: Bangladesh signs $2.3 billion deal",
+    "url": "https://globeverge.com/world/bangladesh-signs-2-3-billion-deal-with-china-to-buy-20-j-10ce-fighter-41x8t"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "The Bangladesh Air Force signed a government-to-government agreement on Thursday to buy J-10CE fighter jets from China's state aviation exporter, CATIC. Media reports put the order at 20 aircraft and about $2.3 billion. The military's own statement did not give the number, the price or a delivery schedule. The air force says the jets will strengthen air defense and support its long-term modernization.",
+  "tags": []
  }
 }

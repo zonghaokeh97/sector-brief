@@ -6159,5 +6159,252 @@
     "subindustry": "metals-mining"
    }
   ]
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "A stock below a cash offer usually shows the time until payment and the chance of failure. No firm offer has been made yet, and antitrust reviews are still ahead. The offer is in cash, not shares.",
+    "id": "2026-12-24:x01",
+    "kind": "today",
+    "options": [
+     "The offer will be paid in Altria shares",
+     "Investors expect the bidders to cut the price",
+     "The wait and the remaining risk that the deal is not completed",
+     "A tax that every seller must pay at closing"
+    ],
+    "prompt": "Imperial Brands' board now provisionally backs a £40-a-share offer, and its stock trades at £38.41. What does the small gap mainly reflect?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-24-04",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 0,
+    "explanation": "E15 contains 15% ethanol, which in the US is made mostly from corn, so wider sales support corn demand. Oil refiners could lose some gasoline volume. The gain will take time because stations must add the fuel.",
+    "id": "2026-12-24:x02",
+    "kind": "today",
+    "options": [
+     "Corn growers and ethanol makers",
+     "Crude oil producers",
+     "Electric car makers",
+     "Wheat exporters"
+    ],
+    "prompt": "Which group gains most directly from the farm bill's year-round approval of E15 gasoline?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-24-07",
+    "subindustry": "agriculture-food"
+   },
+   {
+    "answer": 1,
+    "explanation": "The court rejected Meta's argument that responsibility lies with users, so design choices such as the recording light become a legal risk for the maker. The fine itself is small for a company of Meta's size.",
+    "id": "2026-12-24:x03",
+    "kind": "today",
+    "options": [
+     "Fines are capped at €10 million",
+     "The maker is responsible for weak safeguards, even if users cause the misuse",
+     "The case against the glasses' manufacturer was dismissed",
+     "Fines begin on January 18"
+    ],
+    "prompt": "A Dutch court halted sales of Meta's smart glasses. Which part of the ruling matters most for other makers of wearable cameras?",
+    "sector": "tmt",
+    "storyId": "2026-12-24-09",
+    "subindustry": "internet-platforms"
+   },
+   {
+    "answer": 3,
+    "explanation": "When interest is added to the loan, the fund books it as income although no money arrives. It can hide stress for a time. Fifty borrowers with $2.93 billion of loans made this switch in the third quarter, up from 32 in the first.",
+    "id": "2026-12-24:x04",
+    "kind": "today",
+    "options": [
+     "The fund is receiving more cash than before",
+     "Borrowers are repaying their loans early",
+     "The loans have become risk free",
+     "The fund records income without receiving the cash"
+    ],
+    "prompt": "A private credit fund reports steady interest income, but more borrowers are adding interest to their debt. What does this mean?",
+    "sector": "financial-services",
+    "storyId": "2026-12-24-14",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 2,
+    "explanation": "Freight, farming and industry worldwide depend on diesel, and US exports run at about 1.75 million barrels a day. Domestic stocks are about 5% below their five-year average, which keeps prices high.",
+    "id": "2026-12-24:x05",
+    "kind": "today",
+    "options": [
+     "Diesel is made without crude oil",
+     "Gasoline cannot be stored",
+     "Diesel is in short supply worldwide, so refiners can export it at good prices",
+     "US drivers have stopped buying gasoline"
+    ],
+    "prompt": "US diesel has stayed above $5 a gallon since July while gasoline is around $3.40. What helps explain the gap?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-24-15",
+    "subindustry": "refining-chemicals"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Producers outside China are valued partly on the fear that Chinese supply will be cut. When that risk eases, so does the premium: MP Materials fell about 5% and USA Rare Earth about 8% before the open. The truce is only a pause, so the risk has not gone away.",
+    "id": "2026-12-24:q01",
+    "kind": "today",
+    "options": [
+     "The deal bans rare earth mining in the US",
+     "Steadier Chinese supply weakens the case for costlier alternatives",
+     "China agreed to buy its rare earths from US mines",
+     "The US placed new tariffs on American producers"
+    ],
+    "prompt": "The US-China truce was extended to July 2027. Why did shares of US rare earth producers fall on the news?",
+    "sector": "macro",
+    "storyId": "2026-12-24-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "The shortfall was 16.3 gigawatts, more than double the 6.8 gigawatts in July. The 1 gigawatt figure is close to what newly built plants supplied, which shows how slowly new generation is arriving.",
+    "id": "2026-12-24:q02",
+    "kind": "today",
+    "options": [
+     "About 1 gigawatt",
+     "About 7 gigawatts",
+     "About 40 gigawatts",
+     "About 16 gigawatts"
+    ],
+    "prompt": "By roughly how much did PJM's latest capacity auction fall short of its reliability target?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-24-02",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "XPLR's roughly 10 gigawatts have contracted income, but about $3.3 billion of convertible financing weighed on unitholders. Ares is adding about $1.5 billion of equity to help clear it. NextEra keeps about 30% and runs the assets, but no profit guarantee was announced.",
+    "id": "2026-12-24:q03",
+    "kind": "today",
+    "options": [
+     "The assets earn steady contracted income, and Ares brings new money to clear costly financing",
+     "Wind and solar assets have no operating costs",
+     "The stock market is not allowed to value power companies",
+     "NextEra guaranteed Ares a fixed annual profit"
+    ],
+    "prompt": "Ares is paying double the market price for wind and solar owner XPLR. What best explains why a private fund would value it more than the stock market did?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-24-03",
+    "subindustry": "renewables-transition"
+   },
+   {
+    "answer": 2,
+    "explanation": "The bill equals about 86% of revenue that has not yet been earned. Oracle has about $188 billion of debt, and OpenAI was estimated in July to be around half of its order backlog. If OpenAI misses its sales target, the strain passes to those who built capacity for it.",
+    "id": "2026-12-24:q04",
+    "kind": "today",
+    "options": [
+     "Suppliers must refund OpenAI if chip prices fall",
+     "Computing contracts are paid only in OpenAI shares",
+     "Suppliers have borrowed and built for one customer whose revenue is still a forecast",
+     "Suppliers are barred from serving other customers"
+    ],
+    "prompt": "OpenAI may owe at least $90 billion for computing in 2027 against expected revenue of $105 billion. Why is this risky for its suppliers too?",
+    "sector": "tmt",
+    "storyId": "2026-12-24-06",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Take-or-pay means the customer pays even if it needs fewer chips, which softens the industry's boom and bust cycle. The contracts help fund factories but do not make them cheaper. Micron's gross margin fell from 45% to under 3% in the last downturn, which shows what is at stake.",
+    "id": "2026-12-24:q05",
+    "kind": "today",
+    "options": [
+     "Sales collapsing when demand falls",
+     "Competitors designing faster chips",
+     "The cost of building new factories",
+     "Export limits on advanced chips"
+    ],
+    "prompt": "A memory chipmaker signs seven-year take-or-pay contracts with big cloud companies. Which risk does this reduce most for the chipmaker?",
+    "sector": "tmt",
+    "storyId": "2026-12-24-08",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "Payments to refiners for keeping home prices low more than doubled to 2.24 trillion rubles, because they are tied to the gap with export prices. Output also fell 3% to a 17-year low. High prices alone do not guarantee high state income.",
+    "id": "2026-12-24:q06",
+    "kind": "today",
+    "options": [
+     "Russia stopped taxing oil companies",
+     "Its fuel subsidies grow when export prices rise, and output fell",
+     "Russia now sells its oil for free to refiners abroad",
+     "Oil exports were replaced entirely by coal"
+    ],
+    "prompt": "Brent rose about 50% in 2026, yet Russia's oil and gas revenue is heading for a six-year low. What is a main reason?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-24-12",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Amazon's last-mile network uses small delivery firms that employ the drivers while Amazon sets routes and standards, which keeps labor costs flexible. The law forces it to hire directly, use carriers like UPS and FedEx, or give up that control; grocery, pharmacy and newspaper sites are actually exempt.",
+    "id": "2026-12-20:q06",
+    "kind": "review",
+    "options": [
+     "Amazon relies on contractor firms to employ drivers while it controls their routes, apps and standards",
+     "Amazon delivers most New York parcels by drone already",
+     "Amazon earns most of its profit from grocery and pharmacy deliveries",
+     "Amazon's drivers are all directly employed union members"
+    ],
+    "prompt": "New York's Delivery Protection Act bars warehouse operators from instructing or monitoring an outside carrier's drivers. Why does this hit Amazon's model hardest?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-20-06",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 0,
+    "explanation": "In auto lending, the lender that reaches the buyer first often wins the loan. Owning the marketplace where shoppers start their search gives Capital One a cheaper way to originate loans plus steady dealer subscription fees.",
+    "id": "2026-12-21:q03",
+    "kind": "review",
+    "options": [
+     "To reach 24 million monthly car shoppers and 20,000 dealers before they choose a loan",
+     "To start manufacturing cars",
+     "To earn money mainly from selling used cars itself",
+     "To replace its credit card business"
+    ],
+    "prompt": "Why would a bank like Capital One pay about $993 million for Cars.com, a car-shopping website?",
+    "sector": "tmt",
+    "storyId": "2026-12-21-03",
+    "subindustry": "internet-platforms"
+   },
+   {
+    "answer": 2,
+    "explanation": "Its surcharge stays at 3.0% instead of rising to 3.5%. Half a point on $1.82 trillion of risk-weighted assets is about $9 billion. The bank still pays a surcharge, so its systemic status has not changed.",
+    "id": "2026-12-22:q04",
+    "kind": "review",
+    "options": [
+     "It must raise about $9 billion of new capital in January",
+     "Its deposits are no longer insured above a set limit",
+     "It avoids a half-point rise, leaving about $9 billion more room for lending or buybacks",
+     "It is no longer treated as a systemically important bank"
+    ],
+    "prompt": "The Fed froze the capital surcharge on the biggest US banks through 2027. What does this mean for Bank of America?",
+    "sector": "financial-services",
+    "storyId": "2026-12-22-06",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 3,
+    "explanation": "Millions of farms sit between concentrated suppliers and buyers, so they accept market prices for crops and for inputs such as fertilizer. Traders are the ones who earn a small margin per ton, on very large volumes. Brands belong mostly to food processors.",
+    "id": "2026-12-24:q10",
+    "kind": "profile",
+    "options": [
+     "Farmers earn a fixed fee per ton from traders",
+     "Farmers own the brands that shoppers choose",
+     "There are only a few very large farms worldwide",
+     "Farmers sell at world prices they cannot set, while input costs move separately"
+    ],
+    "prompt": "In the food chain, farmers usually have less stable profits than the suppliers and traders around them. What is the main structural reason?",
+    "sector": "consumer-retail",
+    "storyId": null,
+    "subindustry": "agriculture-food"
+   }
+  ]
  }
 }
