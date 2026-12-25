@@ -6406,5 +6406,252 @@
     "subindustry": "agriculture-food"
    }
   ]
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "About $3.7 billion has already been spent, and none of it earns a return until oil flows. The oil stays in the ground during a delay. Rosebank is large for the UK but small in the world market, so it does not set prices.",
+    "id": "2026-12-25:x01",
+    "kind": "today",
+    "options": [
+     "Oil fields lose their reserves if left untouched",
+     "Most of the money is spent before the first barrel is sold",
+     "The UK pays oil firms for each day of delay",
+     "World oil prices are set by Rosebank"
+    ],
+    "prompt": "The UK's Rosebank oil field is largely built but still waits for approval. Why is a delay at this stage so costly?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-25-06",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "A national bank can generally apply its home state's rules across the country and can fund loans with deposits. That is what the 16 states object to. A charter brings more federal supervision and capital rules, not fewer.",
+    "id": "2026-12-25:x02",
+    "kind": "today",
+    "options": [
+     "It would no longer need any capital",
+     "It would be free of all federal rules",
+     "It would have to lend only in California",
+     "It could lend across the US without following each state's interest cap"
+    ],
+    "prompt": "Why would a cash-advance app want a national bank charter?",
+    "sector": "financial-services",
+    "storyId": "2026-12-25-12",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 0,
+    "explanation": "The offer is not firm yet: due diligence is unfinished and Chinese approval is needed. If investors expected a rival bid, the shares would trade near or above 9.28 pence. Andrada's board has said it would consider recommending the offer.",
+    "id": "2026-12-25:x03",
+    "kind": "today",
+    "options": [
+     "Investors see a real chance that the deal will not happen",
+     "Investors expect a much higher rival bid",
+     "Andrada has already rejected the offer",
+     "The offer will be paid over ten years"
+    ],
+    "prompt": "Huayou proposed 9.28 pence a share for Andrada, but the stock rose only to about 7.65 pence. What does the wide gap suggest?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-25-14",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 2,
+    "explanation": "Reassignment keeps total required blending from falling, which supports demand for corn, soybeans and the fuels made from them. Refiners without enough blending of their own must buy more credits, and some of that cost can reach drivers.",
+    "id": "2026-12-25:x04",
+    "kind": "today",
+    "options": [
+     "Large refiners that blend little biofuel",
+     "Drivers, through lower fuel prices",
+     "Ethanol and biodiesel makers and the farmers who supply them",
+     "Oil producers in the Persian Gulf"
+    ],
+    "prompt": "If the EPA reassigns 770 million waived biofuel credits to other refiners, who gains most?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-25-17",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 1,
+    "explanation": "The contract covers nearly 1,900 megawatts that the plant already produces. New supply would come from up to 960 megawatts of small reactors, which still need a study, permits and an investment decision. The first commercial project with this design aims to finish in 2033.",
+    "id": "2026-12-25:x05",
+    "kind": "today",
+    "options": [
+     "Only the 20-year contract",
+     "Only the new reactors, if they are built",
+     "Both parts, starting at once",
+     "Neither part, because nuclear plants serve one customer"
+    ],
+    "prompt": "Amazon signed a 20-year contract for power from Vistra's existing nuclear plant and is studying new reactors there. Which part adds supply to the grid?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-25-09",
+    "subindustry": "power-utilities"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "China made up 36.4% of Tokyo Electron's sales and nearly 30% of Lam Research's in the September quarter. Nvidia had already lost its Chinese data center business. The bill does apply to Nvidia, which must track its chips, but it has less revenue left to lose.",
+    "id": "2026-12-25:q01",
+    "kind": "today",
+    "options": [
+     "Nvidia is exempt from every part of the bill",
+     "Toolmakers sell only to customers in China",
+     "China is a large share of their sales, while Nvidia's data center sales there are already near zero",
+     "Toolmakers must hand their machines to the US government"
+    ],
+    "prompt": "The US chip export bill is about advanced chips, yet toolmakers such as Tokyo Electron and Lam Research are more exposed than Nvidia. Why?",
+    "sector": "tmt",
+    "storyId": "2026-12-25-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "SB Energy had just $139 million of revenue in the first half of 2026 and almost none from data centers, so lenders rely on future rent from one customer. A guarantee of up to $105 billion from Nvidia covers part of that risk. It does not change power costs.",
+    "id": "2026-12-25:q02",
+    "kind": "today",
+    "options": [
+     "It gives them a strong backer if the main tenant cannot pay",
+     "It lowers the price of electricity in Ohio",
+     "It makes OpenAI an owner of SoftBank",
+     "It removes the need to build a power plant"
+    ],
+    "prompt": "SB Energy is building data centers mainly for OpenAI. Why does a guarantee from Nvidia matter so much to its lenders?",
+    "sector": "tmt",
+    "storyId": "2026-12-25-02",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 3,
+    "explanation": "Russia supplied about one LNG cargo every other day, or roughly 7% of EU gas needs, which made it the second-largest LNG supplier. That is large enough to matter when storage is only about 55% full.",
+    "id": "2026-12-25:q03",
+    "kind": "today",
+    "options": [
+     "About 1%",
+     "About 25%",
+     "About 45%",
+     "About 7%"
+    ],
+    "prompt": "As the EU's ban on Russian LNG begins, roughly what share of the bloc's gas needs has been coming from Russian LNG?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-25-03",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "The group makes lenses and frames, so owning close to 500 more stores lets it earn at each step of the same sale. It also controls which products are shown and where eye exams happen. The deal expands its North American business.",
+    "id": "2026-12-25:q04",
+    "kind": "today",
+    "options": [
+     "The right to stop making lenses",
+     "A margin at the shop as well as the factory, and secure shelf space",
+     "A way to leave the North American market",
+     "Free use of rival brands' designs"
+    ],
+    "prompt": "EssilorLuxottica already sells products to optical chain New Look. What does it gain by owning the chain?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-25-05",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 2,
+    "explanation": "Volaris and Viva expect cheaper financing and lower aircraft costs. Reported conditions limit fares, hold baggage fee rises to inflation for ten years and require at least 45 new routes, so the other three options are largely closed off.",
+    "id": "2026-12-25:q05",
+    "kind": "today",
+    "options": [
+     "Raising fares on every route at once",
+     "Closing most of its domestic routes",
+     "Lower financing and aircraft costs from its larger size",
+     "Charging much more for checked bags"
+    ],
+    "prompt": "Two budget airlines with about 75% of domestic passengers merge, but the regulator caps many fares and baggage fees. Where is the merged group most likely to find extra profit?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-25-08",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 0,
+    "explanation": "About 50 ships serve the Gulf, and around 90 would be needed to restore pre-war exports. At least five were hit in December, and repairs often take 100 days or more. Demand for old tankers is rising, not falling.",
+    "id": "2026-12-25:q06",
+    "kind": "today",
+    "options": [
+     "Too few ships willing and able to make the trip",
+     "A lack of gas in Qatar's fields",
+     "A ban on LNG imports in Asia",
+     "Falling demand for LNG tankers"
+    ],
+    "prompt": "What now limits a full recovery of LNG exports from the Persian Gulf?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-25-10",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 0,
+    "explanation": "Chillers move heat out of the building and equipment like BAC's releases it to the air, so the two are sold to the same projects. Data centers are expected to supply about 61% of BAC's fiscal 2027 revenue, so the deal adds exposure to that market.",
+    "id": "2026-12-22:q03",
+    "kind": "review",
+    "options": [
+     "To offer data centers the full chain, from removing heat off the chips to releasing it outdoors",
+     "To leave the data center market and focus on homes",
+     "To gain a chain of retail stores for spare parts",
+     "To become a landlord that owns data centers"
+    ],
+    "prompt": "Why would Trane, a maker of chillers and air-conditioning systems, pay $6.75 billion for a cooling tower maker?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-22-03",
+    "subindustry": "industrial-machinery"
+   },
+   {
+    "answer": 1,
+    "explanation": "MTU is valued at about $19.2 billion, while the Advent-Bain proposal values Melrose at about $11.4 billion, so financing is a real constraint, and GKN's work on programs like the F-35 invites a national-security review. Melrose has already given MTU the same due diligence data, and its share price above 705.4p shows interest but does not decide the outcome.",
+    "id": "2026-12-20:q04",
+    "kind": "review",
+    "options": [
+     "Whether the target's shares trade above the private equity offer price",
+     "Whether it can fund a deal worth more than half its own value and pass a UK security review",
+     "Whether airlines order more new jets in the coming year",
+     "Whether the private equity firms agree to share their due diligence"
+    ],
+    "prompt": "A European engine maker worth about $19 billion considers outbidding private equity's £8.8 billion offer for a UK aerospace parts group with defense work. Which factor matters most for whether it can win?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-20-04",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 0,
+    "explanation": "Long-term power contracts give predictable income, which fits funds seeking steady cash. Oil major shareholders compare those returns with oil and gas projects. Solar does need heavy upfront capital, which is why ownership matters.",
+    "id": "2026-12-23:q05",
+    "kind": "review",
+    "options": [
+     "They pay steady, modest returns that funds want but oil shareholders find low",
+     "They need no upfront capital to build",
+     "They earn more when oil prices rise",
+     "Oil companies are barred from owning them"
+    ],
+    "prompt": "Shell is selling its Silicon Ranch solar stake to Apollo funds for $1.46 billion. Why do contracted solar farms often suit investment funds better than oil majors?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-23-10",
+    "subindustry": "renewables-transition"
+   },
+   {
+    "answer": 3,
+    "explanation": "Hotel brands franchise or manage properties that others own, so they earn fees with little capital. Airlines carry the cost of planes, crews and fuel, and IATA expects a net margin of only about 2% in 2026. Hotel brands do spend heavily on marketing and loyalty programs.",
+    "id": "2026-12-25:q10",
+    "kind": "profile",
+    "options": [
+     "Hotels never have empty rooms",
+     "Hotel brands pay no marketing costs",
+     "Airlines are not allowed to charge for extras",
+     "Brands mostly collect fees from owners who carry the building costs"
+    ],
+    "prompt": "Why do large hotel brands usually earn steadier profits than airlines?",
+    "sector": "consumer-retail",
+    "storyId": null,
+    "subindustry": "travel-hospitality"
+   }
+  ]
  }
 }

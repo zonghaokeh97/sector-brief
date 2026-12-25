@@ -11004,5 +11004,578 @@
   "subindustry": "aerospace-defense",
   "summary": "The Bangladesh Air Force signed a government-to-government agreement on Thursday to buy J-10CE fighter jets from China's state aviation exporter, CATIC. Media reports put the order at 20 aircraft and about $2.3 billion. The military's own statement did not give the number, the price or a delivery schedule. The air force says the jets will strengthen air defense and support its long-term modernization.",
   "tags": []
+ },
+ "2026-12-25-01": {
+  "companies": [
+   "nvidia",
+   "asml",
+   "applied-materials",
+   "lam-research",
+   "tokyo-electron"
+  ],
+  "date": "2026-12-25",
+  "headline": "Trump says he will sign the chip export bill, and China promises 'resolute countermeasures'",
+  "numbers": [
+   "Tokyo Electron sales from China: 36.4% (September quarter)",
+   "Lam Research revenue from China: nearly 30%",
+   "ASML machine sales to China: 23%, up from 14% a quarter earlier",
+   "Nvidia data center chip sales to China: near zero"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "The bigger losers are toolmakers, not Nvidia. Nvidia says its data center chip sales to China are already near zero, while China brings in more than a quarter of Applied Materials' revenue, nearly 30% of Lam Research's and 36% of Tokyo Electron's. Servicing machines already installed in China is steady, repeat income, and it would also be at risk. Chinese toolmakers gain a protected home market. The open question is whether China answers with rare earth limits that would hit carmakers and electronics firms worldwide.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Trump to sign bill restricting China's access to AI chips",
+    "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+   },
+   {
+    "title": "Reuters via Investing.com: What is in the chip curbs bill",
+    "url": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039"
+   },
+   {
+    "title": "Reuters via Investing.com: Chip-gear makers facing revenue risks",
+    "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "President Trump said on Thursday that he will sign the bill tightening China's access to advanced US chips, ending doubt about a veto. The bill gives Congress a say when export rules are loosened, makes chipmakers track where advanced AI chips end up, and presses allies such as the Netherlands and Japan to limit sales and servicing of chipmaking tools in China. China's commerce ministry said on Friday that it would take firm countermeasures if the bill becomes law. Reuters reported earlier this week that Beijing is weighing wider rare earth export limits, possibly a full ban. The six-month trade truce agreed on Wednesday does not cover export controls.",
+  "tags": []
+ },
+ "2026-12-25-02": {
+  "companies": [
+   "softbank-group",
+   "sb-energy",
+   "nvidia",
+   "openai"
+  ],
+  "date": "2026-12-25",
+  "headline": "SoftBank puts the listing of its AI data center unit on hold as a $105 billion Nvidia guarantee comes into question",
+  "numbers": [
+   "Nvidia guarantee: up to $105B",
+   "Valuation sought in September: $50B",
+   "First-half 2026 net loss: $3.2B",
+   "First-half 2026 revenue: $139M",
+   "Ohio campus: 10 GW planned"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "Data center developers spend years ahead of any rent, so they need cheap debt, and lenders want someone strong to stand behind the project. Nvidia's guarantee played that role: it promised value for the site if the tenant could not pay. Without it, lenders depend more directly on OpenAI, which is also the main customer. Developers with several tenants or strong balance sheets gain, while single-customer projects find money harder to raise. The open question is whether SoftBank can fund the Ohio campus itself while interest rates rise.",
+  "sources": [
+   {
+    "title": "Investing.com: SoftBank puts AI data center IPO plans on hold",
+    "url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060"
+   },
+   {
+    "title": "SiliconANGLE: SB Energy files to go public",
+    "url": "https://siliconangle.com/2026/09/01/softbanks-sb-energy-ai-infrastructure-unit-files-to-go-public/"
+   },
+   {
+    "title": "IFR: SB Energy delays IPO launch",
+    "url": "https://www.ifre.com/equities/2490131/sb-energy-delays-ipo-launch-amid-data-centre-backlash"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "SoftBank has paused plans to list SB Energy, the unit that is building data centers for OpenAI, Bloomberg reported on Friday. The listing had already slipped in September, when investors balked at a $50 billion valuation. People familiar with the matter said a guarantee from Nvidia worth up to $105 billion is now in question. SB Energy lost $3.2 billion in the first half of 2026 on revenue of $139 million, almost none of it from data centers. SoftBank shares fell 2.5%.",
+  "tags": []
+ },
+ "2026-12-25-03": {
+  "companies": [
+   "novatek"
+  ],
+  "date": "2026-12-25",
+  "headline": "The US expects $45 billion of LNG sales through Belgium over 13 years as Europe's ban on Russian LNG starts January 1",
+  "numbers": [
+   "Expected sales: about $45B over 13 years",
+   "Russian LNG share of EU gas needs: about 7%",
+   "EU pledge to buy US energy: $750B",
+   "EU gas storage: about 55% full"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Import terminals are the gateway of the gas chain: whoever holds the slots decides whose gas reaches the pipelines behind them. If Russian cargoes leave, US exporters and the traders who hold terminal space can fill the gap. Europe swaps one dependence for another, because the US is already its main LNG supplier, and storage is only about 55% full. The total works out to roughly $3.5 billion a year, small beside the EU's pledge to buy $750 billion of US energy. The figure is an official's estimate, and no signed contracts have been announced.",
+  "sources": [
+   {
+    "title": "Rigzone/Bloomberg: US expects $45B LNG sales to Europe",
+    "url": "https://www.rigzone.com/news/wire/us_expects_45b_lng_sales_to_europe_long_term-24-dec-2026-185401-article/"
+   },
+   {
+    "title": "gCaptain: US plans $45 billion LNG sales to Europe",
+    "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/"
+   },
+   {
+    "title": "Investing.com: European gas slides to 4-month lows",
+    "url": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "The US expects to sell about $45 billion of liquefied natural gas to Europe over the next 13 years, the Financial Times reported. The US ambassador to Belgium, Bill White, called the figure conservative and said the gas would flow into Belgium. Washington also wants to replace Russia's Novatek, which now handles Russian cargoes at a Belgian terminal. The EU's ban on Russian LNG imports begins on January 1. Russia is still the bloc's second-largest LNG supplier, with about one cargo every other day, or roughly 7% of its gas needs.",
+  "tags": []
+ },
+ "2026-12-25-04": {
+  "companies": [],
+  "date": "2026-12-25",
+  "headline": "Tokyo core inflation reaches 3.1%, an 18-month high, a week after the Bank of Japan raised rates",
+  "numbers": [
+   "Tokyo core inflation: 3.1%, up from 2.9%",
+   "Underlying measure: 2.6%, up from 2.5%",
+   "Bank of Japan target: 2%",
+   "Bank of Japan policy rate: 1.5%, raised last week"
+  ],
+  "order": 4,
+  "sector": "macro",
+  "soWhat": "Tokyo's figures come out before the national ones and usually point the same way. Inflation above the 2% target supports more rate increases after last week's move to 1.5%. Banks and savers gain from higher rates, while the government, mortgage holders and indebted companies pay more. Higher Japanese yields also give the country's insurers and pension funds a reason to bring money home from US and European bonds. The open question is how much of the rise will fade if oil prices ease.",
+  "sources": [
+   {
+    "title": "Investing.com: Tokyo CPI inflation hits 18-month high",
+    "url": "https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Consumer prices in Tokyo, excluding fresh food, rose 3.1% in December from a year earlier, up from 2.9% in November. That was slightly below the 3.2% economists expected but still the fastest since June 2025. Food and fuel led the rise, as companies passed higher import costs on to shoppers. A narrower measure that the central bank watches for underlying inflation rose to 2.6% from 2.5%. Government energy subsidies held the numbers down.",
+  "tags": []
+ },
+ "2026-12-25-05": {
+  "companies": [
+   "essilorluxottica",
+   "new-look-vision-group"
+  ],
+  "date": "2026-12-25",
+  "headline": "Ray-Ban owner EssilorLuxottica agrees to buy Canadian optical chain New Look, adding almost 500 stores",
+  "numbers": [
+   "New Look 2025 revenue: about €380M",
+   "Stores: close to 500",
+   "Expected close: second half of 2027"
+  ],
+  "order": 5,
+  "sector": "consumer-retail",
+  "soWhat": "EssilorLuxottica makes lenses, owns frame brands and runs its own shops, so each step can earn a margin on the same pair of glasses. It already supplies New Look, and owning the chain secures that shelf space and brings eye exams, where most purchases begin. Shops also give it a place to sell smart glasses, which need fitting. Rival lens and frame makers could lose access to those shelves, and independent opticians face a larger competitor. The open question is what Canadian competition officials will ask for.",
+  "sources": [
+   {
+    "title": "Euronews: EssilorLuxottica buys New Look Vision Group",
+    "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+   },
+   {
+    "title": "Deal Announcements: EssilorLuxottica to acquire New Look",
+    "url": "https://dealannouncements.com/articles/essilorluxottica-acquires-new-look-optical-retailer-with-380m-revenue"
+   },
+   {
+    "title": "EssilorLuxottica press release",
+    "url": "https://www.essilorluxottica.com/en/newsroom/press-releases/new-look-vision-group-in-north-america/"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "EssilorLuxottica agreed on Thursday to buy New Look Vision Group, a Montreal-based optical retailer with close to 500 stores in North America. New Look had revenue of about €380 million in 2025. Its names include New Look Eyewear, Vogue Optical, IRIS and Edward Beiner. The price was not disclosed. The deal is expected to close in the second half of 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-25-06": {
+  "companies": [
+   "adura",
+   "ithaca-energy",
+   "shell",
+   "equinor"
+  ],
+  "date": "2026-12-25",
+  "headline": "The UK's largest undeveloped oil field waits for a ruling in 2027 with $3.7 billion already spent",
+  "numbers": [
+   "Recoverable oil: more than 430 million barrels",
+   "Spent so far: $3.7B",
+   "Possible lifetime tax: up to £6B",
+   "Ownership: Adura 80%, Ithaca Energy 20%"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Oil fields take most of their cost before the first barrel, so a delay late in construction is expensive: money is tied up and earns nothing. Rosebank's oil would mostly be exported and sold at world prices, so it would do little for UK fuel bills, but it would bring tax, jobs and work for suppliers. A refusal would tell investors that even a licensed, largely built field can be stopped, which raises the return they demand in the North Sea. Norway and other producers would gain some of that spending. The open question is whether ministers can write an approval that survives another court challenge.",
+  "sources": [
+   {
+    "title": "CNBC: Rosebank oil field approval",
+    "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+   },
+   {
+    "title": "Al Jazeera: Why the Rosebank call moved to 2027",
+    "url": "https://aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "The UK government has put off until the new year its decision on Rosebank, an oil field northwest of Shetland with more than 430 million barrels of recoverable oil. A court ruled the 2023 approval unlawful in 2025 because it ignored emissions from burning the oil. Wood Mackenzie estimates that $3.7 billion has already been spent and that lifetime tax revenue could reach £6 billion. Adura, a Shell and Equinor venture, owns 80% and Ithaca Energy 20%. Almost 100 Labour lawmakers oppose the project.",
+  "tags": []
+ },
+ "2026-12-25-07": {
+  "companies": [],
+  "date": "2026-12-25",
+  "headline": "The US will charge a 100% tariff on imported anthracite, a hard coal used in steelmaking, from January 11",
+  "numbers": [
+   "Tariff: 100% from January 11",
+   "Reduced rates: 15% for the EU, Japan and others; 10% for the UK",
+   "US imports in 2025: 215,000 metric tons",
+   "Fall in the US anthracite trade surplus: 43%"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "Anthracite is the hardest coal and is mostly carbon, so steelmakers use it to add carbon and heat in their furnaces. US miners, concentrated in Pennsylvania, gain pricing power at home. Steel mills and other buyers that used cheaper Peruvian coal pay more or switch supplier. The volumes are tiny compared with the wider US coal market, so the effect is local. The larger signal is that national security tariffs are spreading from finished metals to the raw materials behind them.",
+  "sources": [
+   {
+    "title": "Investing.com: Trump imposes 100% tariff on anthracite",
+    "url": "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055"
+   },
+   {
+    "title": "White House fact sheet",
+    "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "President Trump said on Thursday that he had signed documents imposing a 100% tariff on anthracite coal imports. It follows a proclamation issued earlier in the week and takes effect on January 11. Coal from the EU, Japan, South Korea, Taiwan and Switzerland will pay 15%, and coal from the UK 10%. The White House says imports have surged since 2024 and cut the US trade surplus in anthracite by 43%. The US imported 215,000 metric tons in 2025, with Peru the largest supplier and China second.",
+  "tags": []
+ },
+ "2026-12-25-08": {
+  "companies": [
+   "volaris",
+   "viva-aerobus"
+  ],
+  "date": "2026-12-25",
+  "headline": "Mexico clears the merger of budget airlines Volaris and Viva, which fly about three in four domestic passengers",
+  "numbers": [
+   "Combined domestic share: 74.5% (January-October 2026)",
+   "Combined fleet: about 261 aircraft",
+   "New routes required: at least 45 in five years",
+   "Baggage fee limit: inflation, for ten years"
+  ],
+  "order": 8,
+  "sector": "consumer-retail",
+  "soWhat": "Merging two low-cost rivals normally raises fares, because each was the main check on the other. Mexico chose to police behavior instead of forcing the airlines to give up routes or airport slots. The airlines expect cheaper financing and lower aircraft costs from their combined size. Fare caps limit how much of that they can keep, and bags and other extras matter because they bring in almost half of Viva's revenue. The open question is whether a regulator can check fares on dozens of routes for a decade.",
+  "sources": [
+   {
+    "title": "Mexico News Daily: Antitrust authority approves Volaris-Viva merger",
+    "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/"
+   },
+   {
+    "title": "Karlobag.eu: Conditions of the Volaris-Viva approval",
+    "url": "https://karlobag.eu/en/travel/mexico-approves-volaris-and-viva-aerobus-merger-with-strict-conditions-for-fares-zmg35/"
+   },
+   {
+    "title": "Deal Announcements: Mexico clears Volaris-Viva merger",
+    "url": "https://dealannouncements.com/articles/mexico-clears-volaris-viva-merger-ticsa-buys-mro-unit"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Mexico's antitrust commission approved the merger of Volaris and Viva Aerobus, with binding conditions. The two carried 74.5% of scheduled domestic passengers in the first 10 months of 2026. Reported conditions include selling at least half the seats on each domestic route at or below cost per seat until a new rival arrives, holding baggage fee increases to inflation for ten years, and opening at least 45 routes in five years. Both brands and operating certificates will stay, under a holding company owned equally by the two sides. They expect to close in early 2027.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-25-09": {
+  "companies": [
+   "vistra",
+   "amazon",
+   "x-energy"
+  ],
+  "date": "2026-12-25",
+  "headline": "Vistra and Amazon study 12 small reactors at a Pennsylvania nuclear plant and sign a 20-year deal for its existing power",
+  "numbers": [
+   "Possible new capacity: 960 MW (12 units of 80 MW)",
+   "Contract for the existing plant: nearly 1,900 MW for 20 years",
+   "First commercial project target: second half of 2033 (Dow, Texas)"
+  ],
+  "order": 9,
+  "sector": "energy-materials",
+  "soWhat": "The two deals do different jobs. The contract for the existing plant locks in income now, while the new reactors are an option that costs little until an investment decision. Small reactors are unproven at commercial scale in the US, so a wealthy buyer that finances early work takes on risk that a power company's shareholders would not accept alone. Owners of existing nuclear plants gain most, because their steady carbon-free output is scarce. For other customers in the region, the short-term effect is less certain: contracts for existing output add no new supply to a grid that is already short.",
+  "sources": [
+   {
+    "title": "Utility Dive: Vistra, Amazon eye 960-MW X-energy deployment",
+    "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Vistra and reactor designer X-energy are studying 960 megawatts of new small reactors at Vistra's Beaver Valley plant in Pennsylvania. The plan uses up to 12 units of 80 megawatts each. Amazon would provide financing and sign a long-term power contract if the study is positive. Separately, Amazon agreed to buy nearly 1,900 megawatts from the existing plant for 20 years. The companies gave no date for a final decision, and the furthest-advanced project using this reactor, at a Dow site in Texas, aims to finish in the second half of 2033.",
+  "tags": []
+ },
+ "2026-12-25-10": {
+  "companies": [
+   "qatarenergy",
+   "nakilat"
+  ],
+  "date": "2026-12-25",
+  "headline": "Gulf gas exports now depend on about 50 ageing tankers, and at least five have been hit this month",
+  "numbers": [
+   "Tankers serving the Gulf: about 50 of roughly 800",
+   "Average age: 19 years, against 10 for the world fleet",
+   "Ships needed for pre-war exports: about 90",
+   "Typical major repair: 100 days or more"
+  ],
+  "order": 10,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Gas can only be exported if there is a ship to carry it, so the limit has moved from the plants to the fleet. Owners send older ships because they cost less to insure and a loss hurts less than on a new carrier worth more than $200 million. Repairs often take 100 days or more, so each hit removes a ship for months. Owners of old tankers, once headed for scrap, gain a new market. Buyers in Asia and Europe lean more on US and Australian gas while the shortage of willing ships lasts.",
+  "sources": [
+   {
+    "title": "gCaptain/Bloomberg: Mideast LNG export recovery hinges on aging fleet",
+    "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Only about 50 LNG tankers out of a world fleet of roughly 800 are still carrying gas out of the Persian Gulf. At least five vessels had been struck in December by Wednesday, about one in 10 of the ships on the route. These ships average 19 years old, against 10 for the global fleet. They have brought Gulf exports back to about half of pre-war levels, but a full recovery would need around 90 ships. QatarEnergy and Abu Dhabi's ADNOC are trying to charter or buy tankers more than 20 years old.",
+  "tags": []
+ },
+ "2026-12-25-11": {
+  "companies": [
+   "gsk",
+   "hansoh-pharma"
+  ],
+  "date": "2026-12-25",
+  "headline": "GSK stops enrolling patients in five late-stage trials of a cancer drug while it rethinks the dose",
+  "numbers": [
+   "Phase 3 trials paused: 5",
+   "Response rate in the earlier study: 62%",
+   "Patients with severe side effects: 71%",
+   "Upfront payment to Hansoh: $85M, plus up to $1.49B"
+  ],
+  "order": 11,
+  "sector": "healthcare",
+  "soWhat": "Mo-rez is an antibody-drug conjugate, which carries chemotherapy to tumor cells. The design is meant to spare healthy tissue, but the chemotherapy can still leak, so the dose decides whether the drug is useful or too harmful. Changing it during Phase 3 can cost months and may mean repeating work. The case also shows the trade in licensing drugs early from China: the entry price was low, but the buyer pays for the expensive trials and carries the risk. Rivals working on the same target gain time. The open question is how quickly regulators let enrollment restart.",
+  "sources": [
+   {
+    "title": "BioSpace: GSK halts enrollment for 5 ADC trials",
+    "url": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "GSK has paused enrollment in all trials of mocertatug rezetecan, known as mo-rez, including five Phase 3 studies in ovarian and endometrial cancer. It cited overall safety data and feedback from health authorities, and did not name the side effects involved. Patients already on the drug may continue after review by their doctors. In an earlier study of 45 ovarian cancer patients, 62% responded, but 71% had severe treatment-related side effects. GSK licensed the drug from China's Hansoh Pharma in 2023 for $85 million upfront.",
+  "tags": []
+ },
+ "2026-12-25-12": {
+  "companies": [
+   "dave"
+  ],
+  "date": "2026-12-25",
+  "headline": "Sixteen US states ask regulators to reject cash-advance app Dave's bid to become a national bank",
+  "numbers": [
+   "States opposing the application: 16",
+   "Application filed: November 2026",
+   "Justice Department lawsuit: December 2024"
+  ],
+  "order": 12,
+  "sector": "financial-services",
+  "soWhat": "A national bank can lend across the US under the rules of its home state, so state interest caps often do not apply. It can also fund loans with insured deposits and stop sharing income with a partner bank. That is why a charter is worth so much to a lender with small, costly loans. Regulators have approved several trust bank charters for crypto and payment firms, but those hold assets and settle payments and do not take part in high-cost consumer lending. State regulators and rival lenders without charters would lose ground if Dave wins.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: State attorneys general urge rejection of Dave's charter bid",
+    "url": "https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Attorneys general from 16 states, led by California, urged federal regulators to turn down an application from Dave, an app that offers small cash advances. Dave applied in November to create Dave Bank with a national charter. The states say a charter could let it avoid state limits on interest rates and open the way for other high-cost lenders. The Justice Department sued Dave in 2024 over its advertising and fees. Lenders Enova and OppFi have withdrawn bank-related applications of their own.",
+  "tags": []
+ },
+ "2026-12-25-13": {
+  "companies": [
+   "palo-alto-networks",
+   "terra-security"
+  ],
+  "date": "2026-12-25",
+  "headline": "Palo Alto Networks buys Israeli startup Terra Security, reportedly for $550 million, to test defenses with AI attackers",
+  "numbers": [
+   "Reported price: $550M",
+   "Deal announced: December 23"
+  ],
+  "order": 13,
+  "sector": "tmt",
+  "soWhat": "Security testing used to be a project that specialists carried out once or twice a year. AI agents can run it all the time, which turns a service into a subscription that a large vendor can sell to customers it already has. Big platforms gain because buyers want fewer suppliers, while firms that sell manual tests and small specialists face pressure. For Palo Alto, buying is faster than building in a market where attackers improve every month. The open question is whether customers will let automated agents attack live systems.",
+  "sources": [
+   {
+    "title": "TechCrunch: Palo Alto Networks to acquire Terra Security",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Palo Alto Networks said on Wednesday that it will buy Terra Security, whose AI agents and human experts imitate attacks on a company's networks and web apps to find weak points. The companies did not give a price; the Israeli outlet Calcalist reported $550 million. Palo Alto plans to build the software into its own products. The deal follows a rise in AI-driven attacks as open-source hacking tools spread.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-25-14": {
+  "companies": [
+   "huayou-cobalt",
+   "andrada-mining",
+   "sqm"
+  ],
+  "date": "2026-12-25",
+  "headline": "China's Huayou Cobalt is in talks to buy Namibian tin and lithium miner Andrada for $322 million, a 70% premium",
+  "numbers": [
+   "Proposed value: about $322M",
+   "Price: 9.28 pence a share, about 70% above the prior close",
+   "Share price after the news: 7.65 pence",
+   "Deadline for a firm offer: January 21"
+  ],
+  "order": 14,
+  "sector": "energy-materials",
+  "soWhat": "Huayou makes battery materials and already owns lithium in Zimbabwe and copper and cobalt in the Democratic Republic of the Congo. Buying mines secures raw material and lets it earn a margin at each step from ore to battery chemicals. The gap between Andrada's share price and the proposal shows that investors see real risk: due diligence is unfinished and China must approve the investment. Western governments want supplies of these metals outside Chinese control, so each such sale makes that harder. SQM's place in the lithium project under a new owner is unclear.",
+  "sources": [
+   {
+    "title": "Yicai Global: Huayou Cobalt in talks to buy Andrada",
+    "url": "https://www.yicaiglobal.com/news/chinas-huayou-cobalt-is-in-talks-to-buy-london-listed-andrada-mining-for-usd322-million"
+   },
+   {
+    "title": "Deal Announcements: Huayou Cobalt bids for Andrada",
+    "url": "https://dealannouncements.com/articles/322m-huayou-cobalt-bids-for-andrada-mining-at-70-premium"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Huayou Cobalt is in advanced talks to buy London-listed Andrada Mining for 9.28 pence a share in cash, or about $322 million. That is about 70% above the last price before the news. Andrada runs the Uis tin mine in Namibia and is developing lithium, tungsten and tantalum projects, one of them with Chile's SQM. Its shares rose about 40% to 7.65 pence, still well below the proposal. Andrada's board says it would consider recommending the offer. Huayou has until January 21 to make a firm offer or walk away.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-25-15": {
+  "companies": [
+   "roblox"
+  ],
+  "date": "2026-12-25",
+  "headline": "Roblox pays $75 million to settle a Texas child safety case and accepts outside audits, days after a federal lawsuit",
+  "numbers": [
+   "Settlement: $75M",
+   "Roblox 2025 revenue: $4.9B",
+   "Daily users in late 2025: about 144 million"
+  ],
+  "order": 15,
+  "sector": "tmt",
+  "soWhat": "The payment is small for a company with $4.9 billion of revenue in 2025. The rules matter more, because Roblox earns money when users spend time and buy virtual currency, and its audience is young. Age checks and time limits add friction that can slow growth. The Texas terms could become a model for other states, which would raise costs across games and social apps aimed at children. Companies that sell age checks gain. The open question is whether the federal case asks for tougher limits.",
+  "sources": [
+   {
+    "title": "TechCrunch: Roblox to pay $75M to settle Texas lawsuit",
+    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+   },
+   {
+    "title": "Roblox Q4 2025 shareholder letter",
+    "url": "https://s27.q4cdn.com/984876518/files/doc_financials/2025/q4/Q4-2025-Shareholder-Letter.pdf"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "Roblox agreed to pay $75 million to end a lawsuit in which Texas accused it of misleading parents about safety on its gaming platform. It must strengthen age checks, limit contact between adults and children, set default screen time limits for under-13s and accept independent audits. The Federal Trade Commission, Pennsylvania and Utah sued the company and its founder, David Baszucki, a few days earlier. Roblox says it disagrees with the claims in the federal case.",
+  "tags": []
+ },
+ "2026-12-25-16": {
+  "companies": [
+   "ford"
+  ],
+  "date": "2026-12-25",
+  "headline": "Ford says a carbon monoxide leak linked to two deaths can also happen while its Bronco Sport and Escape SUVs are moving",
+  "numbers": [
+   "Vehicles recalled: nearly 800,000 worldwide",
+   "Deaths linked to the defect in 2026: 2",
+   "Ford's share of US recalls through September: about 44%"
+  ],
+  "order": 16,
+  "sector": "advanced-industries",
+  "soWhat": "A recall costs a carmaker parts, dealer labor and, when people are hurt, lawsuits. Warranty and recall bills come straight out of profit in a business that earns only a few cents on each dollar of sales. Finding that the defect occurs in more situations than first thought makes it more urgent and can draw closer attention from regulators. Dealers gain repair work but lose time for paying customers. The open question is how many vehicles need a new converter and not just an inspection.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Ford warns gas leak can occur while moving",
+    "url": "https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Ford warned that an exhaust defect in Bronco Sport and Escape SUVs can let carbon monoxide into the cabin while the vehicle is moving, not only while it idles. It said catalytic converters may crack. Ford announced a recall of nearly 800,000 vehicles worldwide earlier this month, and the problem has been linked to two deaths this year. It told drivers to contact a dealer if they notice an exhaust smell, a louder exhaust or a warning light. Ford accounted for about 44% of US vehicle recalls through September, according to recall tracker Bizzycar.",
+  "tags": []
+ },
+ "2026-12-25-17": {
+  "companies": [],
+  "date": "2026-12-25",
+  "headline": "Farm-state senators press the EPA to make larger refiners cover 770 million biofuel credits that small ones were excused from",
+  "numbers": [
+   "Credits in dispute: 770 million",
+   "Senators who signed: 10",
+   "2026 compliance date: March 31, 2027"
+  ],
+  "order": 17,
+  "sector": "energy-materials",
+  "soWhat": "US law makes refiners blend biofuel into gasoline and diesel or buy credits from others who did. When small refineries are excused, total demand for biofuel falls unless someone else makes up the volume. Reassignment would lift credit prices, which helps corn and soybean farmers and ethanol and biodiesel makers. Larger refiners without enough blending of their own would pay more, and some of that cost can reach drivers. The open question is which side the agency favors while fuel prices are already high.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Senators press EPA on biofuel volumes",
+    "url": "https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Ten US senators from both parties asked the Environmental Protection Agency to finish a rule by the end of the year that would reassign 770 million biofuel credits. The credits are tied to exemptions that small refineries received for 2025. The agency proposed full reassignment in August but has set no deadline for a decision. It has said the change could push back the 2026 compliance date, now March 31, 2027. The governors of Alabama and Louisiana have asked for the opposite: relief from the blending rules.",
+  "tags": []
+ },
+ "2026-12-25-18": {
+  "companies": [],
+  "date": "2026-12-25",
+  "headline": "The Pentagon wants to tie contractor profits to delivery and private investment instead of costs",
+  "numbers": [
+   "Comments due: February 8, 2027",
+   "Factors in today's method: 4"
+  ],
+  "order": 18,
+  "sector": "advanced-industries",
+  "soWhat": "When profit is a percentage of cost, a contractor has little reason to become cheaper, and a delay may even bring in more money. Paying for results favors companies that invest their own cash and deliver on time, including newer defense technology firms. Large contractors with long, late programs have more to lose, especially if progress payments, which fund work before delivery, become less generous. Smaller suppliers need that cash most. This is a request for views, so any change to contracts is still some way off.",
+  "sources": [
+   {
+    "title": "Federal News Network: DoD seeks to overhaul contractor profit policy",
+    "url": "https://federalnewsnetwork.com/acquisition-policy/2026/12/dod-seeks-to-overhaul-contractor-profit-policy"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "The US Defense Department is asking the public how it should change the way it sets profits on negotiated contracts, with comments due by February 8. A memo from the deputy defense secretary says margins should reflect value delivered, risk taken and private money invested, and not only costs. Today officials weigh factors such as performance risk and contract type for each contract. The new approach would reward on-time delivery, use commercial benchmarks without hard profit caps and support smaller suppliers. Early cash payments to contractors could also be reviewed.",
+  "tags": []
+ },
+ "2026-12-25-19": {
+  "companies": [],
+  "date": "2026-12-25",
+  "headline": "German chemical makers expect a harder 2027 as the lift from the Hormuz crisis fades",
+  "numbers": [
+   "European gas: more than double its price a year ago",
+   "Industry mood in December: current business up slightly, outlook down"
+  ],
+  "order": 19,
+  "sector": "energy-materials",
+  "soWhat": "Basic chemicals are sold worldwide on price, and energy and feedstock make up most of the cost. The war gave Europe a temporary edge by hurting its competitors, not by lowering its own costs. European gas still costs more than twice what it did a year ago, so the old gap with the US and Asia returns as rivals recover. Makers of specialty products, who sell on performance, are better protected than makers of basic plastics. US producers with cheap ethane stand to gain most.",
+  "sources": [
+   {
+    "title": "OilPrice: Germany's chemical industry braces for a tougher 2027",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html"
+   },
+   {
+    "title": "Investing.com: European gas slides to 4-month lows",
+    "url": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Germany's chemical companies see worse conditions ahead even though their current business improved slightly in December, according to a survey by the ifo Institute. They blame high energy and raw material costs and weaker exports. Earlier in 2026 European producers did better than expected, because Asian rivals ran short of naphtha and other feedstocks from the Persian Gulf. Those rivals have since adjusted. Producers still plan to raise output for customers at home, helped by defense, AI and public spending.",
+  "tags": []
+ },
+ "2026-12-25-20": {
+  "companies": [
+   "commerce-com",
+   "haveli-investments"
+  ],
+  "date": "2026-12-25",
+  "headline": "Haveli takes BigCommerce's parent private for about $380 million as AI changes how people shop online",
+  "numbers": [
+   "Enterprise value: about $380M",
+   "Price: $4.15 a share in cash",
+   "Premium: about 28%",
+   "Expected close: first quarter of 2027"
+  ],
+  "order": 20,
+  "sector": "tmt",
+  "soWhat": "Store software has strong scale effects: the largest platform attracts the most app makers and payment volume, which leaves smaller rivals to spend heavily on sales for slower growth. Private owners can cut those costs and rebuild products without quarterly results to defend. The product data business may be the more useful part, since AI shopping agents need clean, structured listings to recommend an item. Shopify and other large platforms gain if merchants leave during the change. The open question is whether Haveli plans to grow the company or run it for cash.",
+  "sources": [
+   {
+    "title": "Commerce.com 8-K press release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm"
+   },
+   {
+    "title": "Finviz: Commerce to be acquired by Haveli",
+    "url": "https://finviz.com/news/436357/commerce-to-be-acquired-by-haveli-investments-for-415-per-share-in-cash"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Private equity firm Haveli Investments agreed to buy Commerce.com, the parent of online store software maker BigCommerce, for $4.15 a share in cash. The deal values the business at about $380 million including debt. The price is about 28% above the last close before the news. Commerce.com also owns Feedonomics, which formats product data for marketplaces and ad platforms. The deal is expected to close in the first quarter of 2027.",
+  "tags": [
+   "deal"
+  ]
  }
 }

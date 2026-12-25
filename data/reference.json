@@ -237,6 +237,22 @@
    "ticker": "NYSE: ADT (being taken private by Thrive Holdings)",
    "updated": "2026-11-01"
   },
+  "adura": {
+   "businessModel": "Produces and sells oil and gas from UK North Sea fields that Shell and Equinor combined into one company.",
+   "competitors": [
+    "Harbour Energy",
+    "Ithaca Energy",
+    "BP",
+    "TotalEnergies"
+   ],
+   "hq": "Aberdeen, UK",
+   "name": "Adura",
+   "sector": "energy-materials",
+   "size": "One of the largest UK North Sea producers, formed in 2025",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "Private (Shell and Equinor joint venture)",
+   "updated": "2026-12-25"
+  },
   "advance": {
    "businessModel": "Family-owned holding company that owns media businesses such as Condé Nast and holds stakes in other companies, earning from publishing, advertising and investments.",
    "competitors": [
@@ -708,6 +724,22 @@
    "subindustry": "semiconductors",
    "ticker": "NASDAQ: ADI",
    "updated": "2026-11-25"
+  },
+  "andrada-mining": {
+   "businessModel": "Mines tin at Uis in Namibia and sells the concentrate, while developing lithium, tungsten and tantalum projects nearby.",
+   "competitors": [
+    "Alphamin Resources",
+    "Metals X",
+    "Minsur",
+    "Cornish Metals"
+   ],
+   "hq": "London, UK",
+   "name": "Andrada Mining",
+   "sector": "energy-materials",
+   "size": "Market value of about £166M after the December 2026 bid news",
+   "subindustry": "metals-mining",
+   "ticker": "LSE: ATM",
+   "updated": "2026-12-25"
   },
   "anthropic": {
    "businessModel": "Builds Claude AI models and sells access through subscriptions, API usage fees and enterprise contracts, paying heavily for chips and cloud compute.",
@@ -2484,6 +2516,22 @@
    "ticker": "Nasdaq: CMCSA",
    "updated": "2026-10-23"
   },
+  "commerce-com": {
+   "businessModel": "Sells subscriptions to software for running online stores (BigCommerce) and for managing product data across sales channels (Feedonomics).",
+   "competitors": [
+    "Shopify",
+    "Adobe Commerce",
+    "Salesforce Commerce Cloud",
+    "WooCommerce"
+   ],
+   "hq": "Austin, TX",
+   "name": "Commerce.com",
+   "sector": "tmt",
+   "size": "Enterprise value of about $380M (December 2026)",
+   "subindustry": "software-cloud",
+   "ticker": "Nasdaq: CMRC (being acquired by Haveli)",
+   "updated": "2026-12-25"
+  },
   "commerzbank": {
    "businessModel": "German bank that earns interest on loans to mid-sized companies and retail customers, plus fees from payments, trade finance and securities. UniCredit now holds around 50% of its shares and is taking control.",
    "competitors": [
@@ -2892,6 +2940,23 @@
    "subindustry": "software-cloud",
    "ticker": "Nasdaq: DDOG",
    "updated": "2026-11-05"
+  },
+  "dave": {
+   "businessModel": "Offers small cash advances and a spending account through an app, and earns fees on advances and card use.",
+   "competitors": [
+    "Chime",
+    "EarnIn",
+    "MoneyLion",
+    "Brigit",
+    "Cash App"
+   ],
+   "hq": "Los Angeles, CA",
+   "name": "Dave",
+   "sector": "financial-services",
+   "size": "Revenue of $554M (2025)",
+   "subindustry": "payments-fintech",
+   "ticker": "Nasdaq: DAVE",
+   "updated": "2026-12-25"
   },
   "dcoop": {
    "businessModel": "A cooperative owned by farmers that produces and sells olive oil and other crops, giving growers access to processing and markets.",
@@ -4436,6 +4501,22 @@
    "ticker": "XETRA: HNR1",
    "updated": "2026-11-26"
   },
+  "hansoh-pharma": {
+   "businessModel": "Sells cancer and other prescription drugs in China and licenses experimental drugs to global drugmakers for upfront fees, milestones and royalties.",
+   "competitors": [
+    "Hengrui Pharma",
+    "BeOne Medicines",
+    "Innovent",
+    "CSPC"
+   ],
+   "hq": "Shanghai, China",
+   "name": "Hansoh Pharma",
+   "sector": "healthcare",
+   "size": "Revenue of roughly RMB 12B (2024, approx.)",
+   "subindustry": "pharma-biotech",
+   "ticker": "HKEX: 3692",
+   "updated": "2026-12-25"
+  },
   "hanwha-ocean": {
    "businessModel": "Builds LNG carriers, container ships, offshore platforms, submarines and warships, paid in instalments as each vessel moves through construction.",
    "competitors": [
@@ -4485,6 +4566,22 @@
    "subindustry": "industrial-machinery",
    "ticker": "Private (Bain Capital; being acquired by Core & Main)",
    "updated": "2026-12-04"
+  },
+  "haveli-investments": {
+   "businessModel": "Raises funds from investors to buy software, data and gaming companies, and earns management fees and a share of gains.",
+   "competitors": [
+    "Thoma Bravo",
+    "Vista Equity Partners",
+    "Francisco Partners",
+    "Silver Lake"
+   ],
+   "hq": "Austin, TX",
+   "name": "Haveli Investments",
+   "sector": "financial-services",
+   "size": "Technology-focused private equity firm; assets not verified",
+   "subindustry": "asset-wealth",
+   "ticker": "Private",
+   "updated": "2026-12-25"
   },
   "hdfc-bank": {
    "businessModel": "India's largest private bank, earning net interest income on retail, business and mortgage loans funded by deposits, plus fees from cards and wealth products.",
@@ -4638,6 +4735,23 @@
    "subindustry": "banking",
    "ticker": "LSE: HSBA; NYSE: HSBC",
    "updated": "2026-10-28"
+  },
+  "huayou-cobalt": {
+   "businessModel": "Mines and refines cobalt, nickel, lithium and copper and turns them into battery materials for cell and car makers.",
+   "competitors": [
+    "CMOC",
+    "GEM",
+    "Glencore",
+    "Ganfeng Lithium",
+    "CNGR"
+   ],
+   "hq": "Tongxiang, China",
+   "name": "Huayou Cobalt",
+   "sector": "energy-materials",
+   "size": "Revenue of roughly CNY 61B (2024, approx.)",
+   "subindustry": "metals-mining",
+   "ticker": "SSE: 603799",
+   "updated": "2026-12-25"
   },
   "hudson-pacific": {
    "businessModel": "Owns and leases West Coast office buildings and film/TV studio space, earning rent; heavily exposed to tech-tenant demand and to refinancing costs.",
@@ -5022,6 +5136,22 @@
    "subindustry": "telecom",
    "ticker": "NASDAQ: IRDM (being acquired by Rocket Lab)",
    "updated": "2026-12-16"
+  },
+  "ithaca-energy": {
+   "businessModel": "Owns stakes in UK North Sea oil and gas fields and sells the output at market prices.",
+   "competitors": [
+    "Harbour Energy",
+    "Adura",
+    "EnQuest",
+    "Serica Energy"
+   ],
+   "hq": "Aberdeen, UK",
+   "name": "Ithaca Energy",
+   "sector": "energy-materials",
+   "size": "Revenue of roughly $2B (2024, approx.)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "LSE: ITH",
+   "updated": "2026-12-25"
   },
   "itochu": {
    "businessModel": "A Japanese trading house that earns trading margins and investment income from stakes in businesses across textiles, food, energy, metals, machinery and retail.",
@@ -6502,6 +6632,22 @@
    "ticker": "Nasdaq: NBIX",
    "updated": "2026-11-04"
   },
+  "new-look-vision-group": {
+   "businessModel": "Runs optical stores in Canada and the US that sell glasses, contact lenses and eye exams under several local brands.",
+   "competitors": [
+    "Specsavers",
+    "FYidoctors",
+    "Warby Parker",
+    "National Vision"
+   ],
+   "hq": "Montreal, Canada",
+   "name": "New Look Vision Group",
+   "sector": "consumer-retail",
+   "size": "Revenue of about €380M (2025); close to 500 stores",
+   "subindustry": "retail-ecommerce",
+   "ticker": "Private (being acquired by EssilorLuxottica)",
+   "updated": "2026-12-25"
+  },
   "new-york-times": {
    "businessModel": "Earns most revenue from digital subscriptions to a bundle of news, games, cooking, sports and product reviews, plus advertising and licensing.",
    "competitors": [
@@ -7927,6 +8073,23 @@
    "ticker": "Nasdaq: RIVN",
    "updated": "2026-10-30"
   },
+  "roblox": {
+   "businessModel": "Runs a platform of games made by its users and earns money by selling virtual currency, paying a share to the creators.",
+   "competitors": [
+    "Epic Games",
+    "Microsoft (Minecraft)",
+    "Take-Two",
+    "Unity",
+    "Discord"
+   ],
+   "hq": "San Mateo, CA",
+   "name": "Roblox",
+   "sector": "tmt",
+   "size": "Revenue of $4.9B (2025); about 144M daily users in Q4 2025",
+   "subindustry": "internet-platforms",
+   "ticker": "NYSE: RBLX",
+   "updated": "2026-12-25"
+  },
   "roche": {
    "businessModel": "Develops and sells branded drugs in cancer, neurology and immunology, and is the largest maker of diagnostic tests and instruments used by labs and hospitals.",
    "competitors": [
@@ -8267,6 +8430,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "Tadawul: 2222",
    "updated": "2026-10-20"
+  },
+  "sb-energy": {
+   "businessModel": "Develops data center campuses and the power supply behind them, to be leased long term to AI companies such as OpenAI. Most revenue today comes from solar and battery projects.",
+   "competitors": [
+    "Crusoe",
+    "Nscale",
+    "CoreWeave",
+    "Vantage Data Centers",
+    "Digital Realty"
+   ],
+   "hq": "Redwood City, CA (approx.)",
+   "name": "SB Energy",
+   "sector": "tmt",
+   "size": "Revenue of $139M in the first half of 2026; net loss of $3.2B",
+   "subindustry": "software-cloud",
+   "ticker": "Private (SoftBank Group)",
+   "updated": "2026-12-25"
   },
   "sea-limited": {
    "businessModel": "Runs Shopee, Southeast Asia's largest online marketplace, which earns fees, advertising and logistics revenue from sellers; Monee, which lends to shoppers and merchants; and Garena, a mobile games publisher.",
@@ -9353,6 +9533,22 @@
    "ticker": "NASDAQ: WULF",
    "updated": "2026-12-20"
   },
+  "terra-security": {
+   "businessModel": "Sells continuous security testing in which AI agents and human experts imitate attacks on a company's web apps and networks.",
+   "competitors": [
+    "Pentera",
+    "XBOW",
+    "Horizon3.ai",
+    "HackerOne"
+   ],
+   "hq": "Israel",
+   "name": "Terra Security",
+   "sector": "tmt",
+   "size": "Reported sale price of $550M (December 2026)",
+   "subindustry": "software-cloud",
+   "ticker": "Private (being acquired by Palo Alto Networks)",
+   "updated": "2026-12-25"
+  },
   "tesla": {
    "businessModel": "Sells electric cars and SUVs directly to buyers, plus battery energy storage, solar, charging, software subscriptions such as Full Self-Driving, and services. It is investing heavily in robotaxis and the Optimus humanoid robot.",
    "competitors": [
@@ -9556,6 +9752,23 @@
    "subindustry": "internet-platforms",
    "ticker": "Private (Goldman Sachs buying 81.5%)",
    "updated": "2026-12-24"
+  },
+  "tokyo-electron": {
+   "businessModel": "Sells machines that coat, etch and clean silicon wafers, and earns repeat income from parts and servicing of installed tools.",
+   "competitors": [
+    "Applied Materials",
+    "Lam Research",
+    "ASML",
+    "Screen Holdings",
+    "KLA"
+   ],
+   "hq": "Tokyo, Japan",
+   "name": "Tokyo Electron",
+   "sector": "tmt",
+   "size": "Revenue of roughly ¥2.4 trillion (fiscal 2025, approx.)",
+   "subindustry": "semiconductors",
+   "ticker": "TSE: 8035",
+   "updated": "2026-12-25"
   },
   "totalenergies": {
    "businessModel": "An integrated energy company that earns most of its profit from producing oil and gas and selling LNG, plus refining, chemicals, fuel retail and a growing power business.",
@@ -10243,6 +10456,21 @@
    "ticker": "LSE: VTY",
    "updated": "2026-11-30"
   },
+  "viva-aerobus": {
+   "businessModel": "Runs an ultra-low-cost airline in which bags, seats and other extras bring in almost half of revenue.",
+   "competitors": [
+    "Volaris",
+    "Aeromexico",
+    "Mexicana"
+   ],
+   "hq": "Monterrey, Mexico",
+   "name": "Viva Aerobus",
+   "sector": "consumer-retail",
+   "size": "Revenue of $2.4B (2025); about 100 aircraft",
+   "subindustry": "travel-hospitality",
+   "ticker": "Private (Grupo IAMSA)",
+   "updated": "2026-12-25"
+  },
   "vng": {
    "businessModel": "Buys natural gas under long-term contracts and resells it to German municipal utilities and industry, and owns gas storage and pipeline assets.",
    "competitors": [
@@ -10276,6 +10504,22 @@
    "subindustry": "telecom",
    "ticker": "LSE: VOD",
    "updated": "2026-10-20"
+  },
+  "volaris": {
+   "businessModel": "Sells very low base fares in Mexico, the US and Central America and earns much of its revenue from bags, seats and other extras.",
+   "competitors": [
+    "Viva Aerobus",
+    "Aeromexico",
+    "Mexicana",
+    "Spirit Airlines"
+   ],
+   "hq": "Mexico City, Mexico",
+   "name": "Volaris",
+   "sector": "consumer-retail",
+   "size": "Revenue of $1.04B in Q3 2026; 154 aircraft",
+   "subindustry": "travel-hospitality",
+   "ticker": "NYSE: VLRS",
+   "updated": "2026-12-25"
   },
   "volkswagen": {
    "businessModel": "Designs, builds and sells cars, vans and trucks across brands such as VW, Audi, Porsche, Skoda and Seat, and earns extra income from car loans, leasing and parts.",
@@ -10515,6 +10759,23 @@
    "subindustry": "travel-hospitality",
    "ticker": "Nasdaq: WYNN",
    "updated": "2026-11-06"
+  },
+  "x-energy": {
+   "businessModel": "Designs small gas-cooled nuclear reactors of 80 MW each and the fuel they use, and earns money from design work, licences and fuel supply.",
+   "competitors": [
+    "NuScale",
+    "TerraPower",
+    "Kairos Power",
+    "GE Vernova Hitachi",
+    "Westinghouse"
+   ],
+   "hq": "Rockville, MD",
+   "name": "X-energy",
+   "sector": "energy-materials",
+   "size": "Target of more than 5 GW of reactors in the US by 2039 with Amazon",
+   "subindustry": "power-utilities",
+   "ticker": "Nasdaq: XE",
+   "updated": "2026-12-25"
   },
   "xiamen-airlines": {
    "businessModel": "A Chinese airline flying domestic and regional routes from Xiamen and Fuzhou, earning ticket and cargo revenue; it has long flown an all-Boeing fleet.",
