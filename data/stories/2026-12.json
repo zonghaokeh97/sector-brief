@@ -11577,5 +11577,532 @@
   "tags": [
    "deal"
   ]
+ },
+ "2026-12-26-01": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "Japan's cabinet approves a record ¥151.7 trillion budget, with defense up almost 50% and more than a quarter paid for by borrowing",
+  "numbers": [
+   "Total budget: ¥151.7 trillion, up 24%",
+   "Defense: ¥13.39 trillion (about $83 billion)",
+   "Debt service: ¥34.67 trillion, up 10.8%",
+   "New bonds: ¥39.5 trillion, about 26% of spending"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "Defense contractors, chipmakers and AI firms gain from larger, more predictable state orders, and shoppers gain from a two-year cut in the food sales tax from 8% to 1%. The cost shows up in the bond market. The Bank of Japan raised its rate to 1.5% last week, and each old low-interest bond that matures is replaced with a dearer one, so interest takes a growing share of the budget. The government is counting on strong tax income to keep borrowing under ¥40 trillion. The open question is whether that income holds up if growth slows.",
+  "sources": [
+   {
+    "title": "MarketSpeaker: Japan's cabinet approves record draft budget",
+    "url": "https://marketspeaker.com/japan-record-budget-2027-bond-issuance/"
+   },
+   {
+    "title": "The Defense Post: Japan approves record defense budget",
+    "url": "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027"
+   },
+   {
+    "title": "Herald Business: Next year's budget reaches 151.7 trillion yen",
+    "url": "https://biz.heraldcorp.com/article/10978606"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Japan's cabinet approved a draft budget of ¥151.7 trillion (about $936 billion) for the year starting in April, 24% above this year's initial plan. Defense spending rises almost 50% to ¥13.39 trillion, including costs tied to US forces in Japan. Payments on existing debt rise 10.8% to ¥34.67 trillion as interest rates climb. New bonds of ¥39.5 trillion will cover about 26% of spending, while tax income is forecast at a record ¥99.8 trillion. Part of the jump is accounting, because some items that used to go into extra budgets later in the year now sit in the main one. Parliament still has to approve the plan.",
+  "tags": []
+ },
+ "2026-12-26-02": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "Iran says four more tankers burned after hitting mines near Hormuz, a claim the US rejects, and oil traders face a tense reopening",
+  "numbers": [
+   "Tankers Iran says caught fire: 4",
+   "Hormuz oil flow: 11.9 million barrels a day, about 70% of pre-war",
+   "Brent close on December 24: $90.80",
+   "Shipping incidents recorded by the IMO: 183 as of December 24"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "The oil price has been fairly calm because barrels keep moving, some through the strait and some by pipeline around it. Shipowners and crews carry the danger, and they charge for it through higher freight and war-risk insurance. Refiners in Asia pay most of that extra cost, while producers outside the Gulf sell at the same high price without the risk. Whether mines or missiles are to blame matters, because mines stay in the water and must be cleared before normal traffic can return. The open question is whether attacks reduce actual flows, which is what would move prices sharply.",
+  "sources": [
+   {
+    "title": "Investing.com: Iran says four tankers caught fire near the strait",
+    "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
+   },
+   {
+    "title": "Xinhua: Iran says four 'violating' tankers hit mines",
+    "url": "https://english.news.cn/20261226/cdbc968530a1442ea79d54233237fdcf/c.html"
+   },
+   {
+    "title": "The National: Oil settles flat for the week",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+   },
+   {
+    "title": "News USA Today: Dispute over the mine claims",
+    "url": "https://news-usa.today/iran-disputes-claim-tankers-ablaze-mine-strikes/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Iran's Revolutionary Guard navy said four tankers caught fire after striking naval mines around the Strait of Hormuz, two to the west and two to the east. The claims have not been independently verified. US Treasury Secretary Scott Bessent has called Iran's earlier mine claims a lie. Iran's foreign minister said there are no serious talks under way with Washington. Kpler data show 11.9 million barrels a day passed the strait in the week to December 22, about 70% of the pre-war level of 17.1 million. Brent closed at $90.80 on Thursday, up 0.9% for the week, before markets shut for Christmas.",
+  "tags": []
+ },
+ "2026-12-26-03": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "New York freezes large new data centers through 2027 and ends their tax breaks and cheap hydropower",
+  "numbers": [
+   "Size covered by the freeze: 36 MW and above",
+   "Community fund: at least $1 million per MW",
+   "Renewable share required by 2040: 70%",
+   "Earlier limit in July's order: 50 MW"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Data centers need power within a year or two, but new plants and lines take much longer, so states are deciding who waits and who pays. A freeze protects households from sharing the cost of a rushed grid build-out, and it protects existing plants from being overwhelmed. Developers will look to states with spare power or allow sites to bring their own generation. Building trades and towns that hoped for tax income lose out. The Business Council of New York State says a freeze is the wrong answer, and some environmental groups say the final deal is too weak. The open question is whether other states copy it.",
+  "sources": [
+   {
+    "title": "New York Governor: Responsible Data Center Development Act",
+    "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+   },
+   {
+    "title": "WRVO: Hochul cuts deal to sign data center moratorium bill",
+    "url": "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "New York Governor Kathy Hochul signed a law that extends the state's freeze on new data centers of 36 megawatts or more, enough power for about 22,000 homes. The freeze lasts until six months after a state study of their effect on the grid, which the bill's sponsor expects to mean the end of 2027. Data centers of 20 megawatts or more lose state sales tax breaks and discounted state hydropower, and must get at least 70% of their energy from renewable sources by 2040. The largest sites must also pay at least $1 million per megawatt into a community fund. Lawmakers still have to pass agreed changes in January.",
+  "tags": []
+ },
+ "2026-12-26-04": {
+  "companies": [
+   "qatarenergy",
+   "cheniere-energy",
+   "woodside"
+  ],
+  "date": "2026-12-26",
+  "headline": "Gas-rich Qatar is seeking up to 10 million more tonnes a year of American LNG to sell around Hormuz",
+  "numbers": [
+   "Extra US LNG sought: 7-10 million tonnes a year",
+   "Agreed in October: up to 7 million tonnes a year",
+   "Golden Pass stake: 70%",
+   "Trading goal by 2030: 30-40 million tonnes"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "Qatar is turning from a pure producer into a producer and trader. Customers care about reliable delivery, and a supplier with gas on both sides of the strait can keep its promises when one route closes. The trade-off is profit. Qatar's own gas is among the cheapest in the world, but US gas comes with a fixed plant fee that is owed for about 20 years even if no cargo is loaded. US developers gain a strong buyer that helps them finance new plants. If many new plants open at once and prices fall, Qatar could end up reselling US gas at little or no profit.",
+  "sources": [
+   {
+    "title": "GazeWire: Qatar expands US LNG trade to hedge Hormuz risk",
+    "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/qatar-pivots-to-us-lng-to-hedge-hormuz-risk-and-fund-diversification"
+   },
+   {
+    "title": "Al Jazeera (opinion): Qatar's hedge against Hormuz",
+    "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "QatarEnergy is negotiating 7 to 10 million tonnes a year of additional LNG from the US, on top of up to 7 million tonnes agreed with Cheniere and Woodside in October. All of Qatar's own LNG has to leave through the Strait of Hormuz, while US cargoes do not. The state company also owns 70% of the Golden Pass export plant in Texas, which shipped its first cargo in April. Its trading arm handled about 10 million tonnes in 2025, and it aims to trade 30 to 40 million tonnes of non-Qatari LNG by 2030. The October volumes start only around 2030, so they do not fix today's shortfall. India's Petronet expects its Qatari supply in 2027 to be about a third below contract.",
+  "tags": []
+ },
+ "2026-12-26-05": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "Gold ends the year about 35% below its January record, and big banks expect only a slow recovery in 2027",
+  "numbers": [
+   "Gold price on December 24: about $3,636 an ounce",
+   "January record: $5,594.82",
+   "Goldman Sachs end-2027 target: $4,650, cut from $5,400",
+   "Central bank buying in Q3: 321 tonnes"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "Gold pays no interest, so it loses appeal when safe bonds pay more. That makes the Fed the most important force in this market. Miners feel the fall more than the metal does, because their costs stay the same while the price drops, so high-cost mines suffer first. Central banks are a steady buyer because they want reserves outside the dollar, and that puts some support under the price. Bank targets deserve caution, since many were far too high for 2026. The open question is when US rates stop rising.",
+  "sources": [
+   {
+    "title": "Startup Fortune: Banks see gold recovering in 2027",
+    "url": "https://startupfortune.com/banks-see-gold-recovering-in-2027-after-a-35-fall-from-its-january-record/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Gold closed at about $3,636 an ounce on Christmas Eve, roughly 35% below its late-January record of $5,594.82. US interest rates are the main reason: the Federal Reserve raised its range to 4% to 4.25% on December 9, and markets see an 85% chance of another rise in January. Banks still expect a rebound, with end-2027 targets of $5,000 at UBS, $4,800 at ANZ and $4,650 at Goldman Sachs, which has cut its number twice. Citi expects about $3,700 over the next three months. Central banks bought a net 321 tonnes in the third quarter, the most since late 2024.",
+  "tags": []
+ },
+ "2026-12-26-06": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "China heads for a record 2 trillion yuan of personal income tax after a crackdown on wealthy people's offshore money",
+  "numbers": [
+   "Collected, January-November: almost 1.8 trillion yuan, up 22%",
+   "Full-year estimate: about 2 trillion yuan",
+   "October jump: 90%",
+   "Personal income tax in 2025: 1.6 trillion yuan"
+  ],
+  "order": 6,
+  "sector": "infrastructure-logistics",
+  "soWhat": "China's government relied for years on land sales and company taxes, and both weakened with the property slump. Enforcing existing tax rules on the rich raises money without a new tax. It also helps pay for the support for households that Beijing has promised. The losers are wealthy families, along with offshore trust, insurance and private banking firms that serve them. The risk is that heavy enforcement makes rich people spend less or move money abroad, which would hurt an economy that already lacks demand. The open question is how much of this year's jump is a one-time catch-up.",
+  "sources": [
+   {
+    "title": "Irish Times / Financial Times: China on course for income tax record",
+    "url": "https://www.irishtimes.com/business/2026/12/26/china-on-course-for-300bn-income-tax-record-after-crackdown-on-wealthy/"
+   },
+   {
+    "title": "Investing.com: China plans higher fiscal spending in 2027",
+    "url": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069"
+   }
+  ],
+  "subindustry": "public-sector",
+  "summary": "China collected almost 1.8 trillion yuan of personal income tax in the first 11 months of 2026, 22% more than a year earlier. Research firm Gavekal Dragonomics expects about 2 trillion yuan (about $278 billion) for the full year, up from a record 1.6 trillion in 2025. Collections jumped 90% in October as people rushed to pay overdue tax on offshore trusts before a deadline. Officials are also looking at investments, property and crypto, sometimes going back decades. On Friday the finance ministry separately promised higher government spending in 2027, with a focus on jobs, childcare and pensions.",
+  "tags": []
+ },
+ "2026-12-26-07": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "Fewer Americans sign up for Obamacare plans as average premiums rise another 15% for 2027",
+  "numbers": [
+   "Average 2027 premium: up 15%",
+   "Rise in what enrollees paid in 2026: 58%",
+   "People who dropped coverage: about 5 million",
+   "Cut in federal subsidy spending in 2026: about $35 billion"
+  ],
+  "order": 7,
+  "sector": "healthcare",
+  "soWhat": "Insurance works when healthy people pay in alongside sick ones. When prices jump, healthy people are the first to leave, so the remaining group costs more per person and premiums rise again. Insurers with a large marketplace business face fewer and sicker members. Hospitals lose too, because they must treat emergencies whether or not the patient can pay, and unpaid bills grow. Employers with generous plans may find it easier to keep staff. The open question is whether the new Congress brings back the larger subsidies and whether that could come soon enough to affect 2027.",
+  "sources": [
+   {
+    "title": "NPR via InsuranceNewsNet: As ACA enrollment winds down",
+    "url": "https://insurancenewsnet.com/oarticle/as-aca-enrollment-winds-down-a-family-faces-30000-for-health-coverage-or-more"
+   },
+   {
+    "title": "NPR: ACA marketplace 2027 enrollment",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured"
+   }
+  ],
+  "subindustry": "payers-providers",
+  "summary": "The average premium for a 2027 plan on the Affordable Care Act marketplaces is 15% higher than in 2026, and fewer people are signing up through HealthCare.gov, NPR reports. Extra federal subsidies lapsed for 2026, and the amount the average enrollee paid rose 58% that year. About five million people dropped coverage. The government spent about $35 billion less on the subsidies in 2026. Open enrollment runs through mid-January, and the new Congress, with Democratic majorities, is sworn in on January 3.",
+  "tags": []
+ },
+ "2026-12-26-08": {
+  "companies": [
+   "anglo-american",
+   "de-beers"
+  ],
+  "date": "2026-12-26",
+  "headline": "Lab-grown diamonds now sell for 90% to 95% less than natural ones, and De Beers' average price has dropped 37%",
+  "numbers": [
+   "Lab-grown discount to natural stones: 90-95%",
+   "China's share of lab-grown rough capacity: about 63%",
+   "De Beers average price, first nine months: down 37%",
+   "Anglo American write-down on De Beers in 2025: $2.3 billion"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "Natural diamonds kept their price because supply was limited and a few sellers controlled it. Factories removed the first part of that, since a lab-grown stone is a real diamond and supply can grow as fast as machines are added. Shoppers gain larger stones for less money. Mines lose because their costs are fixed underground, and Chinese makers lose because no one can charge much for something everyone can produce. Some are moving into diamonds for chips and electronics. Very large and rare colored stones have held value better. The open question is what price Anglo American can still get for De Beers.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: China's lab-grown diamond boom",
+    "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Lab-grown diamonds sell at a 90% to 95% discount to natural stones, compared with about 10% a decade ago, according to analyst Paul Zimnisky. Chinese producers hold about 63% of the world's capacity to make rough lab-grown stones, and heavy expansion has squeezed their own margins as well. Demand for diamonds in China is about 50% below its 2021 level as fewer couples marry and buyers turn to gold. De Beers' average selling price fell 37% in the first nine months of 2026, and its output fell 11% in the third quarter. Anglo American put De Beers up for sale in 2024 and is still looking for a buyer.",
+  "tags": []
+ },
+ "2026-12-26-09": {
+  "companies": [
+   "revolut",
+   "monzo",
+   "barclays"
+  ],
+  "date": "2026-12-26",
+  "headline": "Digital banks Revolut and Monzo draw about a quarter of the UK's escalated bank fraud complaints",
+  "numbers": [
+   "Combined share of complaints: almost 26%",
+   "Revolut: 5,590 complaints, 13 million UK customers",
+   "Barclays: 3,236 complaints, 20 million UK customers",
+   "Monzo: 3,228 complaints, 16 million customers"
+  ],
+  "order": 9,
+  "sector": "financial-services",
+  "soWhat": "Digital banks grew fast because accounts open in minutes and money moves at once. Those same features help criminals, and once a payment has gone it is hard to get back. Each complaint costs staff time, possible refunds and trust, which matters as these firms try to become customers' main bank and hold their salaries. Traditional banks can use the figures to argue that slower checks and staffed help have value. Total numbers also reflect how customers use an app, so they do not prove that one bank is less safe. The open question is whether regulators ask for more checks on fast payments.",
+  "sources": [
+   {
+    "title": "Irish Times / Financial Times: Revolut and Monzo account for a quarter of complaints",
+    "url": "https://www.irishtimes.com/business/2026/12/26/revolut-and-monzo-account-for-a-quarter-of-uk-bank-fraud-complaints/"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Revolut and Monzo accounted for almost 26% of fraud and scam complaints sent to the UK's Financial Ombudsman Service in the year to September. Revolut had 5,590, more than any other financial firm, followed by Barclays with 3,236 and Monzo with 3,228. The four biggest high street banks together made up 35%, although they have tens of millions more customers. The ombudsman sides with Revolut customers less often than before, in under a third of cases where money left without their knowledge and under a quarter of cases where they were tricked into paying. The financial regulator says it expects firms to find out what drives complaints and act.",
+  "tags": []
+ },
+ "2026-12-26-10": {
+  "companies": [
+   "gazprom",
+   "novatek"
+  ],
+  "date": "2026-12-26",
+  "headline": "Gazprom starts two big Arctic gas pipelines, one of them for an LNG plant that has no final approval",
+  "numbers": [
+   "Volkhov-Murmansk capacity: 40 billion cubic meters a year",
+   "Planned Murmansk LNG output: 13.6 million tonnes a year, cut from 20.4 million",
+   "Gazprom 2027 investment plan: 1.1 trillion rubles (about $13.4 billion)"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "Russia lost most of its European pipeline sales, and its Arctic gas has few ways to reach other buyers. Turning gas into LNG at an ice-free port such as Murmansk would let it go anywhere by ship. But a pipeline earns money only when gas flows, so building one before its main customer is approved leaves the state company carrying the risk. Pipe makers and Russian builders gain work now. The plant itself would need equipment, tankers and buyers willing to deal with a sanctioned project, just as new US supply arrives. The open question is whether Novatek can approve the plant at all.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Gazprom starts building two northern gas pipelines",
+    "url": "https://finance.yahoo.com/energy/articles/russias-gazprom-starts-building-two-130633744.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Gazprom has begun building two gas trunk lines in northern Russia, its chief executive said on December 24. One is a third line from the Yamal peninsula, beside two lines that can already carry 115 billion cubic meters a year. The other runs from Volkhov to Murmansk, with room for 40 billion cubic meters a year. Its main customer is meant to be Novatek's Murmansk LNG plant, which has been cut from three units to two, is under US sanctions and has no final investment decision. A 2025 government plan had the pipeline finished in 2031 and the plant starting in 2032. Gazprom gave no new completion date.",
+  "tags": []
+ },
+ "2026-12-26-11": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "The US cuts the cleanup guarantees that offshore oil companies must provide by $6.2 billion, or 89%",
+  "numbers": [
+   "Cut in required guarantees: about $6.2 billion, or 89%",
+   "Yearly premium savings: $508 million",
+   "Takes effect: 60 days after publication"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Offshore fields often pass from large companies to smaller ones as output declines, and the cleanup bill comes at the end, when income is lowest. A guarantee, usually a surety bond, makes sure money exists if the owner goes bankrupt. Lower guarantees free cash for drilling at smaller Gulf producers, which gain the most. Earlier owners, often oil majors, may be asked to pay if a later owner fails, and taxpayers are the last backstop. Surety insurers lose premium income. The open question is how many small operators will still be solvent when their old platforms have to come out.",
+  "sources": [
+   {
+    "title": "gCaptain: Offshore decommissioning safeguards rolled back",
+    "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "The US Interior Department has finished a rule that eases how much financial backing offshore oil and gas companies must provide for plugging wells and removing platforms. Compared with full use of the 2024 rule it replaces, required guarantees fall by about $6.2 billion, or 89%. The department expects companies to save $508 million a year in premiums. The rule accepts lower credit ratings, counts the financial strength of earlier owners of a lease and uses lower cost estimates. It takes effect 60 days after publication, which was set for December 23. Companies must still pay for the cleanup itself.",
+  "tags": []
+ },
+ "2026-12-26-12": {
+  "companies": [
+   "korea-zinc"
+  ],
+  "date": "2026-12-26",
+  "headline": "Korean smelters now earn their profit from byproducts as the fee for processing copper falls to zero",
+  "numbers": [
+   "Copper processing fee for 2026: $0 a ton",
+   "LS MnM copper unit in Q3: loss of 64.1 billion won",
+   "LS MnM byproducts in Q3: profit of 79.3 billion won",
+   "Korea Zinc chip-grade acid: 320,000 to 360,000 tons a year"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "Smelters normally live on a processing fee. There is now more smelting capacity in the world than copper concentrate to feed it, so smelters compete for supply and miners pay them nothing. Miners win, and smelters without another source of income lose. Metal ore also contains sulfur and small amounts of rare metals, which become useful products once captured. Chip factories pay well for very pure acid and need a supplier nearby. Germanium and gallium add value because China dominates supply and has limited exports before. The open question is how long smelters that sell only copper can keep running.",
+  "sources": [
+   {
+    "title": "Seoul Economic Daily: Smelting byproducts reborn as chip materials",
+    "url": "https://en.sedaily.com/business/2026/12/26/smelting-byproducts-reborn-as-chip-materials-emerging-as"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "The yearly benchmark fee that miners pay smelters to turn copper concentrate into metal was set at $0 a ton for 2026, the first time it has been zero. South Korea's LS MnM lost 64.1 billion won on copper in the third quarter but earned 79.3 billion won on byproducts such as sulfuric acid. Korea Zinc plans to raise its output of chip-grade sulfuric acid from 320,000 to 360,000 tons a year. It already supplies more than 60% of South Korea's demand, with Samsung and SK hynix among its customers. It is also adding germanium in 2027 and gallium after a trial run in 2028.",
+  "tags": []
+ },
+ "2026-12-26-13": {
+  "companies": [
+   "oshkosh"
+  ],
+  "date": "2026-12-26",
+  "headline": "US cities wait up to four years for fire trucks as the largest maker's new factory slows output instead of raising it",
+  "numbers": [
+   "Longest waits: about 4 years",
+   "Average fire engine price: about $1.1 million",
+   "Share of the three largest makers: about 70%",
+   "Pierce production in Q3: down 20%"
+  ],
+  "order": 13,
+  "sector": "advanced-industries",
+  "soWhat": "Pierce offers more than 200,000 options, and nearly every truck is different. That lets a maker charge more, but it makes an assembly line hard to run, because lines depend on repeating the same steps. Three suppliers with most of the market and a long waiting list also have little reason to cut prices. Cities pay twice, once for the new truck and again to keep old ones running. New orders have fallen below shipments since late 2025, so the backlog may be shrinking. The open question is whether courts or regulators find that the delays were deliberate.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: US fire truck maker struggles to clear backlog",
+    "url": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "Some US fire departments have waited as long as four years for new trucks, Reuters reports. Yearly orders rose from about 4,500 to a peak of 6,500 in 2022. Pierce, owned by Oshkosh, spent $150 million on expansion and opened an assembly-line factory, but trouble with the switch contributed to a 20% fall in third-quarter production. It now aims to build 25% more trucks by the end of 2028. The average fire engine costs about $1.1 million, almost double the price before the pandemic. The three largest makers build about 70% of US fire trucks, and cities have sued them, claiming they worked together to delay deliveries and raise prices. The companies deny it.",
+  "tags": []
+ },
+ "2026-12-26-14": {
+  "companies": [
+   "berkshire-hathaway"
+  ],
+  "date": "2026-12-26",
+  "headline": "Buffett's three children take joint charge of almost 30% of Berkshire Hathaway's votes",
+  "numbers": [
+   "Estate's share of votes: about 29.6%",
+   "Share of economic value: 12.9%",
+   "Value of the stake: $160.6 billion",
+   "Berkshire cash on September 30: about $377 billion"
+  ],
+  "order": 14,
+  "sector": "financial-services",
+  "soWhat": "Berkshire uses money from its insurance units to own railroads, utilities and stocks, and that works best with owners who are patient. A single block with nearly 30% of the votes makes it hard for an outside investor to force a breakup or a huge payout. As the shares are given to charities and sold, that protection fades, and the cash pile becomes a more tempting target. Current managers gain time to show they can invest the money well. One Berkshire expert, Lawrence Cunningham, expects any campaign to be several years away. The open question is how fast the shares leave the estate.",
+  "sources": [
+   {
+    "title": "CNBC: Buffett's children remain in control at Berkshire, for now",
+    "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Warren Buffett's estate is now the official owner of Berkshire Hathaway shares that carry about 29.6% of the votes and 12.9% of the economic value. A Nebraska court named his three children on December 14 to run the estate together, and they must agree on how to vote and sell the shares unless the will says otherwise. The stake was worth $160.6 billion at Thursday's close. Buffett had said he wanted all of his Berkshire shares given away by the end of 2034. Berkshire held about $377 billion of cash at the end of September and bought back $9.6 billion of its own stock in the third quarter.",
+  "tags": []
+ },
+ "2026-12-26-15": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "More Britons plan to shop on Boxing Day, but spending is forecast to drop to £3 billion from £3.6 billion",
+  "numbers": [
+   "Forecast spending: £3 billion, down from £3.6 billion",
+   "Adults planning to shop: 37%, up from 26%",
+   "Visits by midday: down 0.2%",
+   "Shopping center visits: up 6%"
+  ],
+  "order": 15,
+  "sector": "consumer-retail",
+  "soWhat": "More shoppers with smaller budgets means more competition for each sale. Discounts now start with Black Friday in November, so Boxing Day clears leftover stock and is no longer the main event. In the same survey, 65% said they would shop the January sales, up from 39%, which spreads spending over more weeks. Chains that stay shut save on wages and still take orders online. Shopping centers do well in bad weather because they offer shelter, parking and food in one place. The open question is whether retailers cut prices so far that higher traffic fails to lift profit.",
+  "sources": [
+   {
+    "title": "LBC: Boxing Day sales off to 'steady start'",
+    "url": "https://www.lbc.co.uk/article/035e830cba914a2b9cd8ca47375d836d-5HjdpwZ_2/"
+   },
+   {
+    "title": "Yahoo Finance: Early Boxing Day data",
+    "url": "https://finance.yahoo.com/economy/articles/boxing-day-sales-off-steady-134706240.html"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Visits to UK shopping areas on Boxing Day were 0.2% below last year by midday, according to MRI Software. Shopping centers were up 6% and market towns up 10.5%, while high streets rose 0.6%. In a Barclays survey, 37% of adults planned to shop the sales, up from 26% last year, but total spending is expected to fall to about £3 billion from £3.6 billion. The average shopper plans to spend £145. Aldi, John Lewis, Marks and Spencer and Next kept most stores closed. The figures are early, and heavy rain was forecast for later in the day.",
+  "tags": []
+ },
+ "2026-12-26-16": {
+  "companies": [
+   "union-pacific",
+   "norfolk-southern"
+  ],
+  "date": "2026-12-26",
+  "headline": "US rail traffic jumps 11.3% in a week, with metals up almost 23% and even coal rising",
+  "numbers": [
+   "Total US traffic, week to December 19: up 11.3%",
+   "Metals and ores: up 22.8%",
+   "Coal: up 16.5% in the week, down 1.3% this year",
+   "Total traffic this year: up 4.3%"
+  ],
+  "order": 16,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Rail is an early sign of how much heavy industry is making and moving. Gains in metals fit with factory, data center and power projects that need steel, though a single week can be distorted by weather or the holiday calendar. Railroads have high fixed costs for track and crews, so extra carloads add a lot to profit. Truckers face more competition on long routes, where rail is cheaper per ton. The rise in coal is a rare break in a long decline and may not last. The better guide is the 4.3% gain for the year, which is solid but far smaller than the weekly jump.",
+  "sources": [
+   {
+    "title": "FreightWaves: Weekly US rail traffic jumps 11.3%",
+    "url": "https://freightwaves.com/news/weekly-us-rail-traffic-jumps-11-3-as-coal-and-metals-surge"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "US railroads moved 11.3% more freight in the week to December 19 than a year earlier, according to the Association of American Railroads. Single-commodity carloads rose 13.3%, led by metals and ores, up 22.8%, and coal, up 16.5%. Containers and trailers moved by rail rose 9.8%. Grain was the only large category to fall, by 10%. For the year so far, total traffic is up 4.3%, with metals up 10% and coal down 1.3%.",
+  "tags": []
+ },
+ "2026-12-26-17": {
+  "companies": [
+   "hanwha-ocean"
+  ],
+  "date": "2026-12-26",
+  "headline": "South Korea's offshore wind can meet its 2030 cost goal but is on course to miss the one for 2035",
+  "numbers": [
+   "Contract price now: 339 won per kWh",
+   "Baseline for 2035: 179 won, against a 150 won goal",
+   "Share of capacity used: about 29%, against 40-50% in the North Sea",
+   "Installation cost: about 3.8 times overseas levels"
+  ],
+  "order": 17,
+  "sector": "energy-materials",
+  "soWhat": "An offshore wind farm costs nearly all its money before it produces any power, so the cost per unit depends on two things: how cheaply it is built and how often it runs. South Korea has weaker results on both, partly because it lacks ports, ships and experience. Its shipbuilders could gain, since the study expects a shortage of one or two installation vessels in 2030-2032, and Hanwha Ocean plans a ship for 15-megawatt turbines by 2028. Power users pay the difference until costs fall. The open question is whether the country will hire foreign ships to build faster or wait for its own.",
+  "sources": [
+   {
+    "title": "Seoul Economic Daily: 1-point gain in utilization cuts offshore wind cost",
+    "url": "https://en.sedaily.com/business/2026/12/26/1-point-gain-in-utilization-cuts-offshore-wind-cost-by-96"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "South Korea can bring the contract price of offshore wind power down from 339 won per kilowatt-hour to 248 won in 2030, just inside its target of 250 won, according to a study by a public-private committee. By 2035 the price would be 179 won, still above the 150 won goal. Wind farms there run at about 29% of full capacity, compared with 40% to 50% in the North Sea. Development costs are about three times those of overseas projects, and installation costs almost four times. Each extra percentage point of use cuts the cost of power by 9.6 won. Only two large projects have been completed so far.",
+  "tags": []
+ },
+ "2026-12-26-18": {
+  "companies": [
+   "walt-disney",
+   "sony-group"
+  ],
+  "date": "2026-12-26",
+  "headline": "US box office passes $10 billion for the first time since the pandemic as Avengers leads a crowded Christmas",
+  "numbers": [
+   "2026 North American box office: more than $10 billion",
+   "Avengers: Doomsday worldwide: $1.2 billion after one week",
+   "Avengers on Christmas Eve: $24.2 million",
+   "Dune: Part Three: $250 million worldwide on a $270 million budget"
+  ],
+  "order": 18,
+  "sector": "tmt",
+  "soWhat": "Cinema income depends on a few very large films, and 2026 had several. Theater owners gain the most from a full calendar, because their rent and staff costs barely change and popcorn and drinks carry high margins. For studios the result is less even. They usually keep only about half of ticket sales and pay for marketing on top, so a film needs to earn well above its budget to make money in cinemas. That leaves Dune with ground to cover, while Avengers is well ahead. The open question is whether 2027 has enough big releases to stay above $10 billion.",
+  "sources": [
+   {
+    "title": "Variety via Yahoo: Christmas Eve box office",
+    "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/christmas-eve-box-office-avengers-183740344.html"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "US and Canadian cinemas have sold more than $10 billion of tickets in 2026, the first time since the pandemic, and the year could end near $10.5 billion. Disney's Avengers: Doomsday took $24.2 million on Christmas Eve, the second-best ever for that day. It has made $519 million in North America and $1.2 billion worldwide after one week. Sony's Jumanji: Open World, which cost $150 million, is expected to open with $50 million to $60 million. Dune: Part Three has taken $250 million worldwide on a $270 million budget.",
+  "tags": []
+ },
+ "2026-12-26-19": {
+  "companies": [
+   "world-liberty-financial"
+  ],
+  "date": "2026-12-26",
+  "headline": "Emirati investors give up their 49% stake in the Trump family's crypto company as Congress prepares to investigate",
+  "numbers": [
+   "Stake given up: 49%",
+   "Price agreed in January 2025: $500 million",
+   "Deadline for records to the Senate panel: January 4"
+  ],
+  "order": 19,
+  "sector": "financial-services",
+  "soWhat": "World Liberty issues a dollar stablecoin, and a national bank charter would help it hold reserves and move money directly. Regulators look closely at who owns a bank, so a large foreign holder made approval harder. Giving the stake away removes that question but raises others about control and funding. Rival stablecoin issuers such as Circle and Tether compete for customers who want an issuer free of political disputes. Giving up a stake bought for $500 million shows how costly political risk can become for an investor. The open question is whether the bank gets its final approval.",
+  "sources": [
+   {
+    "title": "CNBC: UAE sheikh gives up stake in Trump family's crypto venture",
+    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Emirati investors backed by Sheikh Tahnoon bin Zayed Al Nahyan have given up a 49% stake in World Liberty Financial, the crypto company tied to President Trump's family. The stake was donated to a US charitable trust run by former senator Tom Harkin. The investors had agreed to pay $500 million for it in January 2025. An unnamed source told CNBC that they have also left World Liberty's planned bank, though that is not confirmed. The bank won preliminary, conditional approval from a US regulator in August. The incoming head of a Senate investigations panel has asked the company for records by January 4. The administration has denied any link between the investment and its decisions on chip exports.",
+  "tags": []
+ },
+ "2026-12-26-20": {
+  "companies": [],
+  "date": "2026-12-26",
+  "headline": "Uzbekistan plans to list its three largest state banks in 2027 to loosen the government's grip on lending",
+  "numbers": [
+   "State share of banking assets: 61%",
+   "Banks due to list in 2027: 3",
+   "Population: almost 40 million",
+   "Companies to be handed to Templeton each year: 10"
+  ],
+  "order": 20,
+  "sector": "financial-services",
+  "soWhat": "State-owned banks often lend to state companies on government orders, which can leave them with weak loans and small profits. Private owners push for returns, better risk checks and clearer accounts. For investors, the appeal is a market of almost 40 million people where many still use few banking services. The government raises cash and gains credibility with foreign investors. The difficulty is trust, because politics is tightly controlled and a small stake gives new owners little say. The open question is whether the state sells control of these banks or only minority shares.",
+  "sources": [
+   {
+    "title": "Reuters via Investing.com: Uzbek president promises bank privatizations",
+    "url": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Uzbekistan will privatize several of its largest banks in 2027, President Shavkat Mirziyoyev told parliament on Friday. The three biggest lenders, SQB, Agrobank and the National Bank of Uzbekistan, are due to sell shares to the public. Three smaller banks, Asakabank, Turonbank and Aloqabank, are also to be sold. State banks held 61% of the country's banking assets in November. The president did not say where the shares would be listed. A fund of state company stakes run by Franklin Templeton was listed in London and Tashkent in May, and he promised to hand it 10 more companies each year.",
+  "tags": []
  }
 }

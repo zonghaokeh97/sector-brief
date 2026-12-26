@@ -741,6 +741,23 @@
    "ticker": "LSE: ATM",
    "updated": "2026-12-25"
   },
+  "anglo-american": {
+   "businessModel": "Mines and sells copper and premium iron ore, while selling off units such as diamonds to focus on copper.",
+   "competitors": [
+    "BHP",
+    "Rio Tinto",
+    "Glencore",
+    "Vale",
+    "Freeport-McMoRan"
+   ],
+   "hq": "London, UK",
+   "name": "Anglo American",
+   "sector": "energy-materials",
+   "size": "Revenue $18.5B from continuing operations including De Beers (2025)",
+   "subindustry": "metals-mining",
+   "ticker": "LSE: AAL",
+   "updated": "2026-12-26"
+  },
   "anthropic": {
    "businessModel": "Builds Claude AI models and sells access through subscriptions, API usage fees and enterprise contracts, paying heavily for chips and cloud compute.",
    "competitors": [
@@ -2973,6 +2990,22 @@
    "subindustry": "agriculture-food",
    "ticker": "Private (cooperative)",
    "updated": "2026-11-05"
+  },
+  "de-beers": {
+   "businessModel": "Mines natural diamonds, mostly in southern Africa, and sells rough stones to selected buyers; also owns jewelry stores.",
+   "competitors": [
+    "Alrosa",
+    "Rio Tinto",
+    "Petra Diamonds",
+    "Chinese lab-grown producers"
+   ],
+   "hq": "London, UK",
+   "name": "De Beers",
+   "sector": "energy-materials",
+   "size": "Rough diamond output 6.8 million carats in Q3 2026",
+   "subindustry": "metals-mining",
+   "ticker": "Private (majority owned by Anglo American)",
+   "updated": "2026-12-26"
   },
   "deepseek": {
    "businessModel": "Develops large AI models, releasing many openly, and earns money from paid access to its models through apps and an API.",
@@ -5553,6 +5586,23 @@
    "ticker": "NYSE: KSS",
    "updated": "2026-11-24"
   },
+  "korea-zinc": {
+   "businessModel": "Refines zinc, lead, silver and other metals from ore bought from miners, and sells byproducts such as sulfuric acid and rare metals.",
+   "competitors": [
+    "Young Poong",
+    "LS MnM",
+    "Nyrstar",
+    "Glencore",
+    "Hindustan Zinc"
+   ],
+   "hq": "Seoul, South Korea",
+   "name": "Korea Zinc",
+   "sector": "energy-materials",
+   "size": "One of the world's largest zinc smelters; more than 60% of South Korea's chip-grade sulfuric acid demand (2026)",
+   "subindustry": "metals-mining",
+   "ticker": "KRX: 010130",
+   "updated": "2026-12-26"
+  },
   "kroger": {
    "businessModel": "Runs about 2,700 supermarkets plus pharmacies and fuel centers, earning thin grocery margins topped up by private-label goods and retail media advertising.",
    "competitors": [
@@ -6448,6 +6498,24 @@
    "ticker": "BIT: BMPS",
    "updated": "2026-11-23"
   },
+  "monzo": {
+   "businessModel": "App-based UK bank that earns interest on deposits and loans, plus card fees and paid account plans.",
+   "competitors": [
+    "Revolut",
+    "Starling Bank",
+    "Barclays",
+    "Lloyds",
+    "NatWest",
+    "HSBC"
+   ],
+   "hq": "London, UK",
+   "name": "Monzo",
+   "sector": "financial-services",
+   "size": "16 million retail customers, mostly in the UK (2026)",
+   "subindustry": "banking",
+   "ticker": "Private",
+   "updated": "2026-12-26"
+  },
   "mp-materials": {
    "businessModel": "Mines and refines rare earths at Mountain Pass, California, and is adding magnet production in Texas, selling materials and magnets to manufacturers.",
    "competitors": [
@@ -7328,6 +7396,23 @@
    "ticker": "CPH: ORSTED",
    "updated": "2026-12-13"
   },
+  "oshkosh": {
+   "businessModel": "Makes specialty vehicles: JLG aerial work platforms, Pierce fire trucks, refuse trucks, and military and postal vehicles, plus parts and service.",
+   "competitors": [
+    "Terex",
+    "REV Group",
+    "Rosenbauer",
+    "AM General",
+    "Genie"
+   ],
+   "hq": "Oshkosh, WI",
+   "name": "Oshkosh Corporation",
+   "sector": "advanced-industries",
+   "size": "Revenue ~$10B (approx., 2025, from memory)",
+   "subindustry": "industrial-machinery",
+   "ticker": "NYSE: OSK",
+   "updated": "2026-12-26"
+  },
   "ovintiv": {
    "businessModel": "Drills for oil, natural gas liquids and gas in North American basins and sells the output at market prices, returning most free cash flow to shareholders.",
    "competitors": [
@@ -7971,6 +8056,23 @@
    "subindustry": "travel-hospitality",
    "ticker": "NYSE: QSR",
    "updated": "2026-11-01"
+  },
+  "revolut": {
+   "businessModel": "Runs a banking app that earns from card fees, currency exchange, subscriptions, trading and interest on customer balances.",
+   "competitors": [
+    "Monzo",
+    "Wise",
+    "N26",
+    "Starling Bank",
+    "Barclays"
+   ],
+   "hq": "London, UK",
+   "name": "Revolut",
+   "sector": "financial-services",
+   "size": "Revenue ~$6.0B and pre-tax profit ~$2.3B (2025); valued at $75B in a recent funding round",
+   "subindustry": "payments-fintech",
+   "ticker": "Private",
+   "updated": "2026-12-26"
   },
   "rh": {
    "businessModel": "Sells luxury furniture and home furnishings through large design galleries, catalogs and online, supported by a paid membership program.",
@@ -8952,6 +9054,23 @@
    "subindustry": "medtech",
    "ticker": "SIX: SOON",
    "updated": "2026-11-13"
+  },
+  "sony-group": {
+   "businessModel": "Earns from PlayStation games and subscriptions, music rights, films and TV, camera image sensors and consumer electronics.",
+   "competitors": [
+    "Microsoft",
+    "Nintendo",
+    "Walt Disney",
+    "Universal Music Group",
+    "Samsung Electronics"
+   ],
+   "hq": "Tokyo, Japan",
+   "name": "Sony Group",
+   "sector": "tmt",
+   "size": "Revenue ~$80B+ a year (approx., from memory)",
+   "subindustry": "media-entertainment",
+   "ticker": "NYSE: SONY / TSE: 6758",
+   "updated": "2026-12-26"
   },
   "southern-company": {
    "businessModel": "Owns regulated electric utilities including Alabama Power and Georgia Power plus gas distribution, earning an allowed return on the plants and wires it builds.",

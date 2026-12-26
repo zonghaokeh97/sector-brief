@@ -6653,5 +6653,252 @@
     "subindustry": "travel-hospitality"
    }
   ]
+ },
+ "2026-12-26": {
+  "date": "2026-12-26",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "The guarantee pays for cleanup if the owner cannot. The new US rule cuts required guarantees by about 89%, or $6.2 billion. Companies still have the legal duty to clean up, but there is less money set aside if they fail.",
+    "id": "2026-12-26:x01",
+    "kind": "today",
+    "options": [
+     "To pay workers a bonus when the field closes",
+     "To protect the company from low oil prices",
+     "To make sure money exists to plug the wells and remove the platform",
+     "To let the company avoid its cleanup duty"
+    ],
+    "prompt": "A small company buys an old offshore oil field and later goes bankrupt. What is a cleanup guarantee for?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-26-11",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 0,
+    "explanation": "Holding gold means giving up interest, and that cost grows as rates rise. Gold ended 2026 about 35% below its January record after the Fed raised rates. Central banks did the opposite of stopping: they bought a net 321 tonnes in the third quarter.",
+    "id": "2026-12-26:x02",
+    "kind": "today",
+    "options": [
+     "Gold pays no interest, so bonds become more attractive by comparison",
+     "Central banks are banned from buying gold when rates rise",
+     "Mines must close when rates pass 4%",
+     "Higher rates make gold easier to dig up"
+    ],
+    "prompt": "Why do rising US interest rates tend to push the gold price down?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-26-05",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 3,
+    "explanation": "Speed helps customers and criminals alike. Revolut and Monzo drew almost 26% of fraud complaints sent to the UK ombudsman in the year to September. They are regulated, and the UK regulator says it expects firms to act on what drives complaints.",
+    "id": "2026-12-26:x03",
+    "kind": "today",
+    "options": [
+     "They cannot offer cards",
+     "Customers must visit a branch each month",
+     "They are not covered by any regulator",
+     "Scams can finish before anyone has time to stop the payment"
+    ],
+    "prompt": "Digital banks move money instantly and open accounts in minutes. What is the main trade-off?",
+    "sector": "financial-services",
+    "storyId": "2026-12-26-09",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 1,
+    "explanation": "The share of adults planning to shop rose to 37% from 26%, while forecast spending fell to about £3 billion from £3.6 billion. More people with a smaller total means less per person. It points to tight budgets and to spending spread over a longer sales season.",
+    "id": "2026-12-26:x04",
+    "kind": "today",
+    "options": [
+     "Stores were giving goods away",
+     "Each shopper planned to spend less",
+     "Shoppers had stopped using the internet",
+     "Prices had doubled since last year"
+    ],
+    "prompt": "More British shoppers planned to shop on Boxing Day, yet total spending was forecast to fall. What does that suggest?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-26-15",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 0,
+    "explanation": "A single week can swing because of storms or the timing of holidays. Coal shows the problem: it rose 16.5% in the week but is down 1.3% for the year. The weekly figure includes coal, so that option is wrong.",
+    "id": "2026-12-26:x05",
+    "kind": "today",
+    "options": [
+     "The yearly figure, because one week can be distorted by weather or holidays",
+     "The weekly figure, because it is always larger",
+     "The weekly figure, because it leaves out coal",
+     "Neither, because rail does not carry industrial goods"
+    ],
+    "prompt": "US rail traffic rose 11.3% in one week but 4.3% for the year. Which figure is the better guide to the industry's health?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-26-16",
+    "subindustry": "transport-logistics"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "New bonds of ¥39.5 trillion cover about 26% of the ¥151.7 trillion budget. Tax income, forecast at a record ¥99.8 trillion, pays for most of the rest. Borrowing matters more now because rising interest rates have lifted debt payments to ¥34.67 trillion.",
+    "id": "2026-12-26:q01",
+    "kind": "today",
+    "options": [
+     "About 5%",
+     "About 26%",
+     "About 50%",
+     "About 75%"
+    ],
+    "prompt": "Roughly what share of Japan's record 2027 budget will be paid for with new government bonds?",
+    "sector": "macro",
+    "storyId": "2026-12-26-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "The freeze covers sites of 36 megawatts or more, each able to use as much power as about 22,000 homes. New plants and lines take years, so rapid growth can raise costs for everyone. The law sets a 70% renewable target for 2040, but that is a separate rule.",
+    "id": "2026-12-26:q02",
+    "kind": "today",
+    "options": [
+     "Data centers use too little power to be worth connecting",
+     "The state wants to own and run all data centers itself",
+     "Renewable energy companies refuse to sell to data centers",
+     "Data centers can arrive faster than new power supply, leaving other customers to share the cost"
+    ],
+    "prompt": "New York froze large new data centers while it studies the grid. What problem is the freeze mainly meant to address?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-26-03",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "All of Qatar's own LNG leaves through Hormuz, while US cargoes avoid it. The benefit is reliability, not cost, because US contracts carry fixed plant fees for about 20 years. The October volumes start only around 2030, so they do not help this winter.",
+    "id": "2026-12-26:q03",
+    "kind": "today",
+    "options": [
+     "Supply it can deliver without passing through the Strait of Hormuz",
+     "Gas that costs less to produce than its own",
+     "Immediate replacement for all of its lost cargoes this winter",
+     "Freedom from paying any fixed fees to US plants"
+    ],
+    "prompt": "Qatar has some of the world's cheapest gas. What does it gain by buying US LNG as well?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-26-04",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 2,
+    "explanation": "The discount has reached 90% to 95% because factories can keep adding supply. Chinese producers hold about 63% of capacity for rough lab-grown stones. De Beers' average selling price fell 37% in the first nine months of 2026, which shows the pressure on natural stones too.",
+    "id": "2026-12-26:q04",
+    "kind": "today",
+    "options": [
+     "About 20-25%",
+     "About 50%",
+     "About 90-95%",
+     "They now cost the same"
+    ],
+    "prompt": "About how much cheaper are lab-grown diamonds than natural ones today, compared with a discount of about 10% a decade ago?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-26-08",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 1,
+    "explanation": "Insurance spreads the cost of sick people across healthy ones, so losing healthy members raises the average cost. About five million people dropped Affordable Care Act coverage for 2026, and average premiums rose another 15% for 2027. Hospitals do not get cheaper when this happens; they face more unpaid bills.",
+    "id": "2026-12-26:q05",
+    "kind": "today",
+    "options": [
+     "Insurers must give refunds to everyone who leaves",
+     "The people who stay are sicker on average, so each member costs more",
+     "Hospitals are required to lower their prices",
+     "The government takes over the remaining plans"
+    ],
+    "prompt": "Health insurance premiums jump and many healthy people cancel their plans. Why can this push premiums up again the next year?",
+    "sector": "healthcare",
+    "storyId": "2026-12-26-07",
+    "subindustry": "payers-providers"
+   },
+   {
+    "answer": 3,
+    "explanation": "Assembly lines save time by repeating the same steps. Pierce offers more than 200,000 options, and trouble with its new line contributed to a 20% drop in third-quarter output. Fewer paint colors would help a little, but the larger problem is variety across thousands of parts.",
+    "id": "2026-12-26:q06",
+    "kind": "today",
+    "options": [
+     "Whether it raises its prices again",
+     "Whether it wins even more new orders",
+     "Whether it paints its trucks in fewer shades of red",
+     "Whether it can standardize parts and steps enough for the line to flow"
+    ],
+    "prompt": "A truck maker with a long waiting list builds an assembly line to speed up, but almost every order is custom. Which factor matters most for whether output rises?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-26-13",
+    "subindustry": "industrial-machinery"
+   },
+   {
+    "answer": 3,
+    "explanation": "This is Oatly's choice: it sells the unit for about $30 million and collects royalties on the brand. The local owners fund the operations and carry the risk. Closing outright would end both the cost and the income.",
+    "id": "2026-12-22:q06",
+    "kind": "review",
+    "options": [
+     "Building a second factory in China with new debt",
+     "Doubling advertising until the unit breaks even",
+     "Closing the unit and giving up the trademark",
+     "Selling the unit to local managers and licensing them the brand for royalties"
+    ],
+    "prompt": "A Western food brand has a loss-making China unit that needs cash, but its name is still well known there. Which structure cuts its risk while keeping some income?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-22-19",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 1,
+    "explanation": "AbbVie pays $150 million upfront and up to $2.05 billion more in milestones and royalties. Paying most of the price only if the drug succeeds shifts risk to the seller, a common structure in licensing deals with Chinese biotechs.",
+    "id": "2026-12-21:q05",
+    "kind": "review",
+    "options": [
+     "About $2.2 billion",
+     "About $150 million",
+     "About $1 billion",
+     "Nothing until approval"
+    ],
+    "prompt": "AbbVie's obesity drug deal with Raynovent is worth up to $2.2 billion. Roughly how much does AbbVie pay upfront?",
+    "sector": "healthcare",
+    "storyId": "2026-12-21-05",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 0,
+    "explanation": "Take-or-pay means the customer pays even if it needs fewer chips, which softens the industry's boom and bust cycle. The contracts help fund factories but do not make them cheaper. Micron's gross margin fell from 45% to under 3% in the last downturn, which shows what is at stake.",
+    "id": "2026-12-24:q05",
+    "kind": "review",
+    "options": [
+     "Sales collapsing when demand falls",
+     "Competitors designing faster chips",
+     "The cost of building new factories",
+     "Export limits on advanced chips"
+    ],
+    "prompt": "A memory chipmaker signs seven-year take-or-pay contracts with big cloud companies. Which risk does this reduce most for the chipmaker?",
+    "sector": "tmt",
+    "storyId": "2026-12-24-08",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "An engine stays in use for decades and needs approved parts and service, which earn higher margins than the first sale. That makes aftermarket work the industry's largest profit pool. Engines are in fact costly to develop, which is why the long service income matters.",
+    "id": "2026-12-26:q10",
+    "kind": "profile",
+    "options": [
+     "Governments forbid any profit on engines",
+     "Engines are simple and cheap to make",
+     "The maker earns its profit from decades of parts and repairs",
+     "Airlines pay for engines only if planes are full"
+    ],
+    "prompt": "In aerospace, why are engines often sold at close to cost?",
+    "sector": "advanced-industries",
+    "storyId": null,
+    "subindustry": "aerospace-defense"
+   }
+  ]
  }
 }
