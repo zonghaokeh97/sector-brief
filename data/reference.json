@@ -2177,6 +2177,23 @@
    "ticker": "Nasdaq: CBRS",
    "updated": "2026-11-14"
   },
+  "cf-industries": {
+   "businessModel": "Turns low-cost North American natural gas into ammonia and nitrogen fertilizer, earning the gap between world fertilizer prices and its gas cost.",
+   "competitors": [
+    "Nutrien",
+    "Yara",
+    "OCI",
+    "Koch Fertilizer",
+    "SABIC Agri-Nutrients"
+   ],
+   "hq": "Northbrook, IL",
+   "name": "CF Industries",
+   "sector": "energy-materials",
+   "size": "Revenue about $6B (approx., 2024)",
+   "subindustry": "refining-chemicals",
+   "ticker": "NYSE: CF",
+   "updated": "2026-12-27"
+  },
   "cgi": {
    "businessModel": "Sells IT consulting, systems integration and long-term managed IT and business process services, mostly under multi-year contracts with governments and large companies.",
    "competitors": [
@@ -2280,6 +2297,22 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NYSE: CHWY",
    "updated": "2026-12-09"
+  },
+  "china-mineral-resources-group": {
+   "businessModel": "Negotiates and buys iron ore on behalf of Chinese steel mills, using their combined demand to seek better prices and terms from miners.",
+   "competitors": [
+    "Baowu Resources",
+    "Trafigura",
+    "Glencore",
+    "Cargill"
+   ],
+   "hq": "Beijing, China",
+   "name": "China Mineral Resources Group (CMRG)",
+   "sector": "energy-materials",
+   "size": "Founded in 2022; does not publish full accounts",
+   "subindustry": "metals-mining",
+   "ticker": "State-owned (China)",
+   "updated": "2026-12-27"
   },
   "chubb": {
    "businessModel": "Earns underwriting profit on commercial, personal and specialty insurance in 54 countries and territories, plus income from investing premiums.",
@@ -2564,6 +2597,22 @@
    "subindustry": "banking",
    "ticker": "Xetra: CBK",
    "updated": "2026-12-23"
+  },
+  "compass-pathways": {
+   "businessModel": "Develops a synthetic psilocybin treatment for depression, funded by investors until a product is approved.",
+   "competitors": [
+    "Johnson & Johnson (Spravato)",
+    "Definium Therapeutics",
+    "AtaiBeckley",
+    "Usona Institute"
+   ],
+   "hq": "London, UK",
+   "name": "Compass Pathways",
+   "sector": "healthcare",
+   "size": "No product sales yet (clinical stage)",
+   "subindustry": "pharma-biotech",
+   "ticker": "NASDAQ: CMPS",
+   "updated": "2026-12-27"
   },
   "con-edison": {
    "businessModel": "Delivers electricity, gas and steam in New York City and Westchester, earning a regulated return on the grid it builds and owns.",
@@ -3262,6 +3311,22 @@
    "ticker": "DFM: DIB",
    "updated": "2026-11-26"
   },
+  "duke-energy": {
+   "businessModel": "Regulated electric and gas utility that earns an approved return on the power plants and grids it builds in the US Southeast and Midwest.",
+   "competitors": [
+    "Southern Company",
+    "Dominion Energy",
+    "NextEra Energy",
+    "American Electric Power"
+   ],
+   "hq": "Charlotte, NC",
+   "name": "Duke Energy",
+   "sector": "energy-materials",
+   "size": "Revenue about $30B (approx., 2024)",
+   "subindustry": "power-utilities",
+   "ticker": "NYSE: DUK",
+   "updated": "2026-12-27"
+  },
   "eaglerock-land": {
    "businessModel": "Owns Permian surface acreage and water infrastructure and earns fees from oil producers for land use, water supply and disposal.",
    "competitors": [
@@ -3427,6 +3492,23 @@
    "subindustry": "banking",
    "ticker": "DFM: EIB (subsidiary of Emirates NBD)",
    "updated": "2026-11-26"
+  },
+  "emirates-nbd": {
+   "businessModel": "Earns interest margin and fees from retail, corporate and Islamic banking in the UAE, Turkey, Egypt and Saudi Arabia.",
+   "competitors": [
+    "First Abu Dhabi Bank",
+    "Abu Dhabi Commercial Bank",
+    "Mashreq",
+    "Qatar National Bank",
+    "Saudi National Bank"
+   ],
+   "hq": "Dubai, UAE",
+   "name": "Emirates NBD",
+   "sector": "financial-services",
+   "size": "Total assets above AED 1T (approx., 2025)",
+   "subindustry": "banking",
+   "ticker": "DFM: EMIRATESNBD",
+   "updated": "2026-12-27"
   },
   "enbridge": {
    "businessModel": "Owns crude oil and gas pipelines, gas utilities and renewable power, earning mostly regulated or contracted fees for moving and delivering energy. It co-owns the Woodfibre LNG export plant.",
@@ -3998,6 +4080,22 @@
    "subindustry": "refining-chemicals",
    "ticker": "TWSE: 6505",
    "updated": "2026-12-09"
+  },
+  "fortescue": {
+   "businessModel": "Mines iron ore in Western Australia at low cost and ships it mostly to Chinese steel mills, earning the gap between the ore price and its mining, rail and port costs.",
+   "competitors": [
+    "Rio Tinto",
+    "BHP",
+    "Vale",
+    "Roy Hill"
+   ],
+   "hq": "Perth, Australia",
+   "name": "Fortescue",
+   "sector": "energy-materials",
+   "size": "Revenue about $15.5B (approx., fiscal 2025)",
+   "subindustry": "metals-mining",
+   "ticker": "ASX: FMG",
+   "updated": "2026-12-27"
   },
   "fortinet": {
    "businessModel": "Sells firewalls and other network security products plus subscription security services that run on them, earning recurring service revenue from its installed base.",
@@ -4853,6 +4951,23 @@
    "ticker": "Private",
    "updated": "2026-10-27"
   },
+  "hyundai-motor": {
+   "businessModel": "Makes and sells cars under the Hyundai and Genesis brands worldwide, with growing income from hybrids and car finance.",
+   "competitors": [
+    "Toyota",
+    "Volkswagen",
+    "General Motors",
+    "Ford",
+    "Honda"
+   ],
+   "hq": "Seoul, South Korea",
+   "name": "Hyundai Motor",
+   "sector": "advanced-industries",
+   "size": "Revenue about KRW 175T; 4.1M vehicles sold (approx., 2024-25)",
+   "subindustry": "automotive-mobility",
+   "ticker": "KRX: 005380",
+   "updated": "2026-12-27"
+  },
   "ibm": {
    "businessModel": "Sells software (including Red Hat and automation tools) on subscription, mainframe and other infrastructure hardware, and a services segment that helps companies build and run technology. Software and mainframe produce most of the profit and cash.",
    "competitors": [
@@ -5370,6 +5485,23 @@
    "ticker": "SIX: BAER",
    "updated": "2026-11-23"
   },
+  "kawasaki-heavy-industries": {
+   "businessModel": "Makes aircraft parts, ships, energy equipment, industrial robots and motorcycles, earning from equipment sales, defense orders and servicing.",
+   "competitors": [
+    "Mitsubishi Heavy Industries",
+    "IHI",
+    "Fanuc",
+    "Yaskawa Electric",
+    "ABB"
+   ],
+   "hq": "Kobe and Tokyo, Japan",
+   "name": "Kawasaki Heavy Industries",
+   "sector": "advanced-industries",
+   "size": "Revenue about JPY 2.1T (approx., fiscal 2024)",
+   "subindustry": "industrial-machinery",
+   "ticker": "TSE: 7012",
+   "updated": "2026-12-27"
+  },
   "kb-home": {
    "businessModel": "Builds and sells mostly made-to-order homes for first-time and move-up buyers, and earns smaller fees from mortgages and insurance.",
    "competitors": [
@@ -5469,6 +5601,22 @@
    "subindustry": "midstream-lng",
    "ticker": "NYSE: KNTK",
    "updated": "2026-11-30"
+  },
+  "kingdee": {
+   "businessModel": "Sells accounting and business management software to Chinese companies, increasingly as cloud subscriptions.",
+   "competitors": [
+    "Yonyou",
+    "SAP",
+    "Oracle",
+    "Inspur"
+   ],
+   "hq": "Shenzhen, China",
+   "name": "Kingdee",
+   "sector": "tmt",
+   "size": "Revenue about RMB 6B (approx., 2024)",
+   "subindustry": "software-cloud",
+   "ticker": "HKEX: 0268",
+   "updated": "2026-12-27"
   },
   "kioxia": {
    "businessModel": "Makes NAND flash memory chips and solid-state drives, with fabs run jointly with Sandisk, and sells to phone, PC and data-center customers at cyclical market prices.",
@@ -6246,6 +6394,22 @@
    "subindustry": "medtech",
    "ticker": "Nasdaq: MMSI",
    "updated": "2026-12-07"
+  },
+  "meritage-hospitality": {
+   "businessModel": "Ran franchised Wendy's restaurants, paying the brand royalties and keeping what was left after food, labor and rent.",
+   "competitors": [
+    "Flynn Group",
+    "Carrols (Restaurant Brands)",
+    "JAE Restaurant Group",
+    "Ampex Brands"
+   ],
+   "hq": "Grand Rapids, MI",
+   "name": "Meritage Hospitality Group",
+   "sector": "consumer-retail",
+   "size": "About 314 Wendy's restaurants at its September 2026 bankruptcy filing",
+   "subindustry": "travel-hospitality",
+   "ticker": "OTC: MHGU (in Chapter 11)",
+   "updated": "2026-12-27"
   },
   "merlin-entertainments": {
    "businessModel": "Earns ticket, hotel, food and merchandise revenue from Legoland resorts, Madame Tussauds, Sea Life, the London Eye and other attractions.",
@@ -10710,6 +10874,23 @@
    "ticker": "NYSE: DIS",
    "updated": "2026-11-17"
   },
+  "waymo": {
+   "businessModel": "Runs driverless taxis with its own software and sensors on cars bought from carmakers, earning a fare for each ride.",
+   "competitors": [
+    "Tesla",
+    "Zoox (Amazon)",
+    "Baidu Apollo Go",
+    "WeRide",
+    "Uber"
+   ],
+   "hq": "Mountain View, CA",
+   "name": "Waymo",
+   "sector": "advanced-industries",
+   "size": "More than 7,000 robotaxis in 15 US cities (December 2026)",
+   "subindustry": "automotive-mobility",
+   "ticker": "Private (Alphabet)",
+   "updated": "2026-12-27"
+  },
   "wendys": {
    "businessModel": "Franchises fast-food restaurants, earning royalties and rent from franchisees and sales from a small number of company-owned restaurants.",
    "competitors": [
@@ -10979,6 +11160,23 @@
    "ticker": "Private (agreed sale to ABB)",
    "updated": "2026-11-24"
   },
+  "zim": {
+   "businessModel": "Carries containers on mostly chartered ships, so profit swings with freight rates and the cost of hiring vessels.",
+   "competitors": [
+    "Maersk",
+    "MSC",
+    "Hapag-Lloyd",
+    "CMA CGM",
+    "Evergreen Marine"
+   ],
+   "hq": "Haifa, Israel",
+   "name": "Zim",
+   "sector": "infrastructure-logistics",
+   "size": "Revenue about $8.4B (approx., 2024)",
+   "subindustry": "transport-logistics",
+   "ticker": "NYSE: ZIM",
+   "updated": "2026-12-27"
+  },
   "zipline": {
    "businessModel": "Builds and operates delivery drones, charging retailers and health partners per delivery as it expands to more sites.",
    "competitors": [
@@ -11068,43 +11266,43 @@
  "sectors": {
   "advanced-industries": {
    "overview": "Advanced industries covers engineering-heavy manufacturers: carmakers and their suppliers, aircraft and defense companies, and makers of industrial machinery and equipment. Products take years to design and depend on long, global supply chains, so these companies are shaped by how full their factories are, trade policy and the cost of materials like steel. A large share of their profit often comes from servicing and spare parts after the original sale.",
-   "recap": "Congress passed a bill barring Chinese-made connected cars from the US until at least 2042, and EU lawmakers voted to soften the 2035 combustion-engine ban to an 87.5% CO2 cut. MTU Aero Engines said it may challenge Advent and Bain's £8.8 billion offer for GKN Aerospace owner Melrose. Foxconn took 32.6% of Poland's state-backed EV maker, and Volkswagen lost its court fight over India's $1.2 billion import tax demand. In aerospace, GE's fix for a 777X engine seal failed testing, while parts maker HEICO posted record results.",
-   "recapUpdated": "2026-12-20"
+   "recap": "Electric cars outsold petrol cars two to one in the EU in November, and BYD and Tesla more than doubled sales there. Older carmakers struggled: Volkswagen faces possible strikes from January, and Toyota is in early talks to take a stake in Nissan. Waymo ended the year with more than 7,000 robotaxis in 15 US cities. Trane agreed to pay $6.75 billion for Baltimore Aircoil to cool data centers, while Kawasaki Heavy's head dismissed humanoid robots for mass production. In defense, the $1.1 trillion US defense bill failed in the Senate for the first time in over 60 years, and the Pentagon proposed tying contractor profits to delivery.",
+   "recapUpdated": "2026-12-27"
   },
   "consumer-retail": {
    "overview": "Consumer and retail covers the companies that make and sell what people buy day to day. That includes stores and online retailers, makers of food, drinks and household products, farm and food businesses, and travel and hospitality companies like airlines and hotels. Consumer spending is about two-thirds of the US economy, so these businesses rise and fall with how confident people feel and how much money they have left after essentials.",
-   "recap": "Results diverged: Nike's sales fell 11% as China dropped 29% and General Mills' operating profit fell 15%, while Darden rose on strong Olive Garden sales and an Uber Eats deal. Imperial Brands rejected a third Altria and Japan Tobacco bid worth £28.8 billion, and the Lego family took full control of Legoland owner Merlin. US airlines leaned further into premium cabins, with Delta's premium share of passenger revenue at 44%. UK shoppers were forecast to spend £3.56 billion on the final weekend before Christmas, up 4%, though PwC sees total festive spending almost flat.",
-   "recapUpdated": "2026-12-20"
+   "recap": "Imperial Brands' board provisionally backed a £30.2 billion offer from Altria and Japan Tobacco after rejecting four earlier ones. US holiday spending rose 5%, with online sales growing three times as fast as stores, while UK Boxing Day spending was forecast to fall to £3 billion. EssilorLuxottica agreed to buy Canadian optical chain New Look, and Wendy's is buying 163 restaurants from a bankrupt franchisee. In travel, Mexico cleared the merger of budget airlines Volaris and Viva, and the US regulator moved to limit flights at San Diego. The first US farm bill since 2018 opened year-round sales of E15 fuel.",
+   "recapUpdated": "2026-12-27"
   },
   "energy-materials": {
    "overview": "Energy and materials covers the companies that pull resources out of the ground and turn them into fuel, power and raw materials. That includes oil and gas producers, the pipelines, ships and terminals that move their output, refineries and chemical plants, electric utilities and renewable developers, and miners and steelmakers. These are capital-heavy businesses that live with commodity prices they don't control, so returns depend on keeping costs low and investing at the right point in the cycle.",
-   "recap": "Iran hit at least eight tankers in a day and the Houthis claimed strikes on Saudi refineries, so Brent rose more than 6% for the week to about $90 after touching a four-month low, although US pump prices kept falling and US drillers added rigs. LNG investment sped up: ExxonMobil approved the $13.85 billion Papua LNG project and TotalEnergies took 25% of NextDecade's next three Texas trains, while QatarEnergy cut India's biggest contract by a third because war damage keeps two trains offline. BP agreed to sell its North Sea business to Serica for up to $3.6 billion, Russia's refiners ran at about half capacity under drone strikes, and the IEA said costly LNG is pushing coal use toward another record. Data centers kept reshaping power, from a $22.3 billion gas plant in Texas to Georgia making data centers pay more of the fuel costs they add.",
-   "recapUpdated": "2026-12-20"
+   "recap": "Oil swung with the Gulf war: Brent passed $93 as tanker attacks spread, then settled near $91, up about 49% for 2026, because Gulf exports kept moving. European gas fell for a sixth week on record LNG imports even though storage is only about 55% full and the ban on Russian LNG starts on January 1. New supply advanced, with the first cargo from Woodside's Scarborough and first gas into NextDecade's Rio Grande plant. Data centers strained US power: the PJM grid fell 16 GW short of its reliability target and New York froze large new sites through 2027. In metals, Fortescue settled with China's state iron ore buyer, Chile kept Anglo American's Los Bronces copper mine shut, and gold headed for year-end about 35% below its January record.",
+   "recapUpdated": "2026-12-27"
   },
   "financial-services": {
    "overview": "Financial services is the business of managing, lending, investing and moving money. Banks take deposits and make loans, insurers collect premiums to cover risks, asset managers invest on behalf of savers and pension funds, and payments companies handle the flow of money between people and businesses. It is one of the most heavily regulated industries, so how much capital firms must hold and how well they control risk shapes how profitable they can be.",
-   "recap": "US companies sold a record $318 billion of new shares this year, much of it to fund AI spending, a windfall for underwriters. Deals reshaped insurance and payments: Progressive bought Fetch Pet Insurance for about $1.2 billion and Ramp raised $3 billion at a $78 billion valuation. Barclays bought Investec's UK broking arm, and card fintech Atlanticus bought a small bank to get its own charter. Outages at Allstate and Schwab, linked to AI-driven or suspicious cyber activity, highlighted rising operational risk.",
-   "recapUpdated": "2026-12-20"
+   "recap": "Bank ownership shifted: Commerzbank's chief executive agreed to leave as UniCredit took control, and Emirates NBD agreed to take a 51.4% majority of Dubai Islamic Bank. The Fed froze extra capital charges for the largest US banks through 2027. In insurance, Chubb bought Central America's largest private insurer for about $1.2 billion, while underwriting margins are forecast to shrink to 1.7% in 2027 as prices fall. Private credit withdrawals eased, but more borrowers stopped paying full cash interest. Startup rounds of $1 billion or more reached a record $410 billion, and AI-driven attacks hit more than 50 Chinese payment companies.",
+   "recapUpdated": "2026-12-27"
   },
   "healthcare": {
    "overview": "Healthcare covers the companies that discover, make, pay for and deliver medical care. Drugmakers and biotech firms develop medicines, device makers build everything from surgical tools to heart implants, insurers pay for care, and hospitals and doctors provide it. In the US the system is large and complex, and prices are set through negotiation between manufacturers, insurers and the middlemen between them, so policy and regulation matter as much as science.",
-   "recap": "Congress sent the president a bipartisan health package that changes how pharmacy benefit managers are paid, writes price transparency into law and lets Medicare pay pharmacists to test and treat common infections from 2029. Obesity drugs stayed central: the FDA approved Novo Nordisk's Glemway, the first GLP-1 and amylin shot, and AstraZeneca agreed to buy Rhythm for $10.1 billion. Pfizer guided 2027 below forecasts on about $5 billion of patent losses and Bristol Myers' milvexian failed a stroke trial, while Moderna jumped about 22% on cancer vaccine data. The FDA also approved GRAIL's Galleri multi-cancer blood test.",
-   "recapUpdated": "2026-12-20"
+   "recap": "The FDA had a busy week: it approved Gilead's $618,000 blood cancer cell therapy and Mineralys's new type of blood pressure pill, fast-tracked Merck and Moderna's personalized cancer vaccine, and accepted Compass's psilocybin treatment for review. AbbVie licensed a Chinese obesity drug in a deal worth up to $2.2 billion, while GSK paused enrollment in five late-stage cancer trials over dosing. Congress passed a bill to speed Medicare coverage of breakthrough devices. Costs stayed a worry, with average Obamacare premiums up 15% for 2027 and AI note-taking tools adding surprise charges to patients' bills.",
+   "recapUpdated": "2026-12-27"
   },
   "infrastructure-logistics": {
    "overview": "Infrastructure and logistics covers the physical networks the rest of the economy runs on. That includes the trucking, rail, shipping and air freight companies that move goods, the developers and builders behind homes, offices and data centers, and the public sector that funds and regulates much of it. These businesses are sensitive to fuel costs and interest rates, because moving goods burns diesel and most buildings are paid for with borrowed money.",
-   "recap": "New York City passed the first US law regulating Amazon-style delivery networks, and Amazon said it will use rival Zipline's drones for some fast deliveries. Goldman Sachs expects tanker rates to stay high until the Gulf war ends, and OOCL lined up 27 new container ships. Lennar's orders fell 20% as US housing weakened, Trimble sold its freight software unit for $2.2 billion, and TeraWulf paid 10.25% to borrow $5.25 billion for an Anthropic-leased data center campus.",
-   "recapUpdated": "2026-12-20"
+   "recap": "Shipping stayed tight in the Gulf, where gas exports now depend on about 50 ageing tankers, although Freightos expects ocean container rates to ease in 2027 as new ships arrive. Hapag-Lloyd and FIMI protested a second Israeli rejection of their $4.2 billion bid for Zim. US rail traffic jumped 11.3% in a week, led by metals. Housing weakened further, with KB Home's orders down 24% and more buyers canceling. A federal judge blocked New York City's limits on dropping delivery drivers, and Japan planned about $235 billion of public spending on AI, chips and economic security.",
+   "recapUpdated": "2026-12-27"
   },
   "macro": {
    "overview": "The macro picture covers the forces that move every industry at once: how fast economies are growing, how quickly prices are rising, where central banks set interest rates, and how goods and money flow between countries. When energy costs climb or borrowing gets more expensive, the effects show up in nearly every company's results, so this is the backdrop for reading the rest of the news.",
-   "recap": "Central banks kept tightening against the energy shock: the Bank of Japan raised its rate to 1.5%, the highest since 1995, and the ECB lifted its deposit rate to 2.75%, while the Bank of England surprised by holding at 4% in a 5-4 vote. In the US, core producer prices rose twice as fast as forecast and the New York Fed's Williams said AI-driven demand may need higher rates, leaving markets pricing an 85% chance of a January hike. China's November data missed across the board, with investment down 8.9%, and the US and India signed an interim trade deal at the G20 in Miami. Even so, US stocks ended with a third straight rally and the Nasdaq rose about 5.5% for the week.",
-   "recapUpdated": "2026-12-20"
+   "recap": "The US and China extended their trade truce by six months to July 10, 2027, but tension stayed high: China weighed a rare earth export ban over the US chip bill and finished two probes of US trade barriers without publishing the results. US core inflation reached a three-year high of 3.4%, which kept a January rate rise likely and the 10-year Treasury yield near 5%. Japan's Tokyo core inflation hit 3.1%, and its cabinet approved a record ¥151.7 trillion budget with defense up almost 50%. China moved the other way, with its 10-year yield at a record low near 1.5% and industrial profit growth slowing to 4.9% in November from 20.1%.",
+   "recapUpdated": "2026-12-27"
   },
   "tmt": {
    "overview": "Tech, media and telecom covers the companies behind computing and communication: chipmakers, software and cloud providers, internet platforms like search and social media, entertainment and streaming companies, and the telecom networks that connect everything. Many of these businesses become more profitable as they grow, because serving one more customer costs very little, which is why a handful of very large companies dominate. Much of the sector's investment today is going into the data centers and chips that power AI.",
-   "recap": "Anthropic closed above a $2 trillion market value a month after its IPO, and Nvidia jumped 12% on a plan to rent rather than sell its next AI servers, even as it halted China shipments of four compliant chips and the US blacklisted 47 more companies over chip diversion. Micron posted record revenue of $63.6 billion and said AI memory is sold out for 2027, and Samsung raised its planned US chip investment to as much as $133 billion. AI funding stayed heavy: Databricks raised $4 billion at a $236 billion valuation, Anthropic is in talks to borrow about $17 billion for chips, and Palo Alto agreed to buy Clutch Security to protect AI agents' credentials. In entertainment, Avengers: Doomsday set an opening-day record of about $180 million.",
-   "recapUpdated": "2026-12-20"
+   "recap": "Congress passed tighter chip export controls on China, the president said he would sign them, and shares of Nvidia, AMD and ASML fell. The cost of the AI build-out drew more scrutiny: S&P cut Nvidia's rating to AA- over weak oversight, OpenAI faces at least $90 billion of computing costs in 2027, and SoftBank put the listing of its data center unit on hold. Memory makers kept the upper hand, with contracts of up to seven years and SK hynix starting the first mass production of HBM4E. Software deals continued, including SAP's talks to buy Pigment for about €3 billion. US box office passed $10 billion for the first time since the pandemic, led by Avengers: Doomsday.",
+   "recapUpdated": "2026-12-27"
   }
  },
  "subindustries": {

@@ -6900,5 +6900,412 @@
     "subindustry": "aerospace-defense"
    }
   ]
+ },
+ "2026-12-27": {
+  "date": "2026-12-27",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "For years buybacks, mergers and take-privates shrank the US share count, which supported prices. Now companies such as Oracle, Meta and Alphabet are selling stock to fund AI spending, so investors must absorb more supply; AI firms are also still borrowing heavily, as TeraWulf's $5.25 billion notes show.",
+    "id": "2026-12-20:q05",
+    "kind": "today",
+    "options": [
+     "It means companies are paying higher dividends to attract buyers",
+     "It shows the Fed is buying shares to support the market",
+     "After two decades of buybacks shrinking supply, new demand must absorb the extra shares or prices could suffer",
+     "It proves AI companies no longer need to borrow money"
+    ],
+    "prompt": "US companies sold a record $318 billion of new shares in 2026, and the supply of US stock grew about 4.8%, the fastest since 1993. Why does this matter for stock investors?",
+    "sector": "financial-services",
+    "storyId": "2026-12-20-05",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 3,
+    "explanation": "Retail prices lag crude by several weeks because stations and refiners price off fuel bought earlier, so this week's pump prices still reflect Brent's slide to a four-month low. If the attacks begin removing physical barrels, that lag closes and pump prices would turn up.",
+    "id": "2026-12-20:q03",
+    "kind": "today",
+    "options": [
+     "US refiners stopped buying Gulf crude after the tanker attacks began",
+     "Federal fuel taxes were cut for the holiday travel season",
+     "Diesel demand collapsed, freeing refinery capacity for more gasoline output",
+     "Pump prices follow wholesale fuel bought weeks earlier, so they still reflect Brent's mid-December low"
+    ],
+    "prompt": "Brent rose about 6% in a week to $90, yet the US average gasoline price fell 8.5 cents to $3.35. What best explains the gap?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-20-03",
+    "subindustry": "refining-chemicals"
+   },
+   {
+    "answer": 2,
+    "explanation": "Brent has fallen about $30 since October on glut forecasts, and Goldman says it now trades below fair value. Ending the war takes two parties, and tanker and Houthi attacks continue, so the risk of further supply disruption is not priced in.",
+    "id": "2026-12-21:q01",
+    "kind": "today",
+    "options": [
+     "Because OPEC has agreed to cut output sharply next year",
+     "Because demand for oil is set to double in 2027",
+     "Because the market is pricing a quick end to the Iran war that needs both sides to agree, while attacks continue",
+     "Because US shale output has collapsed"
+    ],
+    "prompt": "Goldman Sachs expects a 2027 oil surplus of up to 2 million barrels a day, yet says the price risk is now tilted upward. Why?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-21-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "LNG cargoes go to the highest bidder, and Europe is pulling record volumes, up 30% from a year earlier. That supply eases prices for now, but thin storage leaves little buffer if a late cold spell hits.",
+    "id": "2026-12-21:q04",
+    "kind": "today",
+    "options": [
+     "Russia resumed full pipeline deliveries",
+     "European industry stopped using gas",
+     "A mild winter has already ended",
+     "Record LNG imports of about 13 Mt in December, mostly from the US"
+    ],
+    "prompt": "EU gas storage is only 55.7% full, the lowest in over a decade, yet the TTF price fell 5% to its lowest since August. What explains this?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-21-04",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "Delta expects more than $9 billion from Amex, and about one in 10 US households has a Delta Amex card. That loyalty income is part of why Berkshire now owns about 10.6% of the airline.",
+    "id": "2026-12-21:x02",
+    "kind": "today",
+    "options": [
+     "About $1 billion",
+     "About $3 billion",
+     "About $5.7 billion",
+     "More than $9 billion"
+    ],
+    "prompt": "Delta expects how much income this year from its American Express card partnership?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-21-12",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 1,
+    "explanation": "Executive rules can be eased by a president, while a law needs Congress to change it. The package also gives allies 150 days to match tool controls, which hits ASML's sales and servicing in China. It targets exports, not US buyers or prices.",
+    "id": "2026-12-22:q01",
+    "kind": "today",
+    "options": [
+     "It cancels every chip order worldwide at once",
+     "A law is harder to loosen in trade talks, and it extends pressure to chipmaking tools sold by allies",
+     "It bans US cloud companies from buying AI chips",
+     "It forces chipmakers to cut their prices at home"
+    ],
+    "prompt": "The US had already limited AI chip sales to China by executive rule. Why did chip and toolmaker shares still fall when Congress passed the limits as a bill?",
+    "sector": "tmt",
+    "storyId": "2026-12-22-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "ASSA Seguros brings about $1 billion of premiums, an 11.8% regional share and ready distribution. The deal still needs regulatory approvals, and catastrophe risk remains, though it can be spread across Chubb's global portfolio.",
+    "id": "2026-12-22:x04",
+    "kind": "today",
+    "options": [
+     "Local law bans all new insurers",
+     "It gains licenses, agents and bank partnerships that take years to build",
+     "It avoids any need for regulatory approval",
+     "It removes catastrophe risk from the region"
+    ],
+    "prompt": "Why would a global insurer such as Chubb buy a market leader in Central America rather than start its own operation there?",
+    "sector": "financial-services",
+    "storyId": "2026-12-22-07",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 2,
+    "explanation": "The detour around Africa ties up vessels for longer, so ending it frees capacity just as new ships are delivered. Freightos expects this to lower rates in 2027, though high fuel costs limit the fall.",
+    "id": "2026-12-22:x05",
+    "kind": "today",
+    "options": [
+     "Suez charges ships nothing to pass",
+     "Shorter trips mean factories make fewer goods",
+     "The same fleet can complete more voyages, which adds capacity to the market",
+     "Ships using Suez burn no fuel"
+    ],
+    "prompt": "Why would container ships returning to the Suez route push ocean freight rates down?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-22-15",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 2,
+    "explanation": "China made 91% of refined magnet rare earths and 94% of high-performance magnets in 2024, so ore mined elsewhere often still depends on Chinese processing. The market itself is small by value; its power comes from being essential in motors, weapons and chip tools.",
+    "id": "2026-12-23:q01",
+    "kind": "today",
+    "options": [
+     "Rare earths are the largest metals market by value",
+     "Other countries have banned rare earth mining",
+     "China dominates refining and magnet making, which take years to build elsewhere",
+     "Chinese rare earths are exported only to the US"
+    ],
+    "prompt": "China may answer the US chip bill with rare earth export limits. Why does this threat carry weight even though other countries also have rare earth deposits?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-23-01",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 0,
+    "explanation": "The builder has already spent on land and construction, so it cuts prices or offers incentives to find a new buyer. KB Home's gross margin fell to 14.1% from 17%, and it guided lower still for the next quarter.",
+    "id": "2026-12-23:x03",
+    "kind": "today",
+    "options": [
+     "Homes already started must be resold, often with discounts or incentives",
+     "Canceled homes must be demolished",
+     "Builders must repay the buyer's mortgage",
+     "Lenders ban builders from reselling the home"
+    ],
+    "prompt": "KB Home's cancellation rate rose to 25% from 18%. Why does this squeeze a homebuilder's margin?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-23-14",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 1,
+    "explanation": "Producers outside China are valued partly on the fear that Chinese supply will be cut. When that risk eases, so does the premium: MP Materials fell about 5% and USA Rare Earth about 8% before the open. The truce is only a pause, so the risk has not gone away.",
+    "id": "2026-12-24:q01",
+    "kind": "today",
+    "options": [
+     "The deal bans rare earth mining in the US",
+     "Steadier Chinese supply weakens the case for costlier alternatives",
+     "China agreed to buy its rare earths from US mines",
+     "The US placed new tariffs on American producers"
+    ],
+    "prompt": "The US-China truce was extended to July 2027. Why did shares of US rare earth producers fall on the news?",
+    "sector": "macro",
+    "storyId": "2026-12-24-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "When interest is added to the loan, the fund books it as income although no money arrives. It can hide stress for a time. Fifty borrowers with $2.93 billion of loans made this switch in the third quarter, up from 32 in the first.",
+    "id": "2026-12-24:x04",
+    "kind": "today",
+    "options": [
+     "The fund is receiving more cash than before",
+     "Borrowers are repaying their loans early",
+     "The loans have become risk free",
+     "The fund records income without receiving the cash"
+    ],
+    "prompt": "A private credit fund reports steady interest income, but more borrowers are adding interest to their debt. What does this mean?",
+    "sector": "financial-services",
+    "storyId": "2026-12-24-14",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 3,
+    "explanation": "A national bank can generally apply its home state's rules across the country and can fund loans with deposits. That is what the 16 states object to. A charter brings more federal supervision and capital rules, not fewer.",
+    "id": "2026-12-25:x02",
+    "kind": "today",
+    "options": [
+     "It would no longer need any capital",
+     "It would be free of all federal rules",
+     "It would have to lend only in California",
+     "It could lend across the US without following each state's interest cap"
+    ],
+    "prompt": "Why would a cash-advance app want a national bank charter?",
+    "sector": "financial-services",
+    "storyId": "2026-12-25-12",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 0,
+    "explanation": "All of Qatar's own LNG leaves through Hormuz, while US cargoes avoid it. The benefit is reliability, not cost, because US contracts carry fixed plant fees for about 20 years. The October volumes start only around 2030, so they do not help this winter.",
+    "id": "2026-12-26:q03",
+    "kind": "today",
+    "options": [
+     "Supply it can deliver without passing through the Strait of Hormuz",
+     "Gas that costs less to produce than its own",
+     "Immediate replacement for all of its lost cargoes this winter",
+     "Freedom from paying any fixed fees to US plants"
+    ],
+    "prompt": "Qatar has some of the world's cheapest gas. What does it gain by buying US LNG as well?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-26-04",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "Insurance spreads the cost of sick people across healthy ones, so losing healthy members raises the average cost. About five million people dropped Affordable Care Act coverage for 2026, and average premiums rose another 15% for 2027. Hospitals do not get cheaper when this happens; they face more unpaid bills.",
+    "id": "2026-12-26:q05",
+    "kind": "today",
+    "options": [
+     "Insurers must give refunds to everyone who leaves",
+     "The people who stay are sicker on average, so each member costs more",
+     "Hospitals are required to lower their prices",
+     "The government takes over the remaining plans"
+    ],
+    "prompt": "Health insurance premiums jump and many healthy people cancel their plans. Why can this push premiums up again the next year?",
+    "sector": "healthcare",
+    "storyId": "2026-12-26-07",
+    "subindustry": "payers-providers"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Electronics profit rose 103.1% on AI demand, but carmakers' profit fell 28.5% and furniture makers' dropped 41.7%. If the AI boom cools, little else is growing fast enough to replace it. Growth was very uneven rather than equally slow across industries.",
+    "id": "2026-12-27:q01",
+    "kind": "today",
+    "options": [
+     "Electronics makers pay much more tax than other companies",
+     "Growth depends on one export-led boom while sellers to Chinese households are struggling",
+     "The figures leave out all profits earned from exports",
+     "Profits in every industry grew at the same slow pace"
+    ],
+    "prompt": "China's industrial profits grew 14.8% in January to November, with electronics makers supplying about 10 of those points. Why is that a warning sign?",
+    "sector": "macro",
+    "storyId": "2026-12-27-01",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "Three 32 GB stacks hold the same 96 GB as two 48 GB stacks, but the processor gets three sets of connections instead of two. They are not cheaper: TrendForce expects a 10% to 20% premium per gigabit in 2027.",
+    "id": "2026-12-27:q02",
+    "kind": "today",
+    "options": [
+     "More stacks for the same memory give more connections and faster data flow",
+     "Each stack holds more memory than a 12-layer one",
+     "They let AI processors run without any other memory",
+     "They are much cheaper for every unit of memory"
+    ],
+    "prompt": "SK hynix started HBM4E production with an 8-layer, 32 GB stack, not the larger 12-layer, 48 GB one. What is the main appeal of shorter stacks for AI chip makers?",
+    "sector": "tmt",
+    "storyId": "2026-12-27-02",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 3,
+    "explanation": "A single buyer can delay or refuse cargoes, as CMRG did with Fortescue's Super Special Fines from July. A miner with other markets or higher-grade ore can walk away, while one without them sees stock pile up. The other factors do not change its bargaining power.",
+    "id": "2026-12-27:q03",
+    "kind": "today",
+    "options": [
+     "How many mines it has opened in the past ten years",
+     "Whether its shares are listed in the buyer's country",
+     "How much steel it uses in its own operations",
+     "Whether it has other customers or products to turn to"
+    ],
+    "prompt": "A miner sells mostly one grade of iron ore, mainly to one country, where a state company now buys for all the mills. Which factor matters most in its price talks?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-27-04",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 0,
+    "explanation": "Record imports of about 13 million tonnes of LNG in December are covering demand, so prices can fall today. But storage is well below the 64% ten-year average and could end winter near 17%. That leaves little protection if cargoes are delayed or the weather turns cold.",
+    "id": "2026-12-27:q04",
+    "kind": "today",
+    "options": [
+     "With a small buffer, a cold spell or missed cargoes would move prices faster",
+     "Low storage forces LNG ships to turn back",
+     "Storage sites earn money only when they are empty",
+     "Gas in storage loses its value once prices fall"
+    ],
+    "prompt": "European gas prices have fallen for six weeks while storage is only about 55% full. Why does low storage still matter?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-27-06",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "OpenAI raised $122 billion and Anthropic $65 billion, about 46% of the total. The 67% figure is the share taken by all AI model and software companies. Such concentration means many investors depend on the same few names.",
+    "id": "2026-12-27:q05",
+    "kind": "today",
+    "options": [
+     "About 10%",
+     "About 46%",
+     "About 67%",
+     "About 90%"
+    ],
+    "prompt": "Startup funding rounds of $1 billion or more hit a record $410 billion in 2026. Roughly what share went to OpenAI and Anthropic together?",
+    "sector": "financial-services",
+    "storyId": "2026-12-27-09",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 0,
+    "explanation": "Wendy's is paying $53.1 million for 163 restaurants so the sites do not go dark or fall to weak operators. Owning them is the riskier model, since the brand takes on food, labor and rent costs. That is why chains often aim to sell such outlets on later.",
+    "id": "2026-12-27:q06",
+    "kind": "today",
+    "options": [
+     "To keep good sites open and protect future royalties when other buyers are scarce",
+     "Because running restaurants is usually steadier than collecting royalties",
+     "Because franchise rules require a brand to buy every failed outlet",
+     "To stop paying for food, staff and rent"
+    ],
+    "prompt": "A restaurant brand earns mostly royalties, and a large franchisee goes bankrupt. Why might the brand buy many of the outlets itself?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-27-18",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 2,
+    "explanation": "The bill equals about 86% of revenue that has not yet been earned. Oracle has about $188 billion of debt, and OpenAI was estimated in July to be around half of its order backlog. If OpenAI misses its sales target, the strain passes to those who built capacity for it.",
+    "id": "2026-12-24:q04",
+    "kind": "review",
+    "options": [
+     "Suppliers must refund OpenAI if chip prices fall",
+     "Computing contracts are paid only in OpenAI shares",
+     "Suppliers have borrowed and built for one customer whose revenue is still a forecast",
+     "Suppliers are barred from serving other customers"
+    ],
+    "prompt": "OpenAI may owe at least $90 billion for computing in 2027 against expected revenue of $105 billion. Why is this risky for its suppliers too?",
+    "sector": "tmt",
+    "storyId": "2026-12-24-06",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 2,
+    "explanation": "Volaris and Viva expect cheaper financing and lower aircraft costs. Reported conditions limit fares, hold baggage fee rises to inflation for ten years and require at least 45 new routes, so the other three options are largely closed off.",
+    "id": "2026-12-25:q05",
+    "kind": "review",
+    "options": [
+     "Raising fares on every route at once",
+     "Closing most of its domestic routes",
+     "Lower financing and aircraft costs from its larger size",
+     "Charging much more for checked bags"
+    ],
+    "prompt": "Two budget airlines with about 75% of domestic passengers merge, but the regulator caps many fares and baggage fees. Where is the merged group most likely to find extra profit?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-25-08",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 3,
+    "explanation": "Battery-electric cars reached about 32% in November, twice petrol's share of about 16%. The tempting 24% is the average for the first eleven months, up from 16.9% a year earlier.",
+    "id": "2026-12-22:q02",
+    "kind": "review",
+    "options": [
+     "About 8%",
+     "About 16%",
+     "About 24%",
+     "About 32%"
+    ],
+    "prompt": "Roughly what share of new cars sold in the EU in November 2026 was battery-electric?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-22-05",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 1,
+    "explanation": "Tower owners collect rent under multi-year contracts, usually with yearly increases, and can host several operators on one mast. Operators face price competition and customers who switch. Tower owners do have costs, mainly for building sites, land leases and financing.",
+    "id": "2026-12-27:q10",
+    "kind": "profile",
+    "options": [
+     "They sell phones directly to consumers at a high markup",
+     "They rent the same sites to several operators under long contracts",
+     "They receive a share of every government spectrum auction",
+     "They do not need to spend anything on their sites"
+    ],
+    "prompt": "In telecom, why do owners of towers and fiber often have steadier cash flow than the mobile operators that use them?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "telecom"
+   }
+  ]
  }
 }

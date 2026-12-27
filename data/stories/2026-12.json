@@ -12104,5 +12104,556 @@
   "subindustry": "banking",
   "summary": "Uzbekistan will privatize several of its largest banks in 2027, President Shavkat Mirziyoyev told parliament on Friday. The three biggest lenders, SQB, Agrobank and the National Bank of Uzbekistan, are due to sell shares to the public. Three smaller banks, Asakabank, Turonbank and Aloqabank, are also to be sold. State banks held 61% of the country's banking assets in November. The president did not say where the shares would be listed. A fund of state company stakes run by Franklin Templeton was listed in London and Tashkent in May, and he promised to hand it 10 more companies each year.",
   "tags": []
+ },
+ "2026-12-27-01": {
+  "companies": [],
+  "date": "2026-12-27",
+  "headline": "China's industrial profit growth slows to 4.9% in November from 20.1%, and electronics does most of the work",
+  "numbers": [
+   "November profit growth: 4.9%, from 20.1% in October",
+   "January-November profit: 7.45 trillion yuan, up 14.8%",
+   "Electronics makers' profit: up 103.1%",
+   "Carmakers' profit: down 28.5%"
+  ],
+  "order": 1,
+  "sector": "macro",
+  "soWhat": "The recovery rests on a narrow base. Makers of chips, circuits and optical fiber gain from the global AI build-out, while companies that sell to Chinese households face weak demand and price competition. Rising inventories and slower customer payments tie up cash and often come before further price cuts. That leaves China more dependent on exports just as trade rules tighten. The open question is whether promised support for domestic demand arrives before the electronics boom cools.",
+  "sources": [
+   {
+    "title": "Reuters via WHBL: China's industrial profit growth slows to 3-month low",
+    "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+   },
+   {
+    "title": "MarketSpeaker: China industrial profits, November 2026",
+    "url": "https://marketspeaker.com/china-industrial-profits-november-2026-electronics/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "Profits at China's larger industrial companies rose 4.9% in November from a year earlier, down from 20.1% in October and the slowest pace since August. For January to November they grew 14.8% to 7.45 trillion yuan ($1.12 trillion). Electronics makers more than doubled their profit over the 11 months and supplied about 10 of those 14.8 percentage points. Carmakers' profit fell 28.5% and furniture makers' dropped 41.7%. Unsold finished goods rose 13% and companies waited longer to be paid.",
+  "tags": []
+ },
+ "2026-12-27-02": {
+  "companies": [
+   "sk-hynix"
+  ],
+  "date": "2026-12-27",
+  "headline": "SK hynix starts mass production of the first HBM4E memory chips, and picks a shorter stack that is easier to supply",
+  "numbers": [
+   "Capacity per stack: 32 GB in 8 layers",
+   "Speed: more than 16 Gb per second per pin",
+   "Power efficiency: over 20% better than HBM4",
+   "Expected 2027 price premium for 8 layers: 10-20% per gigabit"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "AI processors are often held back by how quickly they can fetch data, so memory makers now share in the profits of the AI boom. Shorter stacks suit a shortage: three 32-gigabyte stacks hold as much as two 48-gigabyte ones, but give the processor more connections and therefore more speed. TrendForce expects the shorter version to cost 10% to 20% more per gigabit in 2027. Samsung and Micron must now close a timing gap. The open question is how quickly customers approve the chips, since starting production does not guarantee large orders.",
+  "sources": [
+   {
+    "title": "The Korea Times: SK hynix begins mass production of HBM4E",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+   },
+   {
+    "title": "StockTitan: SK hynix starts HBM4E with the 32GB stack",
+    "url": "https://www.stocktitan.net/articles/sk-hynix-hbm4e-8-high-mass-production-december-2026"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "SK hynix said it has begun mass production of HBM4E, the next generation of the fast memory that sits beside AI processors, ahead of its early-2027 plan. The first version stacks eight layers for 32 gigabytes, rather than the 12-layer, 48-gigabyte version it sampled in June. It moves data at more than 16 gigabits per second per pin and uses power over 20% more efficiently than HBM4, by the company's figures. Early units go to customers for qualification tests, and no customer, volume or price was named. In October the company said customers wanted more than double the memory it could supply.",
+  "tags": []
+ },
+ "2026-12-27-03": {
+  "companies": [],
+  "date": "2026-12-27",
+  "headline": "China finishes two probes into US trade barriers but keeps the findings to itself, three days after the truce was extended",
+  "numbers": [
+   "Investigations completed: 2, opened March 27",
+   "Extra US tariff from the forced-labor case: 12.5%",
+   "Truce now runs to: July 10, 2027"
+  ],
+  "order": 3,
+  "sector": "macro",
+  "soWhat": "Under Chinese rules, a finding that a trade barrier exists lets the ministry take countermeasures. Holding back the result keeps that option open without breaking the truce. The timing matters because the US president has said he will sign a law tightening chip exports to China, and Beijing has promised a response. Companies that depend on Chinese minerals or on sales to China gain a little time but no certainty. The open question is whether the findings appear as a reply to the chip law or stay in reserve as a bargaining tool.",
+  "sources": [
+   {
+    "title": "The News International: China completes US trade barrier probes",
+    "url": "https://www.thenews.com.pk/latest/1429300-china-completes-us-trade-barrier-probes-without-findings-after-truce-extension"
+   },
+   {
+    "title": "The Private Banker: China withholds the findings of two US probes",
+    "url": "https://leprivatebanker.com/2026/12/27/china-completes-two-trade-barrier-probes-into-the-u-s-but-withholds-the-findings-leaving-tariff-options-open/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's commerce ministry said it has reached final conclusions in two investigations of US trade practices, meeting its December 27 deadline, and will publish them later. One covers US limits on market access, technology exports and investment. The other covers measures that hold back trade in green products. China opened both in March in reply to two US probes, one of which led in July to an extra 12.5% tariff on Chinese goods. The two countries have just extended their trade truce to July 10, 2027.",
+  "tags": []
+ },
+ "2026-12-27-04": {
+  "companies": [
+   "fortescue",
+   "china-mineral-resources-group",
+   "bhp",
+   "rio-tinto"
+  ],
+  "date": "2026-12-27",
+  "headline": "Fortescue ends a months-long standoff with China's state iron ore buyer, which now has deals with all three big Australian miners",
+  "numbers": [
+   "Agreement signed: December 23",
+   "Fortescue shipment guidance: 197-207 million tonnes for the year to June 2027",
+   "BHP agreement runs to: June 2027",
+   "Rio Tinto agreement runs to: May 2028"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "China buys most of the world's seaborne iron ore, and CMRG turns hundreds of separate mills into one buyer. That weakens the miners' old advantage, which was that a few suppliers faced many customers. Fortescue was the most exposed because it sells mainly one product to mainly one country. Steel mills gain bargaining power, while miners with higher-grade ore or more diverse sales are better protected. The open question is what discount or contract change Fortescue accepted, since neither side has said.",
+  "sources": [
+   {
+    "title": "GMK Center: Fortescue signs iron ore supply agreement with CMRG",
+    "url": "https://gmk.center/en/news/fortescue-has-signed-an-iron-ore-supply-agreement-with-china-mineral-resources-group/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Fortescue has signed an iron ore supply agreement with China Mineral Resources Group (CMRG), the state company that negotiates for Chinese steel mills. Talks had stalled in June, and from July CMRG worked with mills, traders and ports to delay deliveries of Fortescue's lower-grade Super Special Fines and block new purchases. Fortescue kept its shipment guidance for the year to June 2027 but gave no commercial terms. Stock that piled up during the dispute should shrink over 2027. BHP settled a similar dispute with a one-year deal to June 2027, and Rio Tinto signed in October for supply to May 2028.",
+  "tags": []
+ },
+ "2026-12-27-05": {
+  "companies": [
+   "kingdee"
+  ],
+  "date": "2026-12-27",
+  "headline": "AI-driven attacks hit more than 50 Chinese payment companies by altering the software that links firms to their banks",
+  "numbers": [
+   "Chinese payment companies hit: more than 50",
+   "Financial organizations breached worldwide, August to early December: 54",
+   "Servers running AI attack tools on December 6: 12,491, up 86% from November"
+  ],
+  "order": 5,
+  "sector": "financial-services",
+  "soWhat": "Companies connect their accounting software directly to their banks so that payments run without manual checks. That saves time, but a bank then trusts any instruction that arrives through the link. AI tools make it cheap to search many targets for the same weakness, so smaller payment firms face attacks that once needed skilled teams. Kingdee has advised second approvals, lists of allowed payees and transfer limits, which add safety but slow payments down. Security suppliers and larger, better-protected payment firms are likely to gain. The open question is who bears the loss when a genuine system sends a false order.",
+  "sources": [
+   {
+    "title": "Security Affairs: AI-powered cyberattacks hit more than 50 Chinese payment firms",
+    "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Hackers have broken into more than 50 Chinese payment companies, with the latest wave on the evening of December 24, according to Caixin. The attackers entered through accounting and office software, reportedly including products from Kingdee and Yonyou. They then changed the direct link between a company's systems and its bank so that false transfers looked genuine. One firm reportedly lost several million yuan, and total losses are not confirmed. Security firm Group-IB counts 54 financial organizations worldwide breached by AI-driven attacks from August to early December, against one in the first half of the year.",
+  "tags": []
+ },
+ "2026-12-27-06": {
+  "companies": [],
+  "date": "2026-12-27",
+  "headline": "European gas falls for a sixth week, but storage could end winter about 17% full as the Russian LNG ban begins",
+  "numbers": [
+   "European gas price: about €65 per MWh, down 26% in a month",
+   "EU storage on December 22: 54.95%, against a 10-year average of 64.46%",
+   "December LNG imports: about 13 million tonnes, up 30%",
+   "Projected storage at the end of winter: about 17%"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "Storage normally acts as Europe's buffer, filled in summer when gas is cheap and drained in winter. This year ships are doing that job, so the region depends on steady cargo arrivals rather than on gas already in the ground. A cold spell or a shipping problem would therefore move prices faster than usual. Empty sites in spring would also mean heavy buying next summer, which supports sellers of flexible cargoes, above all in the US. European industry pays for that through higher forward prices. The open question is whether enough LNG remains available once Russian cargoes stop.",
+  "sources": [
+   {
+    "title": "The Private Banker: EU gas storage slips to a record low for late December",
+    "url": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
+   },
+   {
+    "title": "Options Trading Report: TTF is down six weeks straight",
+    "url": "https://www.optionstradingreport.com/2026/12/ttf-is-down-six-weeks-straight-the-russian-ban-is-next/"
+   },
+   {
+    "title": "EIA: EU natural gas storage levels are the lowest since 2012",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Europe's benchmark gas price has fallen for six weeks in a row, the longest run since June 2023, to about €65 per MWh. That is roughly 26% lower than a month ago but still more than double a year ago. Record December imports of about 13 million tonnes of LNG and mild weather are doing the work. Storage is another matter: EU sites were about 55% full on December 22, against a 10-year average of 64%. Wood Mackenzie's base case has them ending winter around 17% full. The EU's ban on Russian LNG takes full effect on January 1, and S&P Global estimates it removes about 35% of Europe's contracted long-term LNG supply.",
+  "tags": []
+ },
+ "2026-12-27-07": {
+  "companies": [
+   "anglo-american"
+  ],
+  "date": "2026-12-27",
+  "headline": "Chile keeps Anglo American's Los Bronces copper mine shut into January after polluted water reaches Santiago's rivers",
+  "numbers": [
+   "Closure extended by: 15 business days from December 24",
+   "Copper output in 2025: 164,600 tonnes",
+   "Copper output, January-September 2026: 137,000 tonnes",
+   "Distance from Santiago: about 65 km"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "Copper concentrate, the powder that mines ship to smelters, is already so scarce that processing fees have collapsed. Each lost mine week makes that worse for smelters and supports copper prices, which helps other miners. For Anglo the cost goes beyond lost output, because fixed costs continue and legal claims can follow. Water has become as important as ore quality in deciding whether a mine near a large city can operate. The open question is how long the repairs take, since regulators can extend the closure again.",
+  "sources": [
+   {
+    "title": "Business Day: Anglo extends suspension of Los Bronces",
+    "url": "https://www.businessday.co.za/companies/earnings/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/"
+   },
+   {
+    "title": "LME Insight: Los Bronces to remain shut into January",
+    "url": "https://www.lmeinsight.com/los-bronces-copper-mine-to-remain-shut-into-january-as-chile-extends-suspension/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Anglo American will keep its Los Bronces copper mine in Chile closed for another 15 business days from December 24. The country's mining regulator stepped in after finding that required repairs to the water system had not been done on time. A separate 10-day halt ordered by the environmental regulator began on December 19. The company says record snowfall and snowmelt overwhelmed the site, about 65 km from Santiago, and caused discharges into a tributary of the Mapocho River. The mine produced 164,600 tonnes of copper in 2025. Chile has also filed a criminal complaint against two Anglo executives.",
+  "tags": []
+ },
+ "2026-12-27-08": {
+  "companies": [
+   "emirates-nbd",
+   "dubai-islamic-bank",
+   "emirates-islamic"
+  ],
+  "date": "2026-12-27",
+  "headline": "Emirates NBD agrees to take a 51.4% majority of Dubai Islamic Bank in a share swap with Dubai's state investment arm",
+  "numbers": [
+   "Emirates NBD's expected stake: about 51.4%",
+   "New Emirates NBD shares issued: 469 million",
+   "State investment arm's stake in Emirates NBD: 45%, up from 40.9%",
+   "Cash paid: none"
+  ],
+  "order": 8,
+  "sector": "financial-services",
+  "soWhat": "Two linked deals turn Dubai's state-backed lenders into one group with a conventional bank on top and a large Islamic bank below it. Islamic banks avoid charging interest and earn from leases and shared profits instead, so they usually need a separate license and balance sheet. The structure lets the group serve both kinds of customer while sharing technology and funding strength. Paying in shares preserves capital, but it spreads Emirates NBD's profits over more shares. Smaller Gulf banks face a stronger rival. The open question is how minority shareholders in Dubai Islamic are treated once one owner has control.",
+  "sources": [
+   {
+    "title": "Business Today Middle East: Emirates NBD signs share swap agreement in DIB",
+    "url": "https://businesstoday.me/news/emirates-nbd-signs-share-swap-in-dib/"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Emirates NBD will acquire the 2.02 billion Dubai Islamic Bank shares held by the Investment Corporation of Dubai and pay with 469 million new shares of its own. No cash changes hands. The shares equal about 18.9% of Dubai Islamic once it has completed its purchase of Emirates Islamic, which Emirates NBD currently owns. Counting the shares it receives in that earlier deal, Emirates NBD would hold about 51.4%. The state investment arm's stake in Emirates NBD would rise from about 40.9% to 45%. Regulators and Emirates NBD's shareholders still have to approve.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-27-09": {
+  "companies": [
+   "openai",
+   "anthropic"
+  ],
+  "date": "2026-12-27",
+  "headline": "Startup funding rounds of $1 billion or more reach a record $410 billion, and two AI companies take almost half",
+  "numbers": [
+   "Rounds of $1 billion or more, January-November: $410.24 billion",
+   "Same measure for all of 2025: $179.14 billion",
+   "OpenAI and Anthropic share: about 46%",
+   "AI model and software share: about 67%"
+  ],
+  "order": 9,
+  "sector": "financial-services",
+  "soWhat": "Venture funds used to spread small bets over many young companies and let a few winners pay for the rest. Billion-dollar rounds work differently: investors pay high prices for companies that are already large, so there is less room for a big gain. Leading AI labs benefit because money buys computing power that smaller rivals cannot match. The risk is concentration, since pension funds and endowments may hold the same few names through several fund managers. The open question is whether revenue grows fast enough to justify the prices once these companies list or need more cash.",
+  "sources": [
+   {
+    "title": "The Tribune: AI pushes 2026 venture capital mega rounds to a record",
+    "url": "https://www.tribuneindia.com/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "Venture capital and private equity investors joined 82 funding rounds of at least $1 billion in the first 11 months of 2026, worth $410.24 billion, S&P Global data show. That compares with $179.14 billion across 46 rounds in all of 2025. OpenAI raised $122 billion and Anthropic $65 billion, together about 46% of the total. AI model and software companies made up a third of the rounds but took about 67% of the money. Data centers, chips and energy for AI drew another $54.75 billion.",
+  "tags": []
+ },
+ "2026-12-27-10": {
+  "companies": [
+   "vistra",
+   "constellation-energy",
+   "duke-energy",
+   "meta",
+   "alphabet"
+  ],
+  "date": "2026-12-27",
+  "headline": "US nuclear plants plan 1 GW of extra power from existing reactors by 2034, with most of it aimed at data center demand",
+  "numbers": [
+   "Planned uprates by 2034: about 1,049 MW",
+   "Share on the PJM grid: about 60%",
+   "Perry plant uprate: 213 MW, or 16%",
+   "Added through uprates from 2008 to 2025: 2,740 MW"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "An upgrade, called an uprate, replaces parts such as turbines or uses more powerful fuel so that a reactor produces more. It needs no new site or grid connection, so it is usually quicker and less risky than building a plant. Long contracts with technology companies now pay for work that once looked too expensive. Reactor owners and equipment suppliers gain. Households gain less, because much of the new output is already promised to single buyers. The amounts are also small beside PJM's shortfall of about 16 gigawatts, so uprates help at the edges but do not close the gap.",
+  "sources": [
+   {
+    "title": "EIA: Operators plan to increase nuclear capacity by 1 gigawatt by 2034",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644"
+   },
+   {
+    "title": "Daily Caller: Old nuclear plants gear up to pump out more power",
+    "url": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation/"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Owners of US nuclear plants plan to add about 1,049 megawatts by 2034 by upgrading reactors they already run, according to federal data. About 60% of that is on the PJM grid, which serves the mid-Atlantic and the data centers of Virginia. The largest single project there adds 213 megawatts, or 16%, at Vistra's Perry plant in Ohio in 2031. Vistra's planned upgrades add up to 433 megawatts, which Meta has agreed to buy for 20 years. Constellation's 890-megawatt deal with Google is not yet in the data, so the real total is likely higher.",
+  "tags": []
+ },
+ "2026-12-27-11": {
+  "companies": [],
+  "date": "2026-12-27",
+  "headline": "India adds a record 52 GW of renewable power in 2026, about 87% of it solar, and passes Brazil to rank third",
+  "numbers": [
+   "Renewable capacity added in 2026: 51.69 GW",
+   "Solar added: 44.73 GW; wind: 5.26 GW",
+   "Non-fossil share of capacity: 55.9%",
+   "Non-fossil capacity being built: 170 GW"
+  ],
+  "order": 11,
+  "sector": "energy-materials",
+  "soWhat": "Capacity is what a plant can produce at its best, not what it delivers over a year. Solar panels stand idle at night, so a 56% share of capacity means a much smaller share of electricity, and coal still covers the evening. That is why the next stage of spending moves from panels to power lines and batteries. Developers and panel makers gained from the building boom, while grid builders and battery suppliers stand to gain now. The open question is whether the grid grows fast enough to use all the new midday solar power.",
+  "sources": [
+   {
+    "title": "Angel One: India records highest-ever annual renewable capacity addition",
+    "url": "https://www.angelone.in/news/economy/india-records-highest-ever-annual-renewable-energy-capacity-addition-of-52-gw-in-2026"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "India added 51.69 gigawatts of renewable capacity in 2026, its most in any year, according to a government year-end review with data to November. Solar made up 44.73 gigawatts and wind 5.26 gigawatts. India has overtaken Brazil to rank third in the world for total renewable capacity. Sources other than fossil fuels now make up 55.9% of the country's 569 gigawatts of generating capacity. Another 170 gigawatts is being built. The cabinet approved a grid plan in September to carry 135 gigawatts of renewable power, with up to 50 gigawatt-hours of batteries.",
+  "tags": []
+ },
+ "2026-12-27-12": {
+  "companies": [
+   "hapag-lloyd",
+   "zim"
+  ],
+  "date": "2026-12-27",
+  "headline": "Hapag-Lloyd and Israeli fund FIMI fight a second official rejection of their $4.2 billion bid for shipping line Zim",
+  "numbers": [
+   "Bid value: $4.2 billion",
+   "Ships for the new Israeli company: 25, up from 16",
+   "New equity from FIMI: $80 million",
+   "Time taken for the review, according to the buyers: 3 days"
+  ],
+  "order": 12,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Zim shows how shipping is treated as national security as well as business. Israel relies on the sea for most of its trade, so it wants ships it can call on in a war. The buyers' answer is to split the company: Hapag-Lloyd takes the global routes and FIMI keeps a smaller national carrier. Hapag-Lloyd would gain scale when new ships are expected to push freight rates down. Zim's shareholders carry the risk of delay. The open question is how the new Israeli government, in office since December 10, views the deal.",
+  "sources": [
+   {
+    "title": "The Maritime Executive: Hapag-Lloyd and FIMI express frustration over Zim review",
+    "url": "https://maritime-executive.com/article/hapag-lloyd-and-fimi-express-frustration-over-review-of-zim-bid"
+   },
+   {
+    "title": "Calcalist: Zim buyers challenge Israeli regulator",
+    "url": "https://www.calcalistech.com/ctechnews/article/cb4687tpa"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "Container line Hapag-Lloyd and Israeli investment fund FIMI have formally protested an Israeli shipping authority opinion against their purchase of Zim. They say officials took only three days to judge a revised plan with thousands of pages of new material. The new version leaves a separate Israeli company with 25 ships instead of 16, adds $80 million of equity from FIMI and includes a German government guarantee. The authority still doubts that the Israeli company would be independent of Hapag-Lloyd. The state can block the sale through a special golden share.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-27-13": {
+  "companies": [
+   "waymo",
+   "hyundai-motor",
+   "alphabet"
+  ],
+  "date": "2026-12-27",
+  "headline": "Waymo ends 2026 with more than 7,000 robotaxis in 15 US cities, and Hyundai is lined up to supply 50,000 cars by 2028",
+  "numbers": [
+   "Waymo fleet: more than 7,000 cars in 15 cities",
+   "Weekly rides: more than 925,000",
+   "Reported target for the end of 2027: 20,000 cars",
+   "Reported Hyundai supply by 2028: 50,000 cars"
+  ],
+  "order": 13,
+  "sector": "advanced-industries",
+  "soWhat": "Robotaxi companies buy cars in bulk and earn from rides, so the vehicle turns from a consumer product into equipment that must run all day. That favors carmakers able to deliver large numbers of plain, reliable electric cars built in the right country. Chinese cars are often the cheapest, but security rules can shut them out. Hyundai gains factory volume at a time when many electric car plants are underused. The open question is whether each car can earn enough to cover its sensors, cleaning, charging and remote support.",
+  "sources": [
+   {
+    "title": "GCN: Waymo closes 2026 with 7,000 robotaxis",
+    "url": "https://gcn.com/waymo-closes-2026-000-robotaxis-across/24222/"
+   },
+   {
+    "title": "Seoul Economic Daily: Waymo to expand robotaxi fleet fivefold",
+    "url": "https://en.sedaily.com/market/2026/12/27/waymo-to-expand-robotaxi-fleet-fivefold-lifting-hyundai"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Waymo now runs more than 7,000 driverless taxis in 15 US cities, up from five cities at the start of the year, and gave over 925,000 rides in its latest week. Press reports, which the company has not confirmed, say it wants 20,000 cars by the end of 2027. Hyundai is reported to be supplying 50,000 Ioniq 5 electric cars by 2028 from its plant in Georgia. A bill in Congress would restrict Chinese-made vehicles, which could affect the Zeekr-built Ojai cars Waymo also uses. Hyundai shares rose about 22% in the week to December 24.",
+  "tags": []
+ },
+ "2026-12-27-14": {
+  "companies": [
+   "cf-industries",
+   "nutrien"
+  ],
+  "date": "2026-12-27",
+  "headline": "Fertilizer maker CF's war windfall starts to fade as US urea prices drop about a quarter from April's peak",
+  "numbers": [
+   "CF net earnings, January-September: $1.8 billion, up nearly 70%",
+   "US retail urea now: about $640 a short ton",
+   "US retail urea in mid-April: about $860",
+   "CF's share of North American nitrogen capacity: about 40% (Missouri lawsuit)"
+  ],
+  "order": 14,
+  "sector": "energy-materials",
+  "soWhat": "Nitrogen fertilizer is mostly natural gas turned into a solid, so the producer with the cheapest gas wins. World prices are set by costlier plants abroad, and CF's American gas stayed cheap while its selling price jumped. That gap is the whole story of the windfall, and it narrows as prices ease. Farmers paid the bill in a fourth straight year of losses, which is why regulators are looking at the industry. The open question is how soon Gulf plants return, since CF itself expects their supply to stay below pre-war levels.",
+  "sources": [
+   {
+    "title": "Reuters via WHTC: Fertilizer maker CF faces dimmer outlook after Iran war windfall",
+    "url": "https://whtc.com/2026/12/23/analysis-fertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall/"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "CF Industries earned $1.8 billion in the first nine months of 2026, nearly 70% more than a year earlier, as the Iran war cut Gulf fertilizer supply. US retail urea, a common nitrogen fertilizer, has since fallen to about $640 a short ton from $860 in April, though it is still above last year's $590. Analysts expect supply to meet demand better in 2027. Up to 40% of Europe's fertilizer capacity has shut because of the Hormuz closure. Missouri sued CF and four other producers this month, alleging they acted as a cartel.",
+  "tags": []
+ },
+ "2026-12-27-15": {
+  "companies": [],
+  "date": "2026-12-27",
+  "headline": "AI note-takers in US clinics are turning side remarks into billable care, and patients are getting surprise bills",
+  "numbers": [
+   "US doctors using AI scribes: about one-third",
+   "Extra billing per doctor: $3,044 a year",
+   "Investment in AI scribes in 2024: $800 million",
+   "Products on the market by 2025: more than 60"
+  ],
+  "order": 15,
+  "sector": "healthcare",
+  "soWhat": "US doctors are mostly paid for each service they document, so a tool that records more also bills more. Hospitals call this capturing care they used to give away. Insurers see higher costs for the same treatment, and patients can lose the free preventive visit the law promises. Makers of scribe software gain either way, because higher billing is part of what they sell. The likely next step is insurers using their own AI to challenge the codes. The open question is who must check the notes, since doctors sign them but often do not have time to read every line.",
+  "sources": [
+   {
+    "title": "KFF Health News via Yahoo: How doctors' AI note-takers can generate surprise bills",
+    "url": "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+   }
+  ],
+  "subindustry": "payers-providers",
+  "summary": "Software that listens to doctor visits and writes the notes is leading to unexpected charges, a KFF Health News investigation found. One woman was billed more than $700 after a free annual exam, including for a test she never had, and the hospital group Mass General Brigham later canceled the bill. About a third of US doctors now use such tools, known as AI scribes. A University of California, San Francisco study found they bring in an extra $3,044 per doctor each year. Investment in the products more than doubled to $800 million between 2023 and 2024.",
+  "tags": []
+ },
+ "2026-12-27-16": {
+  "companies": [
+   "compass-pathways"
+  ],
+  "date": "2026-12-27",
+  "headline": "The FDA will review Compass's psilocybin treatment for severe depression, with a decision due by July 4",
+  "numbers": [
+   "FDA decision date: July 4, 2027",
+   "Score improvement over comparison: 3.6 and 3.8 points at six weeks",
+   "Patients in the filing: more than 1,000",
+   "US treatment centers that could offer it: more than 8,500 (company estimate)"
+  ],
+  "order": 16,
+  "sector": "healthcare",
+  "soWhat": "Approval would open a new class of psychiatric medicine and give other psychedelic developers a path to follow. The business model is unusual, because patients would take a few supervised doses in a clinic rather than daily pills at home. That makes trained staff and treatment rooms as important as the drug. Psilocybin is also still in the most restricted US drug category, so it must be reclassified before it can be sold. The open question is how the FDA weighs the guessing problem, since patients who know they got the drug may report feeling better for that reason alone.",
+  "sources": [
+   {
+    "title": "Drug Discovery & Development: FDA grants priority review to Compass psilocybin drug",
+    "url": "https://www.drugdiscoverytrends.com/compass-comp360-psilocybin-fda-priority-review/"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "The FDA has accepted Compass Pathways' application for COMP360, a synthetic form of the compound in psychedelic mushrooms, and granted it a faster priority review. It is meant for depression that has not responded to other drugs, which Compass says affects about 4 million Americans. In two late-stage trials it cut depression scores by 3.6 and 3.8 points more than the comparison groups after six weeks. Most patients in the placebo trial guessed which treatment they had received. The filing covers more than 1,000 patients, and the company says no public advisory meeting is planned.",
+  "tags": []
+ },
+ "2026-12-27-17": {
+  "companies": [
+   "kawasaki-heavy-industries"
+  ],
+  "date": "2026-12-27",
+  "headline": "Kawasaki Heavy's boss calls humanoid factory robots 'almost meaningless' even as shipments nearly quadruple",
+  "numbers": [
+   "Humanoids shipped in the first half of 2026: more than 22,000",
+   "Growth: almost 300%",
+   "Share used in smart manufacturing: 13%",
+   "Share for entertainment, data collection and research: over 60%"
+  ],
+  "order": 17,
+  "sector": "advanced-industries",
+  "soWhat": "Factories buy robots to lower the cost of each part, and a fixed arm is faster, cheaper and more precise at one repeated job. A humanoid earns its price only where work keeps changing or a building was designed for people. The shipment data suggest most buyers are still testing or performing rather than producing. Kawasaki has a clear interest here, since it sells the specialized machines. Makers of motors, sensors and robot hands can gain whichever design wins. The open question is whether better software lets one robot do enough different jobs to beat several cheap ones.",
+  "sources": [
+   {
+    "title": "Startup Fortune: Kawasaki CEO calls humanoid robots almost meaningless for mass production",
+    "url": "https://startupfortune.com/kawasaki-ceo-calls-humanoid-robots-almost-meaningless-for-mass-production/"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "The head of Kawasaki Heavy Industries told the Financial Times that human-shaped robots make little sense for mass production, because machines built for one task do it better. More than 22,000 humanoids shipped worldwide in the first half of 2026, up almost 300%, and China's AgiBot and Unitree made about three quarters of them, Counterpoint Research says. Over 60% went to entertainment, data collection and research, and only 13% to smart manufacturing. Kawasaki plans trials of a four-legged machine that welds and paints ship hulls in 2027. It also has its own humanoid, Kaleido, which it expects to deploy from around 2030.",
+  "tags": []
+ },
+ "2026-12-27-18": {
+  "companies": [
+   "wendys",
+   "meritage-hospitality"
+  ],
+  "date": "2026-12-27",
+  "headline": "Wendy's agrees to buy 163 restaurants from a bankrupt franchisee for $53 million as weaker operators fail",
+  "numbers": [
+   "Price for 163 restaurants: $53.1 million",
+   "Average per restaurant: about $326,000",
+   "Franchisee's same-store sales, first half of 2026: down 8.3%",
+   "Company-run share of US restaurants: more than 10%, from nearly 8%"
+  ],
+  "order": 18,
+  "sector": "consumer-retail",
+  "soWhat": "Franchise chains usually avoid owning restaurants, because collecting royalties is steadier than paying for food, staff and rent. Buying outlets from a failed operator is a rescue: it protects the brand's presence and future royalties when no other buyer will pay enough. Wendy's share of outlets it runs itself in the US rises from nearly 8% to more than 10%, which ties up cash and exposes it directly to wage and beef costs. Healthy franchisees gain good sites cheaply. The open question is whether Wendy's can improve the restaurants and sell them on, or is left running them.",
+  "sources": [
+   {
+    "title": "Restaurant Dive: Meritage to sell 215 Wendy's restaurants",
+    "url": "https://www.restaurantdive.com/news/meritage-hospitality-group-sale-215-wendys-restaurants-90-million/886499/"
+   },
+   {
+    "title": "TheStreet via Yahoo Finance: Bankrupt burger franchisee closes 93 locations, then sells 215",
+    "url": "https://finance.yahoo.com/small-business/articles/bankrupt-burger-franchisee-closes-93-020300248.html"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Wendy's won the largest part of an auction of restaurants run by Meritage Hospitality, a franchisee that went bankrupt in September with about 314 Wendy's outlets. It will pay $53.1 million for 163 of them. Two other operators are buying 52 more for about $37.5 million, and 42 were sold separately. About 93 Meritage locations have closed. The group's same-store sales fell 7.2% in 2025 and 8.3% in the first half of 2026. A court hearing on the sale is set for December 29.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-27-19": {
+  "companies": [
+   "orange"
+  ],
+  "date": "2026-12-27",
+  "headline": "New EU merger rules start January 1 and could open the way to bigger telecom groups, with Italy the likeliest test",
+  "numbers": [
+   "New guidelines apply from: January 1, 2027",
+   "Proposed SFR break-up: about €20.4 billion",
+   "Operators in Scope's sample: 14",
+   "Orange's June purchase of the rest of MasOrange: €4.25 billion"
+  ],
+  "order": 19,
+  "sector": "tmt",
+  "soWhat": "Mobile networks cost about the same to build whether a company has 10 million customers or 20 million, so size lowers the cost per user. Europe has many national operators, and they argue that thin profits hold back investment in 5G and fiber. Consumer groups answer that going from four operators to three tends to raise prices. Large operators and tower owners could gain from the new rules, while low-cost challengers may benefit from the spectrum that merging firms must sell. The open question is how much proof of future investment regulators will demand.",
+  "sources": [
+   {
+    "title": "Matrix News: EU merger rules could spur telecom deals, but Spain has less room",
+    "url": "https://web.matrixnews.in/news/4vbuk6x45ti2g/eu-merger-rules-could-spur-telecom-deals-but-spain-has-less-room"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "The European Commission's new merger guidelines apply from January 1 and give more weight to the long-term benefits of size and investment. Credit rating firm Scope expects them to encourage more telecom deals. It sees Italy as the leading candidate to go from four mobile operators to three, and less room in Spain and Germany. France is already testing the idea with a proposed €20.4 billion split of SFR among Bouygues Telecom, Iliad and Orange. Approval is not automatic, and regulators can still demand that merged firms sell spectrum or open their networks to rivals.",
+  "tags": []
+ },
+ "2026-12-27-20": {
+  "companies": [
+   "southwest-airlines",
+   "delta-air-lines",
+   "united-airlines",
+   "american-airlines"
+  ],
+  "date": "2026-12-27",
+  "headline": "The FAA moves to cut flights at San Diego, which would be the latest crowded US airport to face limits",
+  "numbers": [
+   "San Diego's rank by passengers: 24th in the US",
+   "Chicago O'Hare limit in 2026: 2,708 flights a day",
+   "O'Hare and Newark cuts extended through: October 2027"
+  ],
+  "order": 20,
+  "sector": "consumer-retail",
+  "soWhat": "When an airport cannot grow, the right to land becomes a scarce asset. Limits usually protect airlines that already have a large presence, because newcomers cannot add flights, and fares tend to rise with fewer seats. Southwest and Alaska have the most flights to lose at San Diego but could also face less new competition. Travelers get better punctuality at a higher price. Airlines may respond with larger planes, which carry more people per landing. The open question is how the cuts are shared, since that decides who keeps the most valuable times of day.",
+  "sources": [
+   {
+    "title": "Reuters via CNBC: FAA to convene meeting to cut flights at San Diego airport",
+    "url": "https://www.cnbc.com/2026/12/22/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion.html"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "The US aviation regulator will meet airlines in early January to reduce flights at San Diego International Airport, one of the most delay-prone in the country. It says airlines plan more summer 2027 flights than the airport can handle. Southwest is the largest carrier there, followed by Alaska Airlines, and Delta, United and American also fly in. The regulator has already capped Chicago O'Hare at 2,708 flights a day last summer and extended cuts there and at Newark through October 2027. San Diego ranks 24th among US airports by passengers.",
+  "tags": []
  }
 }
