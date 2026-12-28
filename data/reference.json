@@ -1521,6 +1521,22 @@
    "ticker": "NYSE: BBY",
    "updated": "2026-11-24"
   },
+  "bharti-airtel": {
+   "businessModel": "Sells mobile, broadband and business connectivity in India and across Africa, earning monthly and prepaid fees from users.",
+   "competitors": [
+    "Jio Platforms",
+    "Vodafone Idea",
+    "BSNL",
+    "MTN Group"
+   ],
+   "hq": "New Delhi, India",
+   "name": "Bharti Airtel",
+   "sector": "tmt",
+   "size": "About 35% of India's mobile subscribers (Nov 2026)",
+   "subindustry": "telecom",
+   "ticker": "NSE: BHARTIARTL",
+   "updated": "2026-12-28"
+  },
   "bhp": {
    "businessModel": "Mines and sells iron ore, copper and metallurgical coal, and is building a potash business, earning the spread between commodity prices and its low production costs.",
    "competitors": [
@@ -1994,6 +2010,23 @@
    "ticker": "Private",
    "updated": "2026-12-15"
   },
+  "cadeler": {
+   "businessModel": "Owns specialist ships and is paid by wind farm developers and turbine makers to transport and install turbines and foundations.",
+   "competitors": [
+    "DEME",
+    "Van Oord",
+    "Jan De Nul",
+    "Fred. Olsen Windcarrier",
+    "Seaway7"
+   ],
+   "hq": "Copenhagen, Denmark",
+   "name": "Cadeler",
+   "sector": "energy-materials",
+   "size": "Largest fleet of jack-up offshore wind installation ships (Dec 2026)",
+   "subindustry": "renewables-transition",
+   "ticker": "NYSE and Oslo: CDLR",
+   "updated": "2026-12-28"
+  },
   "cadence-design-systems": {
    "businessModel": "Sells electronic design automation software, chip design IP and emulation hardware under multi-year licences that chip and system designers need to design and verify chips.",
    "competitors": [
@@ -2110,6 +2143,22 @@
    "subindustry": "power-utilities",
    "ticker": "TSX: CPX (being taken private by Apollo and CPP Investments)",
    "updated": "2026-12-04"
+  },
+  "carnival": {
+   "businessModel": "The largest cruise company, running brands such as Carnival, Princess and Holland America; earns from tickets and onboard spending.",
+   "competitors": [
+    "Royal Caribbean Group",
+    "Norwegian Cruise Line",
+    "MSC Cruises",
+    "Viking"
+   ],
+   "hq": "Miami, Florida",
+   "name": "Carnival",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$26B (approx., 2025)",
+   "subindustry": "travel-hospitality",
+   "ticker": "NYSE: CCL",
+   "updated": "2026-12-28"
   },
   "cars-com": {
    "businessModel": "Charges car dealers subscription fees to list vehicles and reach 24M+ monthly shoppers, plus software and digital marketing services for dealers.",
@@ -4664,6 +4713,23 @@
    "ticker": "KRX: 042660",
    "updated": "2026-12-09"
   },
+  "hanwha-systems": {
+   "businessModel": "Sells radars, defense electronics, satellites and laser weapons, mostly to the South Korean military and export customers, plus IT services to Hanwha companies.",
+   "competitors": [
+    "LIG Nex1",
+    "Korea Aerospace Industries",
+    "Thales",
+    "RTX",
+    "Rafael"
+   ],
+   "hq": "Seoul, South Korea",
+   "name": "Hanwha Systems",
+   "sector": "advanced-industries",
+   "size": "Revenue ~KRW 2.8T (approx., 2024)",
+   "subindustry": "aerospace-defense",
+   "ticker": "KRX: 272210",
+   "updated": "2026-12-28"
+  },
   "hapag-lloyd": {
    "businessModel": "Operates one of the world's largest container shipping fleets, charging freight rates per container moved, and owns stakes in port terminals.",
    "competitors": [
@@ -6307,6 +6373,22 @@
    "subindustry": "semiconductors",
    "ticker": "TWSE: 2454",
    "updated": "2026-11-21"
+  },
+  "megaspeed": {
+   "businessModel": "Rents AI computing power in Southeast Asian data centers, using servers built around Nvidia chips.",
+   "competitors": [
+    "CoreWeave",
+    "Nscale",
+    "Firmus Technologies",
+    "Alibaba Cloud"
+   ],
+   "hq": "Singapore",
+   "name": "Megaspeed International",
+   "sector": "tmt",
+   "size": "Not disclosed",
+   "subindustry": "software-cloud",
+   "ticker": "Private",
+   "updated": "2026-12-28"
   },
   "melrose-industries": {
    "businessModel": "Owns GKN Aerospace, which makes airframe structures and engine components for Airbus, Boeing and defense programs and earns long-term aftermarket income from engine parts.",
@@ -7986,6 +8068,22 @@
    "ticker": "Private (venture-backed)",
    "updated": "2026-11-21"
   },
+  "pv-gas": {
+   "businessModel": "Collects, transports and sells natural gas, LNG and LPG in Vietnam, mainly to power plants and industry; controlled by state-owned Petrovietnam.",
+   "competitors": [
+    "Petrolimex",
+    "AES",
+    "PTT",
+    "EVN"
+   ],
+   "hq": "Ho Chi Minh City, Vietnam",
+   "name": "PetroVietnam Gas (PV GAS)",
+   "sector": "energy-materials",
+   "size": "Revenue ~VND 100T (~$4B, approx., 2024)",
+   "subindustry": "midstream-lng",
+   "ticker": "HOSE: GAS",
+   "updated": "2026-12-28"
+  },
   "qatarenergy": {
    "businessModel": "State-owned company that produces gas, liquefies it into LNG and sells it to Asia and Europe, mostly under long-term contracts.",
    "competitors": [
@@ -8490,6 +8588,22 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NASDAQ: ROST",
    "updated": "2026-11-20"
+  },
+  "royal-caribbean": {
+   "businessModel": "Runs cruise brands including Royal Caribbean International and Celebrity, earning from tickets and onboard spending on drinks, excursions and casinos.",
+   "competitors": [
+    "Carnival",
+    "Norwegian Cruise Line",
+    "MSC Cruises",
+    "Disney Cruise Line"
+   ],
+   "hq": "Miami, Florida",
+   "name": "Royal Caribbean Group",
+   "sector": "consumer-retail",
+   "size": "Revenue ~$18B (approx., 2025)",
+   "subindustry": "travel-hospitality",
+   "ticker": "NYSE: RCL",
+   "updated": "2026-12-28"
   },
   "rtx": {
    "businessModel": "Three businesses: Collins Aerospace (aircraft systems), Pratt & Whitney (jet engines plus aftermarket service) and Raytheon (missiles, radars and air defense sold mainly to governments).",
@@ -9520,6 +9634,22 @@
    "subindustry": "payments-fintech",
    "ticker": "Private (founder- and VC-owned)",
    "updated": "2026-10-20"
+  },
+  "sumitomo-mitsui-financial": {
+   "businessModel": "One of Japan's three largest banking groups, earning interest on corporate and retail loans plus fees from cards, leasing, securities and overseas banking.",
+   "competitors": [
+    "Mitsubishi UFJ Financial Group",
+    "Mizuho Financial Group",
+    "Resona Holdings",
+    "HSBC"
+   ],
+   "hq": "Tokyo, Japan",
+   "name": "Sumitomo Mitsui Financial Group (SMBC)",
+   "sector": "financial-services",
+   "size": "Total assets ~¥300T (approx., 2025)",
+   "subindustry": "banking",
+   "ticker": "TSE: 8316; NYSE: SMFG",
+   "updated": "2026-12-28"
   },
   "summit-therapeutics": {
    "businessModel": "Develops the cancer antibody ivonescimab under a license from Akeso for markets including the US, Europe and Japan. With no product sales yet, it funds trials by selling shares.",
@@ -10788,6 +10918,21 @@
    "ticker": "LSE: VOD",
    "updated": "2026-10-20"
   },
+  "vodafone-idea": {
+   "businessModel": "India's third-largest mobile operator, earning mostly prepaid fees while carrying heavy spectrum and licence debts to the government, a major shareholder.",
+   "competitors": [
+    "Jio Platforms",
+    "Bharti Airtel",
+    "BSNL"
+   ],
+   "hq": "Mumbai, India",
+   "name": "Vodafone Idea (Vi)",
+   "sector": "tmt",
+   "size": "About 15% of India's mobile subscribers (Nov 2026)",
+   "subindustry": "telecom",
+   "ticker": "NSE: IDEA",
+   "updated": "2026-12-28"
+  },
   "volaris": {
    "businessModel": "Sells very low base fares in Mexico, the US and Central America and earns much of its revenue from bags, seats and other extras.",
    "competitors": [
@@ -11125,6 +11270,23 @@
    "subindustry": "midstream-lng",
    "ticker": "Private (ADNOC)",
    "updated": "2026-12-03"
+  },
+  "yes-bank": {
+   "businessModel": "Private Indian bank that earns interest on retail, small-business and corporate loans funded by deposits, plus payment and transaction fees.",
+   "competitors": [
+    "IDFC First Bank",
+    "IndusInd Bank",
+    "Axis Bank",
+    "Kotak Mahindra Bank",
+    "Federal Bank"
+   ],
+   "hq": "Mumbai, India",
+   "name": "Yes Bank",
+   "sector": "financial-services",
+   "size": "Total assets ~₹4.2 trillion (approx., 2025)",
+   "subindustry": "banking",
+   "ticker": "NSE: YESBANK",
+   "updated": "2026-12-28"
   },
   "ypf": {
    "businessModel": "Argentina's state-controlled oil company, producing oil and gas largely from Vaca Muerta shale and selling fuel through the country's biggest network of service stations.",

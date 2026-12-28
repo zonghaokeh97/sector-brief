@@ -7307,5 +7307,252 @@
     "subindustry": "telecom"
    }
   ]
+ },
+ "2026-12-28": {
+  "date": "2026-12-28",
+  "extra": [
+   {
+    "answer": 0,
+    "explanation": "New shares raise the total number, so each existing holder owns a smaller percentage. In return the bank has more capital to lend. Shareholders could also choose to sell in the reported offer for 26% of the bank.",
+    "id": "2026-12-28:x01",
+    "kind": "today",
+    "options": [
+     "A smaller percentage of a better-funded bank",
+     "A guaranteed fixed dividend from SMBC",
+     "The loss of all their voting rights",
+     "A requirement to buy more shares"
+    ],
+    "prompt": "Reports say SMBC wants more than 51% of India's Yes Bank. What would the existing shareholders most likely face if the bank issues new shares?",
+    "sector": "financial-services",
+    "storyId": "2026-12-28-05",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 3,
+    "explanation": "Steady LNG arrivals and mild weather have slowed the use of stored gas. The low storage level still matters, because Timera expects less than 15 billion cubic meters by the end of March. A cold late winter could push prices up quickly.",
+    "id": "2026-12-28:x02",
+    "kind": "today",
+    "options": [
+     "Russia has increased pipeline gas deliveries to Europe",
+     "The EU has set a legal limit on gas prices",
+     "European gas fields have raised output sharply",
+     "Mild weather and record US LNG cargoes are covering demand"
+    ],
+    "prompt": "Europe's gas storage is 54.8% full against a five-year average of 73%, yet prices are near a four-month low. What best explains this?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-28-10",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "Brazil is a large alternative supplier, so China can switch. US growers cannot replace a buyer committed to at least 25 million tonnes a year. That imbalance is why farm goods are often used as leverage in trade disputes.",
+    "id": "2026-12-28:x03",
+    "kind": "today",
+    "options": [
+     "US law bans soybean sales to other countries",
+     "China can buy from Brazil, while US growers have no other customer of that size",
+     "Soybeans cannot be stored for more than a few days",
+     "China grows most of the soybeans it needs at home"
+    ],
+    "prompt": "Trump said a Chinese plan to double US farm purchases was off. Why are US soybean growers more exposed than their Chinese buyers?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-28-08",
+    "subindustry": "agriculture-food"
+   },
+   {
+    "answer": 2,
+    "explanation": "Hanwha's laser costs about $1.50 a shot, while a missile can cost far more than the drone it destroys. Lasers are limited by range and weather, so they add to missiles and do not replace them.",
+    "id": "2026-12-28:x04",
+    "kind": "today",
+    "options": [
+     "They have a longer range than any missile",
+     "They work equally well in all weather",
+     "Each shot costs very little compared with a missile",
+     "They need no electricity to operate"
+    ],
+    "prompt": "What makes laser weapons attractive against cheap drones?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-28-19",
+    "subindustry": "aerospace-defense"
+   },
+   {
+    "answer": 3,
+    "explanation": "Advertising and seller fees earn high margins on top of thin product sales. Delivery is a cost center for most platforms, because every order carries a driver cost.",
+    "id": "2026-12-28:x05",
+    "kind": "profile",
+    "options": [
+     "Warehouse rent paid by shoppers",
+     "Delivery fees on each order",
+     "Refund fees charged to customers",
+     "Advertising and seller fees"
+    ],
+    "prompt": "Online marketplaces sell many products at thin margins. Where do they usually earn their largest profit?",
+    "sector": "consumer-retail",
+    "storyId": null,
+    "subindustry": "retail-ecommerce"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "An administration can loosen its own rules, but a law needs Congress to change it. The House passed the bill 331-0, so a quick reversal is unlikely. The law covers sales of advanced chips and chipmaking machines to China, not all of Asia.",
+    "id": "2026-12-28:q01",
+    "kind": "today",
+    "options": [
+     "They must stop selling chips to every country in Asia",
+     "They can now sue China for lost sales",
+     "A later trade deal can no longer easily reopen the Chinese market",
+     "Their chips become subject to a new US sales tax"
+    ],
+    "prompt": "The US already limited AI chip sales to China through government rules. What changes most for chipmakers now that Congress has put the limits into law?",
+    "sector": "tmt",
+    "storyId": "2026-12-28-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Both prices are for the same grade, Basrah Medium, so quality does not explain the gap of about $21. Buyers who load inside the Gulf must pay for war-risk insurance and expensive tankers. Iraq has now made buyers responsible for the route as well.",
+    "id": "2026-12-28:q02",
+    "kind": "today",
+    "options": [
+     "The cost and risk of shipping oil through the strait",
+     "A difference in quality between the two crudes",
+     "A tax that Iraq charges on Gulf exports",
+     "Lower demand for oil in Asia than in Europe"
+    ],
+    "prompt": "Iraq offered crude at about $29 a barrel below the benchmark inside the Gulf, but only $8 below for oil collected outside Hormuz. What does the gap mainly reflect?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-28-04",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "Insurers buy reinsurance to protect themselves against large losses, so a lower price cuts their costs. Reinsurers and bond investors earn less for the same risk. Record capital of $696 billion is competing for that business, which is why prices fell.",
+    "id": "2026-12-28:q03",
+    "kind": "today",
+    "options": [
+     "Reinsurers, because lower prices raise their margins",
+     "Catastrophe bond investors, because their returns go up",
+     "Governments, because they no longer pay for disaster relief",
+     "Home and business insurers, because their own protection gets cheaper"
+    ],
+    "prompt": "Disaster reinsurance prices fell 15% at the January 1 renewals. Who benefits most directly?",
+    "sector": "financial-services",
+    "storyId": "2026-12-28-09",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 1,
+    "explanation": "TrendForce put TSMC's share at 74%, against 5.4% for Samsung. That gap is why TSMC can reportedly raise advanced chip prices by 5% to 10% in 2027: customers have few alternatives.",
+    "id": "2026-12-28:q04",
+    "kind": "today",
+    "options": [
+     "About 35%",
+     "About 75%",
+     "About 55%",
+     "About 95%"
+    ],
+    "prompt": "Roughly what share of the contract chipmaking market did TSMC hold in the third quarter of 2026?",
+    "sector": "tmt",
+    "storyId": "2026-12-28-06",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "List prices overstate what drugmakers receive, because insurers had already negotiated rebates. Measured against what Medicare actually paid, savings on the 15 drugs are put at 44%, well below the headline cuts on many of them.",
+    "id": "2026-12-28:q05",
+    "kind": "today",
+    "options": [
+     "Medicare patients are not allowed to use the drug",
+     "The new price applies only to drugs sold in hospitals",
+     "It was already paying large rebates off the list price",
+     "The government repays drugmakers for the difference"
+    ],
+    "prompt": "Medicare's new price for Ozempic is 71% below the list price. Why is the real loss of revenue for the drugmaker smaller than 71%?",
+    "sector": "healthcare",
+    "storyId": "2026-12-28-12",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 0,
+    "explanation": "Once a basic version is free, customers pay only for a noticeable difference, such as better performance in rain or at night. BYD's free tier uses no lidar and is weaker in those conditions. That leaves room for better systems, but the price gap has to be justified.",
+    "id": "2026-12-28:q06",
+    "kind": "today",
+    "options": [
+     "Whether its system is clearly better, so buyers will still pay for it",
+     "Whether its cars come in more colors than the rival's",
+     "Whether the rival's factories are in the same country",
+     "Whether fuel prices rise over the next year"
+    ],
+    "prompt": "A carmaker sells premium cars whose main advantage is paid city driving assistance. A mass-market rival makes a similar feature free on 3 million cheap cars. Which factor matters most for the premium carmaker?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-28-14",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Russia supplied about one LNG cargo every other day, or roughly 7% of EU gas needs, which made it the second-largest LNG supplier. That is large enough to matter when storage is only about 55% full.",
+    "id": "2026-12-25:q03",
+    "kind": "review",
+    "options": [
+     "About 1%",
+     "About 25%",
+     "About 45%",
+     "About 7%"
+    ],
+    "prompt": "As the EU's ban on Russian LNG begins, roughly what share of the bloc's gas needs has been coming from Russian LNG?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-25-03",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 1,
+    "explanation": "The group makes lenses and frames, so owning close to 500 more stores lets it earn at each step of the same sale. It also controls which products are shown and where eye exams happen. The deal expands its North American business.",
+    "id": "2026-12-25:q04",
+    "kind": "review",
+    "options": [
+     "The right to stop making lenses",
+     "A margin at the shop as well as the factory, and secure shelf space",
+     "A way to leave the North American market",
+     "Free use of rival brands' designs"
+    ],
+    "prompt": "EssilorLuxottica already sells products to optical chain New Look. What does it gain by owning the chain?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-25-05",
+    "subindustry": "retail-ecommerce"
+   },
+   {
+    "answer": 3,
+    "explanation": "The freeze covers sites of 36 megawatts or more, each able to use as much power as about 22,000 homes. New plants and lines take years, so rapid growth can raise costs for everyone. The law sets a 70% renewable target for 2040, but that is a separate rule.",
+    "id": "2026-12-26:q02",
+    "kind": "review",
+    "options": [
+     "Data centers use too little power to be worth connecting",
+     "The state wants to own and run all data centers itself",
+     "Renewable energy companies refuse to sell to data centers",
+     "Data centers can arrive faster than new power supply, leaving other customers to share the cost"
+    ],
+    "prompt": "New York froze large new data centers while it studies the grid. What problem is the freeze mainly meant to address?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-26-03",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "The system is sold once, but instruments and service are bought with every procedure, a model known as razor and blade. A larger installed base matters because it supports that recurring revenue.",
+    "id": "2026-12-28:q10",
+    "kind": "profile",
+    "options": [
+     "Hospitals return robots that are not used every day",
+     "Each operation uses disposable instruments and service that bring in repeat revenue",
+     "Regulators set robot prices according to the number of operations",
+     "Robots are given to surgeons who pay from their own fees"
+    ],
+    "prompt": "Why do makers of surgical robots often care more about the number of operations performed than about the number of robots sold?",
+    "sector": "healthcare",
+    "storyId": null,
+    "subindustry": "medtech"
+   }
+  ]
  }
 }

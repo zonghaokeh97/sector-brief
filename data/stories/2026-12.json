@@ -12655,5 +12655,616 @@
   "subindustry": "travel-hospitality",
   "summary": "The US aviation regulator will meet airlines in early January to reduce flights at San Diego International Airport, one of the most delay-prone in the country. It says airlines plan more summer 2027 flights than the airport can handle. Southwest is the largest carrier there, followed by Alaska Airlines, and Delta, United and American also fly in. The regulator has already capped Chicago O'Hare at 2,708 flights a day last summer and extended cuts there and at Newark through October 2027. San Diego ranks 24th among US airports by passengers.",
   "tags": []
+ },
+ "2026-12-28-01": {
+  "companies": [
+   "nvidia",
+   "sk-hynix",
+   "samsung-electronics",
+   "lam-research",
+   "applied-materials"
+  ],
+  "date": "2026-12-28",
+  "headline": "Trump refuses to sign the chip export bill but lets it become law on January 1, and chip shares fall",
+  "numbers": [
+   "House vote: 331-0",
+   "Takes effect: January 1, 2027",
+   "SK hynix: down 3.7% on Monday",
+   "Lam Research and Applied Materials: down about 8% since the House vote"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "Limits written into law are harder to trade away than rules an administration can change, so chipmakers lose the hope that a later deal reopens the Chinese market. Toolmakers have been hit hardest: Lam Research and Applied Materials are down about 8% since the House vote, against about 2% for Nvidia. Chinese chip designers gain a protected home market, though they lose access to some foreign machines. The open question is whether China answers with rare earth export limits, which it promised not to expand under the trade truce.",
+  "sources": [
+   {
+    "title": "Yahoo News: Trump says he won't sign China chip bill",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html"
+   },
+   {
+    "title": "Fortune: Asian chip stocks slide",
+    "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+   },
+   {
+    "title": "Stock Analysis: Chip stocks slide premarket",
+    "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "President Trump said on Sunday he would not sign the Export Controls Modernization Act but would not veto it either, so it becomes law on January 1. Three days earlier he had said he would sign. The law bars sales of Nvidia's Blackwell chips to China, lets Congress review licenses for the weaker H200, and limits sales of chipmaking machines. Nvidia fell about 2% to 3% in early US trading on Monday. SK hynix closed down 3.7%, Samsung Electronics 2.7%, and China's SMIC dropped 5.6%.",
+  "tags": []
+ },
+ "2026-12-28-02": {
+  "companies": [],
+  "date": "2026-12-28",
+  "headline": "The US strikes military sites in Havana, and markets react with a stronger dollar and a modest fall in shares",
+  "numbers": [
+   "S&P 500: down about 0.5% at the open",
+   "Gold: about $3,607 an ounce, down more than 1%",
+   "Cuba's evening power supply: 1,335 MW against 2,700 MW of demand",
+   "US Gulf Coast: more than half of US refining capacity"
+  ],
+  "order": 2,
+  "sector": "macro",
+  "soWhat": "Cuba plays a small part in world trade and is not a significant oil producer, which is why the market moves were limited. The economic risk lies nearby: the US Gulf Coast holds more than half of the country's refining capacity, and ships and aircraft cross the same waters and airspace. Cuba itself was already short of fuel and could meet only about half of its peak power demand. The open question is whether Cuba retaliates, since Trump has said more strikes are possible.",
+  "sources": [
+   {
+    "title": "Euronews: Wall Street slips and dollar rises",
+    "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
+   },
+   {
+    "title": "CNBC: US 'precision strike' against Cuba",
+    "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+   },
+   {
+    "title": "Oilprice: Trump attacks Cuba after nearly a year of oil blockade",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html"
+   },
+   {
+    "title": "Investing.com: What to watch",
+    "url": "https://www.investing.com/news/economy-news/us-strikes-cuba-what-washington-wants-what-comes-next-and-what-to-watch-5104429"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The US hit a military facility and a naval shipyard in the port of Havana early on Monday, saying it was destroying Cuba's drone and missile program. Cuba called the attack unjustified and denied having offensive weapons. The S&P 500 opened about 0.5% lower and the Nasdaq about 0.8% lower, with chip export limits also weighing on shares. Brent crude briefly rose to $91.96 and then slipped back to about $90.50. Gold fell more than 1% to about $3,607 an ounce while the dollar rose.",
+  "tags": []
+ },
+ "2026-12-28-03": {
+  "companies": [],
+  "date": "2026-12-28",
+  "headline": "Oil holds near $90 as Washington offers Iran direct talks, and forecasters see $80 to $90 lasting through 2027",
+  "numbers": [
+   "Brent: about $90 a barrel on Monday",
+   "DBS base case (50% chance): $85 to $95 in 2027",
+   "DBS escalation case (25% chance): above $110",
+   "Brent before the war began in February: about $72"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Two forces are holding the price in place. Exports from the Gulf have recovered and a global surplus is expected in 2027, which caps rallies. Mines and tanker attacks keep a risk premium in every barrel, which limits falls. Producers outside the Gulf gain most, because they sell at the higher price without paying war-zone freight and insurance. The open question is whether talks begin, since DBS sees Brent at $75 to $85 if tensions ease.",
+  "sources": [
+   {
+    "title": "CNBC: Oil falls as US pushes for direct talks with Iran",
+    "url": "https://www.cnbc.com/2026/12/28/oil-price-today-wti-brent-hormuz.html"
+   },
+   {
+    "title": "Oilprice: $80 oil could be the new normal in 2027",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html"
+   },
+   {
+    "title": "Investing.com via Yahoo Finance: Oil slips below $90",
+    "url": "https://finance.yahoo.com/energy/articles/oil-slips-below-90-iran-014053436.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent traded around $90 a barrel on Monday after a senior Iranian official told Reuters that Vice President JD Vance had proposed direct talks earlier in December. Iran has not replied and says it will not lift its limits on the Strait of Hormuz until seven conditions are met, including an end to the US naval blockade. More ships were attacked on December 25 and 27. Vanda Insights expects Brent at $80 to $90 in 2027 if the stalemate lasts most of the year. DBS gives a 50% chance to a frozen conflict with oil at $85 to $95, and a 25% chance to an escalation that takes it above $110.",
+  "tags": []
+ },
+ "2026-12-28-04": {
+  "companies": [],
+  "date": "2026-12-28",
+  "headline": "Iraq makes oil buyers carry the cost and risk of shipping past Hormuz, while Asian refiners hold out for better 2027 contracts",
+  "numbers": [
+   "Basrah Medium discount inside the Gulf: $29.20 a barrel",
+   "Discount outside Hormuz: $8 a barrel",
+   "Oil's share of Iraq's government revenue: about 90%",
+   "Iraq's prewar output: about 4 million barrels a day"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "The gap between the two discounts, about $21 a barrel, shows what it costs to bring oil out of the strait. Traders with their own ships and a tolerance for risk can profit from it, and Bloomberg reported margins of around $20 million on a supertanker cargo. Iraq loses most because oil exports pay for about 90% of its government budget and it owns no large tankers. Saudi Arabia is better placed because it can also ship through the Red Sea. Flexible contracts would leave producers with less certain sales in 2027.",
+  "sources": [
+   {
+    "title": "Oilprice: Iraq shifts the risks of Hormuz oil shipments to buyers",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html"
+   },
+   {
+    "title": "Oilprice: Asia bargains for better 2027 term deals",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html"
+   },
+   {
+    "title": "FinancialMarkets.com: Iraq's crude discounts",
+    "url": "https://www.financialmarkets.com/article/iraq-cut-its-discounts-to-8-and-13-for-crude-collected-outside-hormuz-barrels-lo"
+   },
+   {
+    "title": "Bloomberg via Energy Connects: Iraq's deep oil discounts",
+    "url": "https://www.energyconnects.com/news/oil/2026/december/iraq-s-deep-oil-discounts-create-once-in-a-generation-trade/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Iraq, OPEC's second-largest producer, now hands over its crude at the port and leaves buyers to find a safe route, book tankers and pay for insurance. It has already been selling at large discounts: December cargoes of its Basrah Medium grade loaded inside the Gulf were offered at $29.20 a barrel below the benchmark, against $8 below for oil collected outside Hormuz. Asian refiners are meanwhile still negotiating their 2027 supply contracts with Gulf producers, deals that are normally signed by the end of October. Buyers want the right to cancel cargoes without penalty when safety, insurance or delivery problems arise.",
+  "tags": []
+ },
+ "2026-12-28-05": {
+  "companies": [
+   "sumitomo-mitsui-financial",
+   "yes-bank"
+  ],
+  "date": "2026-12-28",
+  "headline": "Japan's SMBC is reported to want majority control of India's Yes Bank, which calls a board meeting on raising capital",
+  "numbers": [
+   "SMBC's current stake: 24.99%",
+   "Reported target: above 51%",
+   "Reported new capital: up to 400 billion rupees",
+   "Reported total investment: more than 1.3 trillion yen (about $8 billion)"
+  ],
+  "order": 5,
+  "sector": "financial-services",
+  "soWhat": "Japanese banks face slow loan growth at home and are buying into faster-growing markets. Majority ownership would turn Yes Bank into a subsidiary, and SMBC reportedly plans to merge its own Indian business into it. New shares would strengthen a bank that had to be rescued in 2020, while existing holders would own a smaller slice of a better-funded lender. One limit is that India caps a single shareholder's voting rights in a private bank at 26%, whatever its stake. The open question is whether regulators accept foreign control of a bank this size.",
+  "sources": [
+   {
+    "title": "Business Standard via TheReader: Yes Bank board to weigh equity fundraise",
+    "url": "https://thereader.ai/news/market/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-6b313036edb5af7e7437bfe4"
+   },
+   {
+    "title": "Elets BFSI: SMBC eyes 51% of Yes Bank",
+    "url": "https://bfsi.eletsonline.com/smbc-yes-bank-majority-stake/"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Yes Bank said on Sunday that its board will meet on December 30 to consider raising equity. Reports say Sumitomo Mitsui Banking Corporation (SMBC), which already owns 24.99%, wants to go above 51% through fresh capital and an offer to buy 26% from other shareholders. The Economic Times put the new capital at up to 400 billion rupees. Nikkei said SMBC's total investment, including what it already owns, could exceed 1.3 trillion yen, or about $8 billion. Neither the size nor the investor has been confirmed by Yes Bank, and India's central bank and government would have to approve.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-28-06": {
+  "companies": [
+   "tsmc",
+   "samsung-electronics",
+   "nvidia"
+  ],
+  "date": "2026-12-28",
+  "headline": "TSMC is set to raise prices for its most advanced chips by 5% to 10% in 2027, a Taiwanese newspaper reports",
+  "numbers": [
+   "Reported 2027 price rise: 5% to 10% for advanced chips",
+   "TSMC's contract chipmaking share: 74%",
+   "Samsung's share: 5.4%",
+   "TSMC gross margin: 66.4% in Q3 2026"
+  ],
+  "order": 6,
+  "sector": "tmt",
+  "soWhat": "A supplier can raise prices when customers have nowhere else to go, and some of TSMC's advanced capacity is reportedly booked through 2028. AI chip designers such as Nvidia can absorb the increase because their own margins are high. Makers of phones and PCs have less room and may have to pass it on. Part of the extra money covers TSMC's new overseas plants, which it has said could cut its gross margin by 3 to 4 percentage points. High prices also give buyers a reason to help Samsung and Intel become real alternatives.",
+  "sources": [
+   {
+    "title": "HK MoneyClub / TradingKey: TSMC may raise prices for a fourth straight year",
+    "url": "https://www.hkmoneyclub.com/en/2026/12/28/tsmc-may-raise-prices-for-fourth-straight-year-just-how-strong-is-advanced-node-pricing-power/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Taiwan's Economic Daily News, citing industry sources, reported on Monday that TSMC has largely settled its 2027 price increases, with advanced chips to cost 5% to 10% more depending on the technology and order size. TSMC has not confirmed the plan. Its share of the contract chipmaking market reached 74% in the third quarter, against 5.4% for Samsung, according to TrendForce. Its gross margin was 66.4% that quarter, and chips at 5 nanometers and below made up 69% of its wafer sales.",
+  "tags": []
+ },
+ "2026-12-28-07": {
+  "companies": [],
+  "date": "2026-12-28",
+  "headline": "The yen slides to a five-month low near 163 per dollar even as Bank of Japan notes point to more rate rises",
+  "numbers": [
+   "Dollar: 162.68 yen, a five-month high",
+   "Bank of Japan policy rate: 1.5%",
+   "Last yen-buying intervention: July 30"
+  ],
+  "order": 7,
+  "sector": "macro",
+  "soWhat": "Higher rates at home have not lifted the yen because US and European rates are rising too, which keeps the gap wide. Exporters such as carmakers earn more in yen from foreign sales, while importers of fuel and food pay more and pass some of it to households. Japan is especially exposed because it imports nearly all its oil, and the bank noted that tanker costs from the Middle East have risen significantly. The open question is whether the government intervenes again during thin holiday trading.",
+  "sources": [
+   {
+    "title": "Jiji Press: Dollar at five-month highs near 163 yen",
+    "url": "https://jen.jiji.com/business/markets/2026122800803/"
+   },
+   {
+    "title": "Bank of Japan: Summary of Opinions, December 17-18",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+   },
+   {
+    "title": "Pomegra: Yen slides past 162 per dollar",
+    "url": "https://pomegra.io/news/yen-slides-past-162-per-dollar-as-tokyo-warns-of-action"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The dollar rose to 162.68 yen by 5 p.m. in Tokyo on Monday, from about 161.80 on Friday, and later neared 163. That is close to the level at which Japan last stepped in to buy yen, on July 30. The Bank of Japan published notes from its December 17-18 meeting, where it raised its policy rate to 1.5%, and several opinions favored further increases, citing the weak yen's effect on prices. Others wanted to wait for firmer consumer spending, and one said the bank should be ready to cut if the economy lost momentum.",
+  "tags": []
+ },
+ "2026-12-28-08": {
+  "companies": [],
+  "date": "2026-12-28",
+  "headline": "Soybeans fall after Trump says China's plan to double US farm purchases is 'dead' because of the chip law",
+  "numbers": [
+   "January soybeans: about $12.56 a bushel, down about 1.6%",
+   "China's commitment: at least 25 million tonnes a year through 2028",
+   "Latest confirmed sale to China: 204,000 tonnes"
+  ],
+  "order": 8,
+  "sector": "consumer-retail",
+  "soWhat": "Farm goods are often the first bargaining chip in a trade dispute because China can buy soybeans from Brazil instead, while US growers have no other customer of that size. The price fell on the loss of hoped-for extra demand, not on a cut to current orders. US farmers and grain handlers lose if purchases slow, and Brazilian exporters gain. Better rain forecasts in central Brazil added to the fall. The open question is whether China keeps to the 25 million tonne commitment once the chip law takes effect.",
+  "sources": [
+   {
+    "title": "FinancialMarkets.com: Chip law and the China farm deal",
+    "url": "https://www.financialmarkets.com/article/trump-let-the-chip-export-law-through-and-said-a-china-farm-deal-is-dead-seoul-s"
+   },
+   {
+    "title": "Ag Bull: Soybeans tumble",
+    "url": "https://www.agbull.com/morning-grain-brief-soybeans-tumble-as-trump-says-china-farm-purchase-plans-are-dead/"
+   },
+   {
+    "title": "Yahoo News: Trump says he won't sign China chip bill",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html"
+   }
+  ],
+  "subindustry": "agriculture-food",
+  "summary": "US soybean futures fell about 1.6% early on Monday to about $12.56 a bushel. President Trump had said China was preparing to double its purchases of American soybeans, wheat, corn and pork, and that the chip export law had ended the plan. He gave no size, date or document for the order, and Beijing has announced no cancellation. China's existing commitment to buy at least 25 million tonnes of US soybeans a year through 2028 still stands. The US confirmed another 204,000-tonne sale to China in recent days.",
+  "tags": []
+ },
+ "2026-12-28-09": {
+  "companies": [
+   "marsh",
+   "swiss-re",
+   "munich-re",
+   "hannover-re"
+  ],
+  "date": "2026-12-28",
+  "headline": "The price insurers pay for disaster cover falls 15% at the January 1 renewals as reinsurance capital hits a record",
+  "numbers": [
+   "Global catastrophe reinsurance rates: down 15%",
+   "Reinsurance capital: a record $696 billion",
+   "Share of capital growth from bonds and similar investors: 70%",
+   "US rates: about 39% above the 2017 low"
+  ],
+  "order": 9,
+  "sector": "financial-services",
+  "soWhat": "Reinsurance is insurance for insurers, and its price follows the supply of capital. Two effects follow from a mild disaster year: reinsurers keep more profit, and new money arrives to compete for the same risks. Home and business insurers gain because their own protection gets cheaper, and some of the saving can reach customers. Reinsurers such as Swiss Re, Munich Re and Hannover Re earn less per unit of risk. US rates are still about 39% above their 2017 low, so prices could fall further unless a large disaster removes capital.",
+  "sources": [
+   {
+    "title": "Artemis: Cat reinsurance rates fall 15% at Jan 1 renewal",
+    "url": "https://www.artemis.bm/news/cat-reinsurance-rates-fall-15-at-jan-1-renewal-alt-capital-provides-70-of-market-growth-marsh/"
+   },
+   {
+    "title": "Artemis: US rates still 39% above soft market low",
+    "url": "https://www.artemis.bm/news/us-catastrophe-reinsurance-rates-still-39-above-soft-market-low-despite-jan-1-decline-marsh-re/"
+   }
+  ],
+  "subindustry": "insurance",
+  "summary": "Global property catastrophe reinsurance rates fell 15% at the January 1, 2027 renewals, according to broker Marsh Re. US rates also fell 15% on average and European rates 16%. Rates are now about a third below their 2024 peak. Capital dedicated to reinsurance grew 5% in 2026 to a record $696 billion, and investors in products such as catastrophe bonds supplied 70% of the increase. War, terrorism and political violence cover went the other way, with the Middle East conflict causing its first loss-making year in two decades.",
+  "tags": []
+ },
+ "2026-12-28-10": {
+  "companies": [
+   "novatek"
+  ],
+  "date": "2026-12-28",
+  "headline": "Russia says it will send its LNG elsewhere from January 1, while European gas stays near a four-month low",
+  "numbers": [
+   "Russia's share of Europe's gas imports: from 13% to about 6%",
+   "EU gas storage: 54.8% full, against a five-year average of 73%",
+   "European gas price: about €65 per megawatt-hour"
+  ],
+  "order": 10,
+  "sector": "energy-materials",
+  "soWhat": "LNG travels by ship, so a ban mostly changes who buys which cargo and does not remove supply from the world. Russia will probably have longer voyages and a smaller group of buyers, which weakens its pricing power. Europe swaps Russian cargoes for American ones and becomes more dependent on US supply. Low prices look comfortable only because the weather has been mild and US cargoes have arrived in record volumes. Consultancy Timera expects storage to fall below 15 billion cubic meters by the end of March, which leaves little cover for a cold late winter.",
+  "sources": [
+   {
+    "title": "Reuters via MarineLink: Russia shifts LNG focus to new markets",
+    "url": "https://www.marinelink.com/news/russia-shifts-lng-focus-new-markets-545359"
+   },
+   {
+    "title": "Oilprice: European gas prices near four-month low",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Russian Deputy Prime Minister Alexander Novak said on Monday that LNG sold to Europe will go to other countries from 2027, as the EU starts enforcing its import ban on January 1. Reuters calculates that the ban will cut Russia's share of Europe's gas imports to about 6%, from 13% this year. Novatek, Russia's largest LNG producer, has announced sales arrangements with buyers in Turkey, China and Vietnam. European gas traded near €65 per megawatt-hour, close to its lowest since mid-August, even though EU storage is only 54.8% full against a five-year average of 73%.",
+  "tags": []
+ },
+ "2026-12-28-11": {
+  "companies": [
+   "megaspeed",
+   "nvidia"
+  ],
+  "date": "2026-12-28",
+  "headline": "Singapore charges former Nvidia customer Megaspeed over the alleged illegal transfer of $162 million of AI servers",
+  "numbers": [
+   "Servers: 576, worth about $161.8 million",
+   "Charged so far: seven companies and five people",
+   "Next court date: February 22, 2027"
+  ],
+  "order": 11,
+  "sector": "tmt",
+  "soWhat": "AI servers are easy to resell through chains of small companies, which makes it hard for chipmakers to know who finally uses them. Singapore is a regional hub for data centers, so it has a strong interest in showing that it polices the trade. Server makers and cloud firms face more checks on customers, which adds cost and slows sales in Southeast Asia. The new US chip law also calls for technology that can verify a chip's location. The Singapore charges concern the alleged proceeds of fraud, not a breach of US export rules.",
+  "sources": [
+   {
+    "title": "Stock Analysis: Megaspeed charged in Singapore",
+    "url": "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/"
+   },
+   {
+    "title": "Yahoo News: What the chip bill does",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Singapore charged cloud company Megaspeed on Monday with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $161.8 million. Police say the servers were the proceeds of crime: another firm, Aperia, allegedly obtained them through false declarations, and they were passed to a company called Superphi in 2024. The servers used the H800, a weaker chip Nvidia designed for China that the US later restricted. Megaspeed denies wrongdoing, and the case returns to court on February 22. Seven companies and five people have now been charged in the investigation.",
+  "tags": []
+ },
+ "2026-12-28-12": {
+  "companies": [
+   "novo-nordisk",
+   "merck-co",
+   "gsk"
+  ],
+  "date": "2026-12-28",
+  "headline": "Medicare's negotiated prices for 15 more drugs start January 1, cutting Ozempic to $274 a month from a $959 list price",
+  "numbers": [
+   "Drugs with new prices: 15",
+   "Ozempic and Wegovy: $274 a month, from a $959 list price",
+   "Net Medicare saving on these drugs: 44% against 2024",
+   "Patient savings in 2027: $685 million"
+  ],
+  "order": 12,
+  "sector": "healthcare",
+  "soWhat": "The cuts look larger than they are, because drugmakers already gave insurers big rebates off the list price. Measured against what Medicare actually paid, the government puts the saving at 44%, compared with 22% in the first round. Medicare and patients gain, and companies whose older best-sellers are on the list lose revenue they had counted on before patents expire. The rules also shape research, since a successful drug now has fewer years at full price. The question for Novo is whether more older patients using its drugs can make up for the lower price.",
+  "sources": [
+   {
+    "title": "Newsweek via Yahoo: Medicare changes next month",
+    "url": "https://www.yahoo.com/news/us/articles/medicare-coverage-changing-next-month-094055582.html"
+   },
+   {
+    "title": "CONAN Daily: 2027 Medicare drug price cuts",
+    "url": "https://conandaily.com/2026/12/27/how-to-navigate-2027-medicare-drug-price-cuts/"
+   },
+   {
+    "title": "KFF: Understanding the negotiated prices",
+    "url": "https://www.kff.org/quick-take/understanding-the-trump-administrations-negotiated-drug-prices-for-medicare/"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Lower Medicare prices for 15 widely used drugs take effect on January 1, the second round under the 2022 Inflation Reduction Act. Novo Nordisk's Ozempic and Wegovy fall 71% from their 2024 list price to $274 a month. Merck's diabetes pill Janumet drops 85% to $80, and GSK's inhaler Trelegy falls 73% to $175. The government estimates that patients will save $685 million in out-of-pocket costs in 2027. At the same time, the yearly cap on what patients pay for covered drugs rises to $2,400 from $2,100.",
+  "tags": []
+ },
+ "2026-12-28-13": {
+  "companies": [
+   "pv-gas"
+  ],
+  "date": "2026-12-28",
+  "headline": "Vietnam starts building a $1.16 billion LNG import terminal to feed three planned gas power plants",
+  "numbers": [
+   "Cost: 30 trillion dong ($1.16 billion)",
+   "Capacity: 3 million tonnes of LNG a year",
+   "Opening: first quarter of 2030",
+   "Planned 2027 LNG imports: 1.6 billion cubic meters"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "Vietnam needs more electricity just as its own gas fields decline, so imported LNG fills the gap. One shared terminal for several plants spreads the fixed cost of tanks and docks over more gas, which makes each unit cheaper. The risk is timing: a terminal earns little until its power plants are running, and the plants cannot run without the terminal. LNG exporters gain a new long-term buyer. The open question is whether electricity prices in Vietnam can cover the cost of imported gas, which is far more volatile than local supply.",
+  "sources": [
+   {
+    "title": "Reuters via MarineLink: PetroVietnam Gas breaks ground",
+    "url": "https://www.marinelink.com/news/petrovietnam-gas-breaks-ground-b-lng-545358"
+   },
+   {
+    "title": "Oilprice: Vietnam breaks ground on LNG terminal",
+    "url": "https://oilprice.com/Company-News/Vietnam-Breaks-Ground-on-114-Billion-LNG-Import-Terminal.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "PetroVietnam Gas broke ground on Sunday on the Vung Ang LNG terminal in Ha Tinh province in central Vietnam. It will cost 30 trillion dong ($1.16 billion), handle 3 million tonnes of LNG a year and open in the first quarter of 2030. Its main customers will be three nearby power plants that are still to come: Vung Ang III, Quang Trach II and Quang Trach III. The company plans to import 1.6 billion cubic meters of LNG in 2027, up from 1.5 billion in 2026.",
+  "tags": []
+ },
+ "2026-12-28-14": {
+  "companies": [
+   "byd",
+   "tesla"
+  ],
+  "date": "2026-12-28",
+  "headline": "BYD gives 3 million cars free city driving assistance but says today's cars will never be upgraded to hands-off driving",
+  "numbers": [
+   "Cars covered: about 3 million",
+   "Price: free for life",
+   "Expected Level 3 approval for consumers: 2028",
+   "National safety standard starts: July 1, 2027"
+  ],
+  "order": 14,
+  "sector": "advanced-industries",
+  "soWhat": "Giving the feature away puts pressure on rivals such as Tesla that charge for driver assistance, and on Chinese brands that use it to justify higher prices. BYD can afford it because the cost is spread over millions of cars, and each one sends back driving data that improves the system. Suppliers of lidar lose part of their argument if cheap cars manage without it. The Level 3 statement matters for buyers who paid extra for future-proof hardware. China's safety standard starts on July 1, 2027, but insurance and traffic rules still have to follow.",
+  "sources": [
+   {
+    "title": "CarNewsChina: BYD brings city navigation to 3 million cars",
+    "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/"
+   },
+   {
+    "title": "EV Powered: BYD rolls out free city self-driving tech",
+    "url": "https://evpowered.co.uk/news/byd-gods-eye-c-city-navigation-rollout-level-3-ota/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "BYD began a software update on Sunday that adds city navigation assistance to about 3 million cars in China, free for life. It works on the cheapest version of its system, which uses cameras and radar without lidar laser sensors, and will reach models such as the low-cost Seagull by the end of February. Drivers must still keep their hands on the wheel. BYD also said that cars sold today as 'Level 3-ready' cannot later gain Level 3 driving, where the car takes over in set conditions, through an update. It expects China to approve such cars for consumers in 2028.",
+  "tags": []
+ },
+ "2026-12-28-15": {
+  "companies": [
+   "bharti-airtel",
+   "vodafone-idea",
+   "jio-platforms"
+  ],
+  "date": "2026-12-28",
+  "headline": "India's weakest big phone company gains its most active users in eight years as market leader Jio slows",
+  "numbers": [
+   "India's active mobile users: 1.07 billion",
+   "Airtel: up 2.9 million active users in November",
+   "Vodafone Idea: up 1.3 million, the most in eight years",
+   "Jio: up 0.2 million, the least in 21 months"
+  ],
+  "order": 15,
+  "sector": "tmt",
+  "soWhat": "The two counts differ because one measures SIM cards sold and the other measures people actually using the network. Active users matter more, since only they pay. Vodafone Idea carries heavy debts and needs stable customers to fund its network, so a second month of gains suggests its decline may be ending. Three viable operators would keep some price competition in a market that could otherwise become a contest between two. The open question is whether the gains survive the next round of price rises, which analysts expect.",
+  "sources": [
+   {
+    "title": "Shattered.io: Vodafone Idea adds 1.3 million users",
+    "url": "https://shattered.io/vodafone-idea-1-3-million-active-users-8-year-high-jio-21-month-low-dec-28"
+   },
+   {
+    "title": "Devdiscourse / ANI: TRAI subscriber data for November",
+    "url": "https://www.devdiscourse.com/article/business/4025691-jio-leads-mobile-subscriber-growth-in-november-with-1844-lakh-additions-trai"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "India's active mobile users grew by 4 million in November to 1.07 billion, the largest rise in seven months, according to a Jefferies analysis reported on Monday. Bharti Airtel added 2.9 million and Vodafone Idea 1.3 million, its best month in eight years. Reliance Jio added only 0.2 million, its lowest in 21 months. Regulator data tells a different story for total SIM cards, where Jio led with 1.84 million additions and Vodafone Idea gained 0.23 million.",
+  "tags": []
+ },
+ "2026-12-28-16": {
+  "companies": [
+   "royal-caribbean",
+   "carnival",
+   "american-airlines"
+  ],
+  "date": "2026-12-28",
+  "headline": "Cruise shares drop 3% to 5% and American cancels its Cuba flights after the US strike on Havana",
+  "numbers": [
+   "Norwegian Cruise Line: down 5.3%",
+   "Royal Caribbean: down 3.4%",
+   "American Airlines: 24 US-Cuba flights canceled",
+   "Last US cruise calls in Cuba: 2019"
+  ],
+  "order": 16,
+  "sector": "consumer-retail",
+  "soWhat": "Investors are pricing in nervous customers, since the companies earn almost nothing from Cuba itself. Cruise lines depend heavily on the Caribbean, their ships cost nearly the same to run full or half empty, and a small fall in bookings hits profit quickly. January is also a key booking month. Unlike hotels, ships can be moved to other routes if the region becomes riskier, which limits the damage. The effect should fade if there is no retaliation, and grow if airspace limits last.",
+  "sources": [
+   {
+    "title": "Euronews: Wall Street slips after US strikes on Cuba",
+    "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
+   },
+   {
+    "title": "CNBC: US 'precision strike' against Cuba",
+    "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+   },
+   {
+    "title": "Turkiye Today: Airlines halt Havana flights",
+    "url": "https://www.turkiyetoday.com/world/us-european-airlines-halt-havana-flights-as-cuba-strikes-disrupt-caribbean-airspace-3235429"
+   },
+   {
+    "title": "The Company Chronicle: Cruise stocks fall",
+    "url": "https://thecompanychronicle.com/story/cruise-stocks-fall-cuba-strike-december-28-2026"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Norwegian Cruise Line fell 5.3%, Royal Caribbean 3.4% and Carnival 3% in early trading on Monday after the US strike on Havana. American Airlines, which flies more US-Cuba routes than any other carrier, canceled 24 flights between the two countries. The US aviation regulator barred US airlines from Cuban airspace for 12 hours, and Lufthansa Group stopped flying over it for at least 24. No cruise line was reported to have canceled a sailing. US cruise ships have not called at Cuban ports since 2019.",
+  "tags": []
+ },
+ "2026-12-28-17": {
+  "companies": [
+   "alphabet",
+   "anthropic",
+   "openai"
+  ],
+  "date": "2026-12-28",
+  "headline": "Google joins Anthropic and OpenAI in blocking its AI models from being used to break common encryption",
+  "numbers": [
+   "Google's safeguards announced: December 27",
+   "Anthropic's ban: December 8",
+   "OpenAI's ban: December 17"
+  ],
+  "order": 17,
+  "sector": "tmt",
+  "soWhat": "Encryption protects bank payments, cloud data and digital currencies, so a tool that weakens it would affect nearly every industry. The limits buy time, but they bind only the companies that adopt them, and openly available models from other developers are not covered. Security firms that upgrade encryption gain a new source of demand. Banks, governments and cloud providers face large bills to replace old systems that are built deep into their software. The open question is how long the leading labs stay ahead of others who set no limits.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Google follows Anthropic in blocking AI from breaking cryptography",
+    "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Google DeepMind said on Sunday that it has started adding safeguards to its Gemini models so they cannot be used to break widely used encryption, after talks with the US government. Anthropic set a similar ban on December 8 and OpenAI followed on December 17. Both had found weaknesses in existing encryption while testing unreleased models, though they said the public faces no immediate threat. Work that helps defenders will still be allowed. Security experts warned that rushing to replace encryption could itself cause costly disruption.",
+  "tags": []
+ },
+ "2026-12-28-18": {
+  "companies": [
+   "cadeler"
+  ],
+  "date": "2026-12-28",
+  "headline": "Cadeler signs a €200 million to €300 million contract to install offshore wind foundations in Europe from 2028",
+  "numbers": [
+   "Contract value: €200 million to €300 million",
+   "Installation start: first half of 2028",
+   "Ships used: two"
+  ],
+  "order": 18,
+  "sector": "energy-materials",
+  "soWhat": "Foundations and turbines keep getting bigger, and few ships can lift them, so owners of modern vessels can fill their order books years ahead. Taking on both transport and installation earns Cadeler more per project than renting out a ship, but it also carries more of the risk from delays and bad weather. The wind farm's developer gains certainty over a scarce resource. The main uncertainty is the investment decision, since high interest rates and construction costs weigh heavily on projects that spend most of their money upfront.",
+  "sources": [
+   {
+    "title": "Cadeler: Foundation transport and installation contract",
+    "url": "https://ir.cadeler.com/press-releases/detail/123/cadeler-secures-significant-foundation-transport-and-installation-contract-with-undisclosed-client"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "Cadeler, which runs the largest fleet of ships that install offshore wind farms, signed a contract worth €200 million to €300 million with a customer it did not name. It will transport and install large steel foundations and the pieces that connect them to the turbine towers. Work should start in the first half of 2028 with two ships, one of them newly built. The contract goes ahead only if the wind farm receives a final investment decision. It would be Cadeler's first full transport and installation project outside the United Kingdom.",
+  "tags": []
+ },
+ "2026-12-28-19": {
+  "companies": [
+   "hanwha-systems"
+  ],
+  "date": "2026-12-28",
+  "headline": "South Korea orders $124 million more of Hanwha's drone-killing laser, which costs about $1.50 a shot",
+  "numbers": [
+   "Contract: 165.3 billion won ($124 million)",
+   "Cost per shot: about $1.50",
+   "Delivery: by the end of 2029"
+  ],
+  "order": 19,
+  "sector": "advanced-industries",
+  "soWhat": "Cheap drones have upset the economics of air defense, because shooting one down with a missile can cost far more than the drone itself. A laser reverses that: the system is expensive to buy, but each shot costs almost nothing and it cannot run out of missiles. For the supplier, profit shifts from selling ammunition to selling and maintaining equipment. Repeat orders from the home military also help Hanwha win exports, since foreign buyers want proven systems. Laser weapons in general work best at short range and in clear weather, so they add to missiles and do not replace them.",
+  "sources": [
+   {
+    "title": "Joint Forces News: Hanwha Cheongwang laser weapon contract",
+    "url": "https://www.joint-forces.com/defence-equipment-news/96434-hanwha-cheongwang-laser-weapon-production-contract"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "Hanwha Systems won a second production contract worth 165.3 billion won ($124 million) from South Korea's arms procurement agency for its Cheongwang laser weapon. The systems will be delivered by the end of 2029. Cheongwang entered service in 2024 and is used against small drones. Hanwha describes it as the world's first laser weapon in operational military use. Each shot costs about 2,000 won, or $1.50, and needs no conventional ammunition.",
+  "tags": []
+ },
+ "2026-12-28-20": {
+  "companies": [],
+  "date": "2026-12-28",
+  "headline": "UK Boxing Day store visits fall by as much as 11% as sales fail to rescue a weak December",
+  "numbers": [
+   "All UK shopping destinations: down 11% by 5 p.m. (MRI)",
+   "High streets: down 15.5%",
+   "Shopping centers: down 2%",
+   "Sensormatic's estimate: down 6.5%"
+  ],
+  "order": 20,
+  "sector": "consumer-retail",
+  "soWhat": "Boxing Day used to be a separate event, but discounts now start in November and shoppers can buy online on Christmas Day, so there is less reason to queue. Stores carry fixed rents and wages, which means fewer visits quickly reduce profit unless each visitor spends more. High streets lose most because they are open to the weather and offer less parking and leisure than covered centers. Retailers with strong websites can keep the sale even when the visit disappears. Unsold winter stock could force deeper price cuts in January.",
+  "sources": [
+   {
+    "title": "Press Association via Yahoo: Boxing Day high street visits down 15%",
+    "url": "https://uk.news.yahoo.com/boxing-day-sales-down-15-192156800.html"
+   },
+   {
+    "title": "Retail Rewired: Sensormatic Boxing Day footfall",
+    "url": "https://retailrewired.co.uk/2026/12/27/sensormatic-downbeat-december-sees-boxing-day-footfall-lose-its-sparkle-down-6-5-yoy/"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Visits to UK shops on Boxing Day were 11% lower than a year earlier by 5 p.m., according to MRI Software, with high streets down 15.5% and retail parks down 10.8%. Shopping centers held up better with a 2% fall. A second tracker, Sensormatic, put the overall drop at 6.5%. Only one day in December so far has beaten last year's store traffic. Heavy rain and wind played a part, and MRI said household budgets have been tight all year.",
+  "tags": []
  }
 }
