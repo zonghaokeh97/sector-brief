@@ -13266,5 +13266,553 @@
   "subindustry": "retail-ecommerce",
   "summary": "Visits to UK shops on Boxing Day were 11% lower than a year earlier by 5 p.m., according to MRI Software, with high streets down 15.5% and retail parks down 10.8%. Shopping centers held up better with a 2% fall. A second tracker, Sensormatic, put the overall drop at 6.5%. Only one day in December so far has beaten last year's store traffic. Heavy rain and wind played a part, and MRI said household budgets have been tight all year.",
   "tags": []
+ },
+ "2026-12-29-01": {
+  "companies": [],
+  "date": "2026-12-29",
+  "headline": "Iran rejects a US offer of direct talks and Brent climbs back above $91 after new tanker attacks near Hormuz",
+  "numbers": [
+   "Brent: $91.21 a barrel early Tuesday",
+   "Vessels attacked since December 24: at least 9",
+   "Brent in 2026: up almost 50%",
+   "Iraq's crude exports via Ceyhan, Turkey: 500,000 barrels a day in November"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "The market had been pricing in some chance that talks would reopen the strait, and that chance now looks smaller. Producers with export routes outside the Gulf gain from the higher price, while Asian refiners pay more for both crude and shipping. Iraq shows how hard the detours are: it has trucked crude to a Syrian port and shipped two cargoes from there in two months, a tiny volume next to its normal exports. The open question is whether either side drops its conditions, since neither has moved so far.",
+  "sources": [
+   {
+    "title": "Arab News (Reuters): Oil prices rise as Hormuz tanker attacks revive supply concern",
+    "url": "https://www.arabnews.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3018119"
+   },
+   {
+    "title": "Oilprice: Oil prices rise as fresh tanker attacks rock Hormuz",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+   },
+   {
+    "title": "Oilprice: Iraq trucks crude to Syria",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude rose about 1.2% to $91.21 a barrel in early Tuesday trading, after settling at $90.15 on Monday. Iran said it will not negotiate until Washington lifts its sanctions and its naval blockade, two issues the US offer had left out. Two tankers were hit off Oman on Monday, bringing the total to at least nine vessels attacked in the area since December 24. The US military also said it destroyed an Iranian sea drone suspected of laying mines. Prices eased again later in the day, but Brent is still up almost 50% in 2026.",
+  "tags": []
+ },
+ "2026-12-29-02": {
+  "companies": [
+   "unitedhealth-group",
+   "surgery-partners",
+   "bon-secours-mercy-health"
+  ],
+  "date": "2026-12-29",
+  "headline": "UnitedHealth offers $28 a share for Surgery Partners, 12% more than the hospital group that already has a deal",
+  "numbers": [
+   "UnitedHealth offer: $28 a share, up to $30 with delay fees",
+   "HealthSpan deal: $25 a share, up to $26.61 with delay fees",
+   "Equity value at $28: about $3.7B",
+   "Share price before the first deal: $15.75"
+  ],
+  "order": 2,
+  "sector": "healthcare",
+  "soWhat": "Surgery centers do many of the same operations as hospitals at a lower cost, so both insurers and hospital systems want to own them. UnitedHealth already owns a rival chain, SCA Health, and would control more of the places where its own members are treated. That overlap is also the main weakness of the bid, because a competition review could take far longer than HealthSpan's planned January closing. The open question is whether shareholders prefer a lower price soon or a higher one with more regulatory risk.",
+  "sources": [
+   {
+    "title": "Stock Analysis: UnitedHealth bids $28 a share for Surgery Partners",
+    "url": "https://stockanalysis.com/news/unitedhealth-bids-surgery-partners/"
+   }
+  ],
+  "subindustry": "payers-providers",
+  "summary": "UnitedHealth has made an unsolicited cash offer of $28 a share for surgery center operator Surgery Partners, worth about $3.7 billion before debt. That beats the $25 a share agreed with HealthSpan Partners, an affiliate of the nonprofit hospital system Bon Secours Mercy Health. A committee of the board said on Monday that the bid could reasonably lead to a better deal, which allows talks to begin. The board still recommends the HealthSpan offer for now, and shareholders are due to vote on January 25. The shares closed at $27.53, just under the new offer.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-29-03": {
+  "companies": [],
+  "date": "2026-12-29",
+  "headline": "The US goods trade deficit hits a record $162.7 billion as AI equipment pours in and oil exports drop",
+  "numbers": [
+   "Goods deficit in November: $162.7B, a record",
+   "Imports: $373.6B; exports: $210.9B",
+   "Capital goods imports: up 5.2% in a month",
+   "Deficit in January 2026: $79.0B"
+  ],
+  "order": 3,
+  "sector": "macro",
+  "soWhat": "The AI building boom adds to US investment, but much of the equipment is made abroad, so part of the spending leaves the country. A wider deficit subtracts from measured growth in the quarter, and the Atlanta Fed's estimate for the fourth quarter had already dropped to 0.8%. Asian chip and server makers gain the most from the trend. Energy exports usually soften the deficit, but record tanker costs pushed Asian refiners to cut their US orders. The full trade report on January 7 will show how much of the export drop was oil.",
+  "sources": [
+   {
+    "title": "Stock Analysis: US goods trade deficit widens to $162.7B",
+    "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+   },
+   {
+    "title": "Oilprice: Goods trade deficit hits record as crude exports slump",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html"
+   },
+   {
+    "title": "Stock Analysis: Atlanta Fed GDPNow estimate falls to 0.8%",
+    "url": "https://stockanalysis.com/news/atlanta-fed-gdpnow-q4-december-23-2026/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The US bought $162.7 billion more goods than it sold abroad in November, the widest monthly gap in records going back to 1989. The deficit grew by $13 billion from October and has now widened for five months in a row. Exports fell 3.0% to $210.9 billion while imports rose 1.8% to $373.6 billion, led by a 5.2% jump in capital goods. Capital goods, which include computers and chips for data centers, account for about 80% of the deficit's growth over the past year. Crude exports from the Gulf Coast fell by more than 1 million barrels a day in November, according to RBN Energy.",
+  "tags": []
+ },
+ "2026-12-29-04": {
+  "companies": [
+   "alphabet"
+  ],
+  "date": "2026-12-29",
+  "headline": "Google says a hacker stole code from two of its Gemini AI models over Christmas",
+  "numbers": [
+   "Models affected: 2",
+   "Dates of the intrusion: December 24 and 25",
+   "Disclosed: December 29"
+  ],
+  "order": 4,
+  "sector": "tmt",
+  "soWhat": "Advanced AI models cost a great deal to develop, so a stolen copy could let a rival skip much of that spending. The damage depends on what was taken: code alone is far less useful than the model's trained weights, which are the numbers that make it work. The case is likely to raise security spending across AI developers, which helps cybersecurity firms. Google said it has seen repeated attempts to copy models from itself and other AI companies. The open question is whether the weights were included, which the company has not addressed.",
+  "sources": [
+   {
+    "title": "Investing.com (Reuters): Google says attacker stole code of two Gemini models",
+    "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+   },
+   {
+    "title": "Yahoo Finance: Google says hacker stole code from 2 Gemini AI models",
+    "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Google said on Tuesday that an attacker broke into a cloud testing environment on December 24 and 25 and copied code from two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker used a weakness involving an employee's login credential. Google says it has blocked the access and found no sign that customer data, training data or unreleased models were touched. It did not say how much was taken. Its parent Alphabet disclosed the theft in a filing with the US securities regulator and is working with law enforcement.",
+  "tags": []
+ },
+ "2026-12-29-05": {
+  "companies": [
+   "xpeng",
+   "nio"
+  ],
+  "date": "2026-12-29",
+  "headline": "China will pay people to buy electric cars again in 2027 and drops gasoline cars from its subsidy program",
+  "numbers": [
+   "Direct purchase subsidy: 6%, up to 13,000 yuan ($1,940)",
+   "Scrapping subsidy: 12%, up to 20,000 yuan",
+   "China electric and plug-in retail sales, 2026: about 11.3 million, down 11%",
+   "Exports, January to November: 5.17 million, up 123.5%"
+  ],
+  "order": 5,
+  "sector": "advanced-industries",
+  "soWhat": "China's home market for these cars has shrunk all year: retail sales are expected to be down about 11% in 2026 after a tax break was cut in half. The new subsidy reaches first-time buyers, who got nothing under a scheme built around replacing an old car. A 6% payment capped at 13,000 yuan helps cheaper cars most, because the cap applies above a price of about 217,000 yuan. Makers that still rely on gasoline models lose support, including many foreign joint ventures. The open question is whether the money creates new demand or only pulls sales forward.",
+  "sources": [
+   {
+    "title": "CnEVPost: China steps up NEV purchase subsidies for 2027",
+    "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027"
+   },
+   {
+    "title": "Business Upturn: Chinese EV and rare earth stocks rally",
+    "url": "https://businessupturn.com/usa/money/us-markets/us-stock-market-today-december-29-chinese-ev-and-rare-earth-stocks-rally-with-xpeng-leading-gains/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "China will give buyers of new electric and plug-in cars 6% of the price in 2027, up to 13,000 yuan ($1,940), even if they have no old car to hand in. Subsidies for such direct purchases ended in 2023. Payments for scrapping an old car stay at 12%, up to 20,000 yuan, and trade-ins at 8%, up to 15,000 yuan. Gasoline cars, which qualified in 2026, are excluded. XPeng shares rose about 6% and Nio about 5% in early US trading on Tuesday, a move one market report linked to upcoming delivery figures.",
+  "tags": []
+ },
+ "2026-12-29-06": {
+  "companies": [],
+  "date": "2026-12-29",
+  "headline": "The US emergency oil reserve falls to its lowest level since 1982, after losing 38% of its crude in the Iran war",
+  "numbers": [
+   "Reserve on December 25: 255.7 million barrels",
+   "Drop since the end of February: 38%",
+   "Oil owed back to the reserve: more than 216 million barrels",
+   "Expected low in 2027: about 241 million barrels"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "The reserve acts as insurance against a supply shock, and each barrel released leaves less cover for the next one. The government says only about 70 million barrels must stay in the caverns, but one Texas A&M professor puts the practical minimum near 250 million, which is close to today's level. Refiners and traders gained by borrowing oil when supplies were short. They must now buy barrels to pay it back, which adds demand and could support prices into 2028. The open question is what Washington would do if Hormuz flows fell sharply again.",
+  "sources": [
+   {
+    "title": "Oilprice: US oil reserve sinks to 255.7 million barrels",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "The US Strategic Petroleum Reserve held 255.7 million barrels on December 25, the lowest in weekly records that start in 1982. It has lost 38% of its crude since the Iran war began at the end of February. Most of that went out as loans under a 400 million barrel release that the International Energy Agency coordinated in March, of which the US share is 172 million. The Energy Department says companies owe it more than 216 million barrels, including a premium, with returns starting early next year. The Energy Information Administration expects the reserve to bottom out near 241 million barrels in the first half of 2027.",
+  "tags": []
+ },
+ "2026-12-29-07": {
+  "companies": [],
+  "date": "2026-12-29",
+  "headline": "Indonesia sets a 60% state share of mining benefits, and its mining stocks fall more than 3%",
+  "numbers": [
+   "State share target: 60% of total benefit",
+   "Cost cap in the formula: 50% of revenue",
+   "Basic materials index on December 29: down 3.5%",
+   "Energy index on December 29: down 3.1%"
+  ],
+  "order": 7,
+  "sector": "energy-materials",
+  "soWhat": "Indonesia is the world's largest nickel producer and a top exporter of thermal coal, so a higher state take there affects global supply costs. The cost cap hits high-cost mines hardest, because expenses above half of revenue are treated as if they were profit. Mines with low costs, and rival producers in countries such as Australia, are better placed. Uncertainty may hurt more than the rate itself, since investors cannot yet tell which companies will pay. The open question is whether the first list targets a few politically chosen firms or the whole sector.",
+  "sources": [
+   {
+    "title": "Shanghai Metals Market: Indonesia sets minimum 60% government share",
+    "url": "https://news.metal.com/newscontent/Q4VYPHWDJADKNYAVISN4JGJPBXB6I6DUVQ5KHIA-smm-flash-indonesia-sets-minimum-60-government-share-of-mining-economic-benefits"
+   },
+   {
+    "title": "Newzino: Indonesian mining shares fall after 60% levy",
+    "url": "https://newzino.com/story/indonesian-mining-shares-drop-after-new-60-government-levy-ruling-236b45"
+   },
+   {
+    "title": "Toyoong Commodity: Indonesia mining levy tops up state take",
+    "url": "https://commodity.toyoong.com/policy-markets/indonesia-mining-levy-tops-up-state-take-to-60-for-designated-firms/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "A new Indonesian finance ministry rule lets the state top up its take from selected mining companies until it reaches 60% of a mine's total economic benefit. Taxes, royalties and other payments count toward the 60%, and a company already above that level owes nothing more. For the calculation, recognized costs are capped at 50% of revenue, and anything above that is added back to profit. The rule took effect on December 28, but no list of affected companies has been published. Indonesia's index of basic materials shares fell 3.5% on Tuesday and its energy index fell 3.1%.",
+  "tags": []
+ },
+ "2026-12-29-08": {
+  "companies": [
+   "openai",
+   "coreweave",
+   "oracle"
+  ],
+  "date": "2026-12-29",
+  "headline": "OpenAI burned $13.5 billion in cash last quarter and is behind its own sales targets, the FT reports",
+  "numbers": [
+   "Cash burned last quarter: $13.5B",
+   "Computing commitments through 2030: about $600B",
+   "Valuation sought: $1.25T",
+   "CoreWeave shares early Monday: down 5.4%"
+  ],
+  "order": 8,
+  "sector": "tmt",
+  "soWhat": "OpenAI has promised to spend about $600 billion on computing through 2030, so slower sales are a problem for the companies building that capacity as well. Cloud providers such as Oracle and CoreWeave have borrowed heavily to serve it, and the cost of insuring Oracle's debt against default hit a record in December. A listing would give OpenAI a new source of cash, but most investors have resisted the $1.25 trillion valuation it wants. Rivals with steadier cash flow, such as Google, can afford to wait. The open question is whether advertising and custom models can close the gap.",
+  "sources": [
+   {
+    "title": "Stock Analysis: OpenAI burned $13.5B last quarter",
+    "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
+   },
+   {
+    "title": "Stock Analysis: Cost to insure Oracle and SpaceX debt hits records",
+    "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "OpenAI used up $13.5 billion of cash last quarter and is trailing its revenue targets for the current one, according to the Financial Times. Growth has slowed since annualized revenue reached $50 billion in the summer. The Wall Street Journal has reported that its business product was 42% behind goal in November. The company filed confidentially for a stock listing in June and aims to list in the first half of 2027, but some investors doubt that timing. Shares of its suppliers fell in early trading on Monday, with CoreWeave down 5.4% and Oracle down 3.1%.",
+  "tags": []
+ },
+ "2026-12-29-09": {
+  "companies": [],
+  "date": "2026-12-29",
+  "headline": "Two-year US borrowing costs reach their highest since 2024 at a weak auction, and the 10-year yield stays above 5%",
+  "numbers": [
+   "Two-year auction yield: 4.864%, up from 4.700% in November",
+   "Bids per dollar offered: 2.47, the lowest since March",
+   "10-year yield: about 5.06% on Tuesday",
+   "Fed policy rate: 4.00% to 4.25%"
+  ],
+  "order": 9,
+  "sector": "macro",
+  "soWhat": "Treasury yields set the base price for almost all other borrowing, from mortgages to corporate bonds. Weaker bidding means the government has to offer more to fund itself, and its interest bill rises as old, cheaper debt is replaced. Savers and money market funds earn more. Home buyers, private equity funds and heavily indebted companies lose, because their loans are priced off these rates. The minutes of the Fed's December meeting, due on Wednesday, should show how many more increases officials expect.",
+  "sources": [
+   {
+    "title": "Stock Analysis: Treasury sells 2-year notes at 4.864%",
+    "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+   },
+   {
+    "title": "SP Angel via Share Talk: Market view, December 29",
+    "url": "https://www.share-talk.com/sp-angel-todays-market-view-tuesday-29th-december-2026/"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The US Treasury sold $69 billion of two-year notes on Monday at a yield of 4.864%, the highest at such a sale since May 2024. Investors bid for 2.47 times the amount on offer, the weakest demand since March. A $70 billion sale of five-year notes also drew less interest than the month before. The 10-year yield rose to about 5.08% before easing to 5.06% on Tuesday. The Fed raised its rate to a range of 4.00% to 4.25% on December 9, and markets see a better than 80% chance of another increase on January 27.",
+  "tags": []
+ },
+ "2026-12-29-10": {
+  "companies": [
+   "tesla"
+  ],
+  "date": "2026-12-29",
+  "headline": "US regulators widen a Tesla door handle probe from 174,000 cars to 3.7 million",
+  "numbers": [
+   "Vehicles covered: about 3.7 million, up from 174,290",
+   "Complaints: 34, of which 29 involved someone trapped",
+   "Tesla shares in 2026: down about 14%"
+  ],
+  "order": 10,
+  "sector": "advanced-industries",
+  "soWhat": "The probe has moved to an engineering analysis, the stage that can end with the agency asking for a recall. Many Tesla recalls are fixed cheaply through software updates, but a missing outside release is a hardware issue, and changing parts on millions of cars would cost far more. Flush electronic handles are also common on other electric models, so a tough ruling could force design changes across the industry. Suppliers of mechanical backups would gain. The open question is whether the agency accepts a software or battery warning fix.",
+  "sources": [
+   {
+    "title": "Stock Analysis: NHTSA widens Tesla door handle probe",
+    "url": "https://stockanalysis.com/news/nhtsa-widens-tesla-door-handle-probe/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "The US road safety agency NHTSA has expanded its investigation of Tesla's electronic door handles to about 3.7 million vehicles, close to every car the company has sold in the country. The probe began in September 2025 with about 174,000 Model Y cars. If the 12-volt battery fails, people outside the car cannot open the doors, although there are manual releases inside. The agency has 34 complaints, 29 of which involved someone being trapped, and one reported injury. Tesla shares closed down 2% on Monday.",
+  "tags": []
+ },
+ "2026-12-29-11": {
+  "companies": [],
+  "date": "2026-12-29",
+  "headline": "US home prices rise just 1.9% in a year, about half the pace of inflation",
+  "numbers": [
+   "National home prices: up 1.9% in a year",
+   "Consumer inflation used for comparison: 3.7%",
+   "Chicago: up 6.5%; Seattle: down 2.8%",
+   "30-year mortgage rate: 7.2% at the end of October"
+  ],
+  "order": 11,
+  "sector": "infrastructure-logistics",
+  "soWhat": "High mortgage rates freeze the market from both sides: buyers cannot afford the payments, and owners with old, cheap loans do not want to move. Limited supply keeps prices from falling outright, so the adjustment happens slowly through inflation. Builders feel it most, because they must sell what they build: new home sales fell to a pace of 562,000 in November and they hold 10.1 months of supply. Agents and mortgage lenders lose too, as they are paid per sale. The open question is how long this lasts with the Fed still raising rates.",
+  "sources": [
+   {
+    "title": "Trend and Ticker: Case-Shiller home prices rise 1.9%",
+    "url": "https://trendandticker.com/news/markets/real-estate/2026-12-29/case-shiller-home-prices-october-1-9-percent-seattle"
+   },
+   {
+    "title": "Yahoo Finance: Home prices in October",
+    "url": "https://finance.yahoo.com/real-estate/article/home-prices-jumped-25-in-october-even-as-mortgage-rates-hit-their-highest-levels-of-the-year-143957712.html"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "US home prices were 1.9% higher in October than a year earlier, down from 2.1% in September, according to the S&P Cotality Case-Shiller index. Consumer prices rose 3.7%, so homes lost value after inflation for a 17th month in a row. Chicago led with a 6.5% gain, followed by New York at 5.3%. Seattle fell 2.8%, and Las Vegas and Dallas also declined. The 30-year mortgage rate was 7.2% at the end of October, more than a percentage point higher than a year before.",
+  "tags": []
+ },
+ "2026-12-29-12": {
+  "companies": [
+   "eqt-corporation",
+   "expand-energy",
+   "range-resources"
+  ],
+  "date": "2026-12-29",
+  "headline": "US natural gas futures plunge 13% in a day as forecasts for early January turn warmer",
+  "numbers": [
+   "January gas futures: down 13% on Monday",
+   "US gas in storage: 3,655 billion cubic feet, 6.6% above average",
+   "Expand Energy shares: down 4.4%",
+   "EQT shares: down 3.6%"
+  ],
+  "order": 12,
+  "sector": "energy-materials",
+  "soWhat": "Unlike oil, US gas is still mostly a domestic market, so local weather can outweigh a war in the Gulf. Export plants can only liquefy so much, which means high prices overseas cannot pull out much more gas in the short run. Power plants, factories and households gain from cheaper fuel. Producers lose, though many sell part of their output ahead at fixed prices, and that explains why their shares fell far less than the futures. The next storage report on December 31 will show how quickly winter stocks are being used.",
+  "sources": [
+   {
+    "title": "Stock Analysis: Warmer January forecasts send US natural gas futures down 13%",
+    "url": "https://stockanalysis.com/news/natural-gas-futures-plunge-warm-january-forecasts/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "US natural gas futures for January fell 13% on Monday after weekend forecasts pointed to a milder start to the year. The largest US gas producers fell with them: Expand Energy lost 4.4% and EQT and Range Resources 3.6% each. Stocks in storage stood at 3,655 billion cubic feet on December 18, 6.6% above the five-year average. Analysts at Gelber & Associates said output remains high and that LNG exports are not enough to make up for weaker heating demand.",
+  "tags": []
+ },
+ "2026-12-29-13": {
+  "companies": [
+   "nakilat",
+   "qatarenergy",
+   "petronet-lng"
+  ],
+  "date": "2026-12-29",
+  "headline": "A fourth Qatari LNG tanker is damaged this month, and India's main buyer faces a one-third cut in 2027 supply",
+  "numbers": [
+   "Nakilat tankers attacked in December: 4",
+   "Cut to Petronet's 2027 deliveries: about one-third",
+   "Vessels struck in the strait this month: as many as 16"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "LNG is usually sold under contracts of 15 to 20 years, and buyers accept them because supply is meant to be certain. Qatar built its position on that reliability, so cancelled contracts and reduced deliveries hurt more than the lost cargoes alone. Buyers such as Petronet must replace the gas on the spot market or burn other fuels. US and Australian exporters gain, because their ships do not pass through Hormuz. The open question is how many large Qatari tankers can stay in service, since few other ships are free to replace them.",
+  "sources": [
+   {
+    "title": "Oilprice: Another Qatari LNG carrier hit in the Strait of Hormuz",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "The Qatari LNG tanker Bu Samra was hit by several unidentified objects in the Strait of Hormuz, its owner Nakilat said. No crew were hurt, and the damage is still being assessed. It is the fourth Nakilat ship attacked in the Gulf area since the start of December. QatarEnergy, whose production plants were also damaged in the war, has cut the 2027 volumes it will deliver to India's Petronet by about one-third. In November, Poland's Orlen cancelled one of its two long-term contracts with the Qatari company.",
+  "tags": []
+ },
+ "2026-12-29-14": {
+  "companies": [
+   "capital-tankers"
+  ],
+  "date": "2026-12-29",
+  "headline": "The 20 biggest listed tanker companies earned over $27 billion in nine months, more than double last year",
+  "numbers": [
+   "Combined profit, January to September: more than $27B",
+   "Increase on a year earlier: almost $15B",
+   "Peak Gulf to Asia supertanker rate: more than $1.4M a day"
+  ],
+  "order": 14,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Tanker rates jump in a crisis because the number of ships is fixed in the short run. Attacks and detours keep each ship busy for longer, so the same oil needs more vessels. Running costs barely change, which means most of the extra income turns into profit. Oil buyers in Asia pay for it, and US exporters lose sales when freight costs wipe out their price advantage. High profits usually lead owners to order new ships, so the risk is that these arrive just as the crisis ends and rates collapse.",
+  "sources": [
+   {
+    "title": "Oilprice: Tanker giants rake in $27 billion",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html"
+   }
+  ],
+  "subindustry": "transport-logistics",
+  "summary": "The 20 largest listed tanker companies made combined net profits of more than $27 billion from January to September, almost $15 billion more than a year earlier, according to a Financial Times analysis. The cost of hiring a supertanker from the Gulf to China passed $1 million a day in September. It then rose another 40% in the first week of October to more than $1.4 million. Oslo-listed Capital Tankers said the strong market carried into the fourth quarter. Rates have eased since, but they remain far above normal.",
+  "tags": []
+ },
+ "2026-12-29-15": {
+  "companies": [
+   "ares-management"
+  ],
+  "date": "2026-12-29",
+  "headline": "Ares limits withdrawals from its $22 billion private credit fund for a fourth quarter, though new requests are fading",
+  "numbers": [
+   "Redemption requests: 11.9% of shares",
+   "Limit: 5% per quarter",
+   "Fund assets: $22.2B at the end of November",
+   "New requests: down more than 70% since the first quarter"
+  ],
+  "order": 15,
+  "sector": "financial-services",
+  "soWhat": "The fund lends to private companies for years but lets its investors ask for money back every quarter. The 5% limit exists to bridge that mismatch, because selling the loans quickly would mean accepting low prices. The drop in new requests suggests the rush to leave is easing, which helps managers that sell such funds to individuals. Investors still pay a price, since getting most of their money out can take a year. The open question is whether loan losses rise as rates climb, which could set off a second wave of requests.",
+  "sources": [
+   {
+    "title": "Stock Analysis: Ares again caps withdrawals from $22B private credit fund",
+    "url": "https://stockanalysis.com/news/ares-strategic-income-fund-caps-withdrawals-q4-2026/"
+   }
+  ],
+  "subindustry": "asset-wealth",
+  "summary": "Ares Management will again buy back only 5% of the shares in its Ares Strategic Income Fund, after investors asked to redeem 11.9%. Each investor who applied will get back about 42% of what they asked for. It is the fourth quarter in a row with a limit. Most requests came from people turned away earlier, while new requests were about 3% of the fund's value, down more than 70% since the first quarter. Three loans, or 0.4% of the portfolio, were behind on payments at the end of September.",
+  "tags": []
+ },
+ "2026-12-29-16": {
+  "companies": [
+   "nike"
+  ],
+  "date": "2026-12-29",
+  "headline": "Nike shuts its Chinese online discount outlet and cuts off big resellers as sales there fall 32%",
+  "numbers": [
+   "Greater China sales: $1.01B, down 32% at constant currency",
+   "Quarterly declines in a row: 10",
+   "Online channels left: 5"
+  ],
+  "order": 16,
+  "sector": "consumer-retail",
+  "soWhat": "Constant discounts teach shoppers to wait for a lower price, so Nike is giving up sales now to rebuild its ability to charge full price. Fewer sellers also means it controls how products are priced and shown. The cost falls on retail partners such as Topsports and Pou Sheng, which lose an online business. Local brands such as Anta and Li-Ning could pick up shoppers who mainly want a bargain. The open question is whether Chinese runners still see Nike as worth the extra money.",
+  "sources": [
+   {
+    "title": "Dao Insights: Nike's Greater China sales fall 32% as it cuts back on discounting",
+    "url": "https://daoinsights.com/news/nike-greater-china-sales-slump-as-discount-slash-continues"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Nike's discount outlet on Alibaba's Tmall site, which had 3.77 million followers, stops taking orders on December 29. From January 1, the large Chinese retailers Topsports and Pou Sheng will also stop selling Nike products online in mainland China. That leaves five online channels: Nike's own site and app, and its official stores on Tmall, JD.com and Douyin. Nike's sales in Greater China fell 32% at constant exchange rates in the three months to November 30, to $1.01 billion, the tenth quarterly decline in a row.",
+  "tags": []
+ },
+ "2026-12-29-17": {
+  "companies": [
+   "ericsson"
+  ],
+  "date": "2026-12-29",
+  "headline": "Ericsson's new boss urges Europe's 44 large mobile operators to merge as Starlink closes in",
+  "numbers": [
+   "Large mobile operators: Europe 44, US 8, China 4",
+   "Satellite spectrum open to SpaceX: one-third of the 2 GHz band",
+   "Ericsson shares in 2026: up more than 13%"
+  ],
+  "order": 17,
+  "sector": "tmt",
+  "soWhat": "A mobile network costs roughly the same to build whether it serves 5 million or 50 million people, so larger operators spread that cost better. Ericsson has its own reason to argue for mergers: stronger customers buy more network equipment, although fewer customers can also bargain harder. Consumers may lose, since countries with fewer operators often have higher prices. Satellite services such as Starlink add pressure but work less well indoors and in dense cities. The open question is whether regulators will approve deals that cut a country from four operators to three.",
+  "sources": [
+   {
+    "title": "Startup Fortune: Ericsson chief urges Europe's telecoms to merge",
+    "url": "https://startupfortune.com/ericsson-ceo-urges-europes-telecoms-to-merge-to-counter-starlink/"
+   },
+   {
+    "title": "Stocktwits: Ericsson chief calls for telecom consolidation",
+    "url": "https://stocktwits.com/news-articles/markets/equity/ericsson-ceo-reportedly-calls-for-telecom-consolidation-in-europe-to-take-on-space-x-s-starlink-european-players-do-not-have-enough-scale/cNdMZ1tRa9v"
+   }
+  ],
+  "subindustry": "telecom",
+  "summary": "Per Narvinger, who became Ericsson's chief executive in October, told the Financial Times that European telecom operators are too small to fund 6G and AI-ready networks. Europe has 44 operators with more than 500,000 customers each, against eight in the US and four in China. New EU merger guidelines, which give more weight to scale and investment, apply to deals notified from the start of 2027. EU ministers also backed a plan on December 1 that would let SpaceX compete for only one-third of a key band of satellite spectrum.",
+  "tags": []
+ },
+ "2026-12-29-18": {
+  "companies": [
+   "shaanxi-micot",
+   "everest-medicines"
+  ],
+  "date": "2026-12-29",
+  "headline": "A small Chinese drugmaker's shares jump 48% after its kidney disease drug beats the standard treatment",
+  "numbers": [
+   "Micot shares: up 47.6%",
+   "Upfront payment from Everest: 200 million yuan",
+   "Approval filing planned: first half of 2027"
+  ],
+  "order": 18,
+  "sector": "healthcare",
+  "soWhat": "Beating an existing drug head to head is stronger evidence than beating a placebo, and it helps when asking China's state insurance fund for a good price. The two companies split the work in a common way: a small developer runs the trials, and a partner with a sales force brings the drug to hospitals. Micot gets cash early and later payments tied to milestones, while giving up part of the profit. Older drugs such as cinacalcet stand to lose patients. The full trial data have not been published, so the size of the benefit is still unclear.",
+  "sources": [
+   {
+    "title": "Investing.com: Why is Shaanxi Micot stock surging today?",
+    "url": "https://investing.com/news/stock-market-news/why-is-shaanxi-micot-pharmaceutical-technology-stock-surging-today-93CH-5105766"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Shares of Shaanxi Micot rose 47.6% in Hong Kong on Tuesday after its drug MT1013 did better than the older medicine cinacalcet in a final-stage trial in China. The drug treats overactive parathyroid glands, a common complication in kidney patients on long-term dialysis. It met both of its main goals and also improved bone density after 26 weeks. Micot plans to ask Chinese regulators for approval in the first half of 2027. Everest Medicines holds the rights to sell it in China and most of Asia, and has paid 200 million yuan upfront.",
+  "tags": []
+ },
+ "2026-12-29-19": {
+  "companies": [
+   "flex",
+   "aptiv"
+  ],
+  "date": "2026-12-29",
+  "headline": "Flex's data center power spin-off will join the S&P 500 on its first day of trading, pushing out car parts maker Aptiv",
+  "numbers": [
+   "Axiom revenue, 2026: about $9.7B expected",
+   "Axiom revenue, 2027: $20B to $21B expected",
+   "Share handed to Flex investors: 88%"
+  ],
+  "order": 19,
+  "sector": "advanced-industries",
+  "soWhat": "The swap shows where industrial growth has moved, from parts for cars to the power and cooling gear that AI data centers need. Funds that track the S&P 500 must buy Axiom and sell Aptiv, whatever they think of either company. Spin-offs like this one are meant to give a fast-growing unit its own valuation, instead of leaving it inside a lower-margin contract manufacturer. The risk is dependence on one source of demand: a forecast of doubling sales holds only if big technology companies keep building at today's pace.",
+  "sources": [
+   {
+    "title": "Stock Analysis: Flex's data center spin-off Axiom to join S&P 500",
+    "url": "https://stockanalysis.com/news/axiom-to-join-sp-500-replacing-aptiv/"
+   }
+  ],
+  "subindustry": "industrial-machinery",
+  "summary": "Axiom, the data center power and cooling business that Flex is spinning off, will enter the S&P 500 before trading opens on January 4, the same day its shares begin regular trading. It replaces car parts supplier Aptiv, which moves down to an index of small companies. Axiom expects revenue of about $9.7 billion in 2026 and $20 billion to $21 billion in 2027. Flex is handing 88% of the new company to its shareholders and plans to sell its remaining 12% within two years.",
+  "tags": []
+ },
+ "2026-12-29-20": {
+  "companies": [
+   "starbucks"
+  ],
+  "date": "2026-12-29",
+  "headline": "Starbucks bets on grilled cheese and pizza bites to bring in more customers in the afternoon",
+  "numbers": [
+   "Food sales in North America: about $6B a year",
+   "Food share of US company-run cafe sales: about 25%",
+   "US same-store sales, latest quarter: up 7.7%"
+  ],
+  "order": 20,
+  "sector": "consumer-retail",
+  "soWhat": "Coffee shops earn most of their sales in the morning, while rent and much of the staffing cost run all day. Selling food in the quiet afternoon hours spreads those fixed costs over more orders, even though food usually earns a lower margin than drinks. Suppliers of baked goods and snacks gain new volume. Fast food chains and bakeries face another rival for the afternoon snack. The main risk is speed, because more complicated orders can slow down service, which the company has spent two years trying to improve.",
+  "sources": [
+   {
+    "title": "CNBC: Starbucks to test new food items in 2027",
+    "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Starbucks will test a wider food menu in 2027, including pizza-inspired bites, new grilled cheese sandwiches and more baked goods, with upgraded breakfast sandwiches later in the year. Food already brings in about $6 billion a year in North America and makes up about a quarter of sales at US company-run cafes. The company says changes to its food display have lifted afternoon food purchases. Sales at established US cafes grew 7.7% in the latest quarter, and it expects 4% growth in North America in fiscal 2027.",
+  "tags": []
  }
 }

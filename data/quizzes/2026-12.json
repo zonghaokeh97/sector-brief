@@ -7554,5 +7554,252 @@
     "subindustry": "medtech"
    }
   ]
+ },
+ "2026-12-29": {
+  "date": "2026-12-29",
+  "extra": [
+   {
+    "answer": 1,
+    "explanation": "The weights are the trained numbers that make a model work, and producing them is expensive. Code without the weights is far less useful to a rival. Google has not said whether they were included.",
+    "id": "2026-12-29:x01",
+    "kind": "today",
+    "options": [
+     "Whether the theft happened on a public holiday",
+     "Whether the models' trained weights were also taken",
+     "Whether the hacker worked alone",
+     "Whether the models run on Google's own chips"
+    ],
+    "prompt": "Google says code from two AI models was stolen. Which missing detail matters most for judging the damage?",
+    "sector": "tmt",
+    "storyId": "2026-12-29-04",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Real value compares price growth with inflation. A 1.9% gain against 3.7% inflation means homes lost about 1.8% of their purchasing power. This was the 17th month in a row of real declines.",
+    "id": "2026-12-29:x02",
+    "kind": "today",
+    "options": [
+     "It fell, because prices rose more slowly than inflation",
+     "It rose, because prices went up",
+     "It stayed the same, because both went up",
+     "It cannot be judged without mortgage rates"
+    ],
+    "prompt": "US home prices rose 1.9% in a year while consumer prices rose 3.7%. What happened to the real value of homes?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-29-11",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 3,
+    "explanation": "New ships take years to build, so extra demand shows up as higher daily rates. The 20 largest listed tanker companies earned over $27 billion in nine months, almost $15 billion more than a year earlier. Most of the added income becomes profit.",
+    "id": "2026-12-29:x03",
+    "kind": "today",
+    "options": [
+     "Governments pay owners a bonus for each voyage",
+     "Crews accept lower wages in a crisis",
+     "Oil companies give owners a share of oil sales",
+     "The number of ships is fixed, so rates jump while running costs barely change"
+    ],
+    "prompt": "Why do tanker owners' profits rise so sharply when a crisis lengthens shipping routes?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-29-14",
+    "subindustry": "transport-logistics"
+   },
+   {
+    "answer": 2,
+    "explanation": "Building a network costs about the same for few or many customers, so scale lowers the cost per user. Europe has 44 operators with more than 500,000 customers, against eight in the US. The trade-off is that less competition can mean higher prices.",
+    "id": "2026-12-29:x04",
+    "kind": "today",
+    "options": [
+     "Merged operators no longer need spectrum",
+     "Merged operators are exempt from price rules",
+     "A network's cost can be spread over more customers",
+     "Equipment makers give networks away to large operators"
+    ],
+    "prompt": "Why do mobile operators argue that mergers would help them invest in new networks?",
+    "sector": "tmt",
+    "storyId": "2026-12-29-17",
+    "subindustry": "telecom"
+   },
+   {
+    "answer": 1,
+    "explanation": "On fixed-price work, higher labor or material costs come out of the contractor's margin. Owners and landlords, not contractors, hold the finished building and collect the rent. Developers usually take on the land risk.",
+    "id": "2026-12-29:x05",
+    "kind": "profile",
+    "options": [
+     "They own the finished buildings and pay the property tax",
+     "They often work at fixed prices and absorb cost overruns",
+     "They are paid only when a tenant moves in",
+     "They must buy the land for every project"
+    ],
+    "prompt": "Construction contractors handle very large projects, yet their profit margins are usually low. What is a main reason?",
+    "sector": "infrastructure-logistics",
+    "storyId": null,
+    "subindustry": "real-estate-construction"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "Surgery centers do many hospital operations more cheaply, so an insurer saves on claims and also earns the center's margin. UnitedHealth's $28 a share offer tops HealthSpan's $25. Competition review is a real hurdle, because UnitedHealth already owns the rival chain SCA Health.",
+    "id": "2026-12-29:q01",
+    "kind": "today",
+    "options": [
+     "They are exempt from competition reviews",
+     "They need no doctors on site",
+     "They treat patients at a lower cost than hospitals, and the owner keeps the profit",
+     "They let the insurer stop covering hospital care"
+    ],
+    "prompt": "A health insurer offers more than a hospital system for a chain of surgery centers. Why would an insurer want to own such centers?",
+    "sector": "healthcare",
+    "storyId": "2026-12-29-02",
+    "subindustry": "payers-providers"
+   },
+   {
+    "answer": 1,
+    "explanation": "The gap was $162.7 billion, about double the $79 billion of January 2026. The figure near $360 billion is close to total monthly imports, which were $373.6 billion. The deficit is imports minus exports of $210.9 billion.",
+    "id": "2026-12-29:q02",
+    "kind": "today",
+    "options": [
+     "About $60 billion",
+     "About $160 billion",
+     "About $260 billion",
+     "About $360 billion"
+    ],
+    "prompt": "Roughly how large was the US goods trade deficit in November 2026, the widest month on record?",
+    "sector": "macro",
+    "storyId": "2026-12-29-03",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 0,
+    "explanation": "Borrowers owe more than 216 million barrels, and they have to produce or buy that oil. Returns start in early 2027 and run to at least October 2028. The reserve keeps what comes back in order to rebuild, so it does not add supply.",
+    "id": "2026-12-29:q03",
+    "kind": "today",
+    "options": [
+     "Added demand, as borrowers buy oil to pay it back",
+     "Added supply, as the reserve sells the returned oil at once",
+     "No effect, as the loans are repaid in cash",
+     "Lower demand, as refiners close to save oil"
+    ],
+    "prompt": "Companies borrowed oil from the US emergency reserve and must return it with extra barrels. What does this mean for the oil market over the next two years?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-29-06",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 3,
+    "explanation": "The loans last for years and are hard to sell quickly, while investors can ask to leave every quarter. Ares received requests for 11.9% of shares and paid out 5%. Without a limit, the fund might have to sell loans at low prices and hurt those who stay.",
+    "id": "2026-12-29:q04",
+    "kind": "today",
+    "options": [
+     "The fund earns too much interest on its loans",
+     "Regulators ban individuals from selling fund shares",
+     "Investors want to put in more money than it can lend",
+     "Investors can ask for cash faster than its loans can be sold"
+    ],
+    "prompt": "A private credit fund limits withdrawals to 5% of its shares each quarter. What problem is the limit designed to solve?",
+    "sector": "financial-services",
+    "storyId": "2026-12-29-15",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 2,
+    "explanation": "A 6% payment on a 150,000 yuan car is worth 9,000 yuan, so rival electric models become cheaper while its own cars get no help. The lasting answer is a competitive electric range. Fuel prices matter too, but they affect every gasoline carmaker in the same way.",
+    "id": "2026-12-29:q05",
+    "kind": "today",
+    "options": [
+     "Whether its older gasoline models get a new design",
+     "Whether oil tankers can pass through Hormuz",
+     "How quickly it can offer competitive electric models at that price",
+     "How many electric cars China exports to Europe"
+    ],
+    "prompt": "A carmaker in China earns most of its sales from gasoline cars priced around 150,000 yuan. For 2027, the state pays 6% toward new electric cars and nothing toward gasoline cars. Which factor matters most for the company?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-29-05",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Costs above half of revenue are added back as if they were profit, which raises the amount owed. A low-cost mine stays under the cap and is not affected by it. A company whose payments already reach 60% of the benefit owes nothing extra.",
+    "id": "2026-12-29:q06",
+    "kind": "today",
+    "options": [
+     "Mines that already pay more than 60% to the state",
+     "Mines with very low costs",
+     "Mines located outside Indonesia",
+     "Mines with high costs relative to their sales"
+    ],
+    "prompt": "Indonesia's new mining rule counts costs only up to 50% of revenue when it works out a mine's benefit. Which mines does this hurt most?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-29-07",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 0,
+    "explanation": "Wendy's is paying $53.1 million for 163 restaurants so the sites do not go dark or fall to weak operators. Owning them is the riskier model, since the brand takes on food, labor and rent costs. That is why chains often aim to sell such outlets on later.",
+    "id": "2026-12-27:q06",
+    "kind": "review",
+    "options": [
+     "To keep good sites open and protect future royalties when other buyers are scarce",
+     "Because running restaurants is usually steadier than collecting royalties",
+     "Because franchise rules require a brand to buy every failed outlet",
+     "To stop paying for food, staff and rent"
+    ],
+    "prompt": "A restaurant brand earns mostly royalties, and a large franchisee goes bankrupt. Why might the brand buy many of the outlets itself?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-27-18",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 3,
+    "explanation": "A final statement binds the bidders, so the choice moves to Imperial's board and shareholders. It does not force acceptance: the board rejected four earlier proposals, and the shares traded near £36.63, below £40, because the outcome is uncertain.",
+    "id": "2026-12-23:q03",
+    "kind": "review",
+    "options": [
+     "Imperial's board must now accept the offer",
+     "The bidders no longer need antitrust approval",
+     "Shareholders lose the right to decide on the offer",
+     "The bidders cannot raise the price except in narrow cases, such as a rival bid"
+    ],
+    "prompt": "Altria and Japan Tobacco called their £40-a-share proposal for Imperial Brands 'best and final'. What does that change under UK takeover rules?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-23-03",
+    "subindustry": "cpg"
+   },
+   {
+    "answer": 1,
+    "explanation": "OpenAI raised $122 billion and Anthropic $65 billion, about 46% of the total. The 67% figure is the share taken by all AI model and software companies. Such concentration means many investors depend on the same few names.",
+    "id": "2026-12-27:q05",
+    "kind": "review",
+    "options": [
+     "About 10%",
+     "About 46%",
+     "About 67%",
+     "About 90%"
+    ],
+    "prompt": "Startup funding rounds of $1 billion or more hit a record $410 billion in 2026. Roughly what share went to OpenAI and Anthropic together?",
+    "sector": "financial-services",
+    "storyId": "2026-12-27-09",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 2,
+    "explanation": "A broker sells capacity it does not own and keeps the spread between the two prices. The spread widens when trucks are scarce and narrows when carriers have space to spare. Storage fees belong to warehouse operators, a separate step in the chain.",
+    "id": "2026-12-29:q10",
+    "kind": "profile",
+    "options": [
+     "From tolls charged on the roads it uses",
+     "From storage fees on goods in its warehouses",
+     "From the gap between what shippers pay and what it pays carriers",
+     "From selling fuel to truck drivers"
+    ],
+    "prompt": "A freight broker arranges truck deliveries but owns no trucks. How does it earn its money?",
+    "sector": "infrastructure-logistics",
+    "storyId": null,
+    "subindustry": "transport-logistics"
+   }
+  ]
  }
 }

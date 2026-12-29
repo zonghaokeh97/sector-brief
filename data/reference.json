@@ -891,6 +891,23 @@
    "ticker": "Nasdaq: APP",
    "updated": "2026-11-05"
   },
+  "aptiv": {
+   "businessModel": "Sells safety electronics, sensors, software and connectors to carmakers, earning revenue per vehicle built under multi-year supply contracts.",
+   "competitors": [
+    "Bosch",
+    "Continental",
+    "Denso",
+    "Valeo",
+    "Visteon"
+   ],
+   "hq": "Schaffhausen, Switzerland",
+   "name": "Aptiv",
+   "sector": "advanced-industries",
+   "size": "Revenue $20.4B (2025)",
+   "subindustry": "automotive-mobility",
+   "ticker": "NYSE: APTV",
+   "updated": "2026-12-29"
+  },
   "aramark": {
    "businessModel": "Provides food and facilities services to schools, hospitals, stadiums and businesses under multi-year contracts, earning a margin on each meal and service.",
    "competitors": [
@@ -2143,6 +2160,23 @@
    "subindustry": "power-utilities",
    "ticker": "TSX: CPX (being taken private by Apollo and CPP Investments)",
    "updated": "2026-12-04"
+  },
+  "capital-tankers": {
+   "businessModel": "Owns crude oil tankers and hires them out for single voyages or fixed periods, earning daily rates that rise and fall with the market. Controlled by Greek shipowner Evangelos Marinakis.",
+   "competitors": [
+    "Frontline",
+    "DHT Holdings",
+    "International Seaways",
+    "Euronav (CMB.TECH)",
+    "Okeanis Eco Tankers"
+   ],
+   "hq": "Piraeus, Greece",
+   "name": "Capital Tankers",
+   "sector": "infrastructure-logistics",
+   "size": "Q3 2026 revenue about $189M",
+   "subindustry": "transport-logistics",
+   "ticker": "Oslo: CAPT",
+   "updated": "2026-12-29"
   },
   "carnival": {
    "businessModel": "The largest cruise company, running brands such as Carnival, Princess and Holland America; earns from tickets and onboard spending.",
@@ -3745,6 +3779,22 @@
    "ticker": "NYSE/Oslo: EQNR",
    "updated": "2026-11-25"
   },
+  "ericsson": {
+   "businessModel": "Sells radio equipment, core network software and services to mobile operators, and earns licensing income from its patents.",
+   "competitors": [
+    "Nokia",
+    "Huawei",
+    "Samsung Networks",
+    "ZTE"
+   ],
+   "hq": "Stockholm, Sweden",
+   "name": "Ericsson",
+   "sector": "tmt",
+   "size": "Net sales SEK 236.7B (2025)",
+   "subindustry": "telecom",
+   "ticker": "Nasdaq Stockholm: ERIC B; Nasdaq: ERIC",
+   "updated": "2026-12-29"
+  },
   "essilorluxottica": {
    "businessModel": "Makes eyeglass lenses and frames, including Ray-Ban and Oakley, and sells them through opticians and its own stores. It also makes smart glasses with Meta.",
    "competitors": [
@@ -3762,6 +3812,22 @@
    "ticker": "Euronext Paris: EL",
    "updated": "2026-12-24"
   },
+  "everest-medicines": {
+   "businessModel": "Licenses drugs from other developers and sells them in China and other Asian markets. Its kidney disease drug Nefecon brings in most of its revenue.",
+   "competitors": [
+    "Zai Lab",
+    "Hansoh Pharma",
+    "BeOne Medicines",
+    "Innovent Biologics"
+   ],
+   "hq": "Shanghai, China",
+   "name": "Everest Medicines",
+   "sector": "healthcare",
+   "size": "Revenue RMB 1.7B (2025)",
+   "subindustry": "pharma-biotech",
+   "ticker": "HKEX: 1952",
+   "updated": "2026-12-29"
+  },
   "evgo": {
    "businessModel": "Builds and runs public DC fast-charging stations and earns per-kilowatt-hour charging fees, subscriptions and partner payments.",
    "competitors": [
@@ -3778,6 +3844,23 @@
    "subindustry": "automotive-mobility",
    "ticker": "Nasdaq: EVGO",
    "updated": "2026-11-03"
+  },
+  "expand-energy": {
+   "businessModel": "Drills shale gas wells in Appalachia and the Haynesville area of Louisiana and sells the gas to utilities, marketers and LNG exporters. Formed by the 2024 merger of Chesapeake and Southwestern.",
+   "competitors": [
+    "EQT",
+    "Antero Resources",
+    "Range Resources",
+    "Comstock Resources",
+    "Coterra Energy"
+   ],
+   "hq": "Oklahoma City, Oklahoma (moving to Houston)",
+   "name": "Expand Energy",
+   "sector": "energy-materials",
+   "size": "Largest US natural gas producer; about 7.2 Bcfe/d (2025)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "Nasdaq: EXE",
+   "updated": "2026-12-29"
   },
   "expedia": {
    "businessModel": "Online travel agency that earns commissions and margins on hotel, flight, car and holiday bookings through Expedia, Hotels.com and Vrbo, and sells its booking technology to other travel firms (B2B).",
@@ -4046,6 +4129,23 @@
    "subindustry": "renewables-transition",
    "ticker": "Private (Hull Street Energy; being sold to EQT)",
    "updated": "2026-11-19"
+  },
+  "flex": {
+   "businessModel": "Makes electronics and equipment for other companies under contract, earning a thin margin on large volumes. It is spinning off its faster-growing data center power and cooling unit, Axiom.",
+   "competitors": [
+    "Jabil",
+    "Foxconn",
+    "Celestica",
+    "Sanmina",
+    "Vertiv"
+   ],
+   "hq": "Austin, Texas (approx., from memory)",
+   "name": "Flex",
+   "sector": "advanced-industries",
+   "size": "Revenue $27.9B (fiscal 2026)",
+   "subindustry": "industrial-machinery",
+   "ticker": "Nasdaq: FLEX",
+   "updated": "2026-12-29"
   },
   "flowers-foods": {
    "businessModel": "Bakes and distributes packaged bread, buns and snack cakes under brands such as Nature's Own and Dave's Killer Bread, plus store brands and foodservice.",
@@ -8946,6 +9046,22 @@
    "ticker": "NYSE: NOW",
    "updated": "2026-10-30"
   },
+  "shaanxi-micot": {
+   "businessModel": "Develops peptide drugs for kidney, metabolic and other diseases, and earns upfront and milestone payments by licensing sales rights to partners.",
+   "competitors": [
+    "Amgen",
+    "Kyowa Kirin",
+    "Hansoh Pharma",
+    "Jiangsu Hengrui"
+   ],
+   "hq": "Xi'an, China",
+   "name": "Shaanxi Micot Pharmaceutical Technology",
+   "sector": "healthcare",
+   "size": "Early-stage company with no large product sales yet (approx., 2026)",
+   "subindustry": "pharma-biotech",
+   "ticker": "HKEX: 2335",
+   "updated": "2026-12-29"
+  },
   "shell": {
    "businessModel": "An integrated energy company that produces oil and gas, liquefies and trades LNG, refines crude into fuels and chemicals, and sells fuel and power to customers.",
    "competitors": [
@@ -11237,6 +11353,24 @@
    "subindustry": "travel-hospitality",
    "ticker": "Private (China Southern 55%)",
    "updated": "2026-11-25"
+  },
+  "xpeng": {
+   "businessModel": "Designs, builds and sells electric cars, mainly in China, and earns extra revenue from technical services such as software and driving technology it supplies to partners.",
+   "competitors": [
+    "BYD",
+    "Nio",
+    "Li Auto",
+    "Leapmotor",
+    "Tesla",
+    "Xiaomi"
+   ],
+   "hq": "Guangzhou, China",
+   "name": "XPeng",
+   "sector": "advanced-industries",
+   "size": "Revenue about RMB 76.7B and 429,445 vehicles delivered (2025)",
+   "subindustry": "automotive-mobility",
+   "ticker": "NYSE: XPEV; HKEX: 9868",
+   "updated": "2026-12-29"
   },
   "xplr-infrastructure": {
    "businessModel": "Owns contracted US wind, solar and battery projects operated by NextEra Energy and earns income from selling their power under long-term contracts.",
