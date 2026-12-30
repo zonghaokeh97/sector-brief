@@ -13814,5 +13814,593 @@
   "subindustry": "travel-hospitality",
   "summary": "Starbucks will test a wider food menu in 2027, including pizza-inspired bites, new grilled cheese sandwiches and more baked goods, with upgraded breakfast sandwiches later in the year. Food already brings in about $6 billion a year in North America and makes up about a quarter of sales at US company-run cafes. The company says changes to its food display have lifted afternoon food purchases. Sales at established US cafes grew 7.7% in the latest quarter, and it expects 4% growth in North America in fiscal 2027.",
   "tags": []
+ },
+ "2026-12-30-01": {
+  "companies": [
+   "saudi-aramco"
+  ],
+  "date": "2026-12-30",
+  "headline": "Oil drops more than 2% to about $87 as US stockpiles jump, even after the Houthis claim new strikes on Saudi energy sites",
+  "numbers": [
+   "Brent: $87.43 a barrel, down 2.2%",
+   "US crude stocks: up 8.5 million barrels in a week (industry estimate)",
+   "Analysts had expected: a fall of about 525,000 barrels",
+   "Brent in 2026: up about 44%"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "Traders are giving more weight to barrels they can count than to attacks that have not yet cut supply. Exports through pipelines and ship-to-ship transfers have recovered from their wartime lows, and forecasters expect a surplus in 2027. The threat to Yanbu still matters, because the Red Sea port is Saudi Arabia's main way to export oil without using the Strait of Hormuz. Refiners and fuel buyers gain from the lower price, while producers lose some of their war premium. The open question is whether the attacks start to stop cargoes from loading, which would test both routes at once.",
+  "sources": [
+   {
+    "title": "Investing.com (Reuters): Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+    "url": "https://za.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-4646246"
+   },
+   {
+    "title": "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+   },
+   {
+    "title": "Investing.com: Oil falls as US stockpile build offsets Hormuz risks",
+    "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude fell 2.2% to $87.43 a barrel by early afternoon in London on Wednesday, and US crude fell 2.3% to $77.12. Industry data showed US crude stocks rose by 8.5 million barrels last week, while analysts had expected a small drop. Overnight, Yemen's Houthis said they hit energy storage sites in Najran and Jazan and an Aramco pumping station east of Yanbu, which Saudi Arabia had not confirmed. They also told ships to leave seven Saudi Red Sea ports, and a tanker was struck at the Jazan refinery. Brent is still up about 44% in 2026, its biggest annual gain since 2021.",
+  "tags": []
+ },
+ "2026-12-30-02": {
+  "companies": [
+   "oracle",
+   "broadcom",
+   "openai",
+   "nvidia"
+  ],
+  "date": "2026-12-30",
+  "headline": "Broadcom is lending Oracle up to $15.7 billion to buy the AI chips it designed for OpenAI, a report says",
+  "numbers": [
+   "Loan: up to $15.7 billion",
+   "Interest rate: 5.5%, fixed",
+   "OpenAI's commitment to Oracle: about $300 billion over about five years",
+   "Oracle's extra lease obligations: about $263 billion at November 30"
+  ],
+  "order": 2,
+  "sector": "tmt",
+  "soWhat": "The supplier is funding its own sale, which is often called circular financing. Broadcom wins a large order and a challenge to Nvidia's hold on AI chips, but it now also carries the risk that Oracle cannot repay. Oracle gets chips without selling more shares or bonds, after raising $20 billion in November. The whole chain rests on one customer: OpenAI has agreed to buy about $300 billion of computing power from Oracle over roughly five years while it is still burning cash. The open question is whether OpenAI's revenue grows fast enough to cover the lease payments.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal",
+    "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
+   },
+   {
+    "title": "Techzine: Oracle borrows $15.7 billion from Broadcom for OpenAI chip",
+    "url": "https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy Jalapeño chips, which Broadcom designed with OpenAI, The Information reported. Oracle would own the chips and lease them to OpenAI. Oracle can draw the money until March 2029 at a fixed 5.5% rate and repay each portion over five years. Both companies disclosed the loan in filings without naming each other. Oracle held separate talks with Nvidia about funding Nvidia chips, but the two disagreed on terms.",
+  "tags": []
+ },
+ "2026-12-30-03": {
+  "companies": [
+   "sumitomo-mitsui-financial",
+   "yes-bank"
+  ],
+  "date": "2026-12-30",
+  "headline": "Japan's SMBC agrees to take control of India's Yes Bank, investing up to $5.7 billion for a stake of about 62%",
+  "numbers": [
+   "Stake: from 24.89% to about 62%",
+   "Equity investment: up to 531.8 billion rupees (about $5.7 billion)",
+   "Price: 22.10 rupees a share, 1.3 times book value",
+   "Total value with branches: up to 699.3 billion rupees (about $7.5 billion)"
+  ],
+  "order": 3,
+  "sector": "financial-services",
+  "soWhat": "India has rarely let a foreign bank control a sizable local lender, so approval would signal a more open market. Yes Bank's net worth would more than double to about 1.2 trillion rupees, which gives it room to lend more and compete with larger private banks. SMBC gains a branch network and local deposits in a fast-growing economy, while low growth limits lending at home. Rival private banks face a better-funded competitor. The open question is whether regulators accept majority foreign control and a name that refers to SMBC.",
+  "sources": [
+   {
+    "title": "Daily Pioneer: SMBC to raise YES Bank stake to 62%",
+    "url": "https://dailypioneer.com/business/smbc-to-raise-yes-bank-stake-to-62-with-up-to-rs-53180-crore-investment"
+   },
+   {
+    "title": "Investrade: Morning preview, December 30",
+    "url": "https://investrade.com/morning-preview-december-30-2026/"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Sumitomo Mitsui Banking Corporation will raise its stake in Yes Bank from 24.89% to about 62%. It will put in up to 531.8 billion rupees by buying new shares at 22.10 rupees each, and must also offer to buy stock from other shareholders at that price. It will also fold its four main Indian branches into Yes Bank, which takes the total value to as much as 699.3 billion rupees, or about $7.5 billion. The price is 1.3 times Yes Bank's book value. Shareholders vote on January 23, and Indian and Japanese regulators must also approve.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-30-04": {
+  "companies": [
+   "naver",
+   "dunamu"
+  ],
+  "date": "2026-12-30",
+  "headline": "South Korea blocks Naver's $11.3 billion takeover of the country's largest crypto exchange",
+  "numbers": [
+   "Deal value: 15.1 trillion won (about $11.34 billion)",
+   "Upbit's share of Korean crypto trading: about 70%",
+   "Naver's share of simple online payments: about 59%",
+   "Review time: more than a year"
+  ],
+  "order": 4,
+  "sector": "financial-services",
+  "soWhat": "The regulator acted against a market that barely exists yet: digital coins tied to the won. It feared that one group could issue the coin, list it on the biggest exchange and push it through the most used payment app. Rivals such as Kakao Pay, Toss and the exchange Bithumb gain breathing room. Naver and Dunamu lose their fastest route into that business, though they may still form a partnership. The decision also warns technology companies that a leading position in two linked markets can sink a deal even when they do not compete directly.",
+  "sources": [
+   {
+    "title": "Investing.com (Reuters): South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+    "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
+   },
+   {
+    "title": "The Korea Times: Antitrust agency blocks Naver Financial-Dunamu merger",
+    "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-agency-blocks-naver-financial-dunamu-merger"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "South Korea's Fair Trade Commission rejected Naver Financial's plan to buy Dunamu, which runs the Upbit crypto exchange. The share swap valued Dunamu at 15.1 trillion won, or about $11.34 billion. Upbit handles about 70% of the country's crypto trading, while Naver holds about 59% of simple online payments and 62% of online search. The regulator overruled its own examiner, who had recommended approval. It said promises of fair treatment would not reliably prevent abuse.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-30-05": {
+  "companies": [
+   "sk-hynix",
+   "asml"
+  ],
+  "date": "2026-12-30",
+  "headline": "SK hynix orders €6.5 billion of ASML machines as memory makers race to reserve scarce equipment",
+  "numbers": [
+   "Order: €6.53 billion ($6.94 billion)",
+   "Deliveries: through the end of 2028",
+   "Estimated machines: 80 to 100",
+   "SK hynix's 2026 orders from ASML: about 21.3 trillion won"
+  ],
+  "order": 5,
+  "sector": "tmt",
+  "soWhat": "Equipment has become a limit on how fast memory supply can grow. ASML has said it cannot meet demand in 2027 or 2028, so chipmakers that order early secure their place in line. That helps ASML replace sales it may lose in China when the new US chip law starts on January 1. SK hynix has sold more than half of its planned output for 2027 and 2028 under long-term contracts, which lowers the risk of building. The danger is the usual one for memory: if several makers expand at once and AI spending slows, prices could fall sharply.",
+  "sources": [
+   {
+    "title": "TNW: SK Hynix buys €6.5B of ASML scanners",
+    "url": "https://thenextweb.com/news/sk-hynix-asml-duv-scanners-6-5bn-order"
+   },
+   {
+    "title": "Seoul Economic Daily: SK hynix adds 9.3 trillion won in DUV lithography tools",
+    "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "SK hynix will buy €6.53 billion ($6.94 billion) of deep ultraviolet lithography machines from ASML, with deliveries running to the end of 2028. These machines print most of the layers on a chip and are older than ASML's top extreme ultraviolet models. SK hynix gave no unit count, but an industry official estimated 80 to 100. The machines are expected to go to its new site in Yongin and a plant in Cheongju. With an extreme ultraviolet order in March, its ASML purchases this year total about 21.3 trillion won.",
+  "tags": []
+ },
+ "2026-12-30-06": {
+  "companies": [
+   "moderna",
+   "arbutus-biopharma"
+  ],
+  "date": "2026-12-30",
+  "headline": "Moderna avoids a $1.3 billion patent payment after a US court rules its Covid vaccine was government work",
+  "numbers": [
+   "Payment avoided: $1.3 billion",
+   "Already agreed: $950 million",
+   "Moderna shares: up 6.9% to $251",
+   "Arbutus shares: down 18.2%"
+  ],
+  "order": 6,
+  "sector": "healthcare",
+  "soWhat": "The law lets the government get urgent products without suppliers being stopped by patent suits. The court read it broadly: the doses did not have to be meant for the government itself, although most went to the general public. That favors companies that make drugs or vaccines under emergency contracts. It weakens small biotech firms whose income comes from licensing patents, because they may have to pursue the government instead. The open question is how much this affects the separate case that Arbutus and Genevant have brought against Pfizer and BioNTech.",
+  "sources": [
+   {
+    "title": "CNBC: Moderna wins US appeal in Arbutus patent settlement",
+    "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "A US appeals court ruled that Moderna does not owe a further $1.3 billion to Arbutus Biopharma and Roivant's Genevant over technology used in its Covid vaccine. Moderna had already agreed in March to pay $950 million, with the rest depending on this ruling. The court said a law that protects government contractors applies, so the patent owners can only seek money from the US government. Moderna's shares rose 6.9% to $251, and Arbutus fell 18.2%. The losing side may ask the full court or the Supreme Court to review the case.",
+  "tags": []
+ },
+ "2026-12-30-07": {
+  "companies": [],
+  "date": "2026-12-30",
+  "headline": "The dollar holds near a 22-month high and heads for its best year in over a decade as markets bet on more Fed rate rises",
+  "numbers": [
+   "Dollar index: about 106.9, up nearly 9% in 2026",
+   "Chance of a January rate rise: about 84%",
+   "10-year US Treasury yield: about 5.08%",
+   "Euro: about $1.06, down more than 9.5% this year"
+  ],
+  "order": 7,
+  "sector": "macro",
+  "soWhat": "Higher US interest rates draw money into dollar assets, and that lifts the currency. US importers and travelers gain, while US exporters and companies with large foreign sales see their overseas income shrink in dollar terms. Countries that buy oil and gas in dollars are hit twice, because energy is expensive and their own currencies are weak. Japan is the clearest case, with the yen near 162 per dollar and talk of official action to support it. The open question is how much further this can go, since at least two more rate rises are already in the price.",
+  "sources": [
+   {
+    "title": "CNBC: Dollar perched near 22-month high ahead of Fed minutes",
+    "url": "https://www.cnbc.com/2026/12/30/dollar-price-today-federal-reserve-euro-yen.html"
+   },
+   {
+    "title": "CNBC: Treasury yields edge higher ahead of Fed minutes",
+    "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The dollar index traded around 106.9 on Wednesday, up nearly 9% in 2026. Traders see about an 84% chance that the Federal Reserve raises rates again in January, up from 65.5% a month ago. The Fed lifted its rate to a range of 4% to 4.25% this month, and minutes of that meeting were due later on Wednesday. The 10-year US Treasury yield was about 5.08%, up roughly 0.9 percentage points this year. The euro, near $1.06, is heading for its worst year since 2015.",
+  "tags": []
+ },
+ "2026-12-30-08": {
+  "companies": [],
+  "date": "2026-12-30",
+  "headline": "Some LNG tankers steer away from Florida after the US strike on Cuba, putting a second gas route under watch",
+  "numbers": [
+   "LNG tankers rerouted: 2",
+   "Weekly LNG carriers in the Florida Straits: 71",
+   "US LNG exports passing near Cuba: up to 94%",
+   "EU gas storage: about 55% full, against a 73% five-year average"
+  ],
+  "order": 8,
+  "sector": "energy-materials",
+  "soWhat": "US LNG has been the safe alternative to Gulf supply that must pass Hormuz, so any risk on its own route matters more than usual. A detour does not remove gas from the market, but it adds days and fuel to each trip and ties up ships. Fewer free ships means higher charter rates, which helps vessel owners and hurts buyers. Europe is the most exposed, with storage about 55% full against a five-year norm of 73%. So far only a few ships have moved, and the open question is whether insurers or captains start to treat the straits as a danger zone.",
+  "sources": [
+   {
+    "title": "Oilprice: LNG tankers change course after Trump's strikes on Cuba",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html"
+   },
+   {
+    "title": "Yahoo Finance (Investing.com): European gas splits as UK contract jumps",
+    "url": "https://finance.yahoo.com/energy/articles/european-gas-splits-uk-contract-111252469.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Two LNG tankers heading for the Florida Straits changed course for the Yucatan Channel after the US struck Cuba on Monday, ship-tracking data showed. Six more were still using the straits. The route handled 71 LNG carriers the week before, against 10 through the Yucatan Channel. The White House says up to 94% of US LNG exports pass near Cuba. About 72% of last week's US LNG exports were bound for Europe, where a ban on Russian LNG widens on January 1.",
+  "tags": []
+ },
+ "2026-12-30-09": {
+  "companies": [
+   "stellantis",
+   "samsung-sdi"
+  ],
+  "date": "2026-12-30",
+  "headline": "Stellantis sells its half of a US battery venture to Samsung SDI as the plant turns from cars to power storage",
+  "numbers": [
+   "Price: 1 trillion won (about $751 million)",
+   "Stake: 49%",
+   "Venture launched: 2022",
+   "Location: Kokomo, Indiana"
+  ],
+  "order": 9,
+  "sector": "advanced-industries",
+  "soWhat": "Carmakers joined battery ventures when they expected electric car sales to climb quickly. With demand below those plans, a half-used plant is a cost, so Stellantis gains cash and flexibility by leaving. Samsung SDI is making a different bet: power grids and data centers need large batteries, and demand for them in North America is growing. Full ownership lets it decide what each line makes without a car partner's consent. The risk is that storage batteries are a price-driven product, and other battery makers are converting car lines too.",
+  "sources": [
+   {
+    "title": "The Korea Herald: Samsung SDI to buy Stellantis' stake in US battery venture",
+    "url": "https://www.koreaherald.com/article/10984583"
+   },
+   {
+    "title": "Stellantis (GlobeNewswire): Agreement to sell StarPlus Energy stake",
+    "url": "https://www.globenewswire.com/news-release/2026/12/30/3428380/0/en/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "Samsung SDI will buy Stellantis's 49% stake in StarPlus Energy, their battery venture in Kokomo, Indiana, for 1 trillion won, or about $751 million. Samsung SDI will then own and run the site alone. The venture was set up in 2022 to supply electric cars. Some of its lines have since been switched to batteries for energy storage. The sale needs approval from the US Department of Energy, and the companies plan to keep working together on battery supply.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-30-10": {
+  "companies": [
+   "coinbase",
+   "kalshi",
+   "payward"
+  ],
+  "date": "2026-12-30",
+  "headline": "A US judge freezes never-expiring stock contracts at Coinbase and Kalshi, saying the regulator likely overstepped",
+  "numbers": [
+   "Contracts approved: November 2026",
+   "Kalshi example: $2,000 controls about $13,000 of stock",
+   "Coinbase shares: down about 3%",
+   "Time to comply: seven days"
+  ],
+  "order": 10,
+  "sector": "financial-services",
+  "soWhat": "This is a fight over who controls stock trading. Crypto and prediction platforms used a futures regulator to enter a market long run by stock exchanges and trading firms. For now the established side has won, and shares of Coinbase and Robinhood fell. The leverage explains the concern for small investors: in one Kalshi example, $2,000 controlled about $13,000 of stock, compared with $4,000 in an ordinary purchase on borrowed money. The ruling covers stock contracts only, so crypto versions continue while a separate case is heard.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Judge temporarily halts stock perpetuals",
+    "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+   },
+   {
+    "title": "The Block: Judge halts CFTC approval of single-stock perpetual futures",
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "A federal judge in New York put on hold the approvals that let Coinbase, Kalshi and Kraken-owned Bitnomial offer perpetual contracts on single stocks. These contracts track a share price, never expire and allow heavy borrowing. The Commodity Futures Trading Commission cleared them in November. The judge said they look like swaps, which the agency has no power to approve. The case was brought by a group whose members include Citadel Securities and Cboe, and the agency plans to appeal.",
+  "tags": []
+ },
+ "2026-12-30-11": {
+  "companies": [
+   "mizuho"
+  ],
+  "date": "2026-12-30",
+  "headline": "Japan's Mizuho will switch off online banking for two days over New Year as a wave of cyberattacks hits banks",
+  "numbers": [
+   "Mizuho's shutdown: January 1 to January 3, about 54 hours",
+   "Bank of Valletta outage: three days",
+   "Ransomware cases in Japan, January to June: 123, a half-year record"
+  ],
+  "order": 11,
+  "sector": "financial-services",
+  "soWhat": "Attackers are using advanced AI tools to find software weaknesses faster than banks can fix them. Shutting down is a crude defense, but holidays are the riskiest time because fewer staff are on duty. The cost falls on customers, and on trust in digital banking, which lenders have used to justify closing branches. Security companies gain as banks move budgets toward protection. Smaller banks are the most exposed, since they often rely on outside suppliers for their core systems.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (Reuters): Banks tighten cyber defences amid wave of year-end attacks",
+    "url": "https://finance.yahoo.com/news/banks-tighten-cyber-defences-amid-141315033.html"
+   },
+   {
+    "title": "The Deep Dive: Japan's Mizuho suspends internet banking",
+    "url": "https://thedeepdive.ca/japans-mizuho-suspends-internet-banking-from-january-1-to-3-over-holiday-cyber-risk/"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "Mizuho Bank will take its app, website and phone banking offline for individual customers from 2 a.m. on January 1 to 8 a.m. on January 3. It has found no break-in and calls the step a precaution. Banks in Belgium and the Netherlands also restricted online access this week. Bank of Valletta in Malta lost service for three days after an attack that exposed some customer data. China's largest banks have brought back manual checks on company payments after hackers stole millions of yuan from businesses.",
+  "tags": []
+ },
+ "2026-12-30-12": {
+  "companies": [],
+  "date": "2026-12-30",
+  "headline": "China sets the yuan stronger than 6.7 per dollar for the first time since 2022, but keeps slowing its rise",
+  "numbers": [
+   "Reference rate: 6.6998 yuan per dollar",
+   "Reuters estimate: 6.6802",
+   "Yuan against a currency basket: up 8.6% in 2026",
+   "Daily trading band: 2% either side"
+  ],
+  "order": 12,
+  "sector": "macro",
+  "soWhat": "The yuan is rising even as the dollar has one of its best years, so it has gained a great deal against the euro and the yen. That makes Chinese exports dearer in Europe and Japan and squeezes thin-margin manufacturers. Chinese buyers of oil, gas and metals gain, because those are priced in dollars. By setting the rate weaker than markets expect, the central bank accepts a stronger currency but tries to slow the pace. The open question is how much more strength it will allow while demand at home is weak.",
+  "sources": [
+   {
+    "title": "The Standard: China's yuan guidance fix breaches key threshold for first time since 2022",
+    "url": "http://www.thestandard.com.hk/finance/article/352651/Chinas-yuan-guidance-fix-breaches-key-threshold-for-first-time-since-2022"
+   },
+   {
+    "title": "CNBC: Dollar perched near 22-month high",
+    "url": "https://www.cnbc.com/2026/12/30/dollar-price-today-federal-reserve-euro-yen.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's central bank set its daily reference rate at 6.6998 yuan per dollar on Wednesday, the first time it has been stronger than 6.7 since July 2022. The rate was still weaker than the 6.6802 that a Reuters estimate pointed to. The currency may trade up to 2% either side of the reference rate each day. Against a basket of trading partners' currencies, the yuan is up 8.6% this year. That index is at its highest since March 2022.",
+  "tags": []
+ },
+ "2026-12-30-13": {
+  "companies": [
+   "emirates-global-aluminium"
+  ],
+  "date": "2026-12-30",
+  "headline": "The Gulf aluminum smelter shut by an Iranian attack is back at full output, and the metal's price sinks to about an 18-month low",
+  "numbers": [
+   "Smelting cells restarted: 1,262",
+   "Repair cost: about $275 million, against $400 million planned",
+   "Aluminum price: about $2,512 a tonne",
+   "Nine-month adjusted profit: $744 million, down 9%"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "Smelting cells must stay hot, because metal hardens inside them when power is lost. That is why a sudden shutdown takes months to reverse, and why buyers had expected tight supply into 2027. The early return removes that support for prices. Makers of cans, cars and building parts gain from cheaper metal, while smelters that pay high power prices lose the most. Emirates Global Aluminium still earned $744 million in the nine months to September, down 9%.",
+  "sources": [
+   {
+    "title": "The National: EGA restores Al Taweelah to full production below budget",
+    "url": "https://www.thenationalnews.com/business/economy/2026/12/30/ega-restores-al-taweelah-complex-to-full-production-below-budget/"
+   },
+   {
+    "title": "SP Angel: Today's market view, December 30",
+    "url": "https://www.share-talk.com/sp-angel-todays-market-view-wednesday-30th-december-2026/"
+   },
+   {
+    "title": "UzDaily: Gold ends year with worst performance since 2013",
+    "url": "https://www.uzdaily.uz/en/gold-ends-year-with-worst-performance-since-2013-as-zinc-outperforms-copper/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Emirates Global Aluminium said its Al Taweelah plant in Abu Dhabi is back at full production, nine months after an Iranian attack forced an emergency shutdown. The last of 1,262 smelting cells restarted on December 28. The company had expected the work to take at least a year and cost $400 million, but it cost about $275 million. Aluminum traded near $2,512 a tonne on Wednesday, its lowest level in about 18 months. New smelters in Indonesia are also expected to add supply.",
+  "tags": []
+ },
+ "2026-12-30-14": {
+  "companies": [
+   "china-vanke"
+  ],
+  "date": "2026-12-30",
+  "headline": "China Vanke weighs restructuring $1.9 billion of local bonds after creditors lose patience with delays",
+  "numbers": [
+   "Bonds under review: 13.03 billion yuan (about $1.9 billion)",
+   "Number of bonds: 13",
+   "Shares: 2.31 yuan, the lowest since 2006",
+   "Grace period on the latest bond: 30 trading days"
+  ],
+  "order": 14,
+  "sector": "infrastructure-logistics",
+  "soWhat": "Vanke was long seen as one of China's safest developers, partly because a state company is a large shareholder. Its slide shows that state links no longer guarantee a rescue. Moving from one-by-one delays to a single plan suggests the problem is too much debt, not just bad timing. Bondholders are likely to face longer waits or losses, and other developers may pay more to borrow. For home buyers, the worry is whether a stretched builder can finish the homes it has already sold.",
+  "sources": [
+   {
+    "title": "Yahoo Finance (Investing.com): China Vanke plans restructuring of $1.9 bln domestic bonds",
+    "url": "https://finance.yahoo.com/real-estate/articles/china-vanke-plans-restructuring-1-030737040.html"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "Property developer China Vanke said it is studying a restructuring of 13 domestic bonds worth 13.03 billion yuan, or about $1.9 billion. Its Shenzhen shares fell 5.3% to 2.31 yuan, the lowest since 2006. Bondholders had rejected a one-year delay on a 3.7 billion yuan bond due December 28, though they allowed a grace period of 30 trading days. Fitch cut Vanke to restricted default on December 17 after it missed a payment on another bond. The company has not said what terms it will offer.",
+  "tags": []
+ },
+ "2026-12-30-15": {
+  "companies": [
+   "reckitt",
+   "abbott"
+  ],
+  "date": "2026-12-30",
+  "headline": "Reckitt will pay up to $425 million to settle most US baby formula lawsuits, far less than analysts feared",
+  "numbers": [
+   "Settlement: up to $425 million",
+   "Claims covered: more than 15,000",
+   "Claims left: about 2,600",
+   "Price paid for Mead Johnson in 2017: $16.7 billion"
+  ],
+  "order": 15,
+  "sector": "consumer-retail",
+  "soWhat": "An RBC analyst had put the possible bill at £2 billion, so a known and smaller cost removes a large uncertainty. The claims had also made Mead Johnson hard to sell, because a buyer would inherit unknown legal costs. Reckitt paid $16.7 billion for the business in 2017 and has been selling weaker units to focus on brands such as Durex and Lysol. A sale now looks more realistic. Abbott, which makes a competing formula, settled about 2,000 similar claims for $670 million in August and still faces others.",
+  "sources": [
+   {
+    "title": "uCapital: Reckitt baby formula settlement",
+    "url": "https://ucapital.com/en/news/markets/reckitt-baby-formula-settlement-425-million-nec-claims-6b34e7051af4da9d92468d92"
+   },
+   {
+    "title": "Investrade: Morning preview, December 30",
+    "url": "https://investrade.com/morning-preview-december-30-2026/"
+   },
+   {
+    "title": "Insurance Journal: Abbott settles preterm formula claims",
+    "url": "https://www.insurancejournal.com/news/national/2026/08/21/882383.htm"
+   }
+  ],
+  "subindustry": "cpg",
+  "summary": "Reckitt's Mead Johnson unit agreed to settle more than 15,000 US claims that its formula for premature babies was linked to a dangerous bowel disease. The deal covers more than 80% of the claims filed. Reckitt denies that its products were at fault. It stopped a £500 million share buyback after completing £150 million of it, and will pay from existing cash. About 600 cases, covering roughly 2,600 claims, remain. Shares rose as much as 2.7% but are still down about 17% this year.",
+  "tags": []
+ },
+ "2026-12-30-16": {
+  "companies": [
+   "petronas",
+   "saudi-aramco"
+  ],
+  "date": "2026-12-30",
+  "headline": "Malaysia's largest refinery is set to close for three months from March, taking 300,000 barrels a day offline",
+  "numbers": [
+   "Capacity: 300,000 barrels a day",
+   "Length of closure: about three months",
+   "Chemicals plant capacity: 1.2 million tons a year",
+   "Output cuts in 2026: at least three"
+  ],
+  "order": 16,
+  "sector": "energy-materials",
+  "soWhat": "A refinery with one crude unit has no backup, so an overhaul stops everything behind it, including the chemicals plant. The closure would remove fuel supply from Southeast Asia, which supports profit margins for refiners in Singapore and South Korea. It would also free some crude for other buyers. The plant shows how the Iran war is changing trade: built around Middle East oil, it has now tried grades from Argentina and Gabon and expects its first US cargo in January. Fuel importers in the region will need to arrange supply early.",
+  "sources": [
+   {
+    "title": "The Star (Reuters): Petronas to shut PRefChem refinery for three-month maintenance",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/30/petronas-to-shut-prefchem-refinery-for-three-month-maintenance-sources-say"
+   }
+  ],
+  "subindustry": "refining-chemicals",
+  "summary": "Petronas is likely to shut its PRefChem refinery in Johor for about three months from mid-to-late March, Reuters reported, citing sources. It would be the first major overhaul since the plant opened in 2020. The work covers its only crude unit, which can process 300,000 barrels a day, along with a gasoline-making unit and a chemicals plant that can make 1.2 million tons a year. The site has already cut output at least three times this year because of faults and a lack of crude. Petronas took full control from Saudi Aramco earlier this year.",
+  "tags": []
+ },
+ "2026-12-30-17": {
+  "companies": [
+   "lifezone-metals",
+   "lygend"
+  ],
+  "date": "2026-12-30",
+  "headline": "A Chinese nickel producer agrees to buy a large African nickel project for $831 million, even with prices at a one-year low",
+  "numbers": [
+   "Price: $831 million before tax for 84%",
+   "Cost to build the mine: $942 million",
+   "Reserves: 52.2 million tonnes at 1.98% nickel",
+   "Nickel price: $14,450 a tonne, a one-year low"
+  ],
+  "order": 17,
+  "sector": "energy-materials",
+  "soWhat": "Small miners can find a good deposit but often cannot pay to build it, so they sell to larger groups. Lygend already makes nickel products in Indonesia, the source of most new supply, and Kabanga would give it a second country and higher-grade ore. The sale would also place another major battery-metal source in Chinese hands, which weakens Western efforts to build a separate supply chain. For Lifezone's owners, cash now replaces years of building risk. Approvals in Tanzania, Hong Kong and China are still needed.",
+  "sources": [
+   {
+    "title": "The Deep Dive: Lifezone's search for a Kabanga equity partner ends in sale agreement",
+    "url": "https://thedeepdive.ca/lifezones-search-for-a-kabanga-equity-partner-ends-in-us831-million-sale-agreement/"
+   },
+   {
+    "title": "SP Angel: Today's market view, December 30",
+    "url": "https://www.share-talk.com/sp-angel-todays-market-view-wednesday-30th-december-2026/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "Lifezone Metals has a preliminary agreement to sell its 84% interest in Tanzania's Kabanga nickel project to China's Lygend for $831 million before tax. Tanzania's government keeps the other 16%. A 2025 study put the cost of building the mine at $942 million, while Lifezone had only $22.2 million in cash at the end of September. Lygend has 60 days to complete its checks and agree final terms. Nickel fell to a one-year low of $14,450 a tonne this week on fears of too much supply.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-30-18": {
+  "companies": [],
+  "date": "2026-12-30",
+  "headline": "India has switched on less than 9% of the big batteries it awarded under its first subsidy program",
+  "numbers": [
+   "Batteries running: 1,060 megawatt-hours",
+   "Awarded: 12,230 megawatt-hours",
+   "Share completed: about 8.7%",
+   "Budget of the two programs: 91.6 billion rupees"
+  ],
+  "order": 18,
+  "sector": "energy-materials",
+  "soWhat": "India added a record amount of renewable power in 2026, mostly solar, which produces nothing after sunset. Batteries move that power into the evening, when demand peaks. If they arrive late, solar output is wasted at midday and coal plants keep running at night. The gap between awards and completed projects suggests that winning a tender is the easy part, while contracts, equipment and grid links take longer. Developers that can actually build stand to gain, while the grid stays dependent on coal for longer.",
+  "sources": [
+   {
+    "title": "SMM: India commissions 1,060 MWh of VGF-backed BESS",
+    "url": "https://news.metal.com/newscontent/A4LGG73PX4T6QJZIBMZJIOW75LNECXM25EA36SI-india-commissions-1060-mwh-of-vgf-backed-bess-87-of-awarded-capacity"
+   },
+   {
+    "title": "Autocar Professional: India's battery storage push faces execution hurdle",
+    "url": "https://www.autocarpro.in/news/indias-battery-storage-push-faces-execution-hurdle-just-106-gwh-commissioned-under-viability-gap-funding-scheme-136881"
+   }
+  ],
+  "subindustry": "renewables-transition",
+  "summary": "Only 1,060 megawatt-hours of battery storage is running out of 12,230 awarded under India's budget-funded support program, the government told parliament on Tuesday. That is about 8.7%. Two sites of 500 megawatt-hours make up almost all of it, with 60 more in Kerala. A second program has awarded another 23,107.5 megawatt-hours, and no completion figure was given. The two programs together have a budget of 91.6 billion rupees.",
+  "tags": []
+ },
+ "2026-12-30-19": {
+  "companies": [
+   "skydio"
+  ],
+  "date": "2026-12-30",
+  "headline": "The Pentagon's $11.7 billion drone plan has no approved money yet, leaving small manufacturers waiting",
+  "numbers": [
+   "Plan: $11.7 billion across eight product types",
+   "For stopping enemy drones: $4.9 billion",
+   "Orders so far: about 90,000 drones",
+   "Temporary funding ends: March 19"
+  ],
+  "order": 19,
+  "sector": "advanced-industries",
+  "soWhat": "Drone makers must build factories before orders arrive, and that is hard to finance on a promise. Well-funded companies such as Anduril can invest ahead of demand, while smaller ones may run out of cash if budgets slip. One manufacturer said steady monthly orders matter more than large one-off awards. That could push the industry toward fewer, larger suppliers, the opposite of what the program intended. An earlier effort called Replicator aimed for thousands of drones by August 2025, but only hundreds had arrived by that summer.",
+  "sources": [
+   {
+    "title": "Fortune: Pete Hegseth's $11.7 billion 'Elite 8' drone plan has a problem",
+    "url": "https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "The Pentagon wants to expand its cheap attack drone program to eight product types at a cost of $11.7 billion, but Congress has not approved the funds, Fortune reported. The largest part, $4.9 billion, is for systems that stop enemy drones. The government is running on temporary funding until March 19, which largely blocks new programs. Of the $54.6 billion requested for autonomous warfare in fiscal 2027, all but $1 billion depends on a separate bill. The first two buying rounds produced orders for about 90,000 drones.",
+  "tags": []
+ },
+ "2026-12-30-20": {
+  "companies": [
+   "skydance"
+  ],
+  "date": "2026-12-30",
+  "headline": "HBO's Harry Potter series draws 46.8 million viewers in three days, the network's biggest premiere ever",
+  "numbers": [
+   "First episode: 46.8 million viewers in three days",
+   "Previous HBO record: 28.8 million",
+   "Second episode: 43.1 million viewers",
+   "Film viewing on HBO Max: up 110% in a week"
+  ],
+  "order": 20,
+  "sector": "tmt",
+  "soWhat": "HBO is now owned by Skydance, and the result supports the idea that famous stories are worth more to a large group that can sell them many times. One hit brings new subscribers, revives old films and supports products and theme parks. The harder part is keeping people who joined for one show. HBO is moving to weekly episodes through February 7, which holds subscribers for longer than releasing everything at once. A second season is already in production, so the cost is committed whether or not the audience stays.",
+  "sources": [
+   {
+    "title": "TVLine: Harry Potter draws 46.8 million viewers worldwide",
+    "url": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record"
+   },
+   {
+    "title": "TheWrap: HBO's Harry Potter summons nearly 47 million global viewers",
+    "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+   }
+  ],
+  "subindustry": "media-entertainment",
+  "summary": "The first episode of HBO's Harry Potter series reached 46.8 million viewers worldwide in three days after its Christmas Day release, according to the network. The previous record was 28.8 million for House of the Dragon in 2022. The second episode drew 43.1 million. HBO also reported record sign-ups for its HBO Max streaming service and a 110% weekly rise in viewing of the Harry Potter films. The figures combine company data with Nielsen ratings, and Nielsen had not yet published its own.",
+  "tags": []
  }
 }

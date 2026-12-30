@@ -7801,5 +7801,252 @@
     "subindustry": "transport-logistics"
    }
   ]
+ },
+ "2026-12-30": {
+  "date": "2026-12-30",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "Rerouting does not remove gas, but each ship makes fewer trips, so shipping gets scarcer and dearer. Europe is most exposed because it took about 72% of US LNG exports in the week before and has low storage.",
+    "id": "2026-12-30:x01",
+    "kind": "today",
+    "options": [
+     "US gas production would have to stop",
+     "Europe would no longer need to import LNG",
+     "Longer trips would tie up ships and raise delivery costs",
+     "Gas would lose its value during the voyage"
+    ],
+    "prompt": "A few LNG tankers leaving the US took a longer route after the strike on Cuba. How would wider rerouting affect the gas market?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-30-08",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 0,
+    "explanation": "The company had to repair and restart 1,262 cells one after another. It still finished earlier than the year it had planned, at a cost of about $275 million, not $400 million. The return of this supply is one reason aluminum prices fell.",
+    "id": "2026-12-30:x02",
+    "kind": "today",
+    "options": [
+     "Metal hardens in the smelting cells when power is lost, so each must be repaired and restarted",
+     "Aluminum ore can be shipped only once a year",
+     "The plant had to be moved to another country",
+     "Buyers refused to accept metal from a restarted plant"
+    ],
+    "prompt": "Why did a sudden shutdown at the Al Taweelah aluminum smelter take about nine months to reverse?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-30-13",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 3,
+    "explanation": "Short delays help a company that only needs time. Vanke's creditors rejected a one-year delay, and Fitch already rates it in restricted default. No state rescue has been announced, even though a state company is a large shareholder.",
+    "id": "2026-12-30:x03",
+    "kind": "today",
+    "options": [
+     "It has found a buyer for all of its homes",
+     "Its bonds have become more valuable",
+     "The state has agreed to repay its debts",
+     "Its debt is too large to fix with short delays"
+    ],
+    "prompt": "China Vanke moved from delaying bonds one at a time to studying one plan for 13 bonds. What does this suggest?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2026-12-30-14",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 1,
+    "explanation": "Just 1,060 of 12,230 megawatt-hours is working, or about 8.7%. The gap matters because India's new power is mostly solar, which needs storage to serve evening demand.",
+    "id": "2026-12-30:x04",
+    "kind": "today",
+    "options": [
+     "About 50%",
+     "About 9%",
+     "About 30%",
+     "About 75%"
+    ],
+    "prompt": "About what share of the battery storage awarded under India's first support program is actually running?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-30-18",
+    "subindustry": "renewables-transition"
+   },
+   {
+    "answer": 2,
+    "explanation": "The plant has already switched some lines from car batteries to energy storage. Full ownership, for about $751 million, lets Samsung SDI decide how far to take that shift. Stellantis gains cash and avoids carrying a plant built for higher electric car sales.",
+    "id": "2026-12-30:x05",
+    "kind": "today",
+    "options": [
+     "A rapid return of diesel car sales",
+     "Selling the plant back to Stellantis at a profit",
+     "Growing demand for batteries that store electricity for the grid",
+     "Lower demand for electricity in the US"
+    ],
+    "prompt": "Samsung SDI is taking full control of a US battery plant first built to supply cars. What is it mainly betting on?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-30-09",
+    "subindustry": "automotive-mobility"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explanation": "US crude stocks rose by an estimated 8.5 million barrels when analysts expected a small fall. The attacks were unconfirmed, and exports by pipeline and ship-to-ship transfer had recovered. Hormuz has not fully reopened, so the risk remains.",
+    "id": "2026-12-30:q01",
+    "kind": "today",
+    "options": [
+     "Saudi Arabia cut its official selling prices",
+     "The Strait of Hormuz fully reopened to tankers",
+     "US stockpiles rose sharply while the attacks had not clearly cut supply",
+     "The US banned imports of Saudi crude oil"
+    ],
+    "prompt": "Oil fell more than 2% on the same day the Houthis claimed attacks on Saudi energy sites. What best explains the drop?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-30-01",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 1,
+    "explanation": "A normal seller is paid and moves on. A seller that also lends stays exposed for years: each portion of this loan is repaid over five. Oracle's ability to pay depends partly on OpenAI, which has promised about $300 billion of purchases.",
+    "id": "2026-12-30:q02",
+    "kind": "today",
+    "options": [
+     "It must run Oracle's data centers itself",
+     "It is exposed if Oracle, or its customer OpenAI, cannot pay",
+     "It loses the right to sell chips to other buyers",
+     "It becomes the owner of OpenAI's software"
+    ],
+    "prompt": "Broadcom is reported to be lending Oracle up to $15.7 billion to buy chips that Broadcom designed. What new risk does Broadcom take on?",
+    "sector": "tmt",
+    "storyId": "2026-12-30-02",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 3,
+    "explanation": "Japan's economy grows slowly, so its banks look abroad for lending growth. Yes Bank brings local customers and deposits. It would rank about fifth among India's private banks, not first, and the deal still needs approval from Indian regulators.",
+    "id": "2026-12-30:q03",
+    "kind": "today",
+    "options": [
+     "An exemption from Indian banking rules",
+     "A cheaper way to lend to borrowers in Japan",
+     "Ownership of India's largest bank by assets",
+     "A local branch network and deposits in a faster-growing market"
+    ],
+    "prompt": "SMBC is raising its stake in India's Yes Bank to about 62%. What does it mainly gain?",
+    "sector": "financial-services",
+    "storyId": "2026-12-30-03",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 0,
+    "explanation": "Upbit has about 70% of Korean crypto trading and Naver about 59% of simple online payments. The regulator feared that linking them would shut rivals out of a new market. The companies offered fairness pledges, but it judged them too hard to enforce.",
+    "id": "2026-12-30:q04",
+    "kind": "today",
+    "options": [
+     "Together they could control the issue, trading and payment use of won-based digital coins",
+     "Foreign investors would have owned most of the group",
+     "The price was too low for Dunamu's shareholders",
+     "Upbit had too few customers to survive a merger"
+    ],
+    "prompt": "Naver and Upbit's owner do not run the same kind of business. Why did South Korea's regulator still block their merger?",
+    "sector": "financial-services",
+    "storyId": "2026-12-30-04",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 2,
+    "explanation": "The law sends patent owners to the government instead of the contractor. The court applied it even though most doses went to the general public. It did not rule that the patents were invalid, and Moderna had already agreed to pay $950 million.",
+    "id": "2026-12-30:q05",
+    "kind": "today",
+    "options": [
+     "The patents had already expired",
+     "Moderna proved that it invented the technology",
+     "The vaccine was supplied under a government contract, which shields the supplier",
+     "The vaccine was never sold to the public"
+    ],
+    "prompt": "A US court spared Moderna a further $1.3 billion patent payment. What was the main reason?",
+    "sector": "healthcare",
+    "storyId": "2026-12-30-06",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "When equipment is scarce, delivery slots decide who can expand. ASML has said it cannot meet demand in 2027 or 2028, which is why SK hynix ordered €6.53 billion of machines now, for delivery through 2028.",
+    "id": "2026-12-30:q06",
+    "kind": "today",
+    "options": [
+     "Whether its head office is close to its customers",
+     "Whether chip prices were high ten years ago",
+     "Whether it can cut its advertising budget",
+     "Whether it reserves machines early enough to hold a place in line"
+    ],
+    "prompt": "A memory chip maker wants to expand by 2028, but its main equipment supplier cannot meet all orders. Which factor matters most for whether it can grow on time?",
+    "sector": "tmt",
+    "storyId": "2026-12-30-05",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 1,
+    "explanation": "Insurance spreads the cost of sick people across healthy ones, so losing healthy members raises the average cost. About five million people dropped Affordable Care Act coverage for 2026, and average premiums rose another 15% for 2027. Hospitals do not get cheaper when this happens; they face more unpaid bills.",
+    "id": "2026-12-26:q05",
+    "kind": "review",
+    "options": [
+     "Insurers must give refunds to everyone who leaves",
+     "The people who stay are sicker on average, so each member costs more",
+     "Hospitals are required to lower their prices",
+     "The government takes over the remaining plans"
+    ],
+    "prompt": "Health insurance premiums jump and many healthy people cancel their plans. Why can this push premiums up again the next year?",
+    "sector": "healthcare",
+    "storyId": "2026-12-26-07",
+    "subindustry": "payers-providers"
+   },
+   {
+    "answer": 0,
+    "explanation": "XPLR's roughly 10 gigawatts have contracted income, but about $3.3 billion of convertible financing weighed on unitholders. Ares is adding about $1.5 billion of equity to help clear it. NextEra keeps about 30% and runs the assets, but no profit guarantee was announced.",
+    "id": "2026-12-24:q03",
+    "kind": "review",
+    "options": [
+     "The assets earn steady contracted income, and Ares brings new money to clear costly financing",
+     "Wind and solar assets have no operating costs",
+     "The stock market is not allowed to value power companies",
+     "NextEra guaranteed Ares a fixed annual profit"
+    ],
+    "prompt": "Ares is paying double the market price for wind and solar owner XPLR. What best explains why a private fund would value it more than the stock market did?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-24-03",
+    "subindustry": "renewables-transition"
+   },
+   {
+    "answer": 0,
+    "explanation": "Once a basic version is free, customers pay only for a noticeable difference, such as better performance in rain or at night. BYD's free tier uses no lidar and is weaker in those conditions. That leaves room for better systems, but the price gap has to be justified.",
+    "id": "2026-12-28:q06",
+    "kind": "review",
+    "options": [
+     "Whether its system is clearly better, so buyers will still pay for it",
+     "Whether its cars come in more colors than the rival's",
+     "Whether the rival's factories are in the same country",
+     "Whether fuel prices rise over the next year"
+    ],
+    "prompt": "A carmaker sells premium cars whose main advantage is paid city driving assistance. A mass-market rival makes a similar feature free on 3 million cheap cars. Which factor matters most for the premium carmaker?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-28-14",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 1,
+    "explanation": "Bottling partners carry the plants, trucks and labor, while Coca-Cola keeps the brand and the concentrate. It does advertise heavily, and that spending is part of what lets it charge more than production cost.",
+    "id": "2026-12-30:q10",
+    "kind": "profile",
+    "options": [
+     "It owns most of the stores that sell its drinks",
+     "It sells concentrate and leaves most factories and trucks to bottlers",
+     "It pays no advertising costs",
+     "It sells only in low-wage countries"
+    ],
+    "prompt": "Coca-Cola earns an operating margin of about 33%, far above most makers of physical goods. What in its business model explains this most?",
+    "sector": "consumer-retail",
+    "storyId": null,
+    "subindustry": "cpg"
+   }
+  ]
  }
 }

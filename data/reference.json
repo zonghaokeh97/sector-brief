@@ -925,6 +925,22 @@
    "ticker": "NYSE: ARMK",
    "updated": "2026-11-16"
   },
+  "arbutus-biopharma": {
+   "businessModel": "Develops hepatitis B drugs and earns settlements and licensing income from patents on the fat particles that carry mRNA.",
+   "competitors": [
+    "Alnylam",
+    "Acuitas Therapeutics",
+    "Vir Biotechnology",
+    "GSK"
+   ],
+   "hq": "Warminster, PA",
+   "name": "Arbutus Biopharma",
+   "sector": "healthcare",
+   "size": "Market value under $500M (Dec 2026)",
+   "subindustry": "pharma-biotech",
+   "ticker": "Nasdaq: ABUS",
+   "updated": "2026-12-30"
+  },
   "arca-climate": {
    "businessModel": "Develops carbon mineralization projects at mine sites, speeding up the natural reaction that locks CO2 into mine tailings, and sells the resulting carbon removal credits to companies under long-term contracts.",
    "competitors": [
@@ -2397,6 +2413,23 @@
    "ticker": "State-owned (China)",
    "updated": "2026-12-27"
   },
+  "china-vanke": {
+   "businessModel": "Builds and sells homes, usually before they are finished, and also manages property, rental homes and warehouses.",
+   "competitors": [
+    "Poly Developments",
+    "China Overseas Land",
+    "China Resources Land",
+    "Longfor",
+    "Country Garden"
+   ],
+   "hq": "Shenzhen, China",
+   "name": "China Vanke",
+   "sector": "infrastructure-logistics",
+   "size": "Revenue about ¥343B in 2024 (approx.); rated restricted default by Fitch (Dec 2026)",
+   "subindustry": "real-estate-construction",
+   "ticker": "SZSE: 000002; HKEX: 2202",
+   "updated": "2026-12-30"
+  },
   "chubb": {
    "businessModel": "Earns underwriting profit on commercial, personal and specialty insurance in 54 countries and territories, plus income from investing premiums.",
    "competitors": [
@@ -3410,6 +3443,22 @@
    "ticker": "NYSE: DUK",
    "updated": "2026-12-27"
   },
+  "dunamu": {
+   "businessModel": "Runs the Upbit crypto exchange and earns a fee on each trade, so revenue rises and falls with trading volume.",
+   "competitors": [
+    "Bithumb",
+    "Coinone",
+    "Korbit",
+    "Binance"
+   ],
+   "hq": "Seoul, South Korea",
+   "name": "Dunamu",
+   "sector": "financial-services",
+   "size": "Valued at ₩15.1T (about $11.3B) in the blocked Naver deal (Dec 2026); about 70% of South Korean crypto trading",
+   "subindustry": "payments-fintech",
+   "ticker": "Private (founders and Kakao among shareholders)",
+   "updated": "2026-12-30"
+  },
   "eaglerock-land": {
    "businessModel": "Owns Permian surface acreage and water infrastructure and earns fees from oil producers for land use, water supply and disposal.",
    "competitors": [
@@ -3559,6 +3608,23 @@
    "subindustry": "aerospace-defense",
    "ticker": "NYSE: ERJ",
    "updated": "2026-11-10"
+  },
+  "emirates-global-aluminium": {
+   "businessModel": "Turns bauxite and alumina into aluminum using low-cost Gulf energy and sells the metal worldwide.",
+   "competitors": [
+    "Rio Tinto",
+    "Alcoa",
+    "Rusal",
+    "Aluminium Bahrain",
+    "Chalco"
+   ],
+   "hq": "Abu Dhabi and Dubai, UAE",
+   "name": "Emirates Global Aluminium",
+   "sector": "energy-materials",
+   "size": "Adjusted net profit $744M in the first nine months of 2026; about 2.7 Mt of metal a year in normal conditions (approx.)",
+   "subindustry": "metals-mining",
+   "ticker": "Private (Mubadala and Investment Corporation of Dubai)",
+   "updated": "2026-12-30"
   },
   "emirates-islamic": {
    "businessModel": "Sharia-compliant retail and corporate bank owned by Emirates NBD, funded largely by low-cost current and savings accounts.",
@@ -5651,6 +5717,23 @@
    "ticker": "SIX: BAER",
    "updated": "2026-11-23"
   },
+  "kalshi": {
+   "businessModel": "Runs a US-regulated exchange for contracts on real-world events and earns a fee on each trade.",
+   "competitors": [
+    "Polymarket",
+    "Robinhood",
+    "CME Group",
+    "DraftKings",
+    "Coinbase"
+   ],
+   "hq": "New York, NY",
+   "name": "Kalshi",
+   "sector": "financial-services",
+   "size": "Valued at about $11B in a late-2025 funding round (approx.)",
+   "subindustry": "payments-fintech",
+   "ticker": "Private (venture-backed)",
+   "updated": "2026-12-30"
+  },
   "kawasaki-heavy-industries": {
    "businessModel": "Makes aircraft parts, ships, energy equipment, industrial robots and motorcycles, earning from equipment sales, defense orders and servicing.",
    "competitors": [
@@ -6034,6 +6117,22 @@
    "ticker": "Private (Tiny Ltd and founders; being acquired by The New York Times)",
    "updated": "2026-12-07"
   },
+  "lifezone-metals": {
+   "businessModel": "Develops the Kabanga nickel project in Tanzania and a lower-emission metal refining process; it has little operating revenue so far.",
+   "competitors": [
+    "Lygend",
+    "Vale Base Metals",
+    "BHP",
+    "Sherritt International"
+   ],
+   "hq": "Isle of Man",
+   "name": "Lifezone Metals",
+   "sector": "energy-materials",
+   "size": "Market value about $350M; $22.2M in cash at the end of Q3 2026",
+   "subindustry": "metals-mining",
+   "ticker": "NYSE: LZM",
+   "updated": "2026-12-30"
+  },
   "lindblad-expeditions": {
    "businessModel": "Sells high-priced small-ship and land expeditions to remote places, including trips co-branded with National Geographic, to about 60,000 guests a year.",
    "competitors": [
@@ -6253,6 +6352,23 @@
    "subindustry": "cpg",
    "ticker": "EPA: MC",
    "updated": "2026-11-29"
+  },
+  "lygend": {
+   "businessModel": "Trades nickel ore and makes nickel products at plants in Indonesia for stainless steel and battery makers.",
+   "competitors": [
+    "Tsingshan",
+    "Huayou Cobalt",
+    "Vale Indonesia",
+    "Eramet",
+    "GEM"
+   ],
+   "hq": "Ningbo, China",
+   "name": "Lygend Resources & Technology",
+   "sector": "energy-materials",
+   "size": "Market value about $5B (Dec 2026); Indonesian plants designed for 400,000 tonnes of nickel products a year",
+   "subindustry": "metals-mining",
+   "ticker": "HKEX: 2245",
+   "updated": "2026-12-30"
   },
   "m1": {
    "businessModel": "Singapore's third-largest mobile operator, earning monthly mobile and fiber broadband subscriptions and enterprise connectivity fees.",
@@ -6794,6 +6910,22 @@
    "ticker": "TYO: 8058",
    "updated": "2026-12-15"
   },
+  "mizuho": {
+   "businessModel": "Earns interest on loans and securities, plus fees from corporate banking, trust services and investment banking.",
+   "competitors": [
+    "MUFG",
+    "Sumitomo Mitsui Financial",
+    "Resona",
+    "Japan Post Bank"
+   ],
+   "hq": "Tokyo, Japan",
+   "name": "Mizuho Financial Group",
+   "sector": "financial-services",
+   "size": "One of Japan's three largest banks; total assets about ¥280T (approx., 2025)",
+   "subindustry": "banking",
+   "ticker": "TSE: 8411; NYSE: MFG",
+   "updated": "2026-12-30"
+  },
   "moderna": {
    "businessModel": "Develops mRNA medicines, selling respiratory vaccines and partnering with Merck on a personalized cancer vaccine.",
    "competitors": [
@@ -6978,6 +7110,22 @@
    "subindustry": "payments-fintech",
    "ticker": "NASDAQ: NDAQ",
    "updated": "2026-12-06"
+  },
+  "naver": {
+   "businessModel": "Runs South Korea's leading search and shopping platform, earning money from advertising, commerce fees, payments, content and cloud services.",
+   "competitors": [
+    "Kakao",
+    "Alphabet (Google)",
+    "Coupang",
+    "Toss"
+   ],
+   "hq": "Seongnam, South Korea",
+   "name": "Naver",
+   "sector": "tmt",
+   "size": "Revenue about ₩11T/yr (approx., 2024); about 62% of South Korean online search",
+   "subindustry": "internet-platforms",
+   "ticker": "KRX: 035420",
+   "updated": "2026-12-30"
   },
   "neoenergia": {
    "businessModel": "Earns regulated returns from electricity distribution and transmission in Brazil, plus contracted sales from wind, solar, hydro and storage.",
@@ -7930,6 +8078,23 @@
    "ticker": "SSE: 601857 / HKEX: 0857",
    "updated": "2026-11-30"
   },
+  "petronas": {
+   "businessModel": "Malaysia's national oil company. Produces oil and gas, exports LNG, and runs refineries, chemicals plants and fuel stations.",
+   "competitors": [
+    "Shell",
+    "ExxonMobil",
+    "PTT",
+    "Pertamina",
+    "QatarEnergy"
+   ],
+   "hq": "Kuala Lumpur, Malaysia",
+   "name": "Petronas",
+   "sector": "energy-materials",
+   "size": "Revenue about RM320B/yr (approx., 2024)",
+   "subindustry": "oil-gas-upstream",
+   "ticker": "Private (Malaysian government)",
+   "updated": "2026-12-30"
+  },
   "petronet-lng": {
    "businessModel": "India's largest LNG importer: it buys LNG under long-term contracts, regasifies it at its Dahej and Kochi terminals and sells the gas to state-run gas and oil companies, earning regasification fees.",
    "competitors": [
@@ -8350,6 +8515,23 @@
    "subindustry": "pharma-biotech",
    "ticker": "Private (Guangdong Zhongsheng Pharmaceutical subsidiary)",
    "updated": "2026-12-21"
+  },
+  "reckitt": {
+   "businessModel": "Sells branded health, hygiene and nutrition products such as Durex, Nurofen, Lysol and Enfamil through retailers and pharmacies.",
+   "competitors": [
+    "Procter & Gamble",
+    "Unilever",
+    "Clorox",
+    "Haleon",
+    "Abbott"
+   ],
+   "hq": "Slough, UK",
+   "name": "Reckitt",
+   "sector": "consumer-retail",
+   "size": "Revenue about £14B/yr (approx., 2024)",
+   "subindustry": "cpg",
+   "ticker": "LSE: RKT",
+   "updated": "2026-12-30"
   },
   "reddit": {
    "businessModel": "Runs community discussion forums and earns money from advertising and from licensing its content to AI companies.",
@@ -8825,6 +9007,23 @@
    "subindustry": "semiconductors",
    "ticker": "KRX: 005930",
    "updated": "2026-10-30"
+  },
+  "samsung-sdi": {
+   "businessModel": "Makes batteries for electric cars, power storage and electronics, sold mostly under multi-year supply contracts, plus materials for chips and displays.",
+   "competitors": [
+    "LG Energy Solution",
+    "CATL",
+    "SK On",
+    "Panasonic",
+    "BYD"
+   ],
+   "hq": "Yongin, South Korea",
+   "name": "Samsung SDI",
+   "sector": "advanced-industries",
+   "size": "Revenue about ₩16.6T/yr (approx., 2024)",
+   "subindustry": "automotive-mobility",
+   "ticker": "KRX: 006400",
+   "updated": "2026-12-30"
   },
   "sandisk": {
    "businessModel": "Makes flash memory storage products such as SSDs and memory cards; spun off from Western Digital in 2025, and earns more when flash prices rise.",
