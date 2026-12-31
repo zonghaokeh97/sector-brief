@@ -2648,6 +2648,23 @@
    "ticker": "NASDAQ: COGT",
    "updated": "2026-11-26"
   },
+  "coherent": {
+   "businessModel": "Makes lasers, optical transceivers and specialty materials, selling mainly to data center and communications customers and to industrial manufacturers.",
+   "competitors": [
+    "Lumentum",
+    "Applied Optoelectronics",
+    "Innolight",
+    "Broadcom",
+    "IPG Photonics"
+   ],
+   "hq": "Saxonburg, Pennsylvania",
+   "name": "Coherent",
+   "sector": "tmt",
+   "size": "Fiscal 2026 revenue $7.1B",
+   "subindustry": "semiconductors",
+   "ticker": "NYSE: COHR",
+   "updated": "2026-12-31"
+  },
   "coinbase": {
    "businessModel": "Earns trading fees on crypto buys and sells, plus interest on stablecoin reserves (USDC), staking fees and custody services for institutions such as ETF issuers.",
    "competitors": [
@@ -4010,6 +4027,22 @@
    "subindustry": "insurance",
    "ticker": "TSX: FFH",
    "updated": "2026-12-03"
+  },
+  "fb-financial": {
+   "businessModel": "Parent of FirstBank, a regional bank in the southeastern US that earns the spread between loan income and deposit costs, plus mortgage banking fees.",
+   "competitors": [
+    "Pinnacle Financial",
+    "First Horizon",
+    "Regions Financial",
+    "Truist"
+   ],
+   "hq": "Nashville, Tennessee",
+   "name": "FB Financial",
+   "sector": "financial-services",
+   "size": "Total assets $17.1B (Q3 2026)",
+   "subindustry": "banking",
+   "ticker": "NYSE: FBK",
+   "updated": "2026-12-31"
   },
   "fedex": {
    "businessModel": "Earns shipping fees for express air, ground and freight delivery of parcels and cargo, using its own aircraft, trucks and hub network.",
@@ -7483,6 +7516,22 @@
    "ticker": "Nasdaq Copenhagen: NSIS B",
    "updated": "2026-11-10"
   },
+  "nrg-energy": {
+   "businessModel": "Generates electricity in competitive markets and sells power, gas and smart home services to households and businesses, earning the margin between supply cost and retail price.",
+   "competitors": [
+    "Vistra",
+    "Constellation Energy",
+    "Talen Energy",
+    "Calpine (Constellation)"
+   ],
+   "hq": "Houston, Texas",
+   "name": "NRG Energy",
+   "sector": "energy-materials",
+   "size": "Q3 2026 revenue $9.5B; 2026 adjusted EBITDA guidance $5.3-5.8B",
+   "subindustry": "power-utilities",
+   "ticker": "NYSE: NRG",
+   "updated": "2026-12-31"
+  },
   "nscale": {
    "businessModel": "Builds and operates data centers filled with Nvidia GPUs and rents the compute to large customers such as Microsoft under long-term contracts.",
    "competitors": [
@@ -9580,6 +9629,40 @@
    "ticker": "NYSE: SM",
    "updated": "2026-12-07"
   },
+  "smic": {
+   "businessModel": "China's largest contract chipmaker, paid per wafer to manufacture chips designed by other companies, mostly Chinese customers.",
+   "competitors": [
+    "TSMC",
+    "Hua Hong Semiconductor",
+    "UMC",
+    "GlobalFoundries",
+    "Samsung Foundry"
+   ],
+   "hq": "Shanghai, China",
+   "name": "SMIC",
+   "sector": "tmt",
+   "size": "Q3 2026 revenue $3.19B",
+   "subindustry": "semiconductors",
+   "ticker": "HKEX: 0981",
+   "updated": "2026-12-31"
+  },
+  "snap": {
+   "businessModel": "Runs the Snapchat messaging app and earns most of its revenue from advertising, with a growing share from paid subscriptions.",
+   "competitors": [
+    "Meta (Instagram)",
+    "TikTok",
+    "YouTube",
+    "Pinterest",
+    "Reddit"
+   ],
+   "hq": "Santa Monica, California",
+   "name": "Snap",
+   "sector": "tmt",
+   "size": "Q3 2026 revenue $1.72B; 495M daily users",
+   "subindustry": "internet-platforms",
+   "ticker": "NYSE: SNAP",
+   "updated": "2026-12-31"
+  },
   "snowflake": {
    "businessModel": "Sells a cloud data platform that companies use to store, analyze and prepare data, charging by how much computing and storage they consume.",
    "competitors": [
@@ -9596,6 +9679,23 @@
    "subindustry": "software-cloud",
    "ticker": "NYSE: SNOW",
    "updated": "2026-12-03"
+  },
+  "sofi": {
+   "businessModel": "Online bank that earns interest and fees on personal, student and home loans, plus fees from investing, cards and its banking technology platform.",
+   "competitors": [
+    "Chime",
+    "Ally Financial",
+    "LendingClub",
+    "Robinhood",
+    "Capital One"
+   ],
+   "hq": "San Francisco, California",
+   "name": "SoFi Technologies",
+   "sector": "financial-services",
+   "size": "2026 adjusted net revenue guidance ~$5.0B; 17.1M members",
+   "subindustry": "payments-fintech",
+   "ticker": "NASDAQ: SOFI",
+   "updated": "2026-12-31"
   },
   "softbank-group": {
    "businessModel": "Holds and funds technology companies, including a controlling stake in chip designer Arm and AI investments through its Vision Funds. Returns come from gains on investments, dividends and borrowing against holdings.",
@@ -11282,6 +11382,23 @@
    "ticker": "XETRA: VOW3",
    "updated": "2026-11-22"
   },
+  "volvo-cars": {
+   "businessModel": "Designs and sells premium cars and SUVs, including a growing share of electric models. Majority-owned by China's Geely Holding.",
+   "competitors": [
+    "BMW",
+    "Mercedes-Benz",
+    "Audi (Volkswagen)",
+    "Lexus (Toyota)",
+    "Tesla"
+   ],
+   "hq": "Gothenburg, Sweden",
+   "name": "Volvo Cars",
+   "sector": "advanced-industries",
+   "size": "Q3 2026 revenue SEK 66.9B; 141,609 cars sold in the quarter",
+   "subindustry": "automotive-mobility",
+   "ticker": "Nasdaq Stockholm: VOLCAR B",
+   "updated": "2026-12-31"
+  },
   "w-r-berkley": {
    "businessModel": "Underwrites specialty commercial property and casualty insurance through dozens of niche units, earning an underwriting margin plus investment income on the premiums it holds.",
    "competitors": [
@@ -11537,6 +11654,23 @@
    "ticker": "Nasdaq: XE",
    "updated": "2026-12-25"
   },
+  "xcel-energy": {
+   "businessModel": "Regulated electric and gas utility in eight states that earns an approved return on the money it invests in power plants, wires and pipes.",
+   "competitors": [
+    "WEC Energy",
+    "NextEra Energy",
+    "Duke Energy",
+    "American Electric Power",
+    "Alliant Energy"
+   ],
+   "hq": "Minneapolis, Minnesota",
+   "name": "Xcel Energy",
+   "sector": "energy-materials",
+   "size": "2025 revenue ~$14.7B",
+   "subindustry": "power-utilities",
+   "ticker": "NASDAQ: XEL",
+   "updated": "2026-12-31"
+  },
   "xiamen-airlines": {
    "businessModel": "A Chinese airline flying domestic and regional routes from Xiamen and Fuzhou, earning ticket and cargo revenue; it has long flown an all-Boeing fleet.",
    "competitors": [
@@ -11637,6 +11771,23 @@
    "subindustry": "oil-gas-upstream",
    "ticker": "NYSE: YPF",
    "updated": "2026-12-03"
+  },
+  "yum-brands": {
+   "businessModel": "Owns the KFC and Taco Bell brands and collects royalties and fees from franchisees, who run nearly all the restaurants. It sold Pizza Hut in 2026.",
+   "competitors": [
+    "McDonald's",
+    "Restaurant Brands International",
+    "Chipotle",
+    "Wendy's",
+    "Domino's"
+   ],
+   "hq": "Louisville, Kentucky",
+   "name": "Yum! Brands",
+   "sector": "consumer-retail",
+   "size": "Q3 2026 revenue $2.05B",
+   "subindustry": "travel-hospitality",
+   "ticker": "NYSE: YUM",
+   "updated": "2026-12-31"
   },
   "ziehl-abegg": {
    "businessModel": "Makes fans, motors and drives for ventilation, air conditioning, data center cooling and industrial processes, sold to equipment makers and building projects.",

@@ -14402,5 +14402,532 @@
   "subindustry": "media-entertainment",
   "summary": "The first episode of HBO's Harry Potter series reached 46.8 million viewers worldwide in three days after its Christmas Day release, according to the network. The previous record was 28.8 million for House of the Dragon in 2022. The second episode drew 43.1 million. HBO also reported record sign-ups for its HBO Max streaming service and a 110% weekly rise in viewing of the Harry Potter films. The figures combine company data with Nielsen ratings, and Nielsen had not yet published its own.",
   "tags": []
+ },
+ "2026-12-31-01": {
+  "companies": [
+   "freeport-mcmoran",
+   "rio-tinto"
+  ],
+  "date": "2026-12-31",
+  "headline": "The US puts a 15% tariff on refined copper from January 1, rising to 30% in 2028, and New York prices jump as much as 18%",
+  "numbers": [
+   "Tariff: 15% from January 1, 2027",
+   "Tariff from January 1, 2028: 30%",
+   "New York futures: up as much as 18%",
+   "London copper: $13,029.50 a ton, up 8.5% at the high",
+   "US import reliance: about half of its copper use"
+  ],
+  "order": 1,
+  "sector": "energy-materials",
+  "soWhat": "A tariff on imports lifts the price of copper inside the US above the world price, so companies that already produce there earn more for the same metal. Freeport-McMoRan and Rio Tinto gain most, while makers of cable, motors and grid equipment pay more. Because the rate doubles in 2028, traders have a reason to ship extra metal to the US during 2027, which can leave other regions short. Chile, the largest supplier, is not on the current list of trade agreement partners. The open question is whether the higher price lasts long enough to justify new US smelters, which take years to build.",
+  "sources": [
+   {
+    "title": "White House: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+   },
+   {
+    "title": "Seoul Economic Daily: Copper Futures Surge 18% as Trump Imposes 15% Tariff",
+    "url": "https://en.sedaily.com/world/2026/12/31/copper-futures-surge-18-percent-as-trump-imposes-15-percent"
+   },
+   {
+    "title": "The Nation via Jiji Press: Trump signs proclamation imposing 15% tariff on refined copper imports",
+    "url": "https://jen.jiji.com/partners/nation/20261231NATION-40075276/"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "President Trump signed an order on Wednesday that taxes imports of refined copper and copper alloys at 15% from January 1, 2027, doubling to 30% a year later. Until now the 50% copper tariff in place since 2025 covered only semi-finished goods and other products. New York copper futures rose as much as 18% on Thursday before easing, while London prices gained as much as 8.5% to $13,029.50 a ton. The US imports about half the copper it uses and has only two working copper smelters, owned by Freeport-McMoRan and Rio Tinto. Countries that reach trade agreements with Washington by January 2028 may have the duties paused or changed.",
+  "tags": []
+ },
+ "2026-12-31-02": {
+  "companies": [],
+  "date": "2026-12-31",
+  "headline": "Oil jumps about 6% to $89 on reports that Trump is weighing new strikes on Iran, reversing Wednesday's fall",
+  "numbers": [
+   "Brent: above $89, up about 6%",
+   "US crude: above $80 a barrel",
+   "US crude stocks: up 5 million barrels to 428.3 million",
+   "Wartime peak for Brent: more than $122",
+   "Pre-war price: about $72"
+  ],
+  "order": 2,
+  "sector": "energy-materials",
+  "soWhat": "Oil is being pulled by two opposite forces: growing stockpiles and an expected surplus in 2027 push prices down, while the risk of a wider war pushes them up. Thin holiday trading makes each headline move prices more. About a fifth of world supply passed through the Strait of Hormuz before the war, so new strikes that stop the partial recovery in Gulf exports would matter far more than one week of US stock data. Producers outside the Gulf gain from the higher price without the shipping risk, while airlines, refiners and importing countries pay for it. The open question is whether strikes happen at all, since Trump has backed away from them several times this year.",
+  "sources": [
+   {
+    "title": "Al Jazeera via Yahoo Finance: Oil prices spike after reports Trump considering new strikes on Iran",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-spike-reports-trump-083921776.html"
+   },
+   {
+    "title": "CNBC: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   },
+   {
+    "title": "Eurasia Business News: Wall Street Falls as Fed Minutes Signal More Rate Hikes",
+    "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude rose about 6% to above $89 a barrel on Thursday and US crude passed $80, after the New York Times reported that President Trump is seriously considering new military strikes on Iran. He had not made a final decision, according to the report. A day earlier Brent settled at $87.03 for February delivery, down 2.6%, after official data showed US crude stocks rose 5 million barrels when a fall was expected. Iran's military said seven tankers hit naval mines overnight, bringing its count to 13 vessels in two days. The US has disputed earlier Iranian mine claims.",
+  "tags": []
+ },
+ "2026-12-31-03": {
+  "companies": [
+   "volvo-cars",
+   "polestar",
+   "mercedes-benz",
+   "general-motors",
+   "ford"
+  ],
+  "date": "2026-12-31",
+  "headline": "Trump signs the law that keeps Chinese cars out of the US until at least 2042",
+  "numbers": [
+   "Ban lasts until: at least 2042",
+   "Chinese ownership limit: 25% through 2029, 20% from 2030",
+   "House vote: 405 to 7",
+   "Mercedes-Benz Chinese shareholding: 19.67%"
+  ],
+  "order": 3,
+  "sector": "advanced-industries",
+  "soWhat": "Chinese cars were already almost absent from the US because of high tariffs, so sales change little at first. What changes is certainty: a tariff can be cut in a trade deal, but this ban needs an act of Congress to undo. US, Japanese, Korean and European carmakers are protected from the world's lowest-cost electric car makers in one of the most profitable markets. The cost falls on buyers, who get fewer cheap models, and on the carmakers themselves if protection slows their progress. GM and Ford must also move China-built models such as the Buick Envision and Lincoln Nautilus by the 2029 model year.",
+  "sources": [
+   {
+    "title": "France 24 (AFP): Trump signs bill banning Chinese car sales in US for 15 years",
+    "url": "https://www.france24.com/en/live-news/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years"
+   },
+   {
+    "title": "Bloomberg via Yahoo Finance: Trump Signs Chinese Car Ban Bill in Fresh Threat to Trade Ties",
+    "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-chinese-car-ban-040150133.html"
+   },
+   {
+    "title": "Talk With Tech: Are Chinese cars banned in the US? Yes, but Volvo gets a pass",
+    "url": "https://talkwithtech.com/are-chinese-cars-banned-in-us-2042/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "President Trump signed the Connected Vehicle Security Act on Wednesday, and the White House confirmed it on Thursday. The law bans the import, manufacture and sale of vehicles linked to China, along with Chinese-linked vehicle technology, for at least 15 years. It takes effect on January 1. Carmakers with up to 25% Chinese ownership can keep selling through 2029, and the limit falls to 20% from 2030. Volvo, which is majority-owned by China's Geely, keeps a separate federal permission, while Polestar was refused one and is leaving the US. China said it firmly opposes the law and will defend its interests.",
+  "tags": []
+ },
+ "2026-12-31-04": {
+  "companies": [
+   "xcel-energy"
+  ],
+  "date": "2026-12-31",
+  "headline": "Xcel Energy signs a 20-year deal to power one data center, backed by 4,400 megawatts of new supply and $8 billion of investment",
+  "numbers": [
+   "Contract length: 20 years",
+   "New generation: about 4,400 MW",
+   "Owned by Xcel: 3,000 MW; bought under contract: 1,400 MW",
+   "Extra investment: about $8 billion",
+   "Regulatory filings expected: 2027"
+  ],
+  "order": 4,
+  "sector": "energy-materials",
+  "soWhat": "A regulated utility earns an approved return on the money it invests in plants and wires, so $8 billion of extra investment is a direct source of future profit. That is why the split matters: Xcel earns a return on the 3,000 megawatts it owns, but usually little or nothing on power it buys from others. The promise that the customer pays its own extra costs is meant to protect households from higher bills, which has become the main political objection to data centers. If the technology company left early, contract terms and credit protection would decide who pays for plants built to last decades. The open question is whether regulators accept those protections as strong enough.",
+  "sources": [
+   {
+    "title": "Xcel Energy: Form 8-K, December 30, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm"
+   },
+   {
+    "title": "Reuters via Yahoo Finance: Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+    "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "Xcel Energy, a utility based in Minneapolis, said on Thursday it signed a 20-year electricity contract with a large technology company it did not name. About 4,400 megawatts of new generation will support the data center: 3,000 megawatts that Xcel will own and 1,400 megawatts it will buy under contract. Xcel expects to invest about $8 billion more than planned. The customer will pay the extra costs of serving its load for the full term and provide credit protection. Regulators still have to approve the contract and the power plants, and Xcel expects to file in 2027.",
+  "tags": []
+ },
+ "2026-12-31-05": {
+  "companies": [],
+  "date": "2026-12-31",
+  "headline": "The 10-year US yield nears 5.2% and heads for its highest year-end level since 2000, as Fed minutes point to more rate rises",
+  "numbers": [
+   "10-year yield: 5.177%",
+   "30-year yield: 5.565%",
+   "Fed target range: 4% to 4.25%",
+   "Odds of a January rate rise: about 85%",
+   "Core PCE inflation: 3.4% in November"
+  ],
+  "order": 5,
+  "sector": "macro",
+  "soWhat": "The 10-year yield sets the base price for mortgages, corporate bonds and the valuation of shares, so a year-end level above 5% raises costs across the economy. Homebuilders, utilities, property owners and companies with debt to refinance in 2027 are hit first. Savers, insurers and pension funds gain because new bonds pay them more. Three pressures are acting together: inflation above target, a US budget deficit near $2 trillion, and heavy borrowing to build AI data centers. The open question is whether oil keeps inflation high enough to force the Fed to raise rates in January, which markets priced at about 85%.",
+  "sources": [
+   {
+    "title": "CNBC: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   },
+   {
+    "title": "Investing.com: U.S. 10-year yield heads for 1st year-end above 5% since 2001",
+    "url": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771"
+   },
+   {
+    "title": "Funder Intel: Today's Stories That Matter, December 31, 2026",
+    "url": "https://www.funderintel.com/post/todays-stories-that-matter-december-31-2026"
+   },
+   {
+    "title": "Eurasia Business News: Wall Street Falls as Fed Minutes Signal More Rate Hikes",
+    "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The 10-year US Treasury yield rose more than 12 basis points to 5.177% on Thursday as higher oil prices revived inflation fears. If it holds, it would be the first year-end close above 5.1% since 2000. The 30-year yield reached 5.565%. Minutes of the Federal Reserve's December 8-9 meeting, released on Wednesday, showed almost all officials expect further rate increases to be appropriate if the economy develops as forecast. The Fed lifted its range to 4% to 4.25% at that meeting, and a couple of officials saw merit in a half-point move. The S&P 500 fell 0.8% on Wednesday, its third straight loss.",
+  "tags": []
+ },
+ "2026-12-31-06": {
+  "companies": [
+   "nrg-energy",
+   "ge-vernova"
+  ],
+  "date": "2026-12-31",
+  "headline": "NRG will build a $3.2 billion gas plant in Texas mainly for one data center customer",
+  "numbers": [
+   "Plant cost: about $3.2 billion",
+   "Capacity: 1.2 GW, of which about 1 GW for the customer",
+   "Contracted earnings: about 15 years",
+   "First unit: late 2029",
+   "Further talks: 2.4 GW, unsigned"
+  ],
+  "order": 6,
+  "sector": "energy-materials",
+  "soWhat": "NRG is not a regulated utility, so it has no guaranteed return and usually depends on volatile market prices. A long contract with one strong customer replaces that risk with steady income, which makes a $3.2 billion plant possible to finance. The customer gets dedicated supply instead of waiting for grid capacity. Turbine makers and gas producers gain from each project of this type. The risks move to construction: late equipment, higher building costs or permit problems would fall largely on NRG, and the deal is not yet a final go-ahead or a completed financing.",
+  "sources": [
+   {
+    "title": "Microgrid Media: NRG Data Center Power Deal Advances 1.2 GW Texas Plant",
+    "url": "https://microgridmedia.com/nrg-data-center-power-donie/"
+   },
+   {
+    "title": "Reuters via Yahoo Finance: Xcel Energy signs AI data-center power deal (NRG details)",
+    "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "NRG Energy signed a power contract on December 29 with an unnamed cloud and AI company for about 1 gigawatt near Donie, Texas. NRG will build and own a gas-fired plant of 1.2 gigawatts there at an estimated cost of $3.2 billion. About 200 megawatts would be available to the Texas grid. The contract covers about 15 years of earnings once the plant runs. The first unit is planned for late 2029, with the full contracted supply by early 2030. NRG is also discussing another 2.4 gigawatts with the same customer, but nothing has been signed.",
+  "tags": []
+ },
+ "2026-12-31-07": {
+  "companies": [
+   "spacex",
+   "anthropic",
+   "tesla"
+  ],
+  "date": "2026-12-31",
+  "headline": "SpaceX staff used Anthropic's AI to help train the rival Grok model for over a year, the New York Times reports",
+  "numbers": [
+   "Coding examples collected: 100,000 of a planned 1 million",
+   "Expected Anthropic payments to SpaceX: about $3.1 billion a month",
+   "SpaceX shares: down more than 3% at midday Wednesday"
+  ],
+  "order": 7,
+  "sector": "tmt",
+  "soWhat": "Building a leading AI model costs billions of dollars, but copying its behavior from its answers costs far less. If rivals can do that, the lead a developer pays for lasts a shorter time. AI companies are therefore likely to add tighter usage limits, identity checks and audit rights, which Anthropic is reported to have gained over SpaceX. The case also shows how mixed relationships in AI have become: Anthropic expects to pay SpaceX about $3.1 billion a month for computing power, so each is supplier, customer and competitor of the other. The open question is whether contract terms can really stop distillation, since staff reportedly used personal accounts and outside services.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Musk reveals long-term Tesla deal with Anthropic after report SpaceX used its AI to train Grok",
+    "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html"
+   },
+   {
+    "title": "Engadget: SpaceX reportedly used Anthropic's AI models to train Grok",
+    "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "SpaceX engineers used outputs from Anthropic's Claude models to improve SpaceX's own Grok chatbot for more than a year, the New York Times reported on Wednesday. Anthropic bans this practice, known as distillation, without permission. After Anthropic complained in November, access was cut, the projects were closed and the Grok trainers involved lost access for good, according to the report. One project aimed for 1 million coding examples and stopped at 100,000. Elon Musk called the report \"half-truths and outright lies\" but did not explicitly deny it, and said the examples were a negligible share of Grok's training data. Anthropic has not commented publicly.",
+  "tags": []
+ },
+ "2026-12-31-08": {
+  "companies": [
+   "snap",
+   "meta"
+  ],
+  "date": "2026-12-31",
+  "headline": "Snap will pay up to $500 million to settle claims by US states that Snapchat harmed teenagers",
+  "numbers": [
+   "Settlement: about $350 million, up to $500 million",
+   "Paid over: eight yearly installments",
+   "Snap shares: up 5.7%",
+   "Meta's August settlement: $16.7 billion"
+  ],
+  "order": 8,
+  "sector": "tmt",
+  "soWhat": "Investors welcomed the deal because it replaces an unknown legal risk with a fixed cost spread over eight years. The product changes may matter more than the money. Disappearing messages are the feature that made Snapchat different, and limits on teenage use reduce the time available to show ads to its core audience. Larger rivals can absorb such rules more easily than Snap, which earns far less. The settlements also create a common standard for teen safety in the US without a national law, and platforms that have not settled face pressure to accept similar terms.",
+  "sources": [
+   {
+    "title": "CNBC: Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+   }
+  ],
+  "subindustry": "internet-platforms",
+  "summary": "Snap agreed to pay about $350 million to 38 states, territories and Washington, D.C., over eight years, and up to $500 million if more join. Courts in each state must still approve. Snapchat will keep teenagers' chats for seven days by default instead of deleting them after 24 hours, blur potentially nude photos automatically and give parents more control. Snap shares rose 5.7% on Wednesday. Meta agreed in August to pay $16.7 billion to a group of states over similar claims.",
+  "tags": []
+ },
+ "2026-12-31-09": {
+  "companies": [
+   "smic",
+   "asml",
+   "tokyo-electron"
+  ],
+  "date": "2026-12-31",
+  "headline": "China may finish only five advanced chip-printing machines this year, showing how much its factories still need ASML",
+  "numbers": [
+   "Chinese immersion machines expected in 2026: 5, against a plan for 12",
+   "ASML immersion machines imported by early 2026: about 343",
+   "Replacement cost of one SMIC machine: 821 million yuan ($123 million)",
+   "Original cost in 2021: 516 million yuan"
+  ],
+  "order": 9,
+  "sector": "tmt",
+  "soWhat": "A chip factory's tools need constant parts and service, so limits on repairs can hurt faster than limits on new sales. A new US law targets both advanced machines sold to China and repairs to existing ones, with detailed rules due within 150 days or longer. If service stops, Chinese factories would lose output well before local machines are ready. Yuliangsheng and other local suppliers gain guaranteed demand, while ASML, Tokyo Electron and US toolmakers risk losing a large customer base. The cost is already visible: replacing one SMIC machine is estimated at nearly 60% more than its 2021 price.",
+  "sources": [
+   {
+    "title": "The Next Web: China's chipmakers still depend on foreign machines, Reuters finds",
+    "url": "https://thenextweb.com/news/china-chipmakers-foreign-machines-asml-records"
+   },
+   {
+    "title": "AI Weekly: China Set to Produce Just Five Domestic Immersion DUV Scanners in 2026",
+    "url": "https://aiweekly.co/alerts/reuters-exclusive-china-set-to-produce-just-five-domestic-immersion-duv"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Chinese toolmaker Yuliangsheng is expected to complete only five immersion lithography machines in 2026, against an earlier plan for 12, according to research firm SemiAnalysis. These machines print fine circuit patterns on chips. A Reuters review of more than 50 Chinese company records found that chipmakers still depend on foreign machines and engineers. One supplier to SMIC, China's largest contract chipmaker, takes old machines apart for spare parts. Chinese-owned factories had imported about 343 immersion machines from ASML by early 2026. UBS expects China to need two to five years to make them in large numbers.",
+  "tags": []
+ },
+ "2026-12-31-10": {
+  "companies": [],
+  "date": "2026-12-31",
+  "headline": "China's factory activity shrinks for a third month, with large companies growing and small ones falling further behind",
+  "numbers": [
+   "Manufacturing index: 49.5 (below 50 means contraction)",
+   "Large firms: 50.8; small firms: 47.0",
+   "Factory selling price index: 45.2",
+   "Third-quarter GDP growth: 4.5%"
+  ],
+  "order": 10,
+  "sector": "macro",
+  "soWhat": "The average hides two economies. Large exporters and high-tech firms are still growing, while smaller companies that depend on demand inside China are shrinking. Selling prices are falling across more factories than input costs, which suggests margins are being squeezed. That is good for foreign buyers of Chinese goods and hard for competing manufacturers elsewhere, who face cheaper imports. Weak orders at small firms also matter for jobs, because small firms employ many workers. The open question is how much support Beijing adds in 2027 now that growth, at 4.5% in the third quarter, sits at the bottom of its target range.",
+  "sources": [
+   {
+    "title": "CNBC: China's factory activity contracts for a third straight month",
+    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+   },
+   {
+    "title": "Xinhua: China's manufacturing PMI rises to 49.5 in December",
+    "url": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "China's official manufacturing index rose to 49.5 in December from 49.4, but stayed below 50, the line between growth and contraction, for a third month. Large manufacturers reached 50.8, while medium-sized firms fell to 48.1 and small ones to 47.0. High-tech manufacturing stood at 50.4. New orders weakened. The index for input prices fell to 47.1 and the one for factory selling prices to 45.2. The separate index for services and construction returned to 50 after two months of contraction.",
+  "tags": []
+ },
+ "2026-12-31-11": {
+  "companies": [
+   "coherent"
+  ],
+  "date": "2026-12-31",
+  "headline": "Coherent commits to $601 million of Chinese wafers for the lasers that link AI data centers, but Beijing controls the export permits",
+  "numbers": [
+   "Contract value: about $601 million over 2027 to 2029",
+   "Advance payments: $165 million",
+   "AXT's comparable advance payment: $22.3 million"
+  ],
+  "order": 11,
+  "sector": "tmt",
+  "soWhat": "Indium phosphide is the base material for lasers that carry data through optical cables, and AI data centers need far more of them. Paying $165 million in advance shows that buyers now put guaranteed supply ahead of flexibility. The advance payments help the Chinese producer fund new capacity, and the buyer gets a place at the front of the line. The weak point is that a second supplier under the same export rules does not remove the political risk. If Beijing slowed permits in a trade dispute, both of Coherent's sources could be affected at once.",
+  "sources": [
+   {
+    "title": "Cloud News: Coherent signs $601M indium phosphide deal with Guangzhi",
+    "url": "https://cloudnews.tech/guangzhi-coherent-indium-phosphide-601-million-axt/"
+   },
+   {
+    "title": "Yicai Global: China's Optics Technology to Supply InP Substrates to Coherent's European Plants",
+    "url": "https://www.yicaiglobal.com/news/chinas-optics-technology-pens-usd601-million-inp-substrates-supply-deal-with-us-coherent"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "US laser maker Coherent has turned a November letter of intent into a firm three-year supply agreement with a Chinese producer of indium phosphide wafers. The contract is worth about $601 million and includes $165 million of advance payments. The 6-inch wafers will go to Coherent's plants in Switzerland and Sweden from 2027 to 2029. Actual sales depend on purchase orders and on export licenses from China's commerce ministry. Coherent also has a three-year deal with US-listed AXT, whose wafers need Chinese export permits as well.",
+  "tags": []
+ },
+ "2026-12-31-12": {
+  "companies": [
+   "american-airlines",
+   "delta-air-lines",
+   "embraer"
+  ],
+  "date": "2026-12-31",
+  "headline": "US airlines ask Washington to drop a planned 10% tariff on Embraer jets, saying no other regional jet is available",
+  "numbers": [
+   "Proposed tariff: 10% on finished aircraft",
+   "Cost to American Airlines: over $120 million through 2030",
+   "Share of American's domestic departures on Embraer jets: 27%",
+   "E175 firm orders held by US airlines: 155 of 163"
+  ],
+  "order": 12,
+  "sector": "consumer-retail",
+  "soWhat": "A tariff usually works by pushing buyers toward local suppliers, but here there is no US-made alternative. The cost would therefore fall mainly on airlines and passengers rather than shift orders to US factories. Regional routes to small cities already earn thin profits, so they are the first to be cut when aircraft become more expensive. US suppliers would also lose, since Embraer says its jets support about 10,000 US supply chain jobs. The open question is whether Washington wants to change aircraft trade at all, or is using the tariff to win concessions from Brazil on other issues.",
+  "sources": [
+   {
+    "title": "Reuters via WHTC: US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
+    "url": "https://whtc.com/2026/12/30/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes/"
+   },
+   {
+    "title": "Simple Flying: US Airlines Warn Fares Could Rise If Trump Imposes 10% Tariff On Embraer Jets",
+    "url": "https://simpleflying.com/us-airlines-warn-higher-fares-trump-embraer-tariff/"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "US airlines and their trade groups urged the government on Wednesday not to impose a proposed 10% tariff on finished aircraft from Brazil. American Airlines said the tariff would cost it more than $120 million through 2030. Embraer planes fly 27% of American's domestic departures. The industry says Embraer's E175 is the only new regional jet still in production and on sale, and US airlines hold 155 of the 163 on firm order. Delta called the tariff counterproductive. A public hearing is set for January 14.",
+  "tags": []
+ },
+ "2026-12-31-13": {
+  "companies": [
+   "spacex"
+  ],
+  "date": "2026-12-31",
+  "headline": "The Pentagon's AI office gave SpaceX an undisclosed contract worth up to $2.84 billion, a watchdog says",
+  "numbers": [
+   "Maximum value: $2.84 billion through 2031",
+   "Committed at signing: $20 million",
+   "Initial value: $915 million through April 2028"
+  ],
+  "order": 13,
+  "sector": "advanced-industries",
+  "soWhat": "The ceiling is a limit, not a promise: only $20 million was committed at signing, so the final value depends on later orders. The legal route is notable. The deal uses a law for buying items for testing and experiments, which was broadened in 2026 and allows faster purchases with fewer steps than normal contracts. That favors companies with capacity ready now, such as SpaceX, over traditional contractors used to long bidding processes. The drawback is less public detail and less visible competition. The open question is what the Pentagon is actually buying.",
+  "sources": [
+   {
+    "title": "Yahoo News: The Pentagon Secretly Gave Elon Musk a Multibillion-Dollar Contract",
+    "url": "https://www.yahoo.com/news/politics/articles/pentagon-secretly-gave-elon-musk-153939883.html"
+   }
+  ],
+  "subindustry": "aerospace-defense",
+  "summary": "The Pentagon's AI office signed an agreement with SpaceX in September that can reach $2.84 billion, according to the Midas Project, a nonprofit that studies AI companies. It started with only $20 million committed and was first valued at $915 million through April 2028, though it runs to 2031. The group says it is the largest publicly known deal by that office, by a factor of five. Its purpose is not clear. In July the Wall Street Journal reported that SpaceX was in talks to supply data center capacity for running AI models.",
+  "tags": []
+ },
+ "2026-12-31-14": {
+  "companies": [],
+  "date": "2026-12-31",
+  "headline": "US jobless claims stay near 1969 lows at 188,000, but cyberattacks on about 15 states make the figure hard to trust",
+  "numbers": [
+   "New claims: 188,000",
+   "People receiving benefits: 1.637 million",
+   "States with limited filings: about 15",
+   "Unemployment rate: 4.0% in November"
+  ],
+  "order": 14,
+  "sector": "macro",
+  "soWhat": "Low layoffs support household spending, but they also give the Federal Reserve a reason to keep raising rates. Part of the strength comes from a smaller workforce, which Reuters links to the immigration crackdown, rather than from strong hiring. Employers in sectors that depend on immigrant labor therefore face a shortage of workers and pressure on wages. The cyberattacks add a separate problem, because weekly claims are one of the fastest signals of a downturn. Until filings return to normal, a real rise in layoffs could go unnoticed. The December jobs report on January 8 will give a clearer view.",
+  "sources": [
+   {
+    "title": "Reuters via KELO: US weekly jobless claims edged up last week",
+    "url": "https://kelo.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "New US claims for unemployment benefits rose by 6,000 to 188,000 in the week ended December 26, slightly below the 190,000 economists expected. The number of people already receiving benefits slipped to 1.637 million, the lowest since February 2023. About 15 states have stopped or limited benefit filings after cyberattacks on their online systems, so some claims are missing. Economists expect the number to rise once states clear the backlog. The unemployment rate was 4.0% in November, down from 4.5% a year earlier.",
+  "tags": []
+ },
+ "2026-12-31-15": {
+  "companies": [
+   "sofi"
+  ],
+  "date": "2026-12-31",
+  "headline": "SoFi, Fidelity's crypto arm and five others apply for US stablecoin licenses before new rules start on January 18",
+  "numbers": [
+   "Applicants: 7, none approved yet",
+   "Law takes effect: January 18, 2027",
+   "Review period: up to 120 days",
+   "Temporary waivers: up to 12 months"
+  ],
+  "order": 15,
+  "sector": "financial-services",
+  "soWhat": "Stablecoin issuers hold customers' dollars in safe assets such as Treasury bills and keep most of the interest, so high rates make the business attractive. A national license turns a lightly regulated crypto product into something banks and retailers can accept more easily. That helps known financial brands such as SoFi and Fidelity challenge established issuers. Banks risk losing deposits if customers hold tokens instead, and card networks could lose some payments over time. The open question is how many waivers the regulator grants, since firms without a license or waiver may have to stop issuing.",
+  "sources": [
+   {
+    "title": "Coin Insider: OCC Lists Seven Stablecoin Applicants, All Decisions Pending",
+    "url": "https://www.coininsider.org/news/occ-seven-stablecoin-license-applicants-pending/"
+   },
+   {
+    "title": "Funder Intel: Today's Stories That Matter, December 31, 2026",
+    "url": "https://www.funderintel.com/post/todays-stories-that-matter-december-31-2026"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "Seven companies have applied to a US bank regulator, the Office of the Comptroller of the Currency, for licenses to issue stablecoins, which are digital tokens tied to the dollar. They include SoFi Bank, Paxos, MoonPay and Fidelity Digital Assets, and all filed between December 16 and December 28. None has been approved. The national stablecoin law, the GENIUS Act, takes effect on January 18, 2027. Applicants have asked for temporary waivers of up to 12 months that would let existing issuers keep operating during the review. A complete application can count as approved if the regulator does not decide within 120 days.",
+  "tags": []
+ },
+ "2026-12-31-16": {
+  "companies": [
+   "eli-lilly",
+   "novo-nordisk"
+  ],
+  "date": "2026-12-31",
+  "headline": "Eli Lilly cuts $100 off early Zepbound refills for people who pay without insurance through March",
+  "numbers": [
+   "Zepbound discount: $100 on each of the first two fills",
+   "Zepbound regular price: $299 to $399 a month for the low doses",
+   "Foundayo: $149 to $199 a month",
+   "Offer period: January 1 to March 31, 2027"
+  ],
+  "order": 16,
+  "sector": "healthcare",
+  "soWhat": "Selling directly to patients who pay cash is turning weight loss drugs into something closer to a consumer product, with seasonal offers and starter prices. The discount applies to low starting doses, and patients usually move to higher doses that cost more, so Lilly gives up some revenue early to gain a longer customer relationship. Novo Nordisk and pharmacies that sell cheaper compounded versions face more price pressure. Insurers and employers may point to low cash prices when they negotiate. The open question is how many patients stay on treatment once the offer ends and the regular price returns.",
+  "sources": [
+   {
+    "title": "Eli Lilly via Yahoo Finance: Lilly introduces new Zepbound savings offer",
+    "url": "https://finance.yahoo.com/healthcare/articles/lilly-introduces-zepbound-tirzepatide-savings-114500435.html"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Eli Lilly said new and returning patients who pay without insurance can save $100 on each of their first two monthly fills of Zepbound at the two lowest doses from January 1 to March 31. Regular prices are $299 a month for the 2.5 mg dose and $399 for 5 mg. Its weight loss pill, Foundayo, will cost $149 a month for the first two doses and $199 for the 5.5 mg dose during the same period. Patients count as new if they have not paid cash for Zepbound in the last three months.",
+  "tags": []
+ },
+ "2026-12-31-17": {
+  "companies": [
+   "yum-brands"
+  ],
+  "date": "2026-12-31",
+  "headline": "KFC owner Yum buys control of Nigeria's Chicken Republic, a local rival with 307 outlets",
+  "numbers": [
+   "Outlets: 307, up from 44 in 2013",
+   "Transactions in 2025: more than 21 million",
+   "Price: not disclosed"
+  ],
+  "order": 17,
+  "sector": "consumer-retail",
+  "soWhat": "Buying a local leader is a faster way into a market than opening restaurants one by one, especially where supply chains, property and power supply are difficult. Yum gets a brand with local menus and prices that already works in Nigeria. The usual Yum model is to own brands and collect royalties from franchisees, so the likely long-term aim is to grow the chain through franchise partners. The sale is also a useful signal for private equity in Africa, where finding a buyer has often been harder than finding a good company. Currency swings remain the main risk, because sales are in naira while Yum reports in dollars.",
+  "sources": [
+   {
+    "title": "Nairametrics: KFC owners to take control of Chicken Republic as private equity investors exit",
+    "url": "https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/"
+   }
+  ],
+  "subindustry": "travel-hospitality",
+  "summary": "Yum! Brands agreed to buy an indirect controlling stake in Food Concepts, the Lagos company behind the restaurant chains Chicken Republic and PieXpress. Two private equity investors, Development Partners International and African Capital Alliance, will sell their full holdings. The price was not disclosed, and regulators must approve. Food Concepts grew from 44 outlets in 2013 to 307 in November 2026 and handled more than 21 million transactions in 2025.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2026-12-31-18": {
+  "companies": [
+   "fb-financial"
+  ],
+  "date": "2026-12-31",
+  "headline": "One troubled live events borrower costs Tennessee bank FB Financial $32 million",
+  "numbers": [
+   "Expected provision: about $32 million",
+   "Exposure to the borrower group: about $49 million",
+   "Earnings effect: $0.47 a share",
+   "2026 loan losses: 0.30% to 0.35% of loans, against about 0.06% on average"
+  ],
+  "order": 18,
+  "sector": "financial-services",
+  "soWhat": "For a regional bank, one large borrower can matter more than the health of the wider economy. A bank earns only a few percent a year on a loan but can lose most of the principal, so one failure can cancel the profit on many good loans. Large banks spread this risk across thousands of borrowers, which is one reason small and mid-sized banks look for mergers. The bank did not describe it as a wider trend. Investors will use January's earnings reports to check whether other regional banks have similar concentrated loans as higher rates strain borrowers.",
+  "sources": [
+   {
+    "title": "Investing.com: FB Financial expects $32 million credit loss provision tied to single borrower",
+    "url": "https://www.investing.com/news/sec-filings/fb-financial-expects-32-million-credit-loss-provision-tied-to-single-borrower-93CH-5108027"
+   }
+  ],
+  "subindustry": "banking",
+  "summary": "FB Financial, the Nashville parent of FirstBank, expects to set aside about $32 million in the fourth quarter for loans to one group of related borrowers in live entertainment and event production. The bank's total exposure to the group is about $49 million. After tax, the charge would cut earnings by about $23 million, or $0.47 a share. Loan losses for 2026 are now estimated at 0.30% to 0.35% of average loans, against a 12-year average of about 0.06% a year. The bank said the final figure may change after its year-end audit.",
+  "tags": []
  }
 }

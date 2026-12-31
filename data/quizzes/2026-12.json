@@ -8048,5 +8048,252 @@
     "subindustry": "cpg"
    }
   ]
+ },
+ "2026-12-31": {
+  "date": "2026-12-31",
+  "extra": [
+   {
+    "answer": 3,
+    "explanation": "Developing a leading model costs billions, while collecting its answers costs much less. That shortens the advantage the developer paid for. In the reported SpaceX case, one project collected 100,000 coding examples before it was stopped.",
+    "id": "2026-12-31:x01",
+    "kind": "today",
+    "options": [
+     "It deletes the original model's training data",
+     "It makes the original model slower for paying users",
+     "It forces them to publish their source code",
+     "It lets rivals copy abilities at far lower cost than building them"
+    ],
+    "prompt": "Why is distillation, training a model on another model's answers, a threat to leading AI developers?",
+    "sector": "tmt",
+    "storyId": "2026-12-31-07",
+    "subindustry": "software-cloud"
+   },
+   {
+    "answer": 0,
+    "explanation": "Investors often dislike an open legal risk more than a fixed payment. Snap will pay about $350 million in eight yearly installments, rising to $500 million if more states join. The deal adds limits for teenagers rather than removing them.",
+    "id": "2026-12-31:x02",
+    "kind": "today",
+    "options": [
+     "An uncertain legal risk became a known cost paid over several years",
+     "The settlement removes all limits on teenage users",
+     "The states agreed to buy advertising on Snapchat",
+     "Snap expects to win the money back from Meta"
+    ],
+    "prompt": "Snap agreed to pay up to $500 million, yet its shares rose 5.7%. What best explains the reaction?",
+    "sector": "tmt",
+    "storyId": "2026-12-31-08",
+    "subindustry": "internet-platforms"
+   },
+   {
+    "answer": 2,
+    "explanation": "Customers hand over dollars, and the issuer holds them in assets such as Treasury bills. When rates are high, those reserves earn more. This helps explain why seven companies applied for US licenses before the new rules start on January 18.",
+    "id": "2026-12-31:x03",
+    "kind": "today",
+    "options": [
+     "They charge holders a monthly fee that rises with rates",
+     "They lend customers' tokens to card networks",
+     "They keep interest earned on the safe assets that back the tokens",
+     "They sell the tokens for more than one dollar each"
+    ],
+    "prompt": "How do stablecoin issuers mainly earn money, and why do high interest rates help them?",
+    "sector": "financial-services",
+    "storyId": "2026-12-31-15",
+    "subindustry": "payments-fintech"
+   },
+   {
+    "answer": 1,
+    "explanation": "A bank earns a small margin on each loan but can lose most of the principal. For a mid-sized bank, one failure can lift yearly losses well above normal, here to 0.30% to 0.35% of loans from about 0.06%. It does not prove a wider downturn.",
+    "id": "2026-12-31:x04",
+    "kind": "today",
+    "options": [
+     "They cannot make loans to entertainment companies",
+     "A few large borrowers can outweigh many healthy loans",
+     "They are paid back by depositors when loans fail",
+     "Their losses always signal a national recession"
+    ],
+    "prompt": "One borrower group with $49 million of loans led FB Financial to expect a $32 million provision. What does this show about regional banks?",
+    "sector": "financial-services",
+    "storyId": "2026-12-31-18",
+    "subindustry": "banking"
+   },
+   {
+    "answer": 3,
+    "explanation": "Fabless designers sell chips based on their own designs and rent factory capacity. A leading-edge factory costs more than $20 billion, and manufacturers must earn that back. Designers do pay for design software, but it costs far less than a factory.",
+    "id": "2026-12-31:x05",
+    "kind": "profile",
+    "options": [
+     "They sell their chips only to governments",
+     "They receive the raw silicon for free",
+     "They avoid paying for design software",
+     "They earn on intellectual property and do not fund costly factories"
+    ],
+    "prompt": "Why do chip designers without factories often earn higher gross margins than the companies that manufacture chips?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "semiconductors"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "A tariff lifts the US price above the world price, and US producers earn that extra amount without paying the tax. The US has only two working copper smelters, owned by Freeport-McMoRan and Rio Tinto. Cable and motor makers use copper, so their costs rise.",
+    "id": "2026-12-31:q01",
+    "kind": "today",
+    "options": [
+     "Foreign smelters that sell copper to US buyers",
+     "Companies that already produce refined copper inside the US",
+     "US makers of cable, motors and grid equipment",
+     "Miners in countries without a US trade agreement"
+    ],
+    "prompt": "The US is taxing imported refined copper at 15% in 2027 and 30% in 2028. Who gains most directly?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-31-01",
+    "subindustry": "metals-mining"
+   },
+   {
+    "answer": 2,
+    "explanation": "Regulated utilities earn a return on invested capital, so about $8 billion of new investment supports future profit. Power bought from others usually adds little or no return. Regulators must still approve the contract and the plants, with filings expected in 2027.",
+    "id": "2026-12-31:q02",
+    "kind": "today",
+    "options": [
+     "Owned plants never need approval from regulators",
+     "Purchased power cannot be sold to data centers",
+     "A regulated utility earns an approved return on the money it invests",
+     "Owned plants let the utility set any price it wants"
+    ],
+    "prompt": "Xcel will own 3,000 MW of the 4,400 MW behind its new data center contract and buy the rest. Why does owning the plants matter for its profit?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-31-04",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 0,
+    "explanation": "The 10-year yield reached about 5.18% on December 31. The 4% to 4.25% figure is the Federal Reserve's target range for overnight rates, and 3.4% is the core inflation rate. The 10-year yield matters because it sets the base for mortgages and corporate debt.",
+    "id": "2026-12-31:q03",
+    "kind": "today",
+    "options": [
+     "About 5.2%",
+     "About 3.4%",
+     "About 4.2%",
+     "About 7.3%"
+    ],
+    "prompt": "About where did the 10-year US Treasury yield stand at the end of 2026, heading for its highest year-end level since 2000?",
+    "sector": "macro",
+    "storyId": "2026-12-31-05",
+    "subindustry": "macro"
+   },
+   {
+    "answer": 3,
+    "explanation": "A tariff can be reduced in negotiations, but the ban is a law that runs until at least 2042. That gives other carmakers more certainty when they plan investments. Volvo keeps a separate federal permission, so its sales do not stop.",
+    "id": "2026-12-31:q04",
+    "kind": "today",
+    "options": [
+     "A lower price for cars already built in China",
+     "A subsidy for US buyers of electric cars",
+     "An immediate stop to all sales by Volvo",
+     "A long-term barrier that a trade deal alone cannot remove"
+    ],
+    "prompt": "High tariffs already kept most Chinese cars out of the US. What does the new law mainly add?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-31-03",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 1,
+    "explanation": "Factory tools need regular parts and service, so losing them cuts output from machines already running. Chinese-owned factories had imported about 343 ASML immersion machines by early 2026. A ban on future machines limits growth but does not stop today's production.",
+    "id": "2026-12-31:q05",
+    "kind": "today",
+    "options": [
+     "A ban on selling its chips to US phone makers",
+     "A ban on repairs and spare parts for machines it already owns",
+     "A ban on buying the next generation of machines",
+     "A delay in building a competitor's factory"
+    ],
+    "prompt": "A Chinese chip factory runs mostly on imported lithography machines. Which new limit would hurt its current output fastest?",
+    "sector": "tmt",
+    "storyId": "2026-12-31-09",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 2,
+    "explanation": "With no local alternative, a tariff raises costs instead of moving orders. US airlines say Embraer's E175 is the only new regional jet on sale, and they hold 155 of 163 firm orders. Regional routes with thin profits are usually the first to be cut.",
+    "id": "2026-12-31:q06",
+    "kind": "today",
+    "options": [
+     "The airline switches its orders to a US manufacturer",
+     "The foreign maker closes all its other markets",
+     "Costs rise and the least profitable small-city routes come under pressure",
+     "Ticket prices fall because fewer planes are sold"
+    ],
+    "prompt": "A US regional airline flies only 70-seat jets from one foreign maker, and no US company builds a similar plane. A 10% tariff is placed on them. What is the most likely result?",
+    "sector": "consumer-retail",
+    "storyId": "2026-12-31-12",
+    "subindustry": "travel-hospitality"
+   },
+   {
+    "answer": 3,
+    "explanation": "Insurers buy reinsurance to protect themselves against large losses, so a lower price cuts their costs. Reinsurers and bond investors earn less for the same risk. Record capital of $696 billion is competing for that business, which is why prices fell.",
+    "id": "2026-12-28:q03",
+    "kind": "review",
+    "options": [
+     "Reinsurers, because lower prices raise their margins",
+     "Catastrophe bond investors, because their returns go up",
+     "Governments, because they no longer pay for disaster relief",
+     "Home and business insurers, because their own protection gets cheaper"
+    ],
+    "prompt": "Disaster reinsurance prices fell 15% at the January 1 renewals. Who benefits most directly?",
+    "sector": "financial-services",
+    "storyId": "2026-12-28-09",
+    "subindustry": "insurance"
+   },
+   {
+    "answer": 0,
+    "explanation": "Borrowers owe more than 216 million barrels, and they have to produce or buy that oil. Returns start in early 2027 and run to at least October 2028. The reserve keeps what comes back in order to rebuild, so it does not add supply.",
+    "id": "2026-12-29:q03",
+    "kind": "review",
+    "options": [
+     "Added demand, as borrowers buy oil to pay it back",
+     "Added supply, as the reserve sells the returned oil at once",
+     "No effect, as the loans are repaid in cash",
+     "Lower demand, as refiners close to save oil"
+    ],
+    "prompt": "Companies borrowed oil from the US emergency reserve and must return it with extra barrels. What does this mean for the oil market over the next two years?",
+    "sector": "energy-materials",
+    "storyId": "2026-12-29-06",
+    "subindustry": "oil-gas-upstream"
+   },
+   {
+    "answer": 2,
+    "explanation": "Surgery centers do many hospital operations more cheaply, so an insurer saves on claims and also earns the center's margin. UnitedHealth's $28 a share offer tops HealthSpan's $25. Competition review is a real hurdle, because UnitedHealth already owns the rival chain SCA Health.",
+    "id": "2026-12-29:q01",
+    "kind": "review",
+    "options": [
+     "They are exempt from competition reviews",
+     "They need no doctors on site",
+     "They treat patients at a lower cost than hospitals, and the owner keeps the profit",
+     "They let the insurer stop covering hospital care"
+    ],
+    "prompt": "A health insurer offers more than a hospital system for a chain of surgery centers. Why would an insurer want to own such centers?",
+    "sector": "healthcare",
+    "storyId": "2026-12-29-02",
+    "subindustry": "payers-providers"
+   },
+   {
+    "answer": 0,
+    "explanation": "A refiner buys crude at market prices and sells fuels, so its profit depends on the spread between them, called the crack spread. If fuel prices rise in line with crude, the spread stays the same. Outages, demand and seasons move that spread more than the oil price itself.",
+    "id": "2026-12-31:q10",
+    "kind": "profile",
+    "options": [
+     "Refiners earn the gap between product prices and crude prices",
+     "Refiners are paid a fixed fee by oil producers",
+     "Refiners sell only specialty chemicals with stable prices",
+     "Refiners are not allowed to raise fuel prices"
+    ],
+    "prompt": "Crude oil prices rise sharply, yet a refiner's profit barely changes. What best explains this?",
+    "sector": "energy-materials",
+    "storyId": null,
+    "subindustry": "refining-chemicals"
+   }
+  ]
  }
 }
