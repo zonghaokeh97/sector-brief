@@ -1,0 +1,591 @@
+{
+ "2027-01-01-01": {
+  "companies": [
+   "samsung-electronics",
+   "sk-hynix"
+  ],
+  "date": "2027-01-01",
+  "headline": "South Korea's exports pass $1 trillion for the first time, and chips supply three quarters of the growth",
+  "numbers": [
+   "2026 exports: $1.19T, up 68%",
+   "Chip exports in 2026: $534.2B, up 208%",
+   "December exports: $141.3B, up 103%",
+   "Chips' share of December exports: about 53%",
+   "2026 trade surplus: $404.8B"
+  ],
+  "order": 1,
+  "sector": "tmt",
+  "soWhat": "Korea is home to Samsung and SK hynix, the two largest makers of the memory chips that AI data centers need, so its trade data works as an early gauge of AI spending. Memory makers and their suppliers gain most, because tight supply lifts prices as well as volumes. The rest of the economy is growing more slowly, which leaves the country exposed if memory prices fall. Its $144.4 billion surplus with the US also makes it a more visible target for tariffs. The open question is how long the memory shortage lasts once new factories open.",
+  "sources": [
+   {
+    "title": "Korea JoongAng Daily: Chip boom drives Korea exports to record $141.3 billion in December",
+    "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874"
+   },
+   {
+    "title": "Seoul Economic Daily: Korea's 2026 exports hit record $1.19 trillion on chip boom",
+    "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "South Korea exported a record $1.19 trillion of goods in 2026, up 68% on 2025, according to preliminary government figures released on January 1. Chip exports tripled to $534.2 billion and accounted for 74.6% of the increase. In December alone, exports rose 103% from a year earlier to $141.3 billion, and chips made up $74.45 billion of that, more than half. Car exports slipped 1% for the year to $71.1 billion. The trade surplus reached $404.8 billion, more than four times the previous record from 2017.",
+  "tags": []
+ },
+ "2027-01-01-02": {
+  "companies": [
+   "china-evergrande",
+   "country-garden"
+  ],
+  "date": "2027-01-01",
+  "headline": "A Chinese court declares Evergrande's main property company bankrupt, and Country Garden stops paying over $12 billion of foreign debt",
+  "numbers": [
+   "Claims against Hengda: about 1.2T yuan ($171B)",
+   "Hengda's cash: 380M yuan",
+   "Country Garden offshore debt suspended: over $12B",
+   "Country Garden total borrowings: 142.66B yuan (June 2026)"
+  ],
+  "order": 2,
+  "sector": "infrastructure-logistics",
+  "soWhat": "The bankruptcy ends any realistic hope of reviving what was once one of China's biggest builders, and its cash covers only a tiny fraction of the claims. Suppliers, lenders and bondholders face heavy losses. Country Garden's second failure matters more for the market, because it shows that cutting a developer's debt does not work when home sales keep shrinking. State-backed builders with cheaper funding stand to gain share. The open question is whether other developers that restructured recently will also need a second round.",
+  "sources": [
+   {
+    "title": "Reuters via KELO: China court declares Evergrande's main property unit bankrupt",
+    "url": "https://kelo.com/2026/12/31/china-court-declares-evergrandes-main-property-unit-bankrupt/"
+   },
+   {
+    "title": "International Finance: Evergrande unit goes bankrupt, Country Garden halts debt payments",
+    "url": "https://internationalfinance.com/real-estate/china-property-crisis-evergrande-unit-goes-bankrupt-country-garden-halts-debt-payments/"
+   }
+  ],
+  "subindustry": "real-estate-construction",
+  "summary": "A Guangzhou court declared Hengda Real Estate, the main mainland business of China Evergrande, bankrupt on December 31. Creditors have claimed about 1.2 trillion yuan ($171 billion) from Hengda, which had 380 million yuan in cash. The ruling is separate from the 2024 liquidation of Evergrande's Hong Kong parent. On the same day Country Garden, another large developer, said it was suspending payments on offshore debt with original principal above $12 billion. It blamed weak sales and difficult financing, one year after completing a restructuring of its foreign debt.",
+  "tags": []
+ },
+ "2027-01-01-03": {
+  "companies": [
+   "saudi-aramco"
+  ],
+  "date": "2027-01-01",
+  "headline": "Brent ends 2026 up about 48%, its best year since 2021, but forecasters expect too much oil in 2027",
+  "numbers": [
+   "Brent on December 31: $90.33, up 7.1%",
+   "Brent in 2026: up about 48%",
+   "US forecast for 2027 average: $85",
+   "IEA projected 2027 surplus: about 2.5M barrels a day",
+   "Iranian oil stranded in the Gulf: about 43M barrels"
+  ],
+  "order": 3,
+  "sector": "energy-materials",
+  "soWhat": "Two forces are pulling in opposite directions. The risk of conflict keeps a premium in the price, while underlying supply is growing faster than demand. Producers outside the Gulf, such as US shale companies, have gained most because they sell at the higher price without the shipping risk. Gulf exporters are already discounting to keep Asian refiners, a sign that buyers have choices. Iran stands to lose most: data firm Kpler expects its oil income to drop to zero once the last cargoes are paid for in mid-January. The open question is whether the US naval blockade of Iran ends in a deal, which would add supply, or in new strikes.",
+  "sources": [
+   {
+    "title": "The National: Brent posts biggest annual gain in five years as Iran looms over 2027",
+    "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+   },
+   {
+    "title": "OGJ: EIA expects Brent to average $85 in 2027 as inventories build",
+    "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+   }
+  ],
+  "subindustry": "oil-gas-upstream",
+  "summary": "Brent crude jumped 7.1% on December 31 to settle at $90.33 a barrel after reports that the White House was weighing new strikes on Iran. That left the benchmark about 48% higher for the year, the largest gain since 2021. Monthly average prices ran from $64.60 in January to $108.40 in October. The US energy agency expects Brent to average $85 in 2027, and the International Energy Agency projects a surplus of about 2.5 million barrels a day. Saudi Aramco has cut its January price for Asian buyers to $8 below the regional benchmark, the deepest discount since at least 2003.",
+  "tags": []
+ },
+ "2027-01-01-04": {
+  "companies": [
+   "general-motors",
+   "tesla",
+   "byd"
+  ],
+  "date": "2027-01-01",
+  "headline": "China promises to retaliate against the US ban on Chinese cars, leaving GM and other US carmakers exposed",
+  "numbers": [
+   "US ban: at least 15 years",
+   "GM and partners' China sales, nine months: about 1.07M, down 22%",
+   "Tesla's China revenue, nine months: $14.07B, about 18% of total",
+   "Trade truce runs to: July 10, 2027"
+  ],
+  "order": 4,
+  "sector": "advanced-industries",
+  "soWhat": "Chinese brands sell almost no cars in the US, so the law costs them future growth and not current sales. American carmakers have more to lose today, because they still sell and build in China. China's strongest lever is its control of rare earths and battery materials, which go into most electric motors and batteries, and export limits on them disrupted car production in 2025. European, Japanese and Korean suppliers could also be caught in the middle. The open question is whether Beijing targets individual companies or materials, since the current pause on new rare earth controls was last formally extended only to January 10.",
+  "sources": [
+   {
+    "title": "Top Car News: China vows countermeasures over US car ban",
+    "url": "https://topcarnews.net/en/gm/china-vows-countermeasures-over-u-s-car-ban-weeks-after-summoning-gm-s112140.html"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "China's commerce ministry said on Friday that it will take countermeasures against the new US law that keeps Chinese cars out of the country for at least 15 years. It gave no details and said the steps would come at an appropriate time. In December the ministry summoned General Motors and other US carmakers over the bill. GM and its joint ventures sold about 1.07 million vehicles in China in the first nine months of 2026, down about 22%. Tesla earned about 18% of its revenue in China over the same period and built 1 million cars in Shanghai during the year.",
+  "tags": []
+ },
+ "2027-01-01-05": {
+  "companies": [
+   "novatek",
+   "totalenergies"
+  ],
+  "date": "2027-01-01",
+  "headline": "Europe's ban on Russian LNG takes effect, closing the market that bought about 80% of Yamal's output",
+  "numbers": [
+   "Yamal LNG to the EU, January-November 2026: 14.18M tonnes",
+   "Share of Yamal deliveries: about 80%",
+   "Value: about €10.3B",
+   "Russia's share of EU LNG imports: about 15%",
+   "US share: 63%"
+  ],
+  "order": 5,
+  "sector": "energy-materials",
+  "soWhat": "The ban moves the problem from finding buyers to finding ships. A tanker that used to unload in France or Belgium and return quickly must now travel much further, so each ship delivers fewer cargoes a year. Kpler expects Yamal to export 14.4 million tonnes in 2027, against 19.8 million without the limits. US exporters gain the most as Europe's default supplier, while Chinese buyers may win discounts on redirected cargoes. Europe takes on more risk, since it enters the rest of winter with low gas storage and depends more on one country.",
+  "sources": [
+   {
+    "title": "EU Perspectives: EU ends Russian LNG imports, but pipeline gas still flows",
+    "url": "https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/"
+   },
+   {
+    "title": "Clash Report: Yamal LNG loses its main EU market as ban takes effect",
+    "url": "https://clashreport.com/focus/articles/russia-s-yamal-lng-loses-its-14-18-million-ton-eu-market-as-ban-takes-effect-1le18i1mxz1"
+   },
+   {
+    "title": "UNITED24 Media: EU ban on Russian LNG takes effect",
+    "url": "https://united24media.com/world/eu-ban-on-russian-lng-takes-effect-cutting-off-russias-arctic-gas-exports-to-europe-25742"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "The European Union stopped all imports of Russian liquefied natural gas on January 1, including cargoes under long-term contracts. EU ports took about 14.2 million tonnes from Russia's Arctic Yamal plant in the first 11 months of 2026, roughly 80% of its deliveries, worth about €10.3 billion. Russia supplied about 15% of EU LNG imports in that period, second to the US with 63%. Yamal needs special icebreaking tankers, and there are too few of them for the longer winter trips to Asia. Russian pipeline gas under long-term contracts can still flow until autumn 2027.",
+  "tags": []
+ },
+ "2027-01-01-06": {
+  "companies": [],
+  "date": "2027-01-01",
+  "headline": "US stocks finish 2026 with a 6% gain, the weakest year since 2022, as energy beats technology",
+  "numbers": [
+   "S&P 500 in 2026: up 6.1%",
+   "Nasdaq in 2026: up 5.3%",
+   "Energy sector fund: up 40.3%",
+   "10-year Treasury yield: about 5.2%",
+   "Dollar index: up 9%"
+  ],
+  "order": 6,
+  "sector": "macro",
+  "soWhat": "Higher borrowing costs were the main brake. When a safe government bond pays more than 5%, investors will pay less for company profits that are years away, which hurts technology shares most. Oil producers gained from the Iran conflict, while the chip index still rose 31.8% on AI demand, so the year rewarded companies with earnings today. A strong dollar also shrinks the value of US companies' foreign sales. The open question is whether the Federal Reserve raises rates two or three times in 2027, as its own projections suggest.",
+  "sources": [
+   {
+    "title": "Yahoo Finance: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+   },
+   {
+    "title": "Funder Intel: 10-year Treasury ends 2026 at 5.20%",
+    "url": "https://www.funderintel.com/post/todays-stories-that-matter-january-1-2027"
+   }
+  ],
+  "subindustry": "macro",
+  "summary": "The S&P 500 fell 0.9% on the last trading day of 2026 and closed at 7,265.61, up 6.1% for the year. The Nasdaq gained 5.3% and the Dow 3%. The S&P 500 set 28 record highs, the last in October, then ended the year with four straight monthly losses. Energy was the best-performing sector, with its main fund up 40.3%. The 10-year Treasury yield rose by about one percentage point over the year to around 5.2%, and the dollar index gained 9%, its best year since 2015.",
+  "tags": []
+ },
+ "2027-01-01-07": {
+  "companies": [
+   "nvidia",
+   "samsung-electro-mechanics"
+  ],
+  "date": "2027-01-01",
+  "headline": "Nvidia reportedly plans to put $6.8 billion into Samsung Electro-Mechanics factories for a scarce AI chip part",
+  "numbers": [
+   "Reported investment: about 9T won ($6.8B)",
+   "Sejong site: about 7T won",
+   "Busan site: about 2T won",
+   "Expected start of production: 2029"
+  ],
+  "order": 7,
+  "sector": "tmt",
+  "soWhat": "A finished AI chip cannot ship without its substrate, and few companies can make the large, complex versions that AI processors need. By paying for factories itself, Nvidia would secure supply that rivals cannot easily get, much as large buyers now prepay for memory. Samsung Electro-Mechanics would gain growth without carrying all of the risk, while competing chip designers could face longer waits. The danger for Nvidia is timing, since the capacity arrives in 2029 and AI demand could look different by then.",
+  "sources": [
+   {
+    "title": "The Tech Capital: Nvidia reportedly plans $6.8 billion investment in Samsung Electro-Mechanics substrate plants",
+    "url": "https://thetechcapital.com/nvidia-samsung-electro-mechanics-substrate-investment/"
+   },
+   {
+    "title": "MLQ: Nvidia reportedly to invest $6.8B in Samsung Electro-Mechanics plants",
+    "url": "https://mlq.ai/news/nvidia-reportedly-to-invest-68b-in-samsung-electro-mechanics-plants/"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "Nvidia is pursuing an investment of about 9 trillion won ($6.8 billion) to help Samsung Electro-Mechanics build new plants, the Korea Economic Daily reported on December 31. About 7 trillion won would go to a site in Sejong and 2 trillion won to Busan. The plants would make advanced package substrates, the layered boards that connect an AI chip to the rest of a server. An agreement is expected in January, with production from 2029. Neither company has confirmed the report.",
+  "tags": [
+   "deal"
+  ]
+ },
+ "2027-01-01-08": {
+  "companies": [
+   "samsung-electronics",
+   "sk-hynix",
+   "micron"
+  ],
+  "date": "2027-01-01",
+  "headline": "US equipment permits for Samsung and SK hynix's Chinese factories run out with no renewal announced",
+  "numbers": [
+   "Licenses expired: December 31, 2026",
+   "Samsung Xi'an share of its NAND output: about 30% to 35%",
+   "SK hynix Wuxi and Dalian: around 30% of output in each product",
+   "Original waiver status revoked: end of 2025"
+  ],
+  "order": 8,
+  "sector": "tmt",
+  "soWhat": "The risk is slow decline and not a sudden stop. Chip factories need steady spare parts and regular upgrades, and a plant that cannot upgrade loses its cost advantage within a few years. A supply problem in China would tighten an already short memory market and push prices higher, which would help Micron and hurt buyers of phones, computers and servers. It also gives Washington leverage over two Korean companies. The open question is whether any new permit covers upgrades or only maintenance, since the US has said it does not expect to approve tools that add capacity or improve technology there.",
+  "sources": [
+   {
+    "title": "N Global: US equipment licences for Samsung and SK hynix China fabs lapse with no 2027 renewal announced",
+    "url": "https://nglobenews.com/en/article/us-samsung-sk-hynix-china-fab-equipment-licences-lapse-2026-12-31"
+   },
+   {
+    "title": "TechTimes: Nvidia Blackwell China chip ban to become law",
+    "url": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm"
+   }
+  ],
+  "subindustry": "semiconductors",
+  "summary": "One-year US licenses that let Samsung and SK hynix ship American chipmaking tools to their plants in China expired on December 31. As of that day no renewal for 2027 had been made public, according to Korean press reports. The plants matter: Samsung's Xi'an factory makes an estimated 30% to 35% of its NAND storage chips, and SK hynix's two Chinese sites each make around 30% of the company's output in their product. Machines already installed can keep running. Without a renewal, each new shipment of controlled tools or parts needs its own license.",
+  "tags": []
+ },
+ "2027-01-01-09": {
+  "companies": [
+   "pinnacle-west"
+  ],
+  "date": "2027-01-01",
+  "headline": "Arizona's largest power company raises data center rates 43% while homes pay about 10% more",
+  "numbers": [
+   "Extra-large users: up 43.44%",
+   "Typical home: up 9.65%",
+   "Net new annual revenue: about $370M",
+   "Allowed return: 9.5%",
+   "Commission vote: 3-2"
+  ],
+  "order": 9,
+  "sector": "energy-materials",
+  "soWhat": "Utilities build power plants and lines and then recover the cost from customers, so the central question is who pays when a few data centers cause most of the growth. Arizona's answer is to charge the customers whose demand creates the need. That protects households in part and lowers the risk that a utility builds for a data center that never arrives. It also makes power a bigger factor in where data centers locate, and the plan lets large users arrange their own supply. If many do so, the utility would have fewer sales over which to spread its costs. The open question is whether the new commission keeps the plan.",
+  "sources": [
+   {
+    "title": "AZ Family: APS says typical residential bill will rise nearly 10% under new rates",
+    "url": "https://www.azfamily.com/2026/12/23/aps-says-typical-residential-bill-will-rise-nearly-10-under-new-rates/?outputType=amp"
+   },
+   {
+    "title": "The Inference: APS bills data centers a 43% rate increase starting January 1",
+    "url": "https://theinference.org/article/aps-bills-data-centers-a-43-rate-increase-starting-january-1-and-the-vote-is-not-final"
+   },
+   {
+    "title": "KJZZ: One commissioner asks to reconsider the APS vote",
+    "url": "https://www.kjzz.org/text/politics/2026-12-23/arizona-regulators-just-approved-aps-rate-hike-one-commissioner-is-asking-to-reconsider-the-vote"
+   }
+  ],
+  "subindustry": "power-utilities",
+  "summary": "New electricity prices took effect on January 1 at Arizona Public Service, the state's largest utility. Data centers, big manufacturers and other extra-large users pay 43.44% more, while the typical home pays about 9.65% more. State regulators approved the plan 3-2 in December after a 15-hour meeting, adding about $370 million of net annual revenue and setting the allowed return at 9.5%. The largest customers must also make upfront payments and meet monthly minimums. One commissioner who voted yes has asked for the case to be reopened, and two supporters of the plan leave office in January.",
+  "tags": []
+ },
+ "2027-01-01-10": {
+  "companies": [
+   "byd",
+   "leapmotor",
+   "xpeng",
+   "nio"
+  ],
+  "date": "2027-01-01",
+  "headline": "BYD's sales barely grow in 2026 as exports surge 77% and its home market shrinks, while Leapmotor passes a million cars",
+  "numbers": [
+   "BYD 2026 sales: 4.61M, up 0.1%",
+   "BYD overseas: 1.85M, up 76.5%",
+   "Overseas share of BYD sales: about 40%",
+   "Leapmotor: 1.0M, up 68%",
+   "Leapmotor's 2027 target: 1.4M"
+  ],
+  "order": 10,
+  "sector": "advanced-industries",
+  "soWhat": "China's electric car market has moved from fast growth to a fight for share. BYD's low-price advantage at home is being copied by newer brands such as Leapmotor, so it now depends on foreign buyers for growth. Exports often sell at higher prices, which helps profit, but they also bring tariffs, shipping costs and political risk, as the new US ban shows. Building plants in Brazil and Hungary is BYD's way around that. European and Latin American carmakers face the most direct pressure. The open question is how much of BYD's lost ground in China it can win back as subsidies change in 2027.",
+  "sources": [
+   {
+    "title": "CnEVPost: Roundup of China EV deliveries in December 2026",
+    "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+   },
+   {
+    "title": "Top Car News: BYD overseas sales pass 1.85 million as 2026 total barely grows",
+    "url": "https://topcarnews.net/en/byd/byd-overseas-sales-pass-1-85-million-as-2026-total-barely-grows-s112296.html"
+   },
+   {
+    "title": "CnEVPost: Leapmotor delivers record 118,848 cars in December",
+    "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026/"
+   }
+  ],
+  "subindustry": "automotive-mobility",
+  "summary": "BYD sold 4,605,774 vehicles in 2026, only 3,338 more than in 2025. Overseas sales of passenger cars and pickups rose 76.5% to 1,852,552 and made up about 40% of the total, up from about 23%. That means sales inside China fell sharply. Rival Leapmotor delivered 1,003,337 vehicles, up 68%, becoming the first Chinese electric car startup to pass one million in a year. Xpeng delivered 454,897, up 6%, and Nio 404,451, up 24%.",
+  "tags": []
+ },
+ "2027-01-01-11": {
+  "companies": [],
+  "date": "2027-01-01",
+  "headline": "Work rules for Medicaid begin in the US, but most states will wait until July before removing anyone",
+  "numbers": [
+   "Requirement: 80 hours a month or $580 in earnings",
+   "Adults facing the test: about 24M",
+   "States delaying removals to July: 30 plus D.C.",
+   "Projected extra uninsured by 2034: 5.3M"
+  ],
+  "order": 11,
+  "sector": "healthcare",
+  "soWhat": "Medicaid is a main source of income for many hospitals, and a patient who loses coverage often still arrives in the emergency room, where the hospital absorbs the cost. Hospitals in poor and rural areas therefore have the most to lose. One analysis, made before the delay was offered, projected that hospital operating margins in expansion states would drop by 11.7% to 13.3%. Insurers that run Medicaid plans would lose members, and those who stay may be sicker on average. Companies that check eligibility for states gain new work. Much depends on paperwork, since many people who already work could lose coverage by failing to prove it.",
+  "sources": [
+   {
+    "title": "Latin Times: Hospitals race to reach millions before Medicaid work rules take effect",
+    "url": "https://www.latintimes.com/hospitals-medicaid-work-requirements-coverage-risk-603591"
+   },
+   {
+    "title": "WWNY: Medicaid is changing on January 1, 2027",
+    "url": "https://www.wwnytv.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+   }
+  ],
+  "subindustry": "payers-providers",
+  "summary": "From January 1, many low-income adults on Medicaid must show 80 hours a month of work, study or community service, or earnings of at least $580 a month. About 24 million adults covered under the program's expansion face the test. Thirty states and Washington, D.C. have joined a federal grace period and will not end coverage only for missing the requirement before July. Twelve states opted out of that delay. The Congressional Budget Office projects that the rules will leave 5.3 million more people uninsured by 2034.",
+  "tags": []
+ },
+ "2027-01-01-12": {
+  "companies": [
+   "openai",
+   "anthropic",
+   "alphabet",
+   "meta",
+   "microsoft",
+   "spacex"
+  ],
+  "date": "2027-01-01",
+  "headline": "New York starts requiring big AI developers to report serious safety incidents within 72 hours",
+  "numbers": [
+   "New York reporting deadline: 72 hours",
+   "California reporting deadline: 15 days",
+   "Emergency notice: 24 hours",
+   "Registered developers: 6"
+  ],
+  "order": 12,
+  "sector": "tmt",
+  "soWhat": "With no single federal law, states are setting the rules for AI, and companies usually build to the strictest version because running separate processes for each state is costly. That makes New York's 72 hours the practical national standard. The cost is small for the largest developers, which already have safety teams, so the rule may widen their lead over smaller rivals that later cross the size threshold. Insurers, auditors and large corporate buyers gain better information about failures. The open question is whether Congress replaces the state laws with one federal standard.",
+  "sources": [
+   {
+    "title": "CNBC: AI companies to be regulated under New York's RAISE Act from January 1",
+    "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "New York's RAISE Act took effect on January 1, making developers of the most advanced AI models report critical safety incidents to the state within 72 hours of discovering them. If there is an imminent threat of physical harm, they must alert authorities within 24 hours. Six companies have registered: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX. California already has a 15-day reporting deadline. A similar law in Illinois also took effect on Friday and adds required outside audits by 2028.",
+  "tags": []
+ },
+ "2027-01-01-13": {
+  "companies": [
+   "petronet-lng",
+   "qatarenergy"
+  ],
+  "date": "2027-01-01",
+  "headline": "India's biggest LNG importer extends its supply emergency into January as Qatari cargoes stay uncertain",
+  "numbers": [
+   "Main customers affected: GAIL, Indian Oil, Bharat Petroleum",
+   "Planned cut to 2027 Qatari contract supply: about one third",
+   "Period covered by the new uncertainty: from January 2027"
+  ],
+  "order": 13,
+  "sector": "energy-materials",
+  "soWhat": "Long-term LNG contracts are meant to protect buyers from price spikes, but force majeure passes the loss down the chain. Petronet avoids penalties, its customers must find gas elsewhere, and fertilizer plants, city gas networks and factories pay more or switch fuel. Suppliers outside the Gulf, such as the US and Australia, gain sales. India buys heavily from one region, so the episode strengthens the case for spreading contracts across more countries, even at a higher price. The main uncertainty is how quickly Qatar's damaged plants can be repaired.",
+  "sources": [
+   {
+    "title": "Baird Maritime: India's top LNG importer renews force majeure on gas supplies",
+    "url": "https://www.bairdmaritime.com/shipping/tankers/gas/indias-top-lng-importer-renews-force-majeure-on-gas-supplies-as-shipping-disruption-persists"
+   },
+   {
+    "title": "Business Standard: Petronet renews force majeure on LNG supplies as Qatar disruption persists",
+    "url": "https://www.business-standard.com/amp/companies/news/petronet-renews-force-majeure-on-lng-supplies-as-qatar-disruption-persists-126123100681_1.html"
+   }
+  ],
+  "subindustry": "midstream-lng",
+  "summary": "Petronet LNG, India's largest importer of liquefied natural gas, has renewed force majeure notices to its main customers, including GAIL, Indian Oil and Bharat Petroleum. Force majeure is a contract clause that excuses a supplier when events outside its control stop delivery. Petronet has not been told what QatarEnergy can load from January onward, because of fighting in the region and the disruption in the Strait of Hormuz. QatarEnergy had already said it would cut Petronet's 2027 contract volumes by about a third because of damage to its plants. Petronet is offering customers spare capacity at its import terminals and cannot yet estimate the cost.",
+  "tags": []
+ },
+ "2027-01-01-14": {
+  "companies": [],
+  "date": "2027-01-01",
+  "headline": "The world's 50 biggest miners have lost $830 billion in value since February, and smaller ones fared worst",
+  "numbers": [
+   "Value lost since February: $830B, or 30%",
+   "Record combined value: $2.75T",
+   "Gain in January and February: $610B",
+   "Companies ranked 11 to 50: down more than a fifth"
+  ],
+  "order": 14,
+  "sector": "energy-materials",
+  "soWhat": "Mining shares swing more than metal prices because costs are largely fixed, so a small change in price becomes a large change in profit. Diesel and other energy costs also rose in 2026, which squeezes miners even when prices hold. Size helped: the largest groups sell several metals and borrow cheaply, while mid-sized miners often depend on one metal or a few mines. Lower valuations make the smaller companies easier takeover targets for cash-rich rivals. The open question is whether prices for metals such as copper hold up if global growth slows.",
+  "sources": [
+   {
+    "title": "Mining.com via NewsBreak: World's biggest mining companies lose $830 billion after best start in seven years",
+    "url": "https://www.newsbreak.com/news/5101852926479-world-s-biggest-mining-companies-lose-830-billion-after-best-start-in-seven-years"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "The 50 most valuable mining companies have lost a combined $830 billion in market value since the end of February, according to a year-end count by Mining.com. That is 30% of the record $2.75 trillion they were worth at the time. The year had begun with a gain of $610 billion in two months, the strongest start in the seven years of its data. The ten largest companies still finished 2026 slightly ahead. The other 40 lost more than a fifth of their value.",
+  "tags": []
+ },
+ "2027-01-01-15": {
+  "companies": [],
+  "date": "2027-01-01",
+  "headline": "The UK starts its carbon charge on imported steel, aluminum and cement, with the first bills due in 2028",
+  "numbers": [
+   "Iron and steel: £10.33 per tonne of CO2",
+   "Aluminum: £10.43 per tonne of CO2",
+   "First payments: end of May 2028",
+   "Exemption: imports of £50,000 a year or less",
+   "Imports' share of UK cement sales: 32% in 2024"
+  ],
+  "order": 15,
+  "sector": "energy-materials",
+  "soWhat": "British factories already pay for some of their carbon emissions, so cheaper imports from countries without a carbon price could undercut them. The charge is meant to close that gap. UK producers gain some protection, and low-emission foreign suppliers, such as steelmakers that melt scrap in electric furnaces, gain an edge over coal-based rivals. Builders and manufacturers that buy these materials will carry much of the cost. Cement shows why it matters: imports grew from 12% of UK sales in 2008 to 32% in 2024. At these first rates the charge is modest, so its effect depends on where the carbon price goes.",
+  "sources": [
+   {
+    "title": "The Brief: UK carbon border tariffs take effect, with payments from 2028",
+    "url": "https://www.thebrief.news/en/standard/article/53974/uk-carbon-border-tariffs-take-effect-with-payments-from-2028"
+   }
+  ],
+  "subindustry": "metals-mining",
+  "summary": "The UK's carbon border charge began on January 1, covering imported aluminum, cement, fertilizer, hydrogen, and iron and steel. Importers only need to keep records during 2027, and the first payments are due at the end of May 2028. Opening rates are about £10.33 per tonne of carbon dioxide for iron and steel, £10.43 for aluminum and £9.36 for cement. Rates will be reset every three months using the UK carbon market price. Companies importing £50,000 or less of these goods a year are exempt.",
+  "tags": []
+ },
+ "2027-01-01-16": {
+  "companies": [
+   "datadog"
+  ],
+  "date": "2027-01-01",
+  "headline": "Datadog says an intruder used a leaked employee login to read data from some partner customers",
+  "numbers": [
+   "Intrusion detected: December 29, 2026",
+   "Cause: an employee's leaked credentials",
+   "Affected organizations: number not disclosed"
+  ],
+  "order": 16,
+  "sector": "tmt",
+  "soWhat": "Monitoring tools connect to almost every system a company runs, so their access keys are valuable to attackers even when little data is taken. One stolen login at a supplier can open doors at many of its customers, which is why attackers increasingly target software vendors and their resellers. Customers must now spend time replacing keys. Security companies benefit as buyers ask for tighter control of automated access. The main uncertainty is how many organizations were affected, which Datadog has not disclosed.",
+  "sources": [
+   {
+    "title": "TechHelp: Datadog says it contained partner network breach",
+    "url": "https://techhelp.ca/datadog-partner-network-breach/"
+   },
+   {
+    "title": "Yahoo Finance: Stock market today, December 31, 2026",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+   }
+  ],
+  "subindustry": "software-cloud",
+  "summary": "Datadog, which sells software for monitoring computer systems, said it found an intrusion into its partner network on December 29. The company linked it to an employee's leaked credentials. The intruder used Datadog's own access keys to read limited data from some affected organizations. The Information reported that one partner's exposed data included access keys, settings, and users' names and email addresses. Datadog said it has cut off the access, that its core systems were not affected, and that it has told the customers involved. It did not give an exact number.",
+  "tags": []
+ },
+ "2027-01-01-17": {
+  "companies": [
+   "jbs"
+  ],
+  "date": "2027-01-01",
+  "headline": "China's beef import quotas reset, restarting a race among exporters who ran out of room last year",
+  "numbers": [
+   "Australia's 2027 quota: 209,000 tonnes",
+   "Brazil's 2027 quota: about 1.13M tonnes",
+   "Extra tariff above quota in 2026: 55%",
+   "Australia's 2026 quota filled: June"
+  ],
+  "order": 17,
+  "sector": "consumer-retail",
+  "soWhat": "A quota that runs out turns trade into a race. Exporters rush shipments in the first months, which pushes prices down for Chinese buyers early in the year and up later. Meatpackers with cold storage and fast shipping do best. Once the quota is full, the beef moves to other markets, so cattle prices in the US and elsewhere also feel the effect. Chinese cattle farmers, whom the policy is meant to protect, gain most in the second half of the year. The uncertainty is how much demand there will be, since weak consumer spending in China also limits what buyers will take.",
+  "sources": [
+   {
+    "title": "ABC News: Changes for Australian farmers from January 1",
+    "url": "https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692"
+   },
+   {
+    "title": "S&P Global: China, US demand to redirect global beef trade",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/121026-commodities-2027-china-us-demand-to-redirect-global-beef-trade"
+   },
+   {
+    "title": "HS Code Match: China adds 55% tariff on Brazilian beef",
+    "url": "https://hscodematch.com/news/china-adds-55-tariff-on-brazilian-beef-from-oct-1-2026/"
+   }
+  ],
+  "subindustry": "agriculture-food",
+  "summary": "China's annual limits on beef imports reset on January 1, reopening the market to Australian suppliers who used up their 2026 allowance in June. Beef above the quota faced an extra 55% tariff last year. Australia's 2027 quota is 209,000 tonnes. Brazil's allowance, the far larger one, is reported at about 1.13 million tonnes, and its 2026 quota was filled by the end of September. Analysts at S&P Global expect both countries to ship early, with Brazil's quota possibly full by July or August.",
+  "tags": []
+ },
+ "2027-01-01-18": {
+  "companies": [
+   "novo-nordisk",
+   "eli-lilly"
+  ],
+  "date": "2027-01-01",
+  "headline": "Novo Nordisk's US list price cut of up to 50% for Wegovy and Ozempic reaches its start date",
+  "numbers": [
+   "New list price: $675 a month",
+   "Wegovy cut: about 50%",
+   "Ozempic cut: about 35%",
+   "Medicare negotiated price: $274 a month"
+  ],
+  "order": 18,
+  "sector": "healthcare",
+  "soWhat": "A list price is the starting point before the discounts that drugmakers give insurers and pharmacy middlemen, so cutting it does not reduce Novo's income by the same amount. The patients who gain most are those with high deductibles or coinsurance, whose bills are tied to the list price. Pharmacy benefit managers that earn fees linked to list prices could lose some income. The move also narrows the gap between US and foreign prices, a political target. The open question is whether lower prices bring in enough new patients to make up for lower revenue on each prescription.",
+  "sources": [
+   {
+    "title": "CBS News: Novo Nordisk to slash Wegovy prices by 50%, Ozempic by 35%",
+    "url": "https://www.cbsnews.com/news/wegovy-ozempic-novo-nordisk-price-cut-january-2027"
+   },
+   {
+    "title": "The Boston Report: Medicare negotiated prices on 15 more drugs start January 1",
+    "url": "https://thebostonreport.com/2027/01/01/medicare-2027-drug-prices"
+   }
+  ],
+  "subindustry": "pharma-biotech",
+  "summary": "Novo Nordisk set January 1 as the date for cutting the US list price of Wegovy, Ozempic and Rybelsus to $675 a month. The change, announced in February 2026, is about 50% for Wegovy and 35% for Ozempic. It does not alter the lower prices Novo already charges people who pay cash directly. The same day, Medicare's negotiated price for the three drugs started at $274 a month. Novo faces strong competition from Eli Lilly's Mounjaro and Zepbound.",
+  "tags": []
+ },
+ "2027-01-01-19": {
+  "companies": [],
+  "date": "2027-01-01",
+  "headline": "Minimum wages rise in 16 US states, adding about $4.3 billion a year to pay in shops, restaurants and care",
+  "numbers": [
+   "States raising the minimum wage: 16",
+   "Workers affected: over 6.6M",
+   "Added pay: about $4.3B a year",
+   "Michigan: $13.73 to $15 an hour",
+   "Federal minimum: $7.25, unchanged since 2009"
+  ],
+  "order": 19,
+  "sector": "consumer-retail",
+  "soWhat": "Stores, restaurants and care providers employ many of the lowest-paid workers, and labor is one of their largest costs. Large chains can absorb the increase through scale, automation and small price rises, and several already pay above the minimum. Independent restaurants and franchise owners have thinner margins, so they feel it more, especially after a year of many franchisee bankruptcies. There is a partial offset, because low-paid workers tend to spend extra income quickly and locally. The open question is how much of the cost reaches shoppers in the form of higher prices.",
+  "sources": [
+   {
+    "title": "WSMV: Minimum wage is going up in these 16 states on New Year's Day",
+    "url": "https://www.wsmv.com/2026/12/29/minimum-wage-is-going-up-these-16-states-new-years-day/?outputType=amp"
+   },
+   {
+    "title": "Funder Intel: Today's stories that matter, January 1, 2027",
+    "url": "https://www.funderintel.com/post/todays-stories-that-matter-january-1-2027"
+   }
+  ],
+  "subindustry": "retail-ecommerce",
+  "summary": "Sixteen US states raised their minimum wages on January 1, lifting pay for more than 6.6 million workers, according to the Economic Policy Institute. The increases add up to about $4.3 billion a year, or roughly $645 per affected worker. Michigan made the largest jump, from $13.73 to $15 an hour. Washington has the highest state rate at $17.73. The federal minimum has been $7.25 since 2009 and still applies in 20 states.",
+  "tags": []
+ },
+ "2027-01-01-20": {
+  "companies": [],
+  "date": "2027-01-01",
+  "headline": "New York adopts its own stablecoin rules so that issuers can stay under state supervision",
+  "numbers": [
+   "Takes effect: January 18, 2027",
+   "Transition for existing licensees: one year",
+   "Adopted: December 30, 2026"
+  ],
+  "order": 20,
+  "sector": "financial-services",
+  "soWhat": "The federal law lets states keep supervising issuers if their rules are close enough to the national standard. New York wants to remain a home for the industry, so it moved before the deadline. The limit on custodians addresses a real weakness: if the one bank holding an issuer's reserves fails, holders can rush to cash out. Banks and trust companies that hold reserves could gain business as issuers spread their money around. Smaller issuers face higher fixed costs, which favors large ones. The remaining step is federal certification that New York's rules are similar enough.",
+  "sources": [
+   {
+    "title": "New York Department of Financial Services: press release, December 30, 2026",
+    "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230"
+   }
+  ],
+  "subindustry": "payments-fintech",
+  "summary": "New York's financial regulator adopted a stablecoin regulation on December 30 that takes effect on January 18, the same day as the federal GENIUS Act. Stablecoins are digital tokens designed to hold a steady value, usually one dollar. The rule limits how much of an issuer's reserves one custodian can hold and requires formal risk management programs. Existing requirements on reserve assets, redemption and independent audits stay in place. Issuers already licensed in New York have one year to comply fully.",
+  "tags": []
+ }
+}

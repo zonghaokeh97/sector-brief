@@ -1,0 +1,249 @@
+{
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "extra": [
+   {
+    "answer": 2,
+    "explanation": "Few companies make the large substrates that AI chips need, so funding the plants secures supply ahead of rivals. The reported plan is about $6.8 billion, with production from 2029.",
+    "id": "2027-01-01:x01",
+    "kind": "today",
+    "options": [
+     "Lower electricity costs at its own data centers",
+     "Ownership of the supplier's phone business",
+     "Priority access to a part that few companies can make",
+     "Permission to sell more chips to China"
+    ],
+    "prompt": "Nvidia reportedly wants to pay for a supplier's substrate factories. What does it gain that a normal purchase order would not give?",
+    "sector": "tmt",
+    "storyId": "2027-01-01-07",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Petronet used the clause because Qatari loadings are uncertain. The contract continues, but customers must find gas elsewhere for now. It does not lower prices or cancel the agreement.",
+    "id": "2027-01-01:x02",
+    "kind": "today",
+    "options": [
+     "It excuses the supplier when events outside its control stop delivery",
+     "It lets the buyer demand gas at a lower price",
+     "It ends the contract for good",
+     "It forces the government to replace the missing gas"
+    ],
+    "prompt": "What does a force majeure notice do in a gas supply contract?",
+    "sector": "energy-materials",
+    "storyId": "2027-01-01-13",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 3,
+    "explanation": "Coinsurance and deductibles are often based on the list price, so a lower list price cuts those bills. Cash prices did not change, and a fixed copay stays the same whatever the list price is.",
+    "id": "2027-01-01:x03",
+    "kind": "today",
+    "options": [
+     "Patients who already pay Novo's lower cash price",
+     "Patients whose insurance charges a small fixed copay",
+     "Patients in countries outside the US",
+     "Patients whose costs are a percentage of the list price"
+    ],
+    "prompt": "Novo Nordisk cut the list price of Wegovy by about 50%. Which patients benefit most directly?",
+    "sector": "healthcare",
+    "storyId": "2027-01-01-18",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 1,
+    "explanation": "Only the beef that arrives before the quota fills avoids the extra tariff, which was 55% in 2026. Analysts expect Brazil and Australia to ship early in 2027, with Brazil's quota possibly full by July or August.",
+    "id": "2027-01-01:x04",
+    "kind": "today",
+    "options": [
+     "They wait until December to ship",
+     "They ship as much as possible early in the year",
+     "They stop selling to that country",
+     "They ask buyers to pay the previous year's tariff"
+    ],
+    "prompt": "An annual import quota is filled in June, and a high extra tariff applies after that. How do exporters usually respond the next year?",
+    "sector": "consumer-retail",
+    "storyId": "2027-01-01-17",
+    "subindustry": "agriculture-food"
+   },
+   {
+    "answer": 2,
+    "explanation": "Synergy Research put their shares at 26%, 19% and 16% in the third quarter of 2026, or about 61% together. The rest goes to companies such as Alibaba, Oracle and CoreWeave.",
+    "id": "2027-01-01:x05",
+    "kind": "profile",
+    "options": [
+     "About 20%",
+     "About 40%",
+     "About 60%",
+     "About 90%"
+    ],
+    "prompt": "About how much of global cloud infrastructure spending goes to Amazon, Microsoft and Google together?",
+    "sector": "tmt",
+    "storyId": null,
+    "subindustry": "software-cloud"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explanation": "Chips made up $74.45 billion of $141.3 billion, or about 53%. Three quarters is tempting because chips supplied 74.6% of the growth in full-year exports, but that measures the increase and not the share of the total.",
+    "id": "2027-01-01:q01",
+    "kind": "today",
+    "options": [
+     "About one tenth",
+     "Just over half",
+     "About one quarter",
+     "About three quarters"
+    ],
+    "prompt": "Roughly what share of South Korea's December 2026 exports came from chips?",
+    "sector": "tmt",
+    "storyId": "2027-01-01-01",
+    "subindustry": "semiconductors"
+   },
+   {
+    "answer": 0,
+    "explanation": "Yamal needs special icebreaking ships, and longer routes mean each ship delivers fewer cargoes a year. Kpler expects 14.4 million tonnes in 2027, against 19.8 million without the limits. The ban covers imports into Europe and does not stop production.",
+    "id": "2027-01-01:q02",
+    "kind": "today",
+    "options": [
+     "Too few icebreaking tankers exist for the longer trips",
+     "Asian terminals cannot accept gas from Arctic plants",
+     "The EU ban also stops Yamal from producing gas",
+     "Asian buyers must pay the EU's carbon charge"
+    ],
+    "prompt": "The EU has banned Russian LNG. Why is the Yamal plant likely to export less, even if buyers in Asia want the gas?",
+    "sector": "energy-materials",
+    "storyId": "2027-01-01-05",
+    "subindustry": "midstream-lng"
+   },
+   {
+    "answer": 2,
+    "explanation": "The company blamed weak sales and difficult financing. A restructuring cuts what is owed, but a developer still needs cash from selling homes to pay the rest. No payment ban or jump in Chinese interest rates was involved.",
+    "id": "2027-01-01:q03",
+    "kind": "today",
+    "options": [
+     "Foreign lenders refused to take part in the first deal",
+     "Interest rates in China rose too quickly",
+     "Lower debt does not save a builder whose home sales keep falling",
+     "The government banned payments to foreign investors"
+    ],
+    "prompt": "Country Garden stopped paying foreign debt one year after restructuring it. What does this show about the Chinese property crisis?",
+    "sector": "infrastructure-logistics",
+    "storyId": "2027-01-01-02",
+    "subindustry": "real-estate-construction"
+   },
+   {
+    "answer": 0,
+    "explanation": "Regulators assigned the cost of growth to the customers creating it, and the largest users must also make upfront payments. Homes are not cheaper to serve: they recover only about 85% of the costs assigned to them.",
+    "id": "2027-01-01:q04",
+    "kind": "today",
+    "options": [
+     "Customers whose demand causes new building should pay for it",
+     "Data centers use less reliable power than homes",
+     "Homes are cheaper to connect to the power grid than large users",
+     "Federal law sets a higher price for technology companies"
+    ],
+    "prompt": "An Arizona utility raised rates 43% for data centers and about 10% for homes. What is the main logic?",
+    "sector": "energy-materials",
+    "storyId": "2027-01-01-09",
+    "subindustry": "power-utilities"
+   },
+   {
+    "answer": 1,
+    "explanation": "Total sales rose by only 3,338 vehicles while overseas sales grew by about 800,000, so sales in China must have dropped by a similar amount. Overseas markets now make up about 40% of BYD's sales, up from about 23%.",
+    "id": "2027-01-01:q05",
+    "kind": "today",
+    "options": [
+     "Its overseas factories stopped exporting to China",
+     "Its sales inside China fell sharply",
+     "It raised prices in every market",
+     "It stopped selling plug-in hybrid cars"
+    ],
+    "prompt": "BYD's total sales were flat in 2026 while its overseas sales rose 76.5%. What must have happened?",
+    "sector": "advanced-industries",
+    "storyId": "2027-01-01-10",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Rare earth magnets go into most electric motors, and Chinese export controls disrupted car production in 2025. Weaker demand or tariffs in China would hurt sales there, but they would not stop factories in other countries.",
+    "id": "2027-01-01:q06",
+    "kind": "today",
+    "options": [
+     "Lower demand from Chinese car buyers",
+     "Higher import tariffs on cars sold in China",
+     "Negative coverage in Chinese state media",
+     "Limits on exports of rare earth materials"
+    ],
+    "prompt": "A US carmaker earns a large share of its revenue in China and buys electric motors that use Chinese rare earth magnets. Beijing promises retaliation for a US car ban. Which exposure could halt its production worldwide?",
+    "sector": "advanced-industries",
+    "storyId": "2027-01-01-04",
+    "subindustry": "automotive-mobility"
+   },
+   {
+    "answer": 3,
+    "explanation": "Assembly lines save time by repeating the same steps. Pierce offers more than 200,000 options, and trouble with its new line contributed to a 20% drop in third-quarter output. Fewer paint colors would help a little, but the larger problem is variety across thousands of parts.",
+    "id": "2026-12-26:q06",
+    "kind": "review",
+    "options": [
+     "Whether it raises its prices again",
+     "Whether it wins even more new orders",
+     "Whether it paints its trucks in fewer shades of red",
+     "Whether it can standardize parts and steps enough for the line to flow"
+    ],
+    "prompt": "A truck maker with a long waiting list builds an assembly line to speed up, but almost every order is custom. Which factor matters most for whether output rises?",
+    "sector": "advanced-industries",
+    "storyId": "2026-12-26-13",
+    "subindustry": "industrial-machinery"
+   },
+   {
+    "answer": 2,
+    "explanation": "List prices overstate what drugmakers receive, because insurers had already negotiated rebates. Measured against what Medicare actually paid, savings on the 15 drugs are put at 44%, well below the headline cuts on many of them.",
+    "id": "2026-12-28:q05",
+    "kind": "review",
+    "options": [
+     "Medicare patients are not allowed to use the drug",
+     "The new price applies only to drugs sold in hospitals",
+     "It was already paying large rebates off the list price",
+     "The government repays drugmakers for the difference"
+    ],
+    "prompt": "Medicare's new price for Ozempic is 71% below the list price. Why is the real loss of revenue for the drugmaker smaller than 71%?",
+    "sector": "healthcare",
+    "storyId": "2026-12-28-12",
+    "subindustry": "pharma-biotech"
+   },
+   {
+    "answer": 3,
+    "explanation": "The loans last for years and are hard to sell quickly, while investors can ask to leave every quarter. Ares received requests for 11.9% of shares and paid out 5%. Without a limit, the fund might have to sell loans at low prices and hurt those who stay.",
+    "id": "2026-12-29:q04",
+    "kind": "review",
+    "options": [
+     "The fund earns too much interest on its loans",
+     "Regulators ban individuals from selling fund shares",
+     "Investors want to put in more money than it can lend",
+     "Investors can ask for cash faster than its loans can be sold"
+    ],
+    "prompt": "A private credit fund limits withdrawals to 5% of its shares each quarter. What problem is the limit designed to solve?",
+    "sector": "financial-services",
+    "storyId": "2026-12-29-15",
+    "subindustry": "asset-wealth"
+   },
+   {
+    "answer": 1,
+    "explanation": "Property is usually bought with borrowed money and compared with safer investments. When both borrowing costs and bond returns rise, buyers need more income per dollar invested, so the price of the same rent falls. That is why real estate depends so heavily on interest rates.",
+    "id": "2027-01-01:q10",
+    "kind": "profile",
+    "options": [
+     "Tenants pay rent later when rates are high",
+     "Buyers need a higher return, so they pay less for the same rent",
+     "Construction costs fall, so the building can be replaced more cheaply",
+     "Property taxes rise automatically with interest rates"
+    ],
+    "prompt": "Why does the value of an office building usually fall when interest rates rise, even if its rent stays the same?",
+    "sector": "infrastructure-logistics",
+    "storyId": null,
+    "subindustry": "real-estate-construction"
+   }
+  ]
+ }
+}

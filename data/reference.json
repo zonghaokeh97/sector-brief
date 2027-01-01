@@ -2397,6 +2397,22 @@
    "ticker": "NYSE: CHWY",
    "updated": "2026-12-09"
   },
+  "china-evergrande": {
+   "businessModel": "Built and sold homes across China using heavy borrowing and advance payments; its Hong Kong parent is in liquidation and its main mainland unit was declared bankrupt on December 31, 2026.",
+   "competitors": [
+    "Country Garden",
+    "China Vanke",
+    "Poly Developments",
+    "Sunac"
+   ],
+   "hq": "Guangzhou, China",
+   "name": "China Evergrande Group",
+   "sector": "infrastructure-logistics",
+   "size": "Liabilities ~$300B at its 2021 default; claims on main unit Hengda ~1.2T yuan (2026)",
+   "subindustry": "real-estate-construction",
+   "ticker": "Delisted from HKEX in August 2025 (in liquidation)",
+   "updated": "2027-01-01"
+  },
   "china-mineral-resources-group": {
    "businessModel": "Negotiates and buys iron ore on behalf of Chinese steel mills, using their combined demand to seek better prices and terms from miners.",
    "competitors": [
@@ -2900,6 +2916,23 @@
    "subindustry": "retail-ecommerce",
    "ticker": "NASDAQ: COST",
    "updated": "2026-12-11"
+  },
+  "country-garden": {
+   "businessModel": "Builds and sells apartments, mainly in smaller Chinese cities, and has relied on buyers' advance payments and debt to fund construction.",
+   "competitors": [
+    "China Vanke",
+    "Poly Developments",
+    "China Overseas Land",
+    "Longfor",
+    "Sunac"
+   ],
+   "hq": "Foshan, China",
+   "name": "Country Garden",
+   "sector": "infrastructure-logistics",
+   "size": "Borrowings 142.66B yuan; cash 5.74B yuan (June 2026)",
+   "subindustry": "real-estate-construction",
+   "ticker": "HKEX: 2007",
+   "updated": "2027-01-01"
   },
   "covetrus": {
    "businessModel": "Distributes drugs, vaccines and supplies to veterinary clinics and sells practice-management software and pharmacy services.",
@@ -6117,6 +6150,23 @@
    "ticker": "NASDAQ: LSTR",
    "updated": "2026-10-29"
   },
+  "leapmotor": {
+   "businessModel": "Designs and sells low- to mid-priced electric and range-extended cars, making many key parts itself to keep costs down, and sells abroad through a venture with Stellantis.",
+   "competitors": [
+    "BYD",
+    "Xpeng",
+    "Geely",
+    "Xiaomi",
+    "Nio"
+   ],
+   "hq": "Hangzhou, China",
+   "name": "Leapmotor",
+   "sector": "advanced-industries",
+   "size": "1,003,337 vehicles delivered in 2026",
+   "subindustry": "automotive-mobility",
+   "ticker": "HKEX: 9863",
+   "updated": "2027-01-01"
+  },
   "lennar": {
    "businessModel": "Buys land, builds and sells new single-family homes across the US, and earns extra income from mortgage and title services for its buyers.",
    "competitors": [
@@ -8195,6 +8245,22 @@
    "ticker": "Private (SAP in exclusive talks to acquire)",
    "updated": "2026-12-22"
   },
+  "pinnacle-west": {
+   "businessModel": "Owns Arizona Public Service, a regulated utility that generates and delivers electricity and earns an allowed return, now 9.5%, on what it invests in plants and wires.",
+   "competitors": [
+    "Salt River Project",
+    "Tucson Electric Power (Fortis)",
+    "NV Energy",
+    "Xcel Energy"
+   ],
+   "hq": "Phoenix, Arizona, USA",
+   "name": "Pinnacle West (Arizona Public Service)",
+   "sector": "energy-materials",
+   "size": "Revenue ~$5B (approx., 2024)",
+   "subindustry": "power-utilities",
+   "ticker": "NYSE: PNW",
+   "updated": "2027-01-01"
+  },
   "pjm-interconnection": {
    "businessModel": "Runs the high-voltage grid and the wholesale power and capacity markets in its region, covering its costs with fees on the companies that use them.",
    "competitors": [
@@ -9039,6 +9105,23 @@
    "subindustry": "software-cloud",
    "ticker": "NYSE: CRM",
    "updated": "2026-10-25"
+  },
+  "samsung-electro-mechanics": {
+   "businessModel": "Makes electronic components and sells them to device, server and car makers: ceramic capacitors, camera modules and the package substrates that connect chips to circuit boards.",
+   "competitors": [
+    "Murata Manufacturing",
+    "Ibiden",
+    "Unimicron",
+    "LG Innotek",
+    "Shinko Electric"
+   ],
+   "hq": "Suwon, South Korea",
+   "name": "Samsung Electro-Mechanics",
+   "sector": "tmt",
+   "size": "Revenue ~KRW 10T (approx., 2024)",
+   "subindustry": "semiconductors",
+   "ticker": "KRX: 009150",
+   "updated": "2027-01-01"
   },
   "samsung-electronics": {
    "businessModel": "Sells memory chips, contract chip manufacturing, smartphones, TVs and appliances; memory is the largest profit source when prices are high.",
@@ -11997,7 +12080,7 @@
     "Defense primes: Lockheed Martin, RTX, Northrop Grumman, General Dynamics, BAE Systems",
     "Structure: concentrated at the top, with high barriers from certification and security rules"
    ],
-   "profileUpdated": "2026-10-31",
+   "profileUpdated": "2027-01-01",
    "sector": "advanced-industries",
    "segments": {
     "items": [
@@ -12068,6 +12151,10 @@
     {
      "kind": "headwind",
      "text": "US defense spending fell 7.5% in 2025, and budget fights can delay awards."
+    },
+    {
+     "kind": "tailwind",
+     "text": "The final US defense policy bill for fiscal 2027 authorizes about $1.14T for national defense."
     }
    ],
    "valueChain": [
@@ -12138,8 +12225,8 @@
     },
     {
      "label": "FAO Food Price Index",
-     "note": "Sep 2026, +5.8% on a year earlier, highest since late 2022 · FAO",
-     "value": "136.0"
+     "note": "Nov 2026, +5.4% on a year earlier but down for a second month · FAO",
+     "value": "132.0"
     }
    ],
    "kpis": [
@@ -12162,7 +12249,7 @@
     "Seeds and crop protection: Bayer, Corteva, Syngenta",
     "Structure: millions of farms in the middle, with concentrated suppliers and buyers on either side"
    ],
-   "profileUpdated": "2026-11-10",
+   "profileUpdated": "2027-01-01",
    "sector": "consumer-retail",
    "segments": {
     "items": [
@@ -12306,9 +12393,9 @@
      "value": "<25% / >50%"
     },
     {
-     "label": "Retail share of AUM growth",
-     "note": "2020-2025 · BCG",
-     "value": "~61%"
+     "label": "Global ETF assets",
+     "note": "Record, Aug 2026, up about 21% in eight months · ETFGI",
+     "value": "~$24T"
     }
    ],
    "kpis": [
@@ -12331,7 +12418,7 @@
     "Wealth platforms: Morgan Stanley, UBS, Charles Schwab",
     "Concentrated at the top, with thousands of smaller boutique managers"
    ],
-   "profileUpdated": "2026-11-10",
+   "profileUpdated": "2027-01-01",
    "sector": "financial-services",
    "segments": {
     "items": [
@@ -12466,7 +12553,7 @@
     },
     {
      "label": "Global EV sales",
-     "note": "2025, up 20%, over 20% of sales · Benchmark Mineral Intelligence",
+     "note": "2025, up 20%; 19.9M in Jan-Nov 2026, up 5% · Benchmark Mineral Intelligence",
      "value": "~20.7M"
     },
     {
@@ -12496,17 +12583,17 @@
     "Top suppliers: Bosch, Denso, ZF, Magna, CATL (batteries)",
     "Structure: a handful of global automakers sitting on top of a deep supplier pyramid"
    ],
-   "profileUpdated": "2026-11-04",
+   "profileUpdated": "2027-01-01",
    "sector": "advanced-industries",
    "segments": {
     "items": [
      {
-      "growth": "fast",
+      "growth": "falling",
       "leaders": "BYD · Geely · Tesla",
       "name": "China",
       "share": "~62%",
       "sharePct": 62,
-      "what": "12.9M EVs sold, the world's largest EV market."
+      "what": "12.9M EVs sold in 2025, the world's largest market, but sales fell about 12% in January to November 2026."
      },
      {
       "growth": "fast",
@@ -12514,15 +12601,15 @@
       "name": "Europe",
       "share": "~21%",
       "sharePct": 21,
-      "what": "4.3M EVs, up 33% on the year."
+      "what": "4.3M EVs in 2025, and already about 5.0M in January to November 2026, up 32%."
      },
      {
-      "growth": "slow",
+      "growth": "falling",
       "leaders": "Tesla · GM · Ford",
       "name": "North America",
       "share": "~9%",
       "sharePct": 9,
-      "what": "1.8M EVs, down 4% on the year."
+      "what": "1.8M EVs in 2025; about 1.4M in January to November 2026, down 18%."
      }
     ],
     "title": "Share of global EV sales by region, 2025 (calculated from Benchmark volumes)"
@@ -12544,7 +12631,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Global EV sales reached about 20.7M in 2025, led by China and a rebound in Europe."
+     "text": "Global EV sales reached 19.9M in January to November 2026, up 5%, with Europe up 32% while China and North America fell."
     },
     {
      "kind": "tailwind",
@@ -12560,7 +12647,7 @@
     },
     {
      "kind": "headwind",
-     "text": "Tariffs on imported vehicles, parts and steel raise costs."
+     "text": "Tariffs on imported vehicles, parts and steel raise costs, and a new US law keeps Chinese cars out until at least 2042."
     },
     {
      "kind": "headwind",
@@ -12634,8 +12721,8 @@
     },
     {
      "label": "US bank assets",
-     "note": "FDIC-insured banks, 2025 approx. · FDIC",
-     "value": "~$24T"
+     "note": "FDIC-insured banks, end of 2025 · FDIC",
+     "value": "~$25T"
     }
    ],
    "kpis": [
@@ -12659,7 +12746,7 @@
     "Global: HSBC, BNP Paribas, MUFG, ICBC (largest by assets)",
     "The four largest US banks hold roughly 40% of US deposits"
    ],
-   "profileUpdated": "2026-11-09",
+   "profileUpdated": "2027-01-01",
    "sector": "financial-services",
    "segments": {
     "items": [
@@ -12707,7 +12794,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Banks earned a record of about $1.3 trillion in 2025, up 7% on 2024, helped by higher-rate margins and low credit losses."
+     "text": "Banks earned a record of about $1.3 trillion in 2025, up 7% on 2024, and US banks earned $84.8 billion in the third quarter of 2026 (FDIC)."
     },
     {
      "kind": "tailwind",
@@ -12817,7 +12904,7 @@
     "Organic sales growth split into price and volume",
     "Gross margin: about 35-50%",
     "Comparable operating margin: about 33% at Coca-Cola, Q3 2026",
-    "Market share by category",
+    "Market share by category (the Coke brand holds ~18.5% of US soda volume, 2025, Beverage Digest)",
     "Advertising spend as % of sales"
    ],
    "marketSize": {
@@ -12834,7 +12921,7 @@
     "Packaging suppliers: Crown, Ball, Silgan, Amcor",
     "Structure: big brands dominate shelf space, but retailers hold growing bargaining power"
    ],
-   "profileUpdated": "2026-10-28",
+   "profileUpdated": "2027-01-01",
    "sector": "consumer-retail",
    "segments": {
     "items": [
@@ -12976,9 +13063,9 @@
      "value": "~58%"
     },
     {
-     "label": "Global machinery production",
-     "note": "Change in 2024 · industry survey",
-     "value": "-2.1%"
+     "label": "Caterpillar order backlog",
+     "note": "End of Q3 2026, up about 96% on a year earlier · company filing",
+     "value": "~$78B"
     }
    ],
    "kpis": [
@@ -13001,7 +13088,7 @@
     "Electrical and power equipment: Eaton, Schneider Electric, Vertiv",
     "Structure: fragmented across niches, each often led by 2-3 global players"
    ],
-   "profileUpdated": "2026-10-29",
+   "profileUpdated": "2027-01-01",
    "sector": "advanced-industries",
    "segments": {
     "items": [
@@ -13057,11 +13144,11 @@
     },
     {
      "kind": "tailwind",
-     "text": "Record backlogs let makers raise prices; Caterpillar's pricing added $663 million in a quarter."
+     "text": "Record backlogs let makers raise prices; Caterpillar's reached about $78 billion at the end of Q3 2026."
     },
     {
      "kind": "tailwind",
-     "text": "Reshoring and US factory investment support domestic demand."
+     "text": "Reshoring and US factory investment support demand, and German machine-tool orders rose 24% in the third quarter of 2026 (VDW)."
     },
     {
      "kind": "headwind",
@@ -13150,18 +13237,18 @@
     },
     {
      "label": "US P&C combined ratio",
-     "note": "2025, best in a decade; AM Best projects 96.9 for 2026",
+     "note": "2025, best in a decade; also 92.9 in the first nine months of 2026 · AM Best",
      "value": "92.9"
     },
     {
      "label": "Global premium growth (real)",
-     "note": "2026 and 2027 forecast · Swiss Re Institute, Nov 2025",
-     "value": "~2.3% a year"
+     "note": "2026, recovering to ~1.8% a year in 2027-28 · Swiss Re Institute, sigma 5/2026",
+     "value": "~0.8%"
     }
    ],
    "kpis": [
     "Combined ratio: below 100% means underwriting profit",
-    "US P&C combined ratio: 92.9 in 2025 (AM Best)",
+    "US P&C combined ratio: 92.9 in 2025 and in the first nine months of 2026 (AM Best)",
     "Net premiums written growth",
     "Return on equity: about 10-15% for good insurers",
     "Catastrophe losses per quarter"
@@ -13180,7 +13267,7 @@
     "Reinsurance: Munich Re, Swiss Re, Berkshire Hathaway",
     "Structure: fragmented globally, with specialty niches led by a few experts"
    ],
-   "profileUpdated": "2026-11-08",
+   "profileUpdated": "2027-01-01",
    "sector": "financial-services",
    "segments": {
     "items": [
@@ -13263,7 +13350,7 @@
     },
     {
      "kind": "headwind",
-     "text": "Commercial pricing is softening after several strong years, and AM Best expects the US combined ratio to rise to 96.9 in 2026."
+     "text": "Prices are softening: median catastrophe reinsurance rates fell about 15% at the January 2027 renewals (Marsh)."
     },
     {
      "kind": "headwind",
@@ -13326,8 +13413,8 @@
     },
     {
      "label": "Global ad spend",
-     "note": "2025 forecast · WARC",
-     "value": "~$1.17T"
+     "note": "2026 forecast, up 12.5%; ~$1.46T expected in 2027 · WARC, Dec 2026",
+     "value": "~$1.35T"
     }
    ],
    "kpis": [
@@ -13350,7 +13437,7 @@
     "Dating: Match Group (Tinder, Hinge) leads; Bumble and Grindr follow",
     "Structure: winner-take-most from network effects"
    ],
-   "profileUpdated": "2026-11-03",
+   "profileUpdated": "2027-01-01",
    "sector": "tmt",
    "segments": {
     "items": [
@@ -13482,21 +13569,21 @@
     },
     {
      "label": "US growth, third quarter",
-     "note": "2026 · US data reported Oct 2026",
-     "value": "3.4%"
+     "note": "Annualized, 2026, third estimate · BEA",
+     "value": "4.3%"
     },
     {
      "label": "US inflation and Fed policy rate",
-     "note": "September inflation and rate held on Oct 28-29, 2026 · BLS, Federal Reserve",
-     "value": "3.6% / 3.75-4%"
+     "note": "November inflation, and the rate after the December 9, 2026 rise · BLS, Federal Reserve",
+     "value": "3.7% / 4-4.25%"
     }
    ],
    "kpis": [
-    "Fed policy rate: 3.75% to 4%",
-    "US CPI inflation: 3.6% (Sept 2026)",
-    "US GDP growth: 3.4% (Q3 2026)",
-    "Eurozone manufacturing PMI: 52.7 (50 = no change)",
-    "Brent crude: about $106 (Nov 2, 2026)"
+    "Fed policy rate: 4% to 4.25% (Dec 2026)",
+    "US CPI inflation: 3.7% (Nov 2026)",
+    "US GDP growth: 4.3% (Q3 2026)",
+    "10-year US Treasury yield: about 5.2% (end of 2026)",
+    "Brent crude: about $90 (Dec 31, 2026)"
    ],
    "marketSize": {
     "global": "~$115T+",
@@ -13511,7 +13598,7 @@
     "Fiscal and trade policy: US Treasury and Commerce, EU Commission, China's State Council",
     "Multilaterals: IMF, World Bank, OECD, IEA"
    ],
-   "profileUpdated": "2026-11-02",
+   "profileUpdated": "2027-01-01",
    "sector": "macro",
    "segments": {
     "items": [
@@ -13555,23 +13642,23 @@
    "trendsThreats": [
     {
      "kind": "headwind",
-     "text": "The Iran conflict has pushed Brent above $100 and kept shipping through Hormuz far below normal."
+     "text": "The Iran conflict has kept shipping through Hormuz far below normal, and Brent ended 2026 at about $90, up about 48% for the year."
     },
     {
      "kind": "headwind",
-     "text": "US inflation is 3.6%, so the Fed is debating further hikes rather than cuts."
+     "text": "US inflation was 3.7% in November, and the Fed raised rates in September and December and signals more rises in 2027."
     },
     {
      "kind": "headwind",
-     "text": "A sharp fall in AI-linked stocks hit the Nasdaq in October, its worst month since March 2025."
+     "text": "US stocks fell in each of the last four months of 2026, and the S&P 500 ended the year up only 6.1%."
     },
     {
      "kind": "tailwind",
-     "text": "US growth of 3.4% in the third quarter shows the economy is still expanding."
+     "text": "US growth of 4.3% in the third quarter shows the economy is still expanding."
     },
     {
-     "kind": "tailwind",
-     "text": "Eurozone factory activity (PMI 52.7) and UK output are expanding."
+     "kind": "headwind",
+     "text": "China's factory activity shrank for a third month in December, with small companies falling further behind."
     },
     {
      "kind": "tailwind",
@@ -13597,7 +13684,7 @@
      "revenue": "Who gains: companies with pricing power that can raise prices faster than costs.",
      "takeaway": {
       "label": "Sticky",
-      "why": "US inflation held at 3.6% in September, well above the Fed's 2% goal."
+      "why": "US inflation was still 3.7% in November 2026, well above the Fed's 2% goal."
      },
      "what": "Rising costs pass through to consumer prices, measured by CPI and PCE."
     },
@@ -13607,8 +13694,8 @@
      "players": "Federal Reserve · ECB · Bank of England · Bank of Japan",
      "revenue": "Who gains: savers and banks earning wider spreads when rates are high.",
      "takeaway": {
-      "label": "Hikes on the table",
-      "why": "The Fed held at 3.75% to 4% in a 10-2 vote with two members wanting a hike."
+      "label": "Rates are rising",
+      "why": "The Fed raised its rate to 4% to 4.25% in December 2026, its second increase of the year."
      },
      "what": "Central banks raise or cut policy rates to cool or support the economy."
     },
@@ -13641,13 +13728,13 @@
    "keyFigures": [
     {
      "label": "Global media and entertainment revenue",
-     "note": "2024, up 5.5%, forecast ~$3.5T by 2029 · PwC Global Entertainment & Media Outlook 2025-2029",
-     "value": "~$2.9T"
+     "note": "2025, up 5.3%, forecast ~$4.2T by 2030 · PwC Outlook 2026-30",
+     "value": "~$3.5T"
     },
     {
      "label": "Global streaming revenue",
-     "note": "2025, incl. ads; subscriptions ~$157B, up 14% · Ampere Analysis",
-     "value": "~$177B"
+     "note": "2026 forecast, incl. ads; subscriptions ~$175B · Ampere Analysis, Dec 2026",
+     "value": "~$198B"
     },
     {
      "label": "Ad-supported share of streaming subscription revenue",
@@ -13655,9 +13742,9 @@
      "value": "~28%"
     },
     {
-     "label": "Advertising growth forecast",
-     "note": "To 2029, vs ~2% for consumer spending · PwC",
-     "value": "~6.1% a year"
+     "label": "Global advertising revenue",
+     "note": "2025, forecast ~$1.4T by 2030 · PwC Outlook 2026-30",
+     "value": ">$1T"
     }
    ],
    "kpis": [
@@ -13680,7 +13767,7 @@
     "Music and games: Universal Music, Sony, Tencent, Electronic Arts",
     "Structure: a few global platforms with scale, many smaller services that are bundling or being bought"
    ],
-   "profileUpdated": "2026-11-09",
+   "profileUpdated": "2027-01-01",
    "sector": "tmt",
    "segments": {
     "items": [
@@ -13691,8 +13778,8 @@
       "leaders": "Netflix · Disney · Amazon Prime Video",
       "name": "Subscription video",
       "revenue": "Monthly subscription fees, lifted by price rises and password-sharing limits.",
-      "share": "~89%",
-      "sharePct": 89,
+      "share": "~88%",
+      "sharePct": 88,
       "takeaway": {
        "label": "Largest profit pool",
        "why": "A fixed content budget spread over more subscribers lifts margins, so scale wins."
@@ -13705,8 +13792,8 @@
       "leaders": "YouTube · Netflix · Roku",
       "name": "Streaming advertising",
       "revenue": "Ad sales priced per thousand views, on free and lower-priced tiers.",
-      "share": "~11%",
-      "sharePct": 11,
+      "share": "~12%",
+      "sharePct": 12,
       "takeaway": {
        "label": "Fast growing",
        "why": "Ad tiers grew from under 5% to 28% of subscription revenue in five years."
@@ -13726,7 +13813,7 @@
       "what": "Cinema tickets, music licensing, games and news sit outside this streaming share."
      }
     ],
-    "title": "Share of global streaming revenue by source, 2025 (calculated from Ampere: ~$157B subscriptions of ~$177B total)"
+    "title": "Share of global streaming revenue by source, 2026 forecast (calculated from Ampere: ~$175B subscriptions of ~$198B total)"
    },
    "summary": "Media and entertainment companies make and distribute films, TV, music, games and news, and earn money from subscriptions, advertising, licensing and ticket sales. Content costs a lot to make but little to copy, so the winners spread it over the most viewers. Streaming has replaced much of cable, moving revenue from bundles to subscriptions and ads, and advertising is now the larger source of money across the industry. Consolidation, such as Fox buying Roku, is how companies try to gain scale and control of the viewer relationship.",
    "threats": [
@@ -13746,7 +13833,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Streaming subscription revenue passed $150 billion in 2025, up 14%."
+     "text": "Streaming subscription revenue is set to reach about $175 billion in 2026, passing traditional pay TV (about $164 billion) for the first time."
     },
     {
      "kind": "tailwind",
@@ -13801,9 +13888,14 @@
    "economicsOn": "segments",
    "keyFigures": [
     {
-     "label": "Global medical device market",
-     "note": "2025; estimates vary by definition · Fortune Business Insights, Precedence Research",
-     "value": "~$570-680B"
+     "label": "Global medtech revenue",
+     "note": "2025, up 11%, a record · EY Pulse of the MedTech Industry 2026",
+     "value": "~$650B"
+    },
+    {
+     "label": "Revenue, first half of 2026",
+     "note": "Up 7.1% on a year earlier · EY",
+     "value": "~$325B"
     },
     {
      "label": "North America share of sales",
@@ -13835,7 +13927,7 @@
     "Leaders: Medtronic, Johnson & Johnson MedTech, Abbott, Stryker, Boston Scientific, Intuitive Surgical",
     "Structure: a few large diversified players plus many specialists that dominate one device category"
    ],
-   "profileUpdated": "2026-11-06",
+   "profileUpdated": "2027-01-01",
    "sector": "healthcare",
    "segments": {
     "items": [
@@ -13974,12 +14066,12 @@
    "keyFigures": [
     {
      "label": "World crude steel output",
-     "note": "2025 · worldsteel",
+     "note": "2025; Jan-Nov 2026 output was down about 1% · worldsteel",
      "value": "~1,849 Mt"
     },
     {
      "label": "China's share of steel",
-     "note": "960.8 Mt of the 2025 total · worldsteel, calculated",
+     "note": "2025, and about the same in Jan-Nov 2026 · worldsteel, calculated",
      "value": "~52%"
     },
     {
@@ -13989,15 +14081,15 @@
     },
     {
      "label": "Copper price",
-     "note": "LME, Oct 2026 · market data",
-     "value": "~$14,400/t"
+     "note": "LME, second half of Dec 2026, moving sharply on US tariff news · market data",
+     "value": "~$12,000-13,000/t"
     }
    ],
    "kpis": [
     "World crude steel output: ~1,849 Mt (2025)",
     "China's share of steel: ~52%",
     "World copper mine output: ~23 Mt (2025)",
-    "LME copper price (~$14,400/t)",
+    "LME copper price (~$12,000-13,000/t, Dec 2026)",
     "Mill utilization and hot-rolled coil prices"
    ],
    "marketSize": {
@@ -14013,7 +14105,7 @@
     "Diversified miners: BHP, Rio Tinto, Glencore, Vale, Anglo American",
     "Copper: Freeport-McMoRan, Codelco; Gold: Newmont"
    ],
-   "profileUpdated": "2026-11-05",
+   "profileUpdated": "2027-01-01",
    "sector": "energy-materials",
    "segments": {
     "items": [
@@ -14067,7 +14159,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Electrification and data centers are lifting copper demand, and copper trades near $14,400 a tonne."
+     "text": "Electrification and data centers are lifting long-run copper demand."
     },
     {
      "kind": "tailwind",
@@ -14075,7 +14167,7 @@
     },
     {
      "kind": "tailwind",
-     "text": "US tariffs keep steel imports low and domestic steel prices high."
+     "text": "US tariffs keep domestic steel prices high, and a 15% tariff on refined copper from January 2027 lifts US copper prices above the world price."
     },
     {
      "kind": "headwind",
@@ -14159,7 +14251,7 @@
     },
     {
      "label": "US LNG exports",
-     "note": "Largest exporter, 2025 · IGU",
+     "note": "Largest exporter, 2025 · IGU; over 120 Mt expected in 2026 · US energy secretary",
      "value": "~111 Mt"
     },
     {
@@ -14193,7 +14285,7 @@
     "Buyers: JERA, KOGAS, CNOOC, European utilities",
     "US pipelines: Enterprise Products, Kinder Morgan, Williams, Energy Transfer"
    ],
-   "profileUpdated": "2026-11-04",
+   "profileUpdated": "2027-01-01",
    "sector": "energy-materials",
    "segments": {
     "items": [
@@ -14260,8 +14352,8 @@
      "text": "A wave of new capacity late in the decade could produce a supply glut and lower prices."
     },
     {
-     "kind": "headwind",
-     "text": "Permitting delays and rising costs can slow pipelines and terminals."
+     "kind": "tailwind",
+     "text": "The EU's ban on Russian LNG from January 1, 2027 closes a market that took about 80% of Yamal's output and raises Europe's need for US cargoes."
     }
    ],
    "valueChain": [
@@ -14328,13 +14420,13 @@
    "keyFigures": [
     {
      "label": "Global oil demand",
-     "note": "2025 approx., IEA; 2026 seen ~1 mb/d lower · IEA Jul 2026",
-     "value": "~104 mb/d"
+     "note": "2026, down ~2.7 mb/d on 2025; ~104.4 mb/d forecast for 2027 · IEA, Dec 2026",
+     "value": "~102 mb/d"
     },
     {
      "label": "US crude output",
-     "note": "2026 record, ~18% of world crude · EIA Aug 2026",
-     "value": "~13.8 mb/d"
+     "note": "2026 record; ~14.3 mb/d forecast for 2027 · EIA, Dec 2026",
+     "value": "~13.9 mb/d"
     },
     {
      "label": "OPEC+ share of crude",
@@ -14342,9 +14434,9 @@
      "value": "~39%"
     },
     {
-     "label": "Brent price, Q3 2026 average",
-     "note": "Chevron Q3 2026 results",
-     "value": "~$97/bbl"
+     "label": "Brent price, 2026 average",
+     "note": "2026 estimate; $85 forecast for 2027 · EIA, Dec 2026",
+     "value": "~$96/bbl"
     }
    ],
    "kpis": [
@@ -14369,7 +14461,7 @@
     "Oilfield services: SLB, Halliburton, Baker Hughes",
     "OPEC+ (led by Saudi Arabia and Russia) supplies about 40% of world oil"
    ],
-   "profileUpdated": "2026-10-30",
+   "profileUpdated": "2027-01-01",
    "sector": "energy-materials",
    "segments": {
     "items": [
@@ -14417,7 +14509,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Gulf supply disruption has kept Brent near or above $100, lifting upstream cash flow."
+     "text": "Gulf supply disruption held Brent near $96 on average in 2026, lifting upstream cash flow."
     },
     {
      "kind": "tailwind",
@@ -14429,7 +14521,7 @@
     },
     {
      "kind": "headwind",
-     "text": "Demand destruction: the IEA sees 2026 demand about 1 mb/d below 2025."
+     "text": "High prices cut demand by about 2.7 mb/d in 2026, and the IEA expects a supply surplus in 2027."
     },
     {
      "kind": "headwind",
@@ -14493,13 +14585,13 @@
    "keyFigures": [
     {
      "label": "US health spending",
-     "note": "2024, about 18% of GDP · CMS",
-     "value": "~$5.3T"
+     "note": "2025, up 7.6%, about 18.5% of GDP · CMS",
+     "value": "~$5.7T"
     },
     {
      "label": "Hospital care",
-     "note": "About 31% of spending, 2024 · CMS",
-     "value": "~$1.6T"
+     "note": "About 32% of spending, 2025 · CMS",
+     "value": "~$1.8T"
     },
     {
      "label": "Physician and clinical services",
@@ -14508,14 +14600,14 @@
     },
     {
      "label": "UnitedHealth's Medicare Advantage share",
-     "note": "9.9M enrollees, 2025 · KFF",
-     "value": "~29%"
+     "note": "2026, down from 29% in 2025 · KFF",
+     "value": "~26%"
     }
    ],
    "kpis": [
-    "US health spending: ~$5.3T, about 18% of GDP (CMS, 2024)",
+    "US health spending: ~$5.7T, about 18.5% of GDP (CMS, 2025)",
     "Medical loss ratio: claims as a share of premiums, often 85% or more",
-    "Medicare Advantage: UnitedHealth ~29% and Humana ~17% of enrollment (KFF, 2025)",
+    "Medicare Advantage: UnitedHealth ~26% and Humana ~20% of enrollment (KFF, 2026)",
     "Hospital operating margin",
     "Share of procedures done in outpatient settings"
    ],
@@ -14526,30 +14618,32 @@
     "usNote": "US national health expenditure, about 17-18% of GDP (CMS, 2023)"
    },
    "operatingModel": "Insurers earn the gap between premiums and medical costs, usually a low single-digit net margin. Providers earn fee-for-service payments or capped payments per patient, and PBMs earn fees plus a share of drug rebates and price spreads.",
-   "overview": "Payers and providers are the two sides of healthcare money: providers such as hospitals, surgery centers and physician groups deliver care, and payers such as employers, insurers and government programs pay for it. The US spent about $5.3 trillion on health in 2024, roughly 18% of GDP, and nearly half went to hospitals and physicians. Insurers keep only the gap between premiums and claims, providers are paid per service or per patient, and pharmacy benefit managers sit between insurers and drug makers. Care is moving to cheaper outpatient settings while rising medical costs squeeze insurer margins.",
+   "overview": "Payers and providers are the two sides of healthcare money: providers such as hospitals, surgery centers and physician groups deliver care, and payers such as employers, insurers and government programs pay for it. The US spent about $5.7 trillion on health in 2025, roughly 18.5% of GDP, and nearly half went to hospitals and physicians. Insurers keep only the gap between premiums and claims, providers are paid per service or per patient, and pharmacy benefit managers sit between insurers and drug makers. Care is moving to cheaper outpatient settings while rising medical costs squeeze insurer margins.",
    "players": [
     "Insurers: UnitedHealth, Elevance, CVS (Aetna), Cigna, Humana",
     "PBMs: CVS Caremark, Express Scripts (Cigna), Optum Rx (UnitedHealth), about 80% of the market together",
     "Hospitals: HCA, Tenet, CommonSpirit, plus nonprofit systems",
     "Structure: concentrated payers and PBMs, fragmented but consolidating providers"
    ],
-   "profileUpdated": "2026-10-28",
+   "profileUpdated": "2027-01-01",
    "sector": "healthcare",
    "segments": {
     "items": [
      {
+      "growth": "falling",
       "leaders": "UnitedHealthcare",
       "name": "UnitedHealth Group",
-      "share": "~29%",
-      "sharePct": 29,
-      "what": "The largest Medicare Advantage insurer, with about 9.9 million enrollees."
+      "share": "~26%",
+      "sharePct": 26,
+      "what": "Still the largest Medicare Advantage insurer, though it lost about 650,000 members between 2025 and 2026."
      },
      {
+      "growth": "fast",
       "leaders": "Humana",
       "name": "Humana",
-      "share": "~17%",
-      "sharePct": 17,
-      "what": "The second-largest, and more dependent on Medicare Advantage than its rivals."
+      "share": "~20%",
+      "sharePct": 20,
+      "what": "The second-largest, adding about 1.3 million members between 2025 and 2026."
      },
      {
       "leaders": "CVS (Aetna) · Elevance · Blue Cross plans",
@@ -14559,9 +14653,9 @@
       "what": "Many smaller and regional plans share the rest; two insurers hold nearly half of enrollment."
      }
     ],
-    "title": "Share of Medicare Advantage enrollment, by insurer (2025)"
+    "title": "Share of Medicare Advantage enrollment, by insurer (2026)"
    },
-   "summary": "Payers and providers are the two sides of healthcare money: providers such as hospitals, surgery centers and physician groups deliver care, and payers such as employers, insurers and government programs pay for it. The US spent about $5.3 trillion on health in 2024, roughly 18% of GDP, and nearly half went to hospitals and physicians. Insurers keep only the gap between premiums and claims, providers are paid per service or per patient, and pharmacy benefit managers sit between insurers and drug makers. Care is moving to cheaper outpatient settings while rising medical costs squeeze insurer margins.",
+   "summary": "Payers and providers are the two sides of healthcare money: providers such as hospitals, surgery centers and physician groups deliver care, and payers such as employers, insurers and government programs pay for it. The US spent about $5.7 trillion on health in 2025, roughly 18.5% of GDP, and nearly half went to hospitals and physicians. Insurers keep only the gap between premiums and claims, providers are paid per service or per patient, and pharmacy benefit managers sit between insurers and drug makers. Care is moving to cheaper outpatient settings while rising medical costs squeeze insurer margins.",
    "threats": [
     "Rising utilization and medical costs",
     "Medicare Advantage payment cuts",
@@ -14586,7 +14680,7 @@
     },
     {
      "kind": "headwind",
-     "text": "Labor shortages and wage growth raise hospital costs."
+     "text": "Medicaid work rules that began in January 2027 are projected to leave 5.3 million more people uninsured by 2034, which would raise hospitals' unpaid care."
     },
     {
      "kind": "tailwind",
@@ -14665,13 +14759,13 @@
    "keyFigures": [
     {
      "label": "Global payments revenue",
-     "note": "2024 · McKinsey Global Payments Report 2025",
-     "value": "~$2.5T"
+     "note": "2025, forecast ~$3.2T by 2030 · McKinsey via Payments Dive",
+     "value": "~$2.6T"
     },
     {
      "label": "Revenue growth",
-     "note": "2024, down from about 12% in 2023 · McKinsey",
-     "value": "~4%"
+     "note": "2025, after averaging about 11% in the prior years · McKinsey via Payments Dive",
+     "value": "~3%"
     },
     {
      "label": "North America revenue",
@@ -14697,14 +14791,14 @@
     "usNote": "US payments revenue (est., 2024)"
    },
    "operatingModel": "Networks earn small per-transaction fees on huge volumes plus higher cross-border fees, with very high margins and no credit risk. Processors earn a percentage of each transaction (often 2-3% total cost to merchants, most of which is interchange paid to card-issuing banks).",
-   "overview": "Payments and fintech covers the networks, processors and apps that move money between people and businesses. Card networks such as Visa and Mastercard connect the banks that issue cards to merchants' banks and take a small fee on each transaction, while processors and fintechs sell the software merchants use to accept payments. Revenue is concentrated in Asia-Pacific and North America, and growth has slowed to about 4% a year. Real-time bank transfers and stablecoins are starting to compete with cards, especially across borders.",
+   "overview": "Payments and fintech covers the networks, processors and apps that move money between people and businesses. Card networks such as Visa and Mastercard connect the banks that issue cards to merchants' banks and take a small fee on each transaction, while processors and fintechs sell the software merchants use to accept payments. Revenue is concentrated in Asia-Pacific and North America, and growth has slowed to about 3% in 2025. Real-time bank transfers and stablecoins are starting to compete with cards, especially across borders.",
    "players": [
     "Card networks: Visa and Mastercard (a duopoly outside China), plus American Express and UnionPay",
     "Merchant processors: Stripe, Adyen, Fiserv, PayPal, Block",
     "Stablecoin issuers: Tether, Circle",
     "Structure: network effects create very concentrated networks with fragmented processors"
    ],
-   "profileUpdated": "2026-11-03",
+   "profileUpdated": "2027-01-01",
    "sector": "financial-services",
    "segments": {
     "items": [
@@ -14732,7 +14826,7 @@
     ],
     "title": "Share of global payments revenue, by region (approx., 2024-25)"
    },
-   "summary": "Payments and fintech covers the networks, processors and apps that move money between people and businesses. Card networks such as Visa and Mastercard connect the banks that issue cards to merchants' banks and take a small fee on each transaction, while processors and fintechs sell the software merchants use to accept payments. Revenue is concentrated in Asia-Pacific and North America, and growth has slowed to about 4% a year. Real-time bank transfers and stablecoins are starting to compete with cards, especially across borders.",
+   "summary": "Payments and fintech covers the networks, processors and apps that move money between people and businesses. Card networks such as Visa and Mastercard connect the banks that issue cards to merchants' banks and take a small fee on each transaction, while processors and fintechs sell the software merchants use to accept payments. Revenue is concentrated in Asia-Pacific and North America, and growth has slowed to about 3% in 2025. Real-time bank transfers and stablecoins are starting to compete with cards, especially across borders.",
    "threats": [
     "Real-time payments and stablecoins bypassing cards",
     "Interchange fee caps",
@@ -14749,7 +14843,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Stablecoin payments are growing fast, and card networks are building them into their own rails."
+     "text": "Stablecoin payments are growing fast, card networks are building them into their own rails, and federal US rules for issuers start on January 18, 2027."
     },
     {
      "kind": "tailwind",
@@ -14769,7 +14863,7 @@
     },
     {
      "kind": "headwind",
-     "text": "Revenue growth has slowed to about 4% a year from 12% in 2023."
+     "text": "Revenue growth slowed to about 3% in 2025 and is forecast at about 4% a year to 2030 (McKinsey)."
     }
    ],
    "valueChain": [
@@ -14873,7 +14967,7 @@
     "Biotech: Amgen, Gilead, Vertex, Regeneron",
     "Fragmented: the top 10 companies hold roughly 40% of sales"
    ],
-   "profileUpdated": "2026-10-29",
+   "profileUpdated": "2027-01-01",
    "sector": "healthcare",
    "segments": {
     "items": [
@@ -14962,7 +15056,7 @@
     },
     {
      "kind": "headwind",
-     "text": "US rebates and government negotiation offset nearly half of invoice value."
+     "text": "US rebates offset nearly half of invoice value, and Medicare's negotiated prices cover 15 more drugs from January 2027."
     },
     {
      "kind": "headwind",
@@ -15002,7 +15096,7 @@
    "keyFigures": [
     {
      "label": "Global electricity demand",
-     "note": "2025, growing about 3.6% in 2026 · IEA mid-year update",
+     "note": "2025, forecast to grow about 3.6% in 2026 and 3.8% in 2027 · IEA mid-year update",
      "value": "~28,600 TWh"
     },
     {
@@ -15024,7 +15118,7 @@
    "kpis": [
     "Allowed ROE: about 9-10% for US regulated utilities",
     "Rate base growth: 6-9% a year for fast growers",
-    "Global electricity demand growth: ~3.6% in 2026 (IEA)",
+    "Global electricity demand growth: ~3.6% in 2026, ~3.8% in 2027 (IEA forecast)",
     "US gas share of generation: ~41% (2025, EIA)",
     "Interconnection queue: often 4-5+ years"
    ],
@@ -15042,7 +15136,7 @@
     "European integrated players: Iberdrola, Enel, EDF, RWE",
     "Structure: local monopolies for wires; competitive wholesale generation in many regions"
    ],
-   "profileUpdated": "2026-11-08",
+   "profileUpdated": "2027-01-01",
    "sector": "energy-materials",
    "segments": {
     "items": [
@@ -15108,7 +15202,7 @@
     },
     {
      "kind": "tailwind",
-     "text": "Large-load tariffs make big users such as data centers pay for the generation and grid they need."
+     "text": "Large-load tariffs make data centers pay for the supply they need, as in Arizona, where the largest users' rates rose about 43% in January 2027."
     },
     {
      "kind": "tailwind",
@@ -15185,7 +15279,7 @@
     },
     {
      "label": "US federal contracts",
-     "note": "FY2025, up $17.8B after inflation · GAO",
+     "note": "FY2025 · GAO; projected to top $1T in FY2026 · Bloomberg Government",
      "value": "~$793B"
     },
     {
@@ -15221,7 +15315,7 @@
     "Fragmented: thousands of small firms hold prime or subcontract roles",
     "Customers are concentrated: the US Defense Department alone is about 62% of federal contract spending"
    ],
-   "profileUpdated": "2026-11-11",
+   "profileUpdated": "2027-01-01",
    "sector": "infrastructure-logistics",
    "segments": {
     "items": [
@@ -15275,7 +15369,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Defense budgets are rising, and US federal contract spending reached about $793 billion in fiscal 2025."
+     "text": "Defense and immigration enforcement are lifting US federal contract spending, which Bloomberg Government projects above $1 trillion for fiscal 2026."
     },
     {
      "kind": "tailwind",
@@ -15367,7 +15461,7 @@
     },
     {
      "label": "US construction spending",
-     "note": "Annual rate, Aug 2026, down 1.7% on a year earlier · Census Bureau",
+     "note": "Annual rate, Oct 2026, down 1.1% on a year earlier · Census Bureau",
      "value": "~$2.2T"
     },
     {
@@ -15382,7 +15476,7 @@
     }
    ],
    "kpis": [
-    "30-year mortgage rate",
+    "30-year mortgage rate: 7.25% at the end of 2026 (Freddie Mac)",
     "NAHB builder sentiment (50 = neutral)",
     "Housing starts and permits",
     "Cap rates and office vacancy rates",
@@ -15402,7 +15496,7 @@
     "Contractors: Bechtel, Fluor, Turner, AECOM",
     "Investors: Blackstone (largest commercial real estate owner)"
    ],
-   "profileUpdated": "2026-11-01",
+   "profileUpdated": "2027-01-01",
    "sector": "infrastructure-logistics",
    "segments": {
     "items": [
@@ -15450,11 +15544,11 @@
    "trendsThreats": [
     {
      "kind": "headwind",
-     "text": "US construction spending was down 1.7% from a year earlier in August 2026, held back by high rates."
+     "text": "US construction spending was down 1.1% from a year earlier in October 2026, held back by high rates."
     },
     {
      "kind": "headwind",
-     "text": "Mortgage rates near 7.4% keep housing turnover low and weigh on builder confidence."
+     "text": "The 30-year mortgage rate ended 2026 at 7.25%, up from 6.15% a year earlier, which keeps housing turnover low."
     },
     {
      "kind": "headwind",
@@ -15535,9 +15629,9 @@
    "economicsOn": "valueChain",
    "keyFigures": [
     {
-     "label": "Global crude runs, 2026",
-     "note": "IEA forecast, as reported by Argus",
-     "value": "~84.4 Mb/d"
+     "label": "Global crude runs, Q4 2026",
+     "note": "Down 1.6 Mb/d on a year earlier · IEA forecast, Dec 2026",
+     "value": "~82.9 Mb/d"
     },
     {
      "label": "Net capacity additions, 2026-2030",
@@ -15545,14 +15639,14 @@
      "value": "~4.2 Mb/d"
     },
     {
-     "label": "Capacity offline, September 2026",
-     "note": "Highest since the pandemic · Industrial Info Resources",
-     "value": ">8 Mb/d"
+     "label": "Refinery outages, December 2026",
+     "note": "Forecast to reach ~10.3 Mb/d in March 2027 · S&P Global",
+     "value": "~7.7 Mb/d"
     },
     {
-     "label": "US Gulf Coast crack spread, 2026",
-     "note": "Turner, Mason & Co. forecast, excl. RINs",
-     "value": "~$28/bbl"
+     "label": "Global diesel crack spread, 2026",
+     "note": "Average; ~$44 forecast for 2027 · S&P Global",
+     "value": "~$57/bbl"
     }
    ],
    "kpis": [
@@ -15563,7 +15657,7 @@
     "Net capacity additions and closures"
    ],
    "overview": "Refining and chemicals turn crude oil and natural gas liquids into fuels such as gasoline, diesel and jet fuel, and into the building blocks of plastics and other materials. Refiners earn the spread between the products they sell and the crude they buy, so profit follows margins rather than the oil price itself. Chemical makers add value by converting those feedstocks into polymers and specialty products. Margins surged in 2026 as supply disruptions and outages tightened fuel markets, while new capacity in Asia and Africa is the main risk to them.",
-   "profileUpdated": "2026-10-31",
+   "profileUpdated": "2027-01-01",
    "sector": "energy-materials",
    "segments": {
     "items": [
@@ -15593,7 +15687,7 @@
     },
     {
      "kind": "tailwind",
-     "text": "More than 8 Mb/d of refining capacity was offline in September 2026, tightening product supply."
+     "text": "Refinery outages of about 7.7 Mb/d in December 2026 keep product supply tight, and S&P Global expects them to rise into March 2027."
     },
     {
      "kind": "headwind",
@@ -15672,7 +15766,7 @@
    "keyFigures": [
     {
      "label": "Renewable capacity added in 2025",
-     "note": "Record, +16% on 2024 · IEA",
+     "note": "Record, +16% on 2024; forecast to fall about 11% in 2026 · IEA",
      "value": "~800 GW"
     },
     {
@@ -15698,7 +15792,7 @@
     "Interconnection queue length and wait time"
    ],
    "overview": "Renewables and the energy transition cover the businesses that make solar panels, wind turbines, inverters and batteries, and the developers and owners that turn them into power plants. Equipment makers earn from product sales, while owners earn long-term revenue from selling electricity under contracts. Solar dominates new capacity and batteries are the fastest-growing piece, while policy changes and tariffs make demand uneven by country and by customer type.",
-   "profileUpdated": "2026-10-29",
+   "profileUpdated": "2027-01-01",
    "sector": "energy-materials",
    "segments": {
     "items": [
@@ -15731,7 +15825,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Solar and wind make up about 96% of renewable additions, and the IEA expects additions to reach nearly 890 GW by 2030."
+     "text": "The IEA expects about 4,770 GW of new renewable capacity in 2026-2031, or almost 800 GW a year on average."
     },
     {
      "kind": "tailwind",
@@ -15743,7 +15837,7 @@
     },
     {
      "kind": "headwind",
-     "text": "Residential solar is weakening in the US and Europe, as shown by Enphase guiding Q4 revenue to $225-255 million."
+     "text": "Global additions are forecast to fall about 11% in 2026, ending 21 record years, mainly because China's solar boom is slowing (IEA)."
     },
     {
      "kind": "headwind",
@@ -15818,18 +15912,18 @@
    "keyFigures": [
     {
      "label": "US e-commerce sales",
-     "note": "Quarterly, Q2 2026 · US Census Bureau",
-     "value": "$340.2B"
+     "note": "Quarterly, not seasonally adjusted, Q3 2026 · US Census Bureau",
+     "value": "~$336B"
     },
     {
      "label": "E-commerce share of US retail",
-     "note": "Seasonally adjusted, Q2 2026 · US Census Bureau",
-     "value": "~17.1%"
+     "note": "Seasonally adjusted, Q3 2026 · US Census Bureau",
+     "value": "~17.9%"
     },
     {
      "label": "Growth, online vs all retail",
-     "note": "Year on year, Q2 2026 · US Census Bureau",
-     "value": "+12.2% vs +6.7%"
+     "note": "Year on year, Q3 2026 · US Census Bureau",
+     "value": "+10.4% vs +5.6%"
     },
     {
      "label": "DoorDash share of delivery-app spending",
@@ -15842,10 +15936,10 @@
     "Take rate: platform revenue as a share of order value (DoorDash net revenue margin 13.6% in Q3 2026)",
     "Contribution profit per order",
     "Repeat purchase and membership rates",
-    "E-commerce share of total retail sales (17.1% in Q2 2026)"
+    "E-commerce share of total retail sales (17.9% in Q3 2026)"
    ],
-   "overview": "Retail and e-commerce covers businesses that buy or make goods and sell them to consumers in stores and online. Online sales are about 17% of US retail and are growing roughly twice as fast as total retail, led by large marketplaces such as Amazon, with Walmart, delivery apps and specialty sellers competing for shoppers. Product margins are thin, so profit comes from scale in logistics plus high-margin advertising and seller fees. The big changes are faster delivery of groceries and everyday goods, consolidation among delivery apps and AI assistants that may start placing orders.",
-   "profileUpdated": "2026-10-31",
+   "overview": "Retail and e-commerce covers businesses that buy or make goods and sell them to consumers in stores and online. Online sales are about 18% of US retail and are growing roughly twice as fast as total retail, led by large marketplaces such as Amazon, with Walmart, delivery apps and specialty sellers competing for shoppers. Product margins are thin, so profit comes from scale in logistics plus high-margin advertising and seller fees. The big changes are faster delivery of groceries and everyday goods, consolidation among delivery apps and AI assistants that may start placing orders.",
+   "profileUpdated": "2027-01-01",
    "sector": "consumer-retail",
    "segments": {
     "items": [
@@ -15876,11 +15970,11 @@
     ],
     "title": "Share of US delivery-app spending, all categories (Q3 2026, Consumer Edge card data)"
    },
-   "summary": "Retail and e-commerce covers businesses that buy or make goods and sell them to consumers in stores and online. Online sales are about 17% of US retail and are growing roughly twice as fast as total retail, led by large marketplaces such as Amazon, with Walmart, delivery apps and specialty sellers competing for shoppers. Product margins are thin, so profit comes from scale in logistics plus high-margin advertising and seller fees. The big changes are faster delivery of groceries and everyday goods, consolidation among delivery apps and AI assistants that may start placing orders.",
+   "summary": "Retail and e-commerce covers businesses that buy or make goods and sell them to consumers in stores and online. Online sales are about 18% of US retail and are growing roughly twice as fast as total retail, led by large marketplaces such as Amazon, with Walmart, delivery apps and specialty sellers competing for shoppers. Product margins are thin, so profit comes from scale in logistics plus high-margin advertising and seller fees. The big changes are faster delivery of groceries and everyday goods, consolidation among delivery apps and AI assistants that may start placing orders.",
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "Online share of US retail rose to 17.1% in Q2 2026 from 16.3% a year earlier, as e-commerce grew 12.2%."
+     "text": "Online share of US retail rose to 17.9% in Q3 2026 from 17.1% in the previous quarter, as e-commerce grew 10.4% on the year."
     },
     {
      "kind": "tailwind",
@@ -15967,29 +16061,29 @@
    "keyFigures": [
     {
      "label": "Global chip sales, 2026 forecast",
-     "note": "Up ~90%; recalculated ~$1.65T with Q2 data · WSTS 2026",
-     "value": "~$1.5T"
+     "note": "Up ~127% · WSTS, Dec 2026",
+     "value": "~$1.8T"
     },
     {
-     "label": "Sales in first half of 2026",
-     "note": "Up 102% on a year earlier · WSTS Aug 2026",
-     "value": "$702B"
+     "label": "Global chip sales, 2027 forecast",
+     "note": "Up ~44% · WSTS, Dec 2026",
+     "value": "~$2.6T"
     },
     {
      "label": "Memory sales, 2026 forecast",
-     "note": "More than half of chip sales · WSTS Jun 2026",
-     "value": ">$800B"
+     "note": "More than half of chip sales; >$1.5T forecast for 2027 · WSTS, Dec 2026",
+     "value": ">$1T"
     },
     {
      "label": "TSMC share of foundry revenue",
-     "note": "Pure-play foundry market, Q2 2026 · TrendForce",
-     "value": "~72%"
+     "note": "Record, Q3 2026 · TrendForce",
+     "value": "~74%"
     }
    ],
    "kpis": [
-    "Global chip sales: ~$1.5T forecast for 2026 (WSTS)",
-    "TSMC share of pure-play foundry revenue: ~72%",
-    "HBM share: SK hynix ~50%, Samsung ~33%, Micron ~18%",
+    "Global chip sales: ~$1.8T forecast for 2026 (WSTS)",
+    "TSMC share of foundry revenue: ~74% (Q3 2026)",
+    "HBM share: SK hynix ~44%, Samsung ~35%, Micron ~21% (Q3 2026)",
     "Gross margin (Nvidia ~70%+, memory far lower and cyclical)",
     "DRAM and NAND price trends"
    ],
@@ -16007,7 +16101,7 @@
     "Memory: Samsung, SK hynix, Micron",
     "Equipment: ASML, Applied Materials, Lam Research, Tokyo Electron, KLA"
    ],
-   "profileUpdated": "2026-10-30",
+   "profileUpdated": "2027-01-01",
    "sector": "tmt",
    "segments": {
     "items": [
@@ -16015,28 +16109,28 @@
       "growth": "losing share",
       "leaders": "SK hynix",
       "name": "SK hynix",
-      "share": "~50%",
-      "sharePct": 50,
+      "share": "~44%",
+      "sharePct": 44,
       "what": "The early leader supplying Nvidia's AI accelerators."
      },
      {
       "growth": "fast",
       "leaders": "Samsung Electronics",
       "name": "Samsung",
-      "share": "~33%",
-      "sharePct": 33,
+      "share": "~35%",
+      "sharePct": 35,
       "what": "Rising share after shipping HBM4 to Nvidia."
      },
      {
       "growth": "steady",
       "leaders": "Micron",
       "name": "Micron",
-      "share": "~18%",
-      "sharePct": 18,
+      "share": "~21%",
+      "sharePct": 21,
       "what": "The US supplier, a smaller third player."
      }
     ],
-    "title": "Share of high-bandwidth memory (HBM) revenue, Q2 2026 (Counterpoint)"
+    "title": "Share of high-bandwidth memory (HBM) revenue, Q3 2026 (Counterpoint)"
    },
    "summary": "Semiconductors are the chips inside every electronic device and every AI data center. The industry splits into chip designers, the foundries and memory makers that manufacture chips, and the equipment suppliers that make those factories possible. Designers earn high margins on intellectual property, foundries earn on scale and process lead, and memory makers earn on price swings. In 2026 AI demand and a memory shortage have pushed sales to record levels.",
    "threats": [
@@ -16067,11 +16161,11 @@
     },
     {
      "kind": "headwind",
-     "text": "Rising memory costs weigh on PC and phone shipments, as Intel's client revenue fell 5%."
+     "text": "Rising memory costs weigh on PC and phone shipments, as Intel's PC chip revenue fell 5%."
     },
     {
      "kind": "headwind",
-     "text": "US-China export controls and Taiwan risk threaten supply chains."
+     "text": "A US law in force from January 2027 bans sales of the most advanced AI chips to China, and Taiwan risk also threatens supply chains."
     },
     {
      "kind": "headwind",
@@ -16142,8 +16236,8 @@
    "keyFigures": [
     {
      "label": "Global cloud infrastructure spend",
-     "note": "Q2 2026 · Synergy Research, as reported secondhand",
-     "value": "~$143B per quarter"
+     "note": "Q3 2026, up 55% on a year earlier · Synergy Research",
+     "value": "~$168B per quarter"
     },
     {
      "label": "Google Cloud revenue growth",
@@ -16175,14 +16269,14 @@
     "usNote": "US share of software and cloud spending (est.)"
    },
    "operatingModel": "Software sells subscriptions with 75–85% gross margins and near-zero marginal cost, so profit grows with scale and retention. Cloud is capital-intensive: providers build data centers, then rent capacity on demand or under multi-year commitments.",
-   "overview": "Software and cloud covers the companies that rent computing power over the internet and sell business software as subscriptions. Three giants, Amazon Web Services, Microsoft Azure and Google Cloud, hold about two thirds of cloud infrastructure spending, and software vendors such as Salesforce, ServiceNow and Fortinet sell on top of them. Money comes from usage fees and recurring subscriptions, with high margins once the costly data centers are built. Demand for AI is lifting growth sharply, but the capital spending needed has turned the largest providers' free cash flow negative.",
+   "overview": "Software and cloud covers the companies that rent computing power over the internet and sell business software as subscriptions. Three giants, Amazon Web Services, Microsoft Azure and Google Cloud, hold about 60% of cloud infrastructure spending, and software vendors such as Salesforce, ServiceNow and Fortinet sell on top of them. Money comes from usage fees and recurring subscriptions, with high margins once the costly data centers are built. Demand for AI is lifting growth sharply, but the capital spending needed has turned the largest providers' free cash flow negative.",
    "players": [
     "Cloud: AWS (~30% share), Microsoft Azure (~20%+), Google Cloud (~12%), Oracle",
     "Applications: Microsoft, Salesforce, SAP, ServiceNow, Workday",
     "Security: Palo Alto Networks, CrowdStrike, Fortinet, Zscaler; PE-owned Proofpoint",
     "PE specialists: Thoma Bravo, Vista, Silver Lake"
    ],
-   "profileUpdated": "2026-10-31",
+   "profileUpdated": "2027-01-01",
    "sector": "tmt",
    "segments": {
     "items": [
@@ -16193,8 +16287,8 @@
       "leaders": "AWS",
       "name": "Amazon Web Services",
       "revenue": "usage fees for computing, storage and databases",
-      "share": "~28%",
-      "sharePct": 28,
+      "share": "~26%",
+      "sharePct": 26,
       "takeaway": {
        "label": "Largest profit pool",
        "why": "AWS made $17.8B of operating income in Q3 2026, most of Amazon's profit."
@@ -16207,8 +16301,8 @@
       "leaders": "Microsoft",
       "name": "Microsoft Azure",
       "revenue": "cloud services and AI services bundled with Microsoft software",
-      "share": "~20%",
-      "sharePct": 20,
+      "share": "~19%",
+      "sharePct": 19,
       "takeaway": {
        "label": "Bundled advantage",
        "why": "It can grow through Microsoft's existing customer relationships; Azure grew 48% in the latest quarter."
@@ -16221,8 +16315,8 @@
       "leaders": "Google",
       "name": "Google Cloud",
       "revenue": "cloud and AI usage fees plus workspace subscriptions",
-      "share": "~15%",
-      "sharePct": 15,
+      "share": "~16%",
+      "sharePct": 16,
       "takeaway": {
        "label": "Fastest growth",
        "why": "Revenue rose 103% to $30.7B in Q3 2026 at a 36.2% operating margin."
@@ -16234,8 +16328,8 @@
       "leaders": "Alibaba · Oracle · CoreWeave",
       "name": "All others",
       "revenue": "regional hosting and rented AI computing capacity",
-      "share": "~37%",
-      "sharePct": 37,
+      "share": "~39%",
+      "sharePct": 39,
       "takeaway": {
        "label": "Niche players",
        "why": "They compete on region, regulation or specialized AI hardware rather than breadth."
@@ -16243,9 +16337,9 @@
       "what": "Regional clouds and specialist AI computing providers (the remainder after the top three)."
      }
     ],
-    "title": "Share of global cloud infrastructure spending (Q2 2026, Synergy Research)"
+    "title": "Share of global cloud infrastructure spending (Q3 2026, Synergy Research)"
    },
-   "summary": "Software and cloud covers the companies that rent computing power over the internet and sell business software as subscriptions. Three giants, Amazon Web Services, Microsoft Azure and Google Cloud, hold about two thirds of cloud infrastructure spending, and software vendors such as Salesforce, ServiceNow and Fortinet sell on top of them. Money comes from usage fees and recurring subscriptions, with high margins once the costly data centers are built. Demand for AI is lifting growth sharply, but the capital spending needed has turned the largest providers' free cash flow negative.",
+   "summary": "Software and cloud covers the companies that rent computing power over the internet and sell business software as subscriptions. Three giants, Amazon Web Services, Microsoft Azure and Google Cloud, hold about 60% of cloud infrastructure spending, and software vendors such as Salesforce, ServiceNow and Fortinet sell on top of them. Money comes from usage fees and recurring subscriptions, with high margins once the costly data centers are built. Demand for AI is lifting growth sharply, but the capital spending needed has turned the largest providers' free cash flow negative.",
    "threats": [
     "An AI capex pullback if returns disappoint",
     "AI tools commoditizing some software categories",
@@ -16324,8 +16418,8 @@
     },
     {
      "label": "Global 5G subscriptions",
-     "note": "Q1 2026 · Ericsson Mobility Report, June 2026",
-     "value": "~3.1B"
+     "note": "Q3 2026, close to 40% of all mobile subscriptions · Ericsson Mobility Report, Nov 2026",
+     "value": "~3.4B"
     },
     {
      "label": "Operator capex 2025-30",
@@ -16335,7 +16429,7 @@
    ],
    "kpis": [
     "Global mobile operator revenue: ~$1.19T (2025)",
-    "5G subscriptions: ~3.1B (Q1 2026)",
+    "5G subscriptions: ~3.4B (Q3 2026)",
     "Jio EBITDA margin: 54.1% (Sept 2026 quarter)",
     "ARPU (average revenue per user) and monthly churn",
     "Capex as a share of revenue"
@@ -16354,8 +16448,37 @@
     "Asia: China Mobile, NTT, Reliance Jio",
     "Structure: 3-4 operators per country in a regulated oligopoly"
    ],
-   "profileUpdated": "2026-11-02",
+   "profileUpdated": "2027-01-01",
    "sector": "tmt",
+   "segments": {
+    "items": [
+     {
+      "growth": "falling",
+      "leaders": "Bharti Airtel · Vodafone · Telefonica",
+      "name": "4G",
+      "share": "~50%",
+      "sharePct": 50,
+      "what": "About 4.4 billion subscriptions, shrinking as users move to 5G."
+     },
+     {
+      "growth": "fast",
+      "leaders": "China Mobile · Jio · T-Mobile",
+      "name": "5G",
+      "share": "~39%",
+      "sharePct": 39,
+      "what": "About 3.4 billion subscriptions, with about 157 million added in one quarter."
+     },
+     {
+      "growth": "falling",
+      "leaders": "MTN · Orange · Airtel Africa",
+      "name": "2G and 3G",
+      "share": "~11%",
+      "sharePct": 11,
+      "what": "Older networks still used in lower-income markets and by simple devices (calculated remainder)."
+     }
+    ],
+    "title": "Share of global mobile subscriptions, by network generation (Q3 2026, calculated from Ericsson and GSMA)"
+   },
    "summary": "Telecom companies build and run the networks that carry voice, data and video: mobile, fixed broadband and the fiber and towers behind them. Operators collect recurring monthly fees from consumers and businesses, so revenue is steady but grows slowly. The big cost is the network itself, which needs constant investment in spectrum, towers and fiber. The industry is moving to 5G and fiber while looking for new revenue from enterprise and AI-driven data demand.",
    "threats": [
     "Satellite and cable competitors",
@@ -16373,7 +16496,7 @@
    "trendsThreats": [
     {
      "kind": "tailwind",
-     "text": "5G subscriptions passed 3 billion in early 2026 and are expected to reach 6.4 billion by 2031, driving higher data use per user."
+     "text": "5G subscriptions passed 3.4 billion in late 2026 and are expected to reach 6.6 billion by the end of 2032, driving higher data use per user."
     },
     {
      "kind": "tailwind",
@@ -16469,19 +16592,19 @@
     },
     {
      "label": "Largest container carrier",
-     "note": "Share of global container fleet capacity, May 2026 · Alphaliner via press reports",
+     "note": "Share of global container fleet capacity, Nov 2026 · Alphaliner via Trans.info",
      "value": "MSC ~21.5%"
     },
     {
      "label": "Container ships on order",
-     "note": "2026 · Alphaliner via press reports",
-     "value": "~13M TEU"
+     "note": "End of October 2026, almost 44% of the existing fleet · via Trans.info",
+     "value": "~15M TEU"
     }
    ],
    "kpis": [
     "US logistics costs: ~$2.4T, ~7.8% of GDP (2025)",
     "MSC share of container capacity: ~21.5%",
-    "Container ships on order: ~13M TEU",
+    "Container ships on order: ~15M TEU",
     "Operating ratio (costs/revenue; lower is better)",
     "Diesel price and spot versus contract truckload rates"
    ],
@@ -16500,7 +16623,7 @@
     "Trucking and brokerage: J.B. Hunt, Knight-Swift, C.H. Robinson",
     "Highly fragmented trucking: most US carriers run fewer than 10 trucks"
    ],
-   "profileUpdated": "2026-11-05",
+   "profileUpdated": "2027-01-01",
    "sector": "infrastructure-logistics",
    "segments": {
     "items": [
@@ -16510,33 +16633,33 @@
       "name": "MSC",
       "share": "~21.5%",
       "sharePct": 21.5,
-      "what": "The largest carrier, at a record share and about 7.4 million TEU."
+      "what": "The largest carrier, with about 7.5 million TEU."
      },
      {
       "growth": "falling",
       "leaders": "Maersk",
       "name": "Maersk",
-      "share": "~13.7%",
-      "sharePct": 13.7,
+      "share": "~13.5%",
+      "sharePct": 13.5,
       "what": "Second-largest, with its share at the lowest in two decades."
      },
      {
       "growth": "fast",
       "leaders": "CMA CGM",
       "name": "CMA CGM",
-      "share": "~12.5%",
-      "sharePct": 12.5,
-      "what": "Third-largest, and it grew the most of the top ten in the first half of 2026."
+      "share": "~12.9%",
+      "sharePct": 12.9,
+      "what": "Third-largest, and gaining on Maersk."
      },
      {
       "leaders": "COSCO · Hapag-Lloyd · ONE · Evergreen",
       "name": "All other carriers",
       "share": "~52%",
-      "sharePct": 52.3,
+      "sharePct": 52.1,
       "what": "Dozens of smaller lines (calculated remainder)."
      }
     ],
-    "title": "Share of global container ship capacity, by carrier (May 2026)"
+    "title": "Share of global container ship capacity, by carrier (November 2026)"
    },
    "summary": "Transport and logistics moves goods and people through trucks, trains, ships, planes, warehouses and the brokers that arrange them. It is built from asset-heavy carriers that own vehicles and asset-light intermediaries that sell capacity they do not own. Money is made by keeping assets full and by charging for reliability, with fuel, freight cycles and chokepoints driving the swings. The industry is currently shaped by shipping detours, high fuel costs and large container-ship orderbooks.",
    "threats": [
@@ -16567,7 +16690,7 @@
     },
     {
      "kind": "headwind",
-     "text": "Container carriers have about 13 million TEU of ships on order, which raises the risk of overcapacity."
+     "text": "Container carriers have about 15 million TEU of ships on order, almost 44% of today's fleet, which raises the risk of overcapacity."
     },
     {
      "kind": "headwind",
@@ -16647,13 +16770,13 @@
     },
     {
      "label": "Global airline revenue",
-     "note": "2026 forecast, June update · IATA",
-     "value": "~$1.17T"
+     "note": "2026 estimate; ~$1.32T forecast for 2027 · IATA, Dec 2026",
+     "value": "~$1.21T"
     },
     {
      "label": "Airline net profit margin",
-     "note": "About $23B profit in 2026, cut from 3.9% by fuel and Middle East disruption · IATA",
-     "value": "~2.0%"
+     "note": "About $21.6B profit in 2026; ~1.1% and $13.9B forecast for 2027 · IATA, Dec 2026",
+     "value": "~1.8%"
     },
     {
      "label": "Jobs supported",
@@ -16662,7 +16785,7 @@
     }
    ],
    "kpis": [
-    "Airline net margin: about 2% in 2026 (IATA)",
+    "Airline net margin: about 1.8% in 2026, 1.1% forecast for 2027 (IATA)",
     "Load factor: about 84% of seats filled",
     "RevPAR: hotel revenue per available room",
     "Comparable sales growth: for restaurant chains, such as Burger King US +8.4% in Q3 2026",
@@ -16681,7 +16804,7 @@
     "Hotels: Marriott, Hilton, Hyatt; Airbnb; Booking Holdings and Expedia",
     "Structure: a few big US airlines run most of the market; hotels are brand franchisors"
    ],
-   "profileUpdated": "2026-11-01",
+   "profileUpdated": "2027-01-01",
    "sector": "consumer-retail",
    "segments": {
     "items": [
@@ -16693,7 +16816,7 @@
       "revenue": "ticket sales, bag and seat fees, and loyalty-program partners",
       "takeaway": {
        "label": "Thin margins",
-       "why": "Fixed costs are high, and IATA expects only about a 2% net margin in 2026."
+       "why": "Fixed costs are high, and IATA expects a net margin of only about 1.1% in 2027."
       },
       "what": "Sell seats on planes, plus bags, upgrades and loyalty points."
      },
@@ -16754,7 +16877,7 @@
    "trendsThreats": [
     {
      "kind": "headwind",
-     "text": "Jet fuel and Middle East disruption cut IATA's 2026 airline profit forecast from $41 billion to about $23 billion."
+     "text": "High fuel costs are set to cut airline profit from $21.6 billion in 2026 to $13.9 billion in 2027 (IATA)."
     },
     {
      "kind": "tailwind",
